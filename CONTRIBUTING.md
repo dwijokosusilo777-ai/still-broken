@@ -137,8 +137,7 @@ pinning a problem.
 - No news source, no pin. A citizen complaint alone does not become a
   problem; propose it with a news link attached. Solutions (text) and votes
   are always welcome.
-- Problems without a news source stay marked **“Belum terverifikasi
-  berita”** (`"news_verified": false, "source_media": null`) and must not
+- Problems without a news source stay marked **“Not yet news-verified”** (`"news_verified": false, "source_media": null`) and must not
   contain accusations against any named party. Do not delete them quietly;
   find them a news source instead.
 - No campaigning: no candidate names, no party names, no election appeals.
