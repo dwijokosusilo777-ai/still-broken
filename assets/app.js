@@ -26,10 +26,10 @@ function openVoteIssue(id){const prob=byId(id);
  window.open(REPO+'/issues/new?title='+encodeURIComponent('Vote: '+prob.title)+'&body='+encodeURIComponent(body),'_blank','noopener');return false}
 function sourceLabel(p){const m=p.source_media;
  if(m&&m.url)return `<span class="src-label">✓ Verified news (Tier ${esc(m.tier||2)}) · according to ${esc(m.outlet)}, ${esc(m.date)}</span>`;
- return `<span class="src-label unverified">Belum terverifikasi berita · not yet news-verified</span>`}
+ return `<span class="src-label unverified">Not yet news-verified</span>`}
 function sourceDetail(p){const m=p.source_media;
  if(m&&m.url)return `<h3>News source</h3><p>According to <strong>${esc(m.outlet)}</strong>, ${esc(m.date)}: <a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.title)}</a>. This board states only what that report said, with attribution; it adds no accusation of its own. Anyone mentioned may pin a reply or solution on this notice.</p>`;
- return `<h3>News source</h3><p><strong>Belum terverifikasi berita</strong> — this pilot entry came from observation, not verified news. It is kept honestly and must not contain accusations against any named party. Found a verified news report about it? Propose it with the link so it can be verified.</p>`}
+ return `<h3>News source</h3><p><strong>Not yet news-verified</strong> — this pilot entry came from observation, not verified news. It is kept honestly and must not contain accusations against any named party. Found a verified news report about it? Propose it with the link so it can be verified.</p>`}
 function handlerClass(h){return h==='Government'?'gov':h==='Private'?'priv':'comm'}
 function existingList(p){return p.existing_solutions||[]}
 function existingLine(p){const e=existingList(p);
