@@ -193,7 +193,7 @@ Every problem must trace to verified news reporting.
   Citizens can propose a problem **with a news link attached**, propose a
   text solution, and vote.
 - Older pilot problems from observation are marked honestly
-  **“Belum terverifikasi berita”** (`news_verified: false`,
+  **“Not yet news-verified”** (`news_verified: false`,
   `source_media: null`). They are kept, not quietly deleted, and must not
   contain accusations against any named party.
 - **No campaigning:** no candidate names, no party names, no election appeals.
