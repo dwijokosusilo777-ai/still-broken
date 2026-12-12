@@ -62,6 +62,39 @@ to its `solutions` list by pull request:
   must change locally. Proven there is not proven here.
 - Keep it small and local enough to start this month.
 
+## Map an existing service (SaaS / government / community)
+
+Where a solution already exists, the notice maps it: **"Already solving
+this: [name] (Government / Private / Community, country)"** with the
+official link and the date it was checked. As of 2026-12-12, 31 of 40
+problems have an existing service mapped (33 official links) — e.g.
+BinCheck AU (Community, Australia), PIHPS Bank Indonesia (Government,
+Indonesia), Transport for London Congestion Charge (Government, United
+Kingdom), TransMilenio (Government, Colombia), LTA ERP (Government,
+Singapore), FixMyStreet (Community, United Kingdom). Partial coverage
+is stated in the note — a city service is never dressed up as national.
+A problem with an empty `existing_solutions` list means no verified
+existing service was found yet: that empty space is the supply gap.
+
+Contributors can propose an official link with evidence — both board
+forms (report a problem, submit a solution) have optional fields for the
+service name, its official link, and who runs it
+(Government/Private/Community), and those fields travel into the copied
+text and the GitHub issue. By hand, add to the problem's
+`existing_solutions` list:
+
+```json
+{ "name": "FixMyStreet", "url": "https://www.fixmystreet.com/faq",
+  "handler": "Community", "country": "United Kingdom",
+  "status": "Proven", "checked": "2026-12-12",
+  "note": "Citizens pin a problem on a map; the report goes to the right council." }
+```
+
+Only official, live links that were checked on the `checked` date. No
+invented product names or URLs. Monthly moderation still applies (at
+most 100 submissions reviewed per month, on the 1st), and the
+verified-news rule for problems does not change.
+
 ## Add a business idea
 For a problem whose supply of solutions is scarce or missing, add
 `"business_idea": { "gap": ..., "customer": ..., "monetisation": ... }`:

@@ -219,6 +219,9 @@ function problemCaption(p){
     t+='No solution is pinned yet, so the ring around it is empty. That is the opportunity: '
       +'a business, a government desk, or a community group can be the first to fix it. ';
   }
+  var ex=p.existing_solutions||[];
+  if(ex.length)t+='Already solving this: '+ex.map(function(x){return x.name+' ('+x.handler+', '+x.country+')'}).join('; ')+'. ';
+  else t+='No existing SaaS, government website, or community service is mapped for it yet — that empty space is the supply gap. ';
   sols.forEach(function(s){
     if(!s.based_on)return;
     var src=byId[s.based_on.split('#')[0]];
@@ -257,6 +260,9 @@ function showProblemPanel(p){
       +'Citizens keep hitting this and nobody has pinned a fix. '
       +'Propose one in plain text on the notice.</p>';
   }
+  var ex=p.existing_solutions||[];
+  if(ex.length)h+='<div class="biz"><h3 class="panel-h">Already solving this</h3>'+ex.map(function(x){
+    return '<p><a href="'+esc(x.url)+'" target="_blank" rel="noopener"><strong>'+esc(x.name)+'</strong></a> ('+esc(x.handler)+', '+esc(x.country)+') — '+esc(x.note)+'</p>'}).join('')+'</div>';
   if(p.business_idea){var b=p.business_idea;
     h+='<div class="biz"><h3 class="panel-h">Business idea — the supply gap</h3>'
       +'<p><strong>What is scarce / not built yet:</strong> '+esc(b.gap)+'</p>'

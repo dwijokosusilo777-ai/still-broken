@@ -60,7 +60,27 @@
     "url": "https://www.localjournal.com.au/stories/2026/12/02/shire-of-moora-warns-residents-to-keep-nappies-and-food-scraps-out-of-recycling-bins",
     "tier": 2
    },
-   "news_verified": true
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "BinCheck AU",
+     "url": "https://dwijokosusilo777-ai.github.io/bincheck-au/",
+     "handler": "Community",
+     "country": "Australia",
+     "note": "Searchable per-item, per-council bin answers for 88 councils, each citing the official council guide.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    },
+    {
+     "name": "Which Bin SA (Green Industries SA)",
+     "url": "https://www.weare.sa.gov.au/news/which-bin-your-ultimate-az-guide-to-waste-disposal-in-sa",
+     "handler": "Government",
+     "country": "Australia (South Australia)",
+     "note": "Official South Australian A–Z guide to which bin each confusing item goes in.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p02",
@@ -119,7 +139,18 @@
     "url": "https://jawawa.id/newsitem/red-birds-eye-chilli-hits-rp105-000-far-more-expensive-than-eggs-and-rice-1791867087",
     "tier": 2
    },
-   "news_verified": true
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "PIHPS Nasional — Bank Indonesia",
+     "url": "https://www.bi.go.id/hargapangan",
+     "handler": "Government",
+     "country": "Indonesia",
+     "note": "Daily strategic food prices, including rice and chillies, collected across provinces.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p03",
@@ -161,7 +192,18 @@
    "business_idea": null,
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": [
+    {
+     "name": "TJ:Transjakarta app",
+     "url": "https://play.google.com/store/apps/details?id=com.transjakmobile&hl=en_IN",
+     "handler": "Government",
+     "country": "Indonesia (Greater Jakarta)",
+     "note": "Official Transjakarta app with real-time vehicle positions and arrival information for BRT, feeder and Mikrotrans.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p04",
@@ -216,7 +258,8 @@
     "url": "https://peopledaily.digital/inside-politics/nairobi-garbage-crisis-human-rights-activist-davies-okombo-faults-govt-over-waste-management",
     "tier": 2
    },
-   "news_verified": true
+   "news_verified": true,
+   "existing_solutions": []
   },
   {
    "id": "p05",
@@ -250,7 +293,18 @@
     "url": "https://s14255.pcdn.co/2026/12/11/regions/food-and-waterborne-illnesses-under-control-assures-magalong/2487946",
     "tier": 2
    },
-   "news_verified": true
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Manila Water — Service Advisories",
+     "url": "https://www.manilawater.com/customers/service-advisories",
+     "handler": "Private",
+     "country": "Philippines (East Zone, Metro Manila/Rizal)",
+     "note": "Scheduled and emergency water service advisories, with flushing instructions after supply returns. Partial: not a daily safe-to-drink verdict for the whole country.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p06",
@@ -297,7 +351,18 @@
     "url": "https://sagovinfo.co.za/load-shedding-today-south-africa/",
     "tier": 2
    },
-   "news_verified": true
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "ESP – EskomSePush",
+     "url": "https://Esp.co.za/outages/power",
+     "handler": "Private",
+     "country": "South Africa",
+     "note": "Live loadshedding and outage updates per area, distinguishing planned cuts from faults.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p07",
@@ -338,7 +403,18 @@
    "business_idea": null,
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": [
+    {
+     "name": "M-Paspor (Ditjen Imigrasi)",
+     "url": "https://kediri.imigrasi.go.id/m-paspor/",
+     "handler": "Government",
+     "country": "Indonesia",
+     "note": "Online queue booking for passport applications at all immigration offices, with rescheduling. Partial: passports only, not every document.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p08",
@@ -366,7 +442,18 @@
    },
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": [
+    {
+     "name": "QuintoAndar",
+     "url": "https://www.quintoandar.com.br/alugar/imovel/vila-aurora-sao-paulo-sp-brasil/de-500-a-2000-aluguel",
+     "handler": "Private",
+     "country": "Brazil",
+     "note": "Rental listings that show the rent and the total monthly cost side by side, so the real price is visible up front.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p09",
@@ -390,7 +477,18 @@
    "business_idea": null,
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": [
+    {
+     "name": "eSanjeevani — National Telemedicine Service",
+     "url": "https://esanjeevani.mohfw.gov.in/#/",
+     "handler": "Government",
+     "country": "India",
+     "note": "Free Ministry of Health telemedicine: video consultation with a doctor from home. Partial: it solves reaching a doctor, not whether a physical clinic roster is filled today.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p10",
@@ -414,7 +512,8 @@
    "business_idea": null,
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": []
   },
   {
    "id": "p11",
@@ -465,7 +564,18 @@
     "url": "https://jawawa.id/newsitem/one-neighbourhood-unit-in-south-jakarta-still-flooded-to-a-depth-of-30-centimetres-1796176348",
     "tier": 1
    },
-   "news_verified": true
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "PetaBencana.id",
+     "url": "https://petabencana.id/",
+     "handler": "Community",
+     "country": "Indonesia",
+     "note": "Real-time disaster map built from verified citizen reports, integrated with BNPB and BMKG data — flooded streets show on the map.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p12",
@@ -493,7 +603,18 @@
    },
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": [
+    {
+     "name": "Vezeeta – Doctors & Pharmacy",
+     "url": "https://play.google.com/store/apps/details?id=com.ionicframework.vezeetapatientsmobile694843",
+     "handler": "Private",
+     "country": "Egypt",
+     "note": "Search for medicine, chat with a pharmacist, upload a prescription and find it at a nearby pharmacy.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p13",
@@ -521,7 +642,8 @@
    },
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": []
   },
   {
    "id": "p14",
@@ -562,7 +684,18 @@
    "business_idea": null,
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": [
+    {
+     "name": "FixMyStreet",
+     "url": "https://www.fixmystreet.com/faq",
+     "handler": "Community",
+     "country": "United Kingdom",
+     "note": "Citizens pin a broken street light on a map; the report is sent to the right council and published. A model to copy.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p15",
@@ -588,7 +721,8 @@
    "business_idea": null,
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": []
   },
   {
    "id": "p16",
@@ -629,7 +763,18 @@
     "url": "https://nrb.bg/en/deutsche-bahn-delays-leave-four-in-ten-trains-late/",
     "tier": 2
    },
-   "news_verified": true
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Deutsche Bahn (bahn.de / DB Navigator)",
+     "url": "https://int.bahn.de/en/help/kiana",
+     "handler": "Government",
+     "country": "Germany",
+     "note": "Official journey planner and app with real-time train information and delay help per connection.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p17",
@@ -657,7 +802,18 @@
    },
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": [
+    {
+     "name": "Calibee Plumbing",
+     "url": "https://calibee.com/en/plumbing-repair-maintenance/",
+     "handler": "Private",
+     "country": "Vietnam",
+     "note": "Plumbing repair with a price quote before work starts and a labour warranty.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p18",
@@ -681,7 +837,8 @@
    "business_idea": null,
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": []
   },
   {
    "id": "p19",
@@ -709,7 +866,8 @@
    },
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": []
   },
   {
    "id": "p20",
@@ -743,7 +901,18 @@
    "business_idea": null,
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": [
+    {
+     "name": "FixMyStreet",
+     "url": "https://www.fixmystreet.com/faq",
+     "handler": "Community",
+     "country": "United Kingdom",
+     "note": "Blocked drains are reported on a map and sent to the responsible council, with public progress. A model to copy; no verified official online service was found in Bangladesh.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p21",
@@ -778,7 +947,18 @@
    "business_idea": null,
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": [
+    {
+     "name": "ATU — Autoridad de Transporte Urbano (Lima y Callao)",
+     "url": "https://www.gob.pe/atu",
+     "handler": "Government",
+     "country": "Peru (Lima and Callao)",
+     "note": "The official transport authority that organises Lima and Callao's integrated transport system. Partial: no general tool yet to identify a route from an unsigned stop.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p22",
@@ -806,7 +986,18 @@
    },
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": [
+    {
+     "name": "MohPrompt (หมอพร้อม)",
+     "url": "https://play.google.com/store/apps/details?id=com.mor.promplus&ref=apkbog.com",
+     "handler": "Government",
+     "country": "Thailand",
+     "note": "Ministry of Public Health app for appointments, telemedicine and digital health documents. Partial: real-time queue tracking is rolling out region by region, not yet every hospital.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p23",
@@ -836,7 +1027,18 @@
     "url": "https://www.nottinghamshire.police.uk/news/nottinghamshire/news/news/2026/november/whatsapp-scam-sees-victims-lose-hundreds-of-pounds/",
     "tier": 2
    },
-   "news_verified": true
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Report Fraud (police)",
+     "url": "https://www.reportfraud.police.uk/vishing/",
+     "handler": "Government",
+     "country": "United Kingdom (England, Wales, Northern Ireland)",
+     "note": "Official guidance on callers pretending to be the bank or police, the 159 call-back number, and reporting scam numbers by text to 7726.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p24",
@@ -881,7 +1083,18 @@
     "url": "https://www.weatherzone.com/au/news/heatwave-spreading-across-australia--heres-how-hot-it-will-get-this-weekend/1891700",
     "tier": 2
    },
-   "news_verified": true
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Blacktown City Council — Beat the heat / Cool spaces",
+     "url": "https://www.blacktown.nsw.gov.au/Services/Health-and-safety/Beat-the-heat",
+     "handler": "Government",
+     "country": "Australia (Blacktown, NSW)",
+     "note": "Official council list of free air-conditioned cool spaces with addresses and opening hours. Partial: cool-room lists exist per council, not one national finder.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p25",
@@ -915,7 +1128,18 @@
     "url": "https://heragenda.com/p/record-high-waitlists-for-childcare-assistance-have-shut-women-out-of-work-and-promotions/",
     "tier": 2
    },
-   "news_verified": true
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Child Care Aware of America — Start Your Child Care Search",
+     "url": "https://www.childcareaware.org/start-your-child-care-search/",
+     "handler": "Community",
+     "country": "United States",
+     "note": "Connects parents to local Child Care Resource & Referral agencies that list providers nearby. Partial: not a live view of open slots.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p26",
@@ -943,7 +1167,18 @@
    },
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": [
+    {
+     "name": "Delhi Jal Board — Schedule of water tankers",
+     "url": "https://delhijalboard.delhi.gov.in/jalboard/schedule-water-tankers",
+     "handler": "Government",
+     "country": "India (Delhi)",
+     "note": "Official page on tanker supply to water-short areas from emergency centres and fixed points. Partial: no proven live arrival time per street.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p27",
@@ -985,7 +1220,18 @@
    "business_idea": null,
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": [
+    {
+     "name": "Perumda Pasar Jaya",
+     "url": "https://www.jakarta.go.id/perumda-pasar-jaya",
+     "handler": "Government",
+     "country": "Indonesia (Jakarta)",
+     "note": "The Jakarta-owned company that manages traditional markets — the office that charges stall fees.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p28",
@@ -1019,7 +1265,18 @@
    "business_idea": null,
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": [
+    {
+     "name": "eGovPH",
+     "url": "https://e.gov.ph/",
+     "handler": "Government",
+     "country": "Philippines",
+     "note": "One government platform for public services, including the Digital National ID. Partial: lost passports and licences are still replaced by their issuing agencies.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p29",
@@ -1043,7 +1300,18 @@
    "business_idea": null,
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": [
+    {
+     "name": "Road Information Provision System — MLIT",
+     "url": "https://www.road-info-prvs.mlit.go.jp/roadinfo/pcen/pcTukokisei_81_1.html",
+     "handler": "Government",
+     "country": "Japan",
+     "note": "Official map of closures and restrictions from roadworks, disasters and weather. Partial: national and some prefectural roads, not every city street.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p30",
@@ -1071,7 +1339,8 @@
    },
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": []
   },
   {
    "id": "p31",
@@ -1118,7 +1387,18 @@
     "url": "https://www.techspot.com/community/topics/japans-government-is-funding-ai-robots-to-keep-seniors-company.299812/",
     "tier": 2
    },
-   "news_verified": true
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Japan Post Mimamori Service",
+     "url": "https://www.post.japanpost.jp/life/mimamori/faq.html",
+     "handler": "Private",
+     "country": "Japan",
+     "note": "Daily automated check-in phone call at a chosen time, results emailed to family, plus optional monthly post-office visits.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p32",
@@ -1159,7 +1439,8 @@
    "business_idea": null,
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": []
   },
   {
    "id": "p33",
@@ -1183,7 +1464,18 @@
    "business_idea": null,
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": [
+    {
+     "name": "Drinking Water Inspectorate — Discoloured water",
+     "url": "https://www.dwi.gov.uk/consumers/learn-more-about-your-water/discoloured-water/",
+     "handler": "Government",
+     "country": "United Kingdom (England & Wales)",
+     "note": "Official explanation of brown water after pipe work and what to do; the local water company gives the final all-clear.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p34",
@@ -1209,7 +1501,8 @@
    "business_idea": null,
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": []
   },
   {
    "id": "p35",
@@ -1233,7 +1526,27 @@
    "business_idea": null,
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": [
+    {
+     "name": "TVO Learn Mathify",
+     "url": "https://mathify.tvolearn.com/",
+     "handler": "Government",
+     "country": "Canada (Ontario)",
+     "note": "Free, ad-free 1:1 maths tutoring with certified Ontario teachers for grades 4–12. Partial: maths only, Ontario only.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    },
+    {
+     "name": "Khan Academy",
+     "url": "https://sgn-us.khanacademy.org/",
+     "handler": "Community",
+     "country": "Global, including Canada",
+     "note": "Free nonprofit learning in 50+ languages. Partial: self-study, not a live tutor in your language.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p36",
@@ -1274,7 +1587,18 @@
    "business_idea": null,
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": [
+    {
+     "name": "City of Marion — Bin collection days",
+     "url": "https://www.marion.sa.gov.au/resident-information/waste-and-recycling/bin-collection-days",
+     "handler": "Government",
+     "country": "Australia (City of Marion, SA)",
+     "note": "Address search for your next collection day, with the holiday rule stated plainly. Bin schedules are per council.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p37",
@@ -1335,7 +1659,18 @@
     "url": "https://jawawa.id/newsitem/dki-jakarta-government-and-police-take-steps-to-ease-cakung-cilincing-container-congestion-1784908379",
     "tier": 2
    },
-   "news_verified": true
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Transjakarta — Rute",
+     "url": "https://transjakarta.co.id/rute",
+     "handler": "Government",
+     "country": "Indonesia (Jakarta)",
+     "note": "Official route directory for busway corridors, feeder, Mikrotrans and Transjabodetabek — the lanes that bypass the jam. Partial: a route directory, not live fastest-route advice.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p38",
@@ -1376,7 +1711,18 @@
     "url": "https://www.bahraintelegraph.bh/Economy/962617-tfl-budget-deficit-widens-as-ev-congestion-charge-exemption-ends.html",
     "tier": 2
    },
-   "news_verified": true
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Transport for London — Congestion Charge",
+     "url": "https://tfl.gov.uk/modes/driving/congestion-charge/paying-the-congestion-charge",
+     "handler": "Government",
+     "country": "United Kingdom (London)",
+     "note": "The official Congestion Charge page: zone, hours, daily charge and Auto Pay.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p39",
@@ -1411,7 +1757,18 @@
    "business_idea": null,
    "votes": 0,
    "source_media": null,
-   "news_verified": false
+   "news_verified": false,
+   "existing_solutions": [
+    {
+     "name": "TransMilenio",
+     "url": "https://www.transmilenio.gov.co/descubre-bogota/transmi-te-lleva-por-bogota",
+     "handler": "Government",
+     "country": "Colombia (Bogotá)",
+     "note": "Official site of Bogotá's bus rapid transit system, with trunk corridors in exclusive lanes and the TransMi app.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   },
   {
    "id": "p40",
@@ -1452,7 +1809,18 @@
     "url": "https://sbr.com.sg/transport-logistics/news/erp-2-rollout-enters-mandatory-phase-in-2027",
     "tier": 2
    },
-   "news_verified": true
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "LTA OneMotoring — Electronic Road Pricing (ERP)",
+     "url": "https://onemotoring.lta.gov.sg/content/onemotoring/home/driving/ERP/ERP.html",
+     "handler": "Government",
+     "country": "Singapore",
+     "note": "Official ERP page: gantries, operating hours, rates reviewed quarterly to keep traffic moving.",
+     "status": "Proven",
+     "checked": "2026-12-12"
+    }
+   ]
   }
  ],
  "votes_note": "votes = public votes counted by maintainers from GitHub vote issues; starts at 0, never invented. The website adds your own browser vote on top locally until a shared backend exists (see docs/backend-plan.md).",
@@ -1474,5 +1842,6 @@
    "Check whether the outlet corrects its mistakes",
    "Cross-check at least two outlets for sensitive problems"
   ]
- }
+ },
+ "existing_solutions_note": "existing_solutions maps services that already solve (or partly solve) a problem: official SaaS, government websites, or community services, each with who runs it (Government/Private/Community), the country it covers, status Proven (it is running), and the date the link was checked. Partial coverage is stated in the note, never hidden. A problem with an empty list means no verified existing service was found yet — that empty space is the supply gap. Contributors may propose an official link with evidence; it joins the monthly moderation queue (at most 100 submissions reviewed per month, on the 1st)."
 }

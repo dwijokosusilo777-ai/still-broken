@@ -132,3 +132,8 @@ footer{margin-top:60px;border-top:6px solid var(--ink);padding-top:18px;line-hei
 .pi-meta strong{color:var(--red)} .problem-item.on .pi-meta strong{color:#ffb3a3}
 .related-toggle{display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.4;margin-top:14px;cursor:pointer}
 .related-toggle input{width:18px;height:18px;margin-top:1px;flex:none}
+
+.existing-line{font-weight:700;background:#dff3ec;border:1.5px solid #1a1a1a;padding:7px 10px;margin:8px 0}
+.existing-line.none{background:#f3e2c7;color:#7a4a00;font-weight:600}
+.existing-line span{font-weight:600;opacity:.8}
+.sol.existing{background:#f2faf6}

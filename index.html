@@ -26,7 +26,7 @@
 <div class="topbar"><span>Vol. 1 · Pilot edition</span><span>Everyday problems, worldwide</span><span>Open source · MIT</span></div>
 <header class="mast"><div class="kicker">The community noticeboard</div><h1>Still <span class="red">Broken</span></h1>
 <p class="standfirst">Not billion-dollar problems. The daily ones: the bin, the bus, the queue, the water, the price of rice. <strong>Citizens</strong> pin the problems they keep complaining about; <strong>businesses, government and community</strong> take the solutions, in plain text. A problem with no solution pinned yet is an open opportunity — a customer need nobody is serving.</p>
-<div class="stamps"><span class="stamp">Open source</span><span class="stamp teal">40 problems pinned</span><span class="stamp blue">39 solutions proposed</span></div></header>
+<div class="stamps"><span class="stamp">Open source</span><span class="stamp teal">40 problems pinned</span><span class="stamp blue">39 solutions proposed</span><span class="stamp">31 problems with an existing service mapped</span></div></header>
 <nav class="graph-nav"><a class="on" href="index.html">Noticeboard</a><a href="graf.html">Graph · problems ↔ solutions</a></nav>
 <div class="rule"></div>
 <section class="controls"><div><label for="q">Search the board</label><input id="q" type="search" placeholder="bin, queue, water, rent…"></div>
@@ -49,6 +49,10 @@
 <p><strong>At most 100 submissions reviewed per month.</strong> Anyone can submit a problem (with a verified news link) or a text solution. We review up to 100 submissions a month; anything beyond that waits in the queue for the next month. Nothing is thrown away for arriving late — it is reviewed in order.</p>
 <p><strong>Moderation once a month, on the 1st.</strong> On the 1st of each month the moderator reviews the queue and announces the result on this board: how many came in, how many were pinned, how many were turned down, and why. The community can propose, flag, and vote — <strong>“I feel this too”</strong> is a signal of how widely a problem is felt, never proof that a claim is true. The final decision is the moderator's.</p>
 <p><strong>The verified-news rule does not shrink.</strong> Only problems based on verified news media are pinned, with attribution and a checkable link (outlet, article title, date). No campaigning, no candidate or party names, right of reply for anyone mentioned, and nothing appears before moderation.</p></section>
+<section class="notice" id="existing-services"><h2>Already solving this — the map of existing services</h2>
+<p>Where a solution already exists, the notice says so in plain words: <strong>“Already solving this: [name] (Government / Private / Community, country)”</strong>, with the official link to the SaaS, government website, or community service, and the date the link was checked. Partial coverage is stated honestly — a city service is never dressed up as a national one.</p>
+<p>A problem with <strong>no existing service mapped</strong> is the supply gap made visible: nobody verified is solving it yet. That is where a business, a government desk, or a community group can be first.</p>
+<p>Know a service that already solves one of these? Both forms on this board — report a problem and submit a solution — have optional fields for its name, official link, and who runs it. It joins the same monthly queue: at most 100 submissions reviewed per month, moderation on the 1st.</p></section>
 <section class="how">
 <div class="step"><b>1</b><h3>Read &amp; vote</h3><p>Each notice is a daily problem somewhere in the world. Tap <strong>“I feel this too”</strong> on the ones you live with — the most-felt problems rise to the top.</p></div>
 <div class="step"><b>2</b><h3>Submit a solution — text only</h3><p>Open a notice and propose a solution in plain words. No uploads, no photos, no account. Say who should handle it: <strong>Government</strong>, <strong>Private</strong>, or <strong>Community</strong>.</p></div>
@@ -68,6 +72,9 @@
 <label>Article title *<input id="rp-news-title" type="text" placeholder="Headline as published"></label>
 <label>Article date *<input id="rp-news-date" type="date"></label>
 <label>Your name or alias (optional)<input id="rp-by" type="text" placeholder="Anonymous is fine"></label>
+<label>Already solving this? Service / website name (optional)<input id="rp-svc-name" type="text" placeholder="e.g. FixMyStreet, a government portal, a SaaS"></label>
+<label>Who runs it?<select id="rp-svc-han"><option value="">—</option><option>Government</option><option>Private</option><option>Community</option></select></label>
+<label class="wide">Official link to that service (optional)<input id="rp-svc-url" type="url" placeholder="https://… official SaaS / government / community page"></label>
 <label class="wide">What is missing / what have you tried?<textarea id="rp-gap" rows="3" placeholder="Honest evidence, no invented statistics. Say “observation” if that is what it is."></textarea></label>
 </div>
 <div class="propose-btns" style="margin-top:12px">

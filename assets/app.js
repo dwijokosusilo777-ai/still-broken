@@ -31,6 +31,17 @@ function sourceDetail(p){const m=p.source_media;
  if(m&&m.url)return `<h3>News source</h3><p>According to <strong>${esc(m.outlet)}</strong>, ${esc(m.date)}: <a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.title)}</a>. This board states only what that report said, with attribution; it adds no accusation of its own. Anyone mentioned may pin a reply or solution on this notice.</p>`;
  return `<h3>News source</h3><p><strong>Belum terverifikasi berita</strong> — this pilot entry came from observation, not verified news. It is kept honestly and must not contain accusations against any named party. Found a verified news report about it? Propose it with the link so it can be verified.</p>`}
 function handlerClass(h){return h==='Government'?'gov':h==='Private'?'priv':'comm'}
+function existingList(p){return p.existing_solutions||[]}
+function existingLine(p){const e=existingList(p);
+ if(!e.length)return `<p class="existing-line none">No existing service mapped yet — nobody verified is solving this. That empty space is the gap.</p>`;
+ return `<p class="existing-line">Already solving this: `+e.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a> <span>(${esc(x.handler)}, ${esc(x.country)})</span>`).join(' · ')+`</p>`}
+function existingHtml(p){const e=existingList(p);
+ if(!e.length)return `<h3>Already solving this</h3><p class="nosol">No SaaS, government website, or community service is mapped for this problem yet. Know one that already works? Add its official link in the form below — it joins the monthly queue.</p>`;
+ return `<h3>Already solving this (${e.length})</h3>`+e.map(x=>`
+  <div class="sol existing"><span class="handler ${handlerClass(x.handler)}">${esc(x.handler)}</span>
+  <span class="solstatus">${esc(x.status||'Proven')} · ${esc(x.country)}</span>
+  <p><a href="${esc(x.url)}" target="_blank" rel="noopener"><strong>${esc(x.name)}</strong></a> — ${esc(x.note)}</p>
+  <p class="solby">Official link checked ${esc(x.checked||'')}</p></div>`).join('')}
 function locPath(p){return [p.country,p.city,p.area].filter(Boolean).join(' › ')}
 function catPath(p){return p.category+(p.subcategory?' › '+p.subcategory:'')}
 function byId(id){return DATA.find(x=>x.id===id)}
@@ -66,6 +77,11 @@ function formHtml(p){
   <label>Who should handle it?<select id="han-${p.id}">${HANDLERS.map(h=>`<option>${h}</option>`).join('')}</select></label>
  </div>
  <label>Your solution<textarea id="sol-${p.id}" rows="3" placeholder="e.g. Council posts the fee table at every market gate…"></textarea></label>
+ <div class="propose-row">
+  <label>Already solving this? Service / website name (optional)<input id="svc-name-${p.id}" type="text" placeholder="e.g. FixMyStreet"></label>
+  <label>Who runs it?<select id="svc-han-${p.id}"><option value="">—</option>${HANDLERS.map(h=>`<option>${h}</option>`).join('')}</select></label>
+ </div>
+ <label>Official link to that service (optional)<input id="svc-url-${p.id}" type="url" placeholder="https://… official SaaS / government / community page"></label>
  <div class="propose-btns">
   <button type="button" class="toggle" onclick="copySolution('${p.id}')">Copy ready text</button>
   <a class="toggle ghost" id="gh-${p.id}" href="#" target="_blank" rel="noopener" onclick="return openIssue('${p.id}')">Send via GitHub issue</a>
@@ -75,12 +91,13 @@ function formHtml(p){
 function solutionText(id){
  const p=DATA.find(x=>x.id===id);
  const text=$('#sol-'+id).value.trim(),handler=$('#han-'+id).value,by=$('#by-'+id).value.trim();
- return {p,text,handler,by,
-  body:`Solution for: ${p.title} (${locPath(p)}) [${p.id}]\nCategory: ${catPath(p)}\nCopies/adapts (based_on, e.g. p38#0, optional): \nHandler: ${handler}\nStatus: Proposed\nBy: ${by||'Anonymous'}\n\n${text}`};
+ const svcName=($('#svc-name-'+id)||{}).value?$('#svc-name-'+id).value.trim():'',svcUrl=($('#svc-url-'+id)||{}).value?$('#svc-url-'+id).value.trim():'',svcHan=($('#svc-han-'+id)||{}).value||'';
+ return {p,text,handler,by,svcName,svcUrl,svcHan,
+  body:`Solution for: ${p.title} (${locPath(p)}) [${p.id}]\nCategory: ${catPath(p)}\nCopies/adapts (based_on, e.g. p38#0, optional): \nHandler: ${handler}\nStatus: Proposed\nBy: ${by||'Anonymous'}\nAlready solving this (existing service, optional): ${svcName||'-'}\nOfficial link: ${svcUrl||'-'}\nRun by: ${svcHan||'-'}\n\n${text}`};
 }
 function copySolution(id){
  const s=solutionText(id),ok=$('#ok-'+id);
- if(!s.text){ok.textContent='Write the solution first — one or two plain sentences is enough.';return}
+ if(!s.text&&!(s.svcName&&s.svcUrl)){ok.textContent='Write the solution first — or add the name and official link of a service that already solves this.';return}
  const done=()=>{ok.textContent='Copied. Paste it into a GitHub issue or send it to the maintainer — it joins the monthly queue (100 reviewed per month, moderation on the 1st).'};
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s.body).then(done,()=>fallbackCopy(s.body,done))}
  else fallbackCopy(s.body,done);
@@ -91,7 +108,7 @@ function fallbackCopy(text,done){
 }
 function openIssue(id){
  const s=solutionText(id),ok=$('#ok-'+id);
- if(!s.text){ok.textContent='Write the solution first — one or two plain sentences is enough.';return false}
+ if(!s.text&&!(s.svcName&&s.svcUrl)){ok.textContent='Write the solution first — or add the name and official link of a service that already solves this.';return false}
  const url=REPO+'/issues/new?title='+encodeURIComponent('Solution: '+s.p.title)+'&body='+encodeURIComponent(s.body);
  window.open(url,'_blank','noopener');return false;
 }
@@ -99,8 +116,8 @@ function reportText(){
  const v=id=>{const el=$(id);return el?el.value.trim():''};
  const title=v('#rp-title'),country=v('#rp-country'),place=v('#rp-place'),
   category=v('#rp-category'),who=v('#rp-who'),newsUrl=v('#rp-news-url'),newsOutlet=v('#rp-news-outlet'),newsTitle=v('#rp-news-title'),newsDate=v('#rp-news-date'),
-  frequency=v('#rp-frequency'),by=v('#rp-by'),gap=v('#rp-gap');
- const body=`New problem report (verified news required)\n\nNews outlet: ${newsOutlet}\nArticle title: ${newsTitle}\nArticle date: ${newsDate}\nNews link: ${newsUrl}\n\nTitle: ${title}\nCountry: ${country}\nCity / area (detail for the description): ${place}\nCategory: ${category}\nWho feels it: ${who}\nHow often: ${frequency}\nReported by: ${by||'Anonymous'}\n\nWhat is missing / tried so far:\n${gap}\n\nMaintainer: monthly queue — at most 100 submissions reviewed per month, moderation on the 1st, extras queue for next month. Check the news link first (verified-news rule: state only what the outlet reported, with attribution; no campaigning, no candidate/party names, right of reply). Country is the main filter; city/area detail goes in the description. Votes starts at 0.`;
+  frequency=v('#rp-frequency'),by=v('#rp-by'),gap=v('#rp-gap'),svcName=v('#rp-svc-name'),svcUrl=v('#rp-svc-url'),svcHan=v('#rp-svc-han');
+ const body=`New problem report (verified news required)\n\nNews outlet: ${newsOutlet}\nArticle title: ${newsTitle}\nArticle date: ${newsDate}\nNews link: ${newsUrl}\n\nTitle: ${title}\nCountry: ${country}\nCity / area (detail for the description): ${place}\nCategory: ${category}\nWho feels it: ${who}\nHow often: ${frequency}\nReported by: ${by||'Anonymous'}\nAlready solving this (existing service, optional): ${svcName||'-'}\nOfficial link: ${svcUrl||'-'}\nRun by: ${svcHan||'-'}\n\nWhat is missing / tried so far:\n${gap}\n\nMaintainer: monthly queue — at most 100 submissions reviewed per month, moderation on the 1st, extras queue for next month. Check the news link first (verified-news rule: state only what the outlet reported, with attribution; no campaigning, no candidate/party names, right of reply). Country is the main filter; city/area detail goes in the description. Votes starts at 0.`;
  return {title,country,who,newsUrl,newsOutlet,newsTitle,newsDate,body};
 }
 function copyReport(){const r=reportText(),ok=$('#rp-ok');
@@ -136,7 +153,8 @@ function render(){
  const totalSol=DATA.reduce((n,p)=>n+solCount(p),0);
  const totalVotes=DATA.reduce((n,prob)=>n+voteCount(prob),0);
  const verCount=DATA.filter(p=>p.news_verified).length;
- $('#count').textContent=list.length+' of '+DATA.length+' problems pinned · '+verCount+' verified by news · '+totalSol+' text solutions · '+totalVotes+' “I feel this too” votes (public count + your browser)';
+ const mappedCount=DATA.filter(p=>existingList(p).length).length;
+ $('#count').textContent=list.length+' of '+DATA.length+' problems pinned · '+verCount+' verified by news · '+mappedCount+' with an existing service mapped · '+totalSol+' text solutions · '+totalVotes+' “I feel this too” votes (public count + your browser)';
  $('#empty').style.display=list.length?'none':'block';
  $('#board').innerHTML=list.map(p=>`<article class="card" id="notice-${p.id}">
   <span class="cat">${esc(catPath(p))}</span><span class="status ${p.status==='Partially solved'?'part':''}">${esc(p.status)}</span>
@@ -145,11 +163,12 @@ function render(){
   <p class="gap"><strong>The gap:</strong> ${esc(p.gap)}</p>
   <p class="idea"><strong>A fix a local could build:</strong> ${esc(p.idea)}</p>
   <p class="solcount">${solCount(p)?solCount(p)+' solution'+(solCount(p)>1?'s':'')+' pinned — '+[...new Set(p.solutions.map(s=>s.handler))].join(' · '):'No solution pinned yet'}</p>
+  ${existingLine(p)}
   ${voteHtml(p)}
   <button class="toggle" onclick="this.nextElementSibling.classList.toggle('open')">Read the notice · solutions</button>
   <div class="detail">${sourceDetail(p)}<h3>Evidence</h3><p>${esc(p.evidence)}</p><h3>What exists now</h3><p>${esc(p.existing)}</p>
   ${p.source?`<p><a href="${esc(p.source)}" target="_blank" rel="noopener">Source / working example</a></p>`:''}
-  ${businessHtml(p)}${relatedHtml(p)}${solutionsHtml(p)}${formHtml(p)}</div></article>`).join('');
+  ${existingHtml(p)}${businessHtml(p)}${relatedHtml(p)}${solutionsHtml(p)}${formHtml(p)}</div></article>`).join('');
 }
 async function init(){
  if(!DATA){const r=await fetch('data/problems.json');DATA=(await r.json()).problems}
