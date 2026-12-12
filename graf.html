@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Still Broken — Graph of Problems &amp; Solutions</title><meta name="description" content="An Obsidian-style graph of everyday problems citizens complain about, connected to the solutions taken by business, government and community. Pulsing red dots have no solution yet — open opportunities.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Libre+Franklin:wght@400;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head><body><div class="wrap">
+<div class="topbar"><span>Vol. 1 · Pilot edition</span><span>Everyday problems, worldwide</span><span>Open source · MIT</span></div>
+<header class="mast"><div class="kicker">The community noticeboard · graph view</div><h1>Still <span class="red">Broken</span></h1>
+<p class="standfirst"><strong>Citizens</strong> pin the daily problems they keep complaining about. <strong>Businesses, government and community</strong> take the solutions. Every dot is a problem, a solution, a handler, a country or a category — every line is who is connected to what. The pulsing red dots have no solution yet: each one is an open opportunity for a business to solve.</p>
+<nav class="graph-nav"><a href="index.html">Noticeboard</a><a class="on" href="graf.html">Graph · problems ↔ solutions</a></nav>
+<p class="count" id="graph-counts" style="text-align:center"></p></header>
+<div class="rule"></div>
+<section class="graph-shell">
+<div class="graph-stage">
+<canvas id="graph" aria-label="Network graph connecting everyday problems to their solutions and handlers"></canvas>
+<div class="graph-tools">
+<input id="graph-q" type="search" placeholder="Search the graph…" aria-label="Search the graph">
+<button type="button" class="toggle" id="graph-needs">Show me an open opportunity</button>
+<button type="button" class="toggle ghost" id="graph-reset">Reset view</button>
+</div>
+<div class="graph-checks">
+<label><input type="checkbox" data-show="solution" checked> Solutions</label>
+<label><input type="checkbox" data-show="handler" checked> Handlers</label>
+<label><input type="checkbox" data-show="country" checked> Countries</label>
+<label><input type="checkbox" data-show="category" checked> Categories</label>
+</div>
+<div class="graph-legend">
+<span class="dot needs"></span>Problem, <strong>no solution yet</strong> — opportunity<br>
+<span class="dot solved"></span>Problem with solutions pinned<br>
+<span class="dot sol"></span>Solution (text, pinned)<br>
+<span class="dia priv"></span>Private · business&nbsp; <span class="dia gov"></span>Government&nbsp; <span class="dia comm"></span>Community<br>
+<span class="dot country"></span>Country&nbsp;&nbsp;<span class="dot cat"></span>Category
+</div>
+</div>
+<aside id="panel" aria-live="polite"></aside>
+</section>
+<section class="notice"><h2>Two sides of the board</h2><p><strong>Citizens</strong> bring the complaints: the bin, the bus, the queue, the water, the price of rice. <strong>Businesses</strong> (and government desks, and community groups) take the fixes — in plain text, on the notice itself. A problem with no solution pinned is not a dead end; it is a customer need nobody is serving yet. Open its notice from the graph and propose the fix.</p></section>
+<footer><strong>Still Broken — Everyday Problems Atlas.</strong> A pilot. Entries are qualitative and honest about evidence; where no verified figure exists, none is claimed. Code and data under the MIT licence. Built to be copied by any town, school, or neighbourhood.</footer>
+</div><script src="assets/graph.js"></script></body></html>

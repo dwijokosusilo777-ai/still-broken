@@ -3,8 +3,11 @@
 An open-source community noticeboard that connects everyday problems with
 text-only solutions: the bin, the bus, the queue, the water, the price of rice.
 
-Not billion-dollar problems. Daily ones, pinned so the right handler can fix
-one — **Government**, **Private** business, or the **Community** itself.
+Not billion-dollar problems. Daily ones. The board has two sides:
+**citizens** pin the problems they keep complaining about, and
+**businesses** (Private), **Government** desks and the **Community** take
+the solutions. A problem with no solution pinned yet is an open
+opportunity — a customer need nobody is serving.
 
 **Pilot:** 36 problems across 21 countries, 29 proposed solutions pinned on
 14 of them. BinCheck AU (Australia, "Which bin does this go in?") is the
@@ -34,7 +37,11 @@ Open `preview.html` in a browser (single file), or serve the folder:
 push this folder to a repo, enable Pages on the main branch.
 
 ## Structure
-- `index.html` — the board
+- `index.html` — the noticeboard
+- `graf.html` + `assets/graph.js` — Obsidian-style graph view: problems,
+  solutions, handlers, countries and categories as connected dots.
+  Pulsing red problems have no solution yet (open opportunities);
+  click any dot for its notice. Pure canvas, no library.
 - `assets/style.css`, `assets/app.js` — no framework, no build step
 - `data/problems.json` — all problems and their pinned solutions, open data
 - `preview.html` — standalone single-file preview (regenerate after edits:

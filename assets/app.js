@@ -61,7 +61,7 @@ function render(){
  const totalSol=DATA.reduce((n,p)=>n+solCount(p),0);
  $('#count').textContent=list.length+' of '+DATA.length+' problems pinned · '+totalSol+' text solutions proposed so far';
  $('#empty').style.display=list.length?'none':'block';
- $('#board').innerHTML=list.map(p=>`<article class="card">
+ $('#board').innerHTML=list.map(p=>`<article class="card" id="notice-${p.id}">
   <span class="cat">${esc(p.category)}</span><span class="status ${p.status==='Partially solved'?'part':''}">${esc(p.status)}</span>
   <h2>${esc(p.title)}</h2><div class="place">${esc(p.place)} · ${esc(p.country)}</div>
   <p class="meta"><strong>Who:</strong> ${esc(p.who)}<br><strong>How often:</strong> ${esc(p.frequency)}</p>
@@ -76,6 +76,14 @@ function render(){
 async function init(){
  if(!DATA){const r=await fetch('data/problems.json');DATA=(await r.json()).problems}
  fill('#country',DATA.map(p=>p.country));fill('#category',DATA.map(p=>p.category));fill('#status',DATA.map(p=>p.status));
- ['#q','#country','#category','#status','#handler'].forEach(s=>$(s).addEventListener('input',render));render();
+ ['#q','#country','#category','#status','#handler'].forEach(s=>$(s).addEventListener('input',render));render();openFromHash();
 }
 init();
+
+function openFromHash(){
+ const m=location.hash.match(/^#notice-(.+)$/); if(!m)return;
+ const card=document.getElementById('notice-'+m[1]); if(!card)return;
+ const d=card.querySelector('.detail'); if(d)d.classList.add('open');
+ setTimeout(()=>card.scrollIntoView({behavior:'smooth',block:'start'}),60);
+}
+window.addEventListener('hashchange',openFromHash);

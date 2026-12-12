@@ -57,3 +57,36 @@ footer{margin-top:60px;border-top:6px solid var(--ink);padding-top:18px;line-hei
 .propose-btns .toggle{margin-top:0;text-decoration:none;display:inline-block}
 .toggle.ghost{background:var(--card);color:var(--ink)} .toggle.ghost:hover{background:var(--mustard)}
 .copied{font-family:"Space Mono",monospace;font-size:12px;color:var(--teal);min-height:16px}
+
+/* graph view: citizens pin problems, business/government/community take solutions */
+.graph-nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:18px 0 4px}
+.graph-nav a{font-family:"Space Mono",monospace;font-weight:700;text-transform:uppercase;letter-spacing:.1em;text-decoration:none;border:2px solid var(--ink);padding:9px 16px;background:var(--card);color:var(--ink);box-shadow:4px 4px 0 rgba(28,23,16,.85)}
+.graph-nav a.on{background:var(--ink);color:var(--paper)} .graph-nav a:hover{background:var(--mustard);color:var(--ink)}
+.graph-shell{display:grid;grid-template-columns:1fr 340px;gap:18px;margin-top:16px;align-items:start}
+@media(max-width:900px){.graph-shell{grid-template-columns:1fr}}
+.graph-stage{position:relative;border:2.5px solid var(--ink);box-shadow:7px 7px 0 rgba(28,23,16,.85);background:var(--paper2);background-image:radial-gradient(#d8c99a 1px,transparent 1px);background-size:22px 22px}
+#graph{display:block;width:100%;height:min(74vh,720px);min-height:460px;touch-action:none;cursor:grab}
+.graph-tools{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;pointer-events:none}
+.graph-tools>*{pointer-events:auto}
+.graph-tools input[type=search]{width:190px;padding:8px 10px}
+.graph-tools .toggle{margin-top:0;padding:8px 12px}
+.graph-checks{position:absolute;left:10px;bottom:10px;display:flex;gap:6px;flex-wrap:wrap}
+.graph-checks label{display:flex;align-items:center;gap:5px;background:var(--card);border:2px solid var(--ink);padding:5px 9px;margin:0;cursor:pointer}
+.graph-checks input{width:auto}
+.graph-legend{position:absolute;right:10px;bottom:10px;background:rgba(255,250,240,.94);border:2px solid var(--ink);padding:9px 12px;font-family:"Space Mono",monospace;font-size:11.5px;line-height:1.9;max-width:250px}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid var(--ink);vertical-align:-2px;margin-right:6px}
+.dot.needs{background:var(--red);border-color:var(--red);box-shadow:0 0 0 3px rgba(181,52,28,.35)}
+.dot.solved{background:var(--teal)} .dot.sol{background:var(--card)}
+.dot.country{border-radius:0;background:var(--card);border-color:var(--blue)}
+.dot.cat{background:var(--mustard)}
+.dia{display:inline-block;width:11px;height:11px;transform:rotate(45deg);border:2px solid var(--ink);vertical-align:-1px;margin:0 7px 0 2px}
+.dia.gov{background:var(--blue)} .dia.priv{background:var(--mustard)} .dia.comm{background:var(--teal)}
+#panel{background:var(--card);border:2px solid var(--ink);box-shadow:6px 6px 0 rgba(28,23,16,.85);padding:20px;position:relative}
+#panel:before{content:"";position:absolute;top:-13px;left:50%;transform:translateX(-50%) rotate(-2deg);width:110px;height:26px;background:rgba(227,168,28,.55);border-left:2px dashed rgba(28,23,16,.35);border-right:2px dashed rgba(28,23,16,.35)}
+#panel h2{font-family:"Archivo Black",sans-serif;font-size:23px;line-height:1.15;margin:12px 0 6px}
+#panel p{line-height:1.55}
+.panel-h{font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin:4px 0 10px}
+.panel-sol{font-size:17px;line-height:1.55}
+.panel-item{margin:8px 0}
+.needs-tag{font-family:"Space Mono",monospace;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--red);border:2px dashed var(--red);padding:2px 7px}
+.graph-jump{text-decoration:none;display:inline-block}
