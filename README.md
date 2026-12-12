@@ -3,7 +3,7 @@
 **Live site: https://stillproblem.my.id/** (graph: https://stillproblem.my.id/graf.html)
 
 An open-source community noticeboard that connects everyday problems with
-text-only solutions: the bin, the bus, the queue, the water, the price of rice.
+text-only solutions: waste collection, public transport, queues, water, and the cost of groceries.
 
 Not billion-dollar problems. Daily ones. The board has two sides:
 **citizens** pin the problems they keep complaining about, and
@@ -190,7 +190,7 @@ Every problem must trace to verified news reporting.
 - A person or company is never named as being at fault unless verified news
   named them — and then it is written as attribution, not as our conclusion.
 - A citizen complaint with no news source does not appear as a problem.
-  Citizens can propose a problem **with a news link attached**, propose a
+  Anyone can propose a problem **with a news link attached**, propose a
   text solution, and vote.
 - Older pilot problems from observation are marked honestly
   **“Not yet news-verified”** (`news_verified: false`,
@@ -207,8 +207,9 @@ Every problem must trace to verified news reporting.
 A news source passes when:
 
 1. It has a clear legal entity / newsroom — company name, address, person in
-   charge. In Indonesia, registration/verification with the Press Council
-   (Dewan Pers) is a strong benchmark.
+   charge. Where the country has a press council, media regulator, or recognized
+   editorial-standards body, registration or membership there is a strong
+   signal.
 2. The story has a named reporter + editor + date + a correction /
    right-of-reply mechanism.
 3. It is not anonymous or disposable — an archived domain, clear identity.
@@ -217,14 +218,14 @@ A news source passes when:
 Tiers:
 
 - **Tier 1** — verified national/international media + news agencies
-  (Kompas, Tempo, Detik, BBC, Reuters, AP, Antara) pass directly.
+  (for example Reuters, AP, AFP, BBC, and national broadcasters or newspapers with published editorial standards) pass directly.
 - **Tier 2** — local media with a clear newsroom passes, labelled with the
   outlet name as-is (`source_media.tier: 2`).
 - **Does not pass** — personal blogs, social media, no newsroom, copy-paste
   without a source, no reporter/date. Being indexed by Google is **not** a
   requirement.
 
-How to verify in practice: check the newsroom / about-us page; check Dewan
-Pers registration for Indonesian media; check the archive and domain age;
+How to verify in practice: check the newsroom / about-us page; check registration or membership with the country's press council, media
+regulator, or editorial-standards body, where one exists; check the archive and domain age;
 check whether the outlet corrects its mistakes; cross-check at least two
 outlets for sensitive problems.

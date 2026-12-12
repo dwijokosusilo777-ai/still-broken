@@ -88,7 +88,7 @@
    "place": "Bekasi & Jakarta markets",
    "country": "Indonesia",
    "category": "Food & Prices",
-   "who": "Home cooks, warung owners, market shoppers",
+   "who": "Home cooks, small food-stall (warung) owners, market shoppers",
    "frequency": "Daily",
    "evidence": "Observation: prices vary stall to stall; official price panels exist but are not stall-level. No verified daily figure claimed here.",
    "existing": "Government price panels, market gossip, WhatsApp groups.",
@@ -128,8 +128,8 @@
    ],
    "business_idea": {
     "gap": "Fair market prices for rice and chillies change daily and shoppers cannot check them before bargaining; price data exists but not in a form a shopper uses at the stall.",
-    "customer": "Shoppers and small warung owners buying daily; market managers and local government food desks.",
-    "monetisation": "Ads from staple brands, subscription price alerts for warungs, government contract for price publication."
+    "customer": "Shoppers and small food-stall owners buying daily; market managers and local government food desks.",
+    "monetisation": "Ads from staple brands, subscription price alerts for small food stalls, government contract for price publication."
    },
    "votes": 0,
    "source_media": {
@@ -158,7 +158,7 @@
    "place": "Secondary cities",
    "country": "Indonesia",
    "category": "Transport",
-   "who": "Angkot and city-bus riders",
+   "who": "Shared-minibus (angkot) and city-bus riders",
    "frequency": "Daily",
    "evidence": "Observation: many routes run on habit, not a published timetable riders can check.",
    "existing": "Driver knowledge, asking at the stop, some city apps in big metros.",
@@ -552,8 +552,8 @@
     "p20"
    ],
    "business_idea": {
-    "gap": "Flood passability is reported street by street by residents but not collected into one trusted, expiring map drivers and ojol can check.",
-    "customer": "Commuters, ojol and delivery fleets; city disaster desks; insurers and logistics firms.",
+    "gap": "Flood passability is reported street by street by residents but not collected into one trusted, expiring map drivers and motorcycle-taxi (ojol) riders can check.",
+    "customer": "Commuters, motorcycle-taxi and delivery fleets; city disaster desks; insurers and logistics firms.",
     "monetisation": "Fleet subscription for live passability alerts, government contract, ads from rain/vehicle services."
    },
    "votes": 0,
@@ -1609,7 +1609,7 @@
    "area": "Citywide, main corridors",
    "category": "Transport",
    "subcategory": "Congestion",
-   "who": "Commuters, ojol riders, delivery drivers, parents on school runs",
+   "who": "Commuters, motorcycle-taxi (ojol) riders, delivery drivers, parents on school runs",
    "frequency": "Every weekday, morning and evening peaks",
    "evidence": "Observation: the same corridors jam daily; citizens compare notes on which route is moving. No verified figure claimed here.",
    "existing": "TransJakarta busway on some corridors, odd-even plate rules on some roads, MRT and KRL on fixed lines.",
@@ -1648,7 +1648,7 @@
    ],
    "business_idea": {
     "gap": "No trusted, plain-language service tells Jakarta drivers and riders the real cost and time of each option before they leave, and no local business yet packages congestion-charge / busway know-how for other Indonesian cities.",
-    "customer": "Commuters and ojol/delivery fleets who lose paid hours in traffic; city governments that need the policy packaged and explained.",
+    "customer": "Commuters and motorcycle-taxi/delivery fleets who lose paid hours in traffic; city governments that need the policy packaged and explained.",
     "monetisation": "B2B subscription for fleets (route + cost alerts), government contract for policy communication, and ads from transport services. The charge itself is government revenue, not the business's."
    },
    "votes": 0,
@@ -1824,20 +1824,20 @@
   }
  ],
  "votes_note": "votes = public votes counted by maintainers from GitHub vote issues; starts at 0, never invented. The website adds your own browser vote on top locally until a shared backend exists (see docs/backend-plan.md).",
- "source_rule": "Problems are pinned only with verified news media (outlet, title, date, url). Older pilot entries without one are marked news_verified:false / Belum terverifikasi berita, kept honestly, and must not contain accusations against a named party. Attribution rule: the board states only what verified media reported, with attribution (according to [outlet], [date]); it adds no accusation of its own.",
+ "source_rule": "Problems are pinned only with verified news media (outlet, title, date, url). Older pilot entries without one are marked news_verified:false / “Not yet news-verified”, kept honestly, and must not contain accusations against a named party. Attribution rule: the board states only what verified media reported, with attribution (according to [outlet], [date]); it adds no accusation of its own.",
  "media_verification_checklist": {
   "pass": [
-   "Clear legal entity / newsroom (company name, address, person in charge; in Indonesia, Dewan Pers registration/verification is a strong benchmark)",
+   "Clear legal entity / newsroom (company name, address, person in charge; where the country has a press council, media regulator, or recognized editorial-standards body, registration or membership there is a strong signal)",
    "Named reporter + editor + date + a correction / right-of-reply mechanism",
    "Not anonymous or disposable (archived domain, clear identity)",
    "The story can be re-checked (live link, clear headline/date, sources named)"
   ],
-  "tier1": "Verified national/international media + news agencies (Kompas, Tempo, Detik, BBC, Reuters, AP, Antara) pass directly",
+  "tier1": "Verified national/international media + news agencies (for example Reuters, AP, AFP, BBC, and national broadcasters or newspapers with published editorial standards) pass directly",
   "tier2": "Local media with a clear newsroom passes, labelled with the outlet name as-is",
   "fail": "Personal blogs, social media, no newsroom, copy-paste without source, no reporter/date. Being indexed by Google is NOT a requirement.",
   "how_to_verify": [
    "Check the newsroom / about-us page",
-   "Check Dewan Pers registration for Indonesian media",
+   "Check registration or membership with the country's press council, media regulator, or editorial-standards body, where one exists",
    "Check the archive and domain age",
    "Check whether the outlet corrects its mistakes",
    "Cross-check at least two outlets for sensitive problems"

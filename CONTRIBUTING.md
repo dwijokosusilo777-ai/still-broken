@@ -134,7 +134,7 @@ pinning a problem.
   [date]*. Do not add your own accusation.
 - Never name a person or company as being at fault unless the verified news
   named them, and then write it as attribution, not as our conclusion.
-- No news source, no pin. A citizen complaint alone does not become a
+- No news source, no pin. A personal complaint alone does not become a
   problem; propose it with a news link attached. Solutions (text) and votes
   are always welcome.
 - Problems without a news source stay marked **“Not yet news-verified”** (`"news_verified": false, "source_media": null`) and must not
@@ -147,19 +147,17 @@ pinning a problem.
 ### Media verification checklist (use this when finding a news source)
 
 A source passes when: (1) clear legal entity/newsroom — company name,
-address, person in charge (Indonesia: Dewan Pers registration/verification
-is a strong benchmark); (2) named reporter + editor + date + correction /
+address, person in charge (where the country has a press council, media regulator, or recognized editorial-standards body, registration or membership there is a strong signal); (2) named reporter + editor + date + correction /
 right-of-reply mechanism; (3) not anonymous/disposable — archived domain,
 clear identity; (4) story can be re-checked — live link, clear headline/date,
 sources named.
 
 - **Tier 1** (`"tier": 1`): verified national/international media + news
-  agencies (Kompas, Tempo, Detik, BBC, Reuters, AP, Antara) — pass directly.
+  agencies (for example Reuters, AP, AFP, BBC, and national broadcasters or newspapers with published editorial standards) — pass directly.
 - **Tier 2** (`"tier": 2`): local media with a clear newsroom — passes,
   labelled with the outlet name as-is.
 - **Does not pass:** personal blogs, social media, no newsroom, copy-paste
   without source, no reporter/date. Google indexing is NOT a requirement.
 
-Verify practically: newsroom/about-us page, Dewan Pers registration (ID
-media), archive + domain age, does the outlet correct mistakes, and
+Verify practically: newsroom/about-us page, registration or membership with the country's press council, media regulator, or editorial-standards body, where one exists, archive + domain age, does the outlet correct mistakes, and
 cross-check at least two outlets for sensitive problems.
