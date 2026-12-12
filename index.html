@@ -1,7 +1,17 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Still Broken — Everyday Problems Atlas</title><meta name="description" content="An open-source noticeboard connecting everyday problems with text-only solutions — handled by government, private business, or the community.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Libre+Franklin:wght@400;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css"></head><body><div class="wrap">
+<link rel="stylesheet" href="assets/style.css"><style>
+.vote-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.vote-btn{font:inherit;font-weight:800;cursor:pointer;border:2px solid #1a1a1a;background:#fff8e6;padding:7px 12px;border-radius:999px;box-shadow:2px 2px 0 #1a1a1a}
+.vote-btn.voted{background:#c0392b;color:#fff}
+.vote-note{font-size:.82em;opacity:.75}
+.report-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin-top:12px}
+.report-form label{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:.92em}
+.report-form .wide{grid-column:1/-1}
+.report-form input,.report-form select,.report-form textarea{font:inherit;padding:8px;border:1.5px solid #1a1a1a;background:#fffdf4}
+.social-note{border:2px dashed #c0392b;padding:10px 12px;background:#fff8e6}
+</style></head><body><div class="wrap">
 <div class="topbar"><span>Vol. 1 · Pilot edition</span><span>Everyday problems, worldwide</span><span>Open source · MIT</span></div>
 <header class="mast"><div class="kicker">The community noticeboard</div><h1>Still <span class="red">Broken</span></h1>
 <p class="standfirst">Not billion-dollar problems. The daily ones: the bin, the bus, the queue, the water, the price of rice. <strong>Citizens</strong> pin the problems they keep complaining about; <strong>businesses, government and community</strong> take the solutions, in plain text. A problem with no solution pinned yet is an open opportunity — a customer need nobody is serving.</p>
@@ -14,11 +24,32 @@
 <div><label for="category">Category</label><select id="category"><option value="">All categories</option></select></div>
 <div><label for="subcategory">Sub-category</label><select id="subcategory"><option value="">All sub-categories</option></select></div>
 <div><label for="status">Problem status</label><select id="status"><option value="">Any status</option></select></div>
+<div><label for="sort">Sort the board</label><select id="sort"><option value="">Board order</option><option value="votes">Most felt (votes)</option><option value="solutions">Most solutions</option><option value="open">No solution yet first</option></select></div>
 <div><label for="handler">Solution handled by</label><select id="handler"><option value="">Anyone</option><option>Government</option><option>Private</option><option>Community</option><option value="__none">No solution yet</option></select></div></section>
 <section class="how">
-<div class="step"><b>1</b><h3>Read a problem</h3><p>Each notice is a daily problem somewhere in the world: who it hurts, how often, and what is missing.</p></div>
-<div class="step"><b>2</b><h3>Write the fix — text only</h3><p>Open a notice and propose a solution in plain words. No uploads, no photos, no account. Say who should handle it: <strong>Government</strong>, <strong>Private</strong>, or <strong>Community</strong>.</p></div>
+<div class="step"><b>1</b><h3>Read &amp; vote</h3><p>Each notice is a daily problem somewhere in the world. Tap <strong>“I feel this too”</strong> on the ones you live with — the most-felt problems rise to the top.</p></div>
+<div class="step"><b>2</b><h3>Submit a solution — text only</h3><p>Open a notice and propose a solution in plain words. No uploads, no photos, no account. Say who should handle it: <strong>Government</strong>, <strong>Private</strong>, or <strong>Community</strong>.</p></div>
 <div class="step"><b>3</b><h3>Send it in</h3><p>Copy the ready text, or send it as a GitHub issue with one click. A maintainer pins accepted solutions onto the notice, marked Proposed, In progress, or Proven.</p></div>
+</section>
+<section class="notice" id="report"><h2>Report a problem from your street</h2>
+<p>Citizens pin the problems; businesses, government and community take the solutions. Fill this in — text only, no account. Copy the ready text, or send it as a GitHub issue. Pick category &gt; sub-category from the ordered list so the board stays tidy.</p>
+<div class="report-form">
+<label class="wide">The problem, in one line *<input id="rp-title" type="text" placeholder="e.g. The market gate fee changes every week with no posted table"></label>
+<label>Country *<input id="rp-country" type="text" list="rp-countries" placeholder="Indonesia"><datalist id="rp-countries"></datalist></label>
+<label>City<input id="rp-city" type="text" placeholder="Only if you know it — never guess"></label>
+<label>Area<input id="rp-area" type="text" placeholder="Neighbourhood, market, route, or Citywide"></label>
+<label>Category<select id="rp-category"></select></label>
+<label>Sub-category<select id="rp-subcategory"></select></label>
+<label>Who feels it? *<input id="rp-who" type="text" placeholder="e.g. Market traders and shoppers"></label>
+<label>How often?<input id="rp-frequency" type="text" placeholder="e.g. Every market day"></label>
+<label>Your name or alias (optional)<input id="rp-by" type="text" placeholder="Anonymous is fine"></label>
+<label class="wide">What is missing / what have you tried?<textarea id="rp-gap" rows="3" placeholder="Honest evidence, no invented statistics. Say “observation” if that is what it is."></textarea></label>
+</div>
+<div class="propose-btns" style="margin-top:12px">
+<button type="button" class="toggle" onclick="copyReport()">Copy ready text</button>
+<a class="toggle ghost" href="#" target="_blank" rel="noopener" onclick="return openReportIssue()">Send via GitHub issue</a>
+</div><p class="copied" id="rp-ok"></p>
+<p class="social-note"><strong>Honest stage note:</strong> this board is still a static open-source site with no server yet. Your “I feel this too” vote is saved in your own browser and shown on top of the public count; tapping “Record vote on GitHub” files it publicly so maintainers can add it to the shared count in <code>data/problems.json</code>. A real shared counter with accounts is the next backend stage — the plan is in <code>docs/backend-plan.md</code> in the repo. No vote numbers here are invented: every problem starts at 0.</p>
 </section>
 <p class="count" id="count"></p><main class="board" id="board"></main><p class="empty" id="empty">Nothing pinned matches. Try fewer filters — or pin this problem yourself.</p>
 <section class="notice"><h2>Pin a problem, or pin the fix</h2><p>This board is open source and runs on text alone. <strong>Problems:</strong> add one entry to <code>data/problems.json</code> — title, country &gt; city &gt; area and category &gt; sub-category picked from <code>data/taxonomy.json</code> (do not invent spellings), who it hurts, how often, honest evidence, what exists, and the gap. <strong>Solutions:</strong> use the form on any notice, or add a text entry to that problem's <code>solutions</code> list with its handler (Government / Private / Community) and status. Copying a fix that works in another country? Link it: <code>related_problems</code> on the problem and <code>based_on: "p38#0"</code> on the solution — e.g. Jakarta traffic copies London, Singapore and Bogotá. No invented statistics. Open a pull request or a GitHub issue — or copy the whole board and start your own town's.</p></section>
