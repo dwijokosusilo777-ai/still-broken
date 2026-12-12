@@ -1456,7 +1456,7 @@
   }
  ],
  "votes_note": "votes = public votes counted by maintainers from GitHub vote issues; starts at 0, never invented. The website adds your own browser vote on top locally until a shared backend exists (see docs/backend-plan.md).",
- "source_rule": "Problems are pinned only with verified news media (outlet, title, date, url). Older pilot entries without one are marked news_verified:false / Belum terverifikasi berita, kept honestly, and must not contain accusations against a named party. Anti-fitnah: the board states only what verified media reported, with attribution (according to [outlet], [date]); it adds no accusation of its own.",
+ "source_rule": "Problems are pinned only with verified news media (outlet, title, date, url). Older pilot entries without one are marked news_verified:false / Belum terverifikasi berita, kept honestly, and must not contain accusations against a named party. Attribution rule: the board states only what verified media reported, with attribution (according to [outlet], [date]); it adds no accusation of its own.",
  "media_verification_checklist": {
   "pass": [
    "Clear legal entity / newsroom (company name, address, person in charge; in Indonesia, Dewan Pers registration/verification is a strong benchmark)",

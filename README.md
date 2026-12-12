@@ -47,7 +47,7 @@ cover its small costs, not growth at any price.
   flag, and vote — "I feel this too" is a signal of how widely a problem is
   felt, never proof that a claim is true. The final decision is the
   moderator's.
-- **The anti-fitnah rule does not shrink.** Only problems based on verified
+- **The verified-news rule does not shrink.** Only problems based on verified
   news media are pinned, with attribution and a checkable link (outlet,
   article title, date). No campaigning, no candidate or party names, right
   of reply for anyone mentioned, moderation before anything appears.
@@ -143,9 +143,9 @@ GitHub vote issues, never invented). The staged plan to a real shared
 counter and accounts — GitHub Issues first, then Supabase, Decidim/
 Consul only at city scale — is in `docs/backend-plan.md`.
 
-## Source rule: verified news only — anti-fitnah
+## Source rule: verified news only
 
-**Biar kita ga fitnah** — so that we do not slander anyone.
+Every problem must trace to verified news reporting.
 
 - A problem is pinned only when verified news media reported it, with a
   checkable source: `source_media: {outlet, title, date, url}` and

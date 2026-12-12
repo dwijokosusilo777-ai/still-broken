@@ -18,7 +18,7 @@ prefilled GitHub issue.
   down, and why. The community can propose, flag, and vote; votes are a
   signal of how widely a problem is felt, never proof of truth. The final
   decision is the moderator's.
-- **Anti-fitnah stays:** verified news only, with outlet + article title +
+- **Verified-news rule stays:** verified news only, with outlet + article title +
   date + link, attribution only, no campaigning or candidate/party names,
   right of reply, moderation before anything appears (details below).
 
@@ -89,9 +89,9 @@ billion-dollar abstractions. Daily problems, daily fixes.
 - **Submit a solution:** use the form on the notice (alias, handler,
   text). Same copy-or-issue flow.
 
-## Source rule: verified news only — anti-fitnah
+## Source rule: verified news only
 
-**Biar kita ga fitnah** — so that we do not slander anyone. Read this before
+Every problem must trace to verified news reporting. Read this before
 pinning a problem.
 
 - Pin a problem only with verified news: add
