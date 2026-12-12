@@ -228,6 +228,9 @@ function problemCaption(p){
   var copies=sols.filter(function(s){return s.based_on});
   copies.forEach(function(s){var src=problems.filter(function(x){return x.id===s.based_on.split('#')[0]})[0];
     if(src)t+='One fix copies what already works in '+locText(src)+' — “'+src.title+'” — adapted to local conditions. ';});
+  if(p.business_idea){var b=p.business_idea;
+    t+='Business idea: the supply gap is that '+b.gap.charAt(0).toLowerCase()+b.gap.slice(1)
+      +' Who would pay: '+b.customer+' How it makes money: '+b.monetisation+' ';}
   var rel=(p.related_problems||[]).map(function(id){return problems.filter(function(x){return x.id===id})[0]}).filter(Boolean);
   if(rel.length)t+='The same kind of problem is pinned in '+rel.map(function(r){return locText(r)}).join('; ')+'.';
   return t;
@@ -250,6 +253,11 @@ function problemHtml(p){
   h+='<p class="caption">'+esc(problemCaption(p))+'</p>';
   h+='<p class="meta"><strong>Citizens who feel it:</strong> '+esc(p.who)+'<br><strong>How often:</strong> '+esc(p.frequency)+'</p>';
   h+='<p class="gap"><strong>The gap:</strong> '+esc(p.gap)+'</p>';
+  if(p.business_idea){var bb=p.business_idea;
+    h+='<div class="biz"><h3 class="panel-h">Business idea — the supply gap</h3>'
+      +'<p><strong>What is scarce / not built yet:</strong> '+esc(bb.gap)+'</p>'
+      +'<p><strong>Who would pay:</strong> '+esc(bb.customer)+'</p>'
+      +'<p><strong>How it makes money:</strong> '+esc(bb.monetisation)+'</p></div>';}
   if(!sols.length){
     h+='<p class="nosol"><strong>No solution yet — open opportunity.</strong> Citizens keep hitting this and nobody has pinned a fix. If you run a business (or a government desk, or a community group), this is yours to take: propose the fix in plain text on the notice.</p>';
   }else{

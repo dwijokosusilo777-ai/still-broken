@@ -46,7 +46,12 @@
    "related_problems": [
     "p36",
     "p04"
-   ]
+   ],
+   "business_idea": {
+    "gap": "Per-item, per-council bin answers were scattered across long official pages; councils rarely publish them as reusable open data, so every suburb re-answers the same questions.",
+    "customer": "Households at bin night; councils wanting fewer contamination fines and calls; print shops selling fridge cards.",
+    "monetisation": "Ads (AdSense) on answer pages, council contract for data publishing, printed fridge cards sold at cost-plus."
+   }
   },
   {
    "id": "p02",
@@ -91,7 +96,12 @@
    "related_problems": [
     "p15",
     "p27"
-   ]
+   ],
+   "business_idea": {
+    "gap": "Fair market prices for rice and chillies change daily and shoppers cannot check them before bargaining; price data exists but not in a form a shopper uses at the stall.",
+    "customer": "Shoppers and small warung owners buying daily; market managers and local government food desks.",
+    "monetisation": "Ads from staple brands, subscription price alerts for warungs, government contract for price publication."
+   }
   },
   {
    "id": "p03",
@@ -129,7 +139,8 @@
    "related_problems": [
     "p16",
     "p21"
-   ]
+   ],
+   "business_idea": null
   },
   {
    "id": "p04",
@@ -174,7 +185,8 @@
    "related_problems": [
     "p01",
     "p36"
-   ]
+   ],
+   "business_idea": null
   },
   {
    "id": "p05",
@@ -194,7 +206,12 @@
    "subcategory": "Drinking water",
    "city": "",
    "area": "Small towns",
-   "related_problems": []
+   "related_problems": [],
+   "business_idea": {
+    "gap": "No daily, street-level answer to 'is today's water safe?' — testing exists, publishing it where people drink does not.",
+    "customer": "Households deciding whether to boil/buy water; water sellers and filter brands; local government health desks.",
+    "monetisation": "Government/NGO contract for testing + publishing, ads/sponsorship from filter and bottled-water brands, SMS alert subscription."
+   }
   },
   {
    "id": "p06",
@@ -231,7 +248,8 @@
    "area": "Many provinces",
    "related_problems": [
     "p14"
-   ]
+   ],
+   "business_idea": null
   },
   {
    "id": "p07",
@@ -268,7 +286,8 @@
    "area": "District offices",
    "related_problems": [
     "p28"
-   ]
+   ],
+   "business_idea": null
   },
   {
    "id": "p08",
@@ -288,7 +307,12 @@
    "subcategory": "Rent listings",
    "city": "",
    "area": "Big cities",
-   "related_problems": []
+   "related_problems": [],
+   "business_idea": {
+    "gap": "Rent listings hide the real price until late; no local service verifies the true total (rent + fees + deposit) before a viewing trip.",
+    "customer": "Renters who waste trips and deposits; honest landlords who want serious applicants.",
+    "monetisation": "Per-verified-listing fee from landlords, commission on a signed lease, featured verified listings."
+   }
   },
   {
    "id": "p09",
@@ -308,7 +332,8 @@
    "subcategory": "Clinics & doctors",
    "city": "",
    "area": "Rural districts",
-   "related_problems": []
+   "related_problems": [],
+   "business_idea": null
   },
   {
    "id": "p10",
@@ -328,7 +353,8 @@
    "subcategory": "School fees",
    "city": "",
    "area": "Public & private schools",
-   "related_problems": []
+   "related_problems": [],
+   "business_idea": null
   },
   {
    "id": "p11",
@@ -365,7 +391,12 @@
    "area": "Flood-prone streets",
    "related_problems": [
     "p20"
-   ]
+   ],
+   "business_idea": {
+    "gap": "Flood passability is reported street by street by residents but not collected into one trusted, expiring map drivers and ojol can check.",
+    "customer": "Commuters, ojol and delivery fleets; city disaster desks; insurers and logistics firms.",
+    "monetisation": "Fleet subscription for live passability alerts, government contract, ads from rain/vehicle services."
+   }
   },
   {
    "id": "p12",
@@ -385,7 +416,12 @@
    "subcategory": "Medicine stock",
    "city": "",
    "area": "Small cities",
-   "related_problems": []
+   "related_problems": [],
+   "business_idea": {
+    "gap": "Nobody nearby can say which pharmacy actually has the medicine in stock right now; people travel shop to shop.",
+    "customer": "Patients and families who need medicine today; pharmacies that want the sale instead of a competitor.",
+    "monetisation": "Per-order commission from pharmacies, small reservation fee, subscription for chronic-medicine reminders."
+   }
   },
   {
    "id": "p13",
@@ -405,7 +441,12 @@
    "subcategory": "Wages & hours",
    "city": "",
    "area": "Informal work",
-   "related_problems": []
+   "related_problems": [],
+   "business_idea": {
+    "gap": "Informal workers have no proof of hours, so late/short wages cannot be disputed; no simple hours log both sides accept.",
+    "customer": "Workers who need proof; small employers who want fewer disputes; unions and NGOs.",
+    "monetisation": "Freemium worker app, per-employer subscription for payroll records, NGO/union contracts."
+   }
   },
   {
    "id": "p14",
@@ -442,7 +483,8 @@
    "area": "Municipal areas",
    "related_problems": [
     "p06"
-   ]
+   ],
+   "business_idea": null
   },
   {
    "id": "p15",
@@ -464,7 +506,8 @@
    "area": "Towns & villages",
    "related_problems": [
     "p02"
-   ]
+   ],
+   "business_idea": null
   },
   {
    "id": "p16",
@@ -495,7 +538,8 @@
    "related_problems": [
     "p03",
     "p21"
-   ]
+   ],
+   "business_idea": null
   },
   {
    "id": "p17",
@@ -515,7 +559,12 @@
    "subcategory": "Finding tradespeople",
    "city": "",
    "area": "Neighbourhoods",
-   "related_problems": []
+   "related_problems": [],
+   "business_idea": {
+    "gap": "Trustworthy plumbers exist but are invisible; no neighbourhood service with real reviews, fixed call-out prices and a guarantee.",
+    "customer": "Households with a leak today; good tradespeople who want steady work without paying for ads.",
+    "monetisation": "Commission per completed job, call-out booking fee, subscription for landlords covering several units."
+   }
   },
   {
    "id": "p18",
@@ -535,7 +584,8 @@
    "subcategory": "Dates & closures",
    "city": "",
    "area": "Districts",
-   "related_problems": []
+   "related_problems": [],
+   "business_idea": null
   },
   {
    "id": "p19",
@@ -555,7 +605,12 @@
    "subcategory": "Mobile money",
    "city": "",
    "area": "Trading centres",
-   "related_problems": []
+   "related_problems": [],
+   "business_idea": {
+    "gap": "Mobile-money agents run out of cash float and customers only find out at the counter; no live map of which agent can pay out now.",
+    "customer": "Customers who need cash today; agents who lose business when float is empty.",
+    "monetisation": "Per-referral fee from agents, float-forecasting subscription for agent networks, ads from banks/telcos."
+   }
   },
   {
    "id": "p20",
@@ -585,7 +640,8 @@
    "area": "Low-lying wards",
    "related_problems": [
     "p11"
-   ]
+   ],
+   "business_idea": null
   },
   {
    "id": "p21",
@@ -616,7 +672,8 @@
    "related_problems": [
     "p03",
     "p16"
-   ]
+   ],
+   "business_idea": null
   },
   {
    "id": "p22",
@@ -636,7 +693,12 @@
    "subcategory": "Hospital queues",
    "city": "",
    "area": "Public hospitals",
-   "related_problems": []
+   "related_problems": [],
+   "business_idea": {
+    "gap": "Hospital queue length is invisible until you arrive; no honest live wait-time board per department.",
+    "customer": "Patients choosing when/where to go; private hospitals competing on shorter waits.",
+    "monetisation": "Subscription sold to hospitals for queue display + booking, per-booking fee, insurer partnerships."
+   }
   },
   {
    "id": "p23",
@@ -656,7 +718,8 @@
    "subcategory": "Scams",
    "city": "",
    "area": "Nationwide",
-   "related_problems": []
+   "related_problems": [],
+   "business_idea": null
   },
   {
    "id": "p24",
@@ -691,7 +754,8 @@
    "subcategory": "Heat",
    "city": "",
    "area": "Cities in summer",
-   "related_problems": []
+   "related_problems": [],
+   "business_idea": null
   },
   {
    "id": "p25",
@@ -711,7 +775,12 @@
    "subcategory": "Childcare",
    "city": "",
    "area": "Suburbs",
-   "related_problems": []
+   "related_problems": [],
+   "business_idea": {
+    "gap": "Childcare openings near home are scattered across phone calls and waiting lists; no live vacancy board parents can trust.",
+    "customer": "Parents who must return to work; childcare centres with empty places losing revenue daily.",
+    "monetisation": "Per-filled-place fee from centres, parent subscription for alerts, employer benefit contracts."
+   }
   },
   {
    "id": "p26",
@@ -731,7 +800,12 @@
    "subcategory": "Water supply",
    "city": "",
    "area": "Water-stressed districts",
-   "related_problems": []
+   "related_problems": [],
+   "business_idea": {
+    "gap": "Water tanker arrival is rumour, not schedule; no booking board matching streets that need water with tankers that have it.",
+    "customer": "Households and housing blocks buying water; tanker owners with empty return trips.",
+    "monetisation": "Commission per delivered load, priority booking fee in dry weeks, subscription for housing associations."
+   }
   },
   {
    "id": "p27",
@@ -769,7 +843,8 @@
    "related_problems": [
     "p02",
     "p34"
-   ]
+   ],
+   "business_idea": null
   },
   {
    "id": "p28",
@@ -799,7 +874,8 @@
    "area": "Cities",
    "related_problems": [
     "p07"
-   ]
+   ],
+   "business_idea": null
   },
   {
    "id": "p29",
@@ -819,7 +895,8 @@
    "subcategory": "Roadworks",
    "city": "",
    "area": "Urban districts",
-   "related_problems": []
+   "related_problems": [],
+   "business_idea": null
   },
   {
    "id": "p30",
@@ -839,7 +916,12 @@
    "subcategory": "Funeral costs",
    "city": "",
    "area": "Towns",
-   "related_problems": []
+   "related_problems": [],
+   "business_idea": {
+    "gap": "Funeral costs are quoted as one opaque number at the worst moment; no itemised price comparison families can check calmly.",
+    "customer": "Families arranging a funeral; honest undertakers who win on transparent pricing.",
+    "monetisation": "Per-referral commission, featured itemised listings, pre-paid plan partnerships (with clear consumer protection)."
+   }
   },
   {
    "id": "p31",
@@ -876,7 +958,8 @@
    "area": "Ageing neighbourhoods",
    "related_problems": [
     "p32"
-   ]
+   ],
+   "business_idea": null
   },
   {
    "id": "p32",
@@ -913,7 +996,8 @@
    "area": "Cities",
    "related_problems": [
     "p31"
-   ]
+   ],
+   "business_idea": null
   },
   {
    "id": "p33",
@@ -933,7 +1017,8 @@
    "subcategory": "Brown water",
    "city": "",
    "area": "Old neighbourhoods",
-   "related_problems": []
+   "related_problems": [],
+   "business_idea": null
   },
   {
    "id": "p34",
@@ -955,7 +1040,8 @@
    "area": "Cities",
    "related_problems": [
     "p27"
-   ]
+   ],
+   "business_idea": null
   },
   {
    "id": "p35",
@@ -975,7 +1061,8 @@
    "subcategory": "Homework help",
    "city": "",
    "area": "Multilingual districts",
-   "related_problems": []
+   "related_problems": [],
+   "business_idea": null
   },
   {
    "id": "p36",
@@ -1012,7 +1099,8 @@
    "area": "Councils",
    "related_problems": [
     "p01"
-   ]
+   ],
+   "business_idea": null
   },
   {
    "id": "p37",
@@ -1059,7 +1147,12 @@
      "by": "",
      "based_on": "p40#0"
     }
-   ]
+   ],
+   "business_idea": {
+    "gap": "No trusted, plain-language service tells Jakarta drivers and riders the real cost and time of each option before they leave, and no local business yet packages congestion-charge / busway know-how for other Indonesian cities.",
+    "customer": "Commuters and ojol/delivery fleets who lose paid hours in traffic; city governments that need the policy packaged and explained.",
+    "monetisation": "B2B subscription for fleets (route + cost alerts), government contract for policy communication, and ads from transport services. The charge itself is government revenue, not the business's."
+   }
   },
   {
    "id": "p38",
@@ -1090,7 +1183,8 @@
      "by": "Transport for London",
      "based_on": ""
     }
-   ]
+   ],
+   "business_idea": null
   },
   {
    "id": "p39",
@@ -1121,7 +1215,8 @@
      "by": "TransMilenio",
      "based_on": ""
     }
-   ]
+   ],
+   "business_idea": null
   },
   {
    "id": "p40",
@@ -1152,7 +1247,8 @@
      "by": "Land Transport Authority",
      "based_on": ""
     }
-   ]
+   ],
+   "business_idea": null
   }
  ]
 }

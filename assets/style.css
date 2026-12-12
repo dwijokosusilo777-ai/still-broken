@@ -98,3 +98,5 @@ footer{margin-top:60px;border-top:6px solid var(--ink);padding-top:18px;line-hei
 .controls{flex-wrap:wrap}
 
 .caption{font-size:15.5px;line-height:1.65;background:var(--card);border:2px dashed var(--ink);padding:11px 13px;margin:12px 0}
+
+.biz{background:#fdf3d7;border:2px solid var(--ink);box-shadow:4px 4px 0 rgba(28,23,16,.85);padding:10px 13px;margin:12px 0}.biz h3{margin-top:2px}

@@ -47,6 +47,14 @@ to its `solutions` list by pull request:
   must change locally. Proven there is not proven here.
 - Keep it small and local enough to start this month.
 
+## Add a business idea
+For a problem whose supply of solutions is scarce or missing, add
+`"business_idea": { "gap": ..., "customer": ..., "monetisation": ... }`:
+what is scarce/not built yet in that place, who would actually pay, and how
+it makes money (per-transaction fee, subscription, ads, commission,
+government contract). Honest and plausible — no invented market sizes or
+revenue numbers.
+
 ## House rules (both)
 Honest evidence only. No invented statistics — qualitative is fine, say
 "observation" when that is what it is. No ads, no self-promotion, no

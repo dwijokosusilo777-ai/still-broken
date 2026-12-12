@@ -21,6 +21,14 @@ function relatedHtml(p){
  const rel=(p.related_problems||[]).map(byId).filter(Boolean);if(!rel.length)return '';
  return `<h3>Same problem, other places</h3><p class="related">`+rel.map(r=>`<a href="#notice-${r.id}">${esc(r.title)}</a> <span>(${esc(locPath(r))} · ${esc(catPath(r))})</span>`).join('<br>')+'</p>';
 }
+
+function businessHtml(p){
+ const b=p.business_idea;if(!b)return '';
+ return `<div class="biz"><h3>Business idea — the supply gap</h3>
+ <p><strong>What is scarce / not built yet:</strong> ${esc(b.gap)}</p>
+ <p><strong>Who would pay:</strong> ${esc(b.customer)}</p>
+ <p><strong>How it makes money:</strong> ${esc(b.monetisation)}</p></div>`;
+}
 function solutionsHtml(p){
  if(!solCount(p))return `<h3>Solutions pinned so far</h3><p class="nosol">None yet. This notice is waiting for its first fix — yours could be it, in plain text.</p>`;
  return `<h3>Solutions pinned so far (${solCount(p)})</h3>`+p.solutions.map(s=>`
@@ -83,7 +91,7 @@ function render(){
   <button class="toggle" onclick="this.nextElementSibling.classList.toggle('open')">Read the notice · solutions</button>
   <div class="detail"><h3>Evidence</h3><p>${esc(p.evidence)}</p><h3>What exists now</h3><p>${esc(p.existing)}</p>
   ${p.source?`<p><a href="${esc(p.source)}" target="_blank" rel="noopener">Source / working example</a></p>`:''}
-  ${relatedHtml(p)}${solutionsHtml(p)}${formHtml(p)}</div></article>`).join('');
+  ${businessHtml(p)}${relatedHtml(p)}${solutionsHtml(p)}${formHtml(p)}</div></article>`).join('');
 }
 async function init(){
  if(!DATA){const r=await fetch('data/problems.json');DATA=(await r.json()).problems}
