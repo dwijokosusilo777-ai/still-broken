@@ -1,4 +1,4 @@
-# Still Broken — Everyday Problems Atlas
+# StillProblem — Everyday Problems Atlas
 
 **Live site: https://stillproblem.my.id/** (graph: https://stillproblem.my.id/graf.html)
 
