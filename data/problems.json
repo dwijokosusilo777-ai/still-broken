@@ -1,0 +1,771 @@
+{
+ "name": "Still Broken — Everyday Problems Atlas",
+ "license": "MIT",
+ "updated": "2026-12-12",
+ "problems": [
+  {
+   "id": "p01",
+   "title": "Which bin does this go in?",
+   "place": "88 councils",
+   "country": "Australia",
+   "category": "Waste",
+   "who": "Households sorting kerbside bins",
+   "frequency": "Weekly, at bin night",
+   "evidence": "BinCheck AU pilot: 88 councils and 3,245 item answers collected from official council guides; rules differ by council.",
+   "existing": "Council A–Z web pages, fridge magnets, state guides.",
+   "gap": "Rules change by suburb and item; long official pages are hard to search at the bin.",
+   "idea": "Per-item, per-council answer pages with source and checked date — BinCheck AU is a working example.",
+   "status": "Partially solved",
+   "source": "https://dwijokosusilo777-ai.github.io/bincheck-au/",
+   "solutions": [
+    {
+     "text": "BinCheck AU: one searchable page per item per council (88 councils, 3,245 answers), each citing the official council guide and checked date. Live and free.",
+     "handler": "Community",
+     "status": "Proven",
+     "by": "BinCheck AU pilot"
+    },
+    {
+     "text": "Councils publish their A–Z bin rules as open, machine-readable data so any app or neighbour can reuse them without re-typing.",
+     "handler": "Government",
+     "status": "Proposed",
+     "by": ""
+    },
+    {
+     "text": "Printed fridge card per suburb with the 20 most-confused items, sold at cost by local print shops.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": ""
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "title": "What is the fair price of rice and chillies today?",
+   "place": "Bekasi & Jakarta markets",
+   "country": "Indonesia",
+   "category": "Food & Prices",
+   "who": "Home cooks, warung owners, market shoppers",
+   "frequency": "Daily",
+   "evidence": "Observation: prices vary stall to stall; official price panels exist but are not stall-level. No verified daily figure claimed here.",
+   "existing": "Government price panels, market gossip, WhatsApp groups.",
+   "gap": "No trusted, same-day, per-market price a shopper can check before leaving home.",
+   "idea": "Volunteer price reporters per market, photo of the stall board, simple daily table.",
+   "status": "Open",
+   "source": "",
+   "solutions": [
+    {
+     "text": "Market office posts yesterday's closing prices on a board at each market gate, photographed daily to a free public page.",
+     "handler": "Government",
+     "status": "Proposed",
+     "by": ""
+    },
+    {
+     "text": "Trader WhatsApp group shares morning prices; one volunteer copies them into a simple daily table anyone can open.",
+     "handler": "Community",
+     "status": "Proposed",
+     "by": ""
+    },
+    {
+     "text": "Small price-check page funded by stall ads, showing today's range per market, not one fake exact price.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": ""
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "title": "The bus comes — but when, exactly?",
+   "place": "Secondary cities",
+   "country": "Indonesia",
+   "category": "Transport",
+   "who": "Angkot and city-bus riders",
+   "frequency": "Daily",
+   "evidence": "Observation: many routes run on habit, not a published timetable riders can check.",
+   "existing": "Driver knowledge, asking at the stop, some city apps in big metros.",
+   "gap": "Smaller cities have no live position or even a reliable first/last bus time.",
+   "idea": "Driver-shared live location plus a printed route card with landmark stops.",
+   "status": "Open",
+   "source": "",
+   "solutions": [
+    {
+     "text": "Drivers or conductors tap a free phone app at each terminal departure; riders see 'last bus left 12 min ago' per route.",
+     "handler": "Community",
+     "status": "Proposed",
+     "by": ""
+    },
+    {
+     "text": "City transport office publishes route timetables as open data and requires operators to report departures.",
+     "handler": "Government",
+     "status": "Proposed",
+     "by": ""
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "title": "Rubbish not collected, nobody to tell",
+   "place": "Dense neighbourhoods",
+   "country": "Kenya",
+   "category": "Waste",
+   "who": "Residents on uncollected streets",
+   "frequency": "Weekly",
+   "evidence": "Observation pattern reported in many cities: missed collection with no easy reporting channel. No statistic claimed.",
+   "existing": "Private collectors, burning, dumping.",
+   "gap": "No public map showing which streets were missed and who is responsible.",
+   "idea": "Street-level missed-collection report board, photo + date, visible to the ward office.",
+   "status": "Open",
+   "source": "",
+   "solutions": [
+    {
+     "text": "One free SMS/WhatsApp number per estate: residents report a missed collection, reports appear on a public list the contractor must clear.",
+     "handler": "Government",
+     "status": "Proposed",
+     "by": ""
+    },
+    {
+     "text": "Youth group runs a paid weekly backup collection for streets the truck skipped, priced per bag.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": ""
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "title": "Is the water safe to drink today?",
+   "place": "Small towns",
+   "country": "Philippines",
+   "category": "Water & Power",
+   "who": "Households on local water systems",
+   "frequency": "Daily",
+   "evidence": "Observation: boil notices travel by word of mouth; households guess.",
+   "existing": "Boil-water advisories, bottled water, filters.",
+   "gap": "No single dated, place-specific answer a family can check in the morning.",
+   "idea": "Water district posts one daily status line per barangay; SMS mirror for offline homes.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p06",
+   "title": "Power cut tonight — planned or a fault?",
+   "place": "Many provinces",
+   "country": "South Africa",
+   "category": "Water & Power",
+   "who": "Everyone planning cooking, work, study",
+   "frequency": "Weekly",
+   "evidence": "Load-shedding schedules exist nationally; local fault vs planned cuts still confuse households.",
+   "existing": "Utility apps and schedules.",
+   "gap": "Schedule changes and local faults are not explained in one plain place.",
+   "idea": "One street-level page: planned cut, fault, or unknown — with last-updated time.",
+   "status": "Partially solved",
+   "source": "",
+   "solutions": [
+    {
+     "text": "Load-shedding schedule apps already warn households before planned cuts; the gap is unplanned faults, which need the utility's live fault feed.",
+     "handler": "Private",
+     "status": "Proven",
+     "by": ""
+    },
+    {
+     "text": "Utility publishes a live fault map with estimated restore times, in plain language, per suburb.",
+     "handler": "Government",
+     "status": "Proposed",
+     "by": ""
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "title": "Queueing all morning for one document",
+   "place": "District offices",
+   "country": "Indonesia",
+   "category": "Documents",
+   "who": "Residents renewing ID, family card, permits",
+   "frequency": "A few times a year, half a day each",
+   "evidence": "Observation: requirements are often learned at the counter, after queueing.",
+   "existing": "Office noticeboards, brokers, community WhatsApp.",
+   "gap": "No checked list of exact documents per service, per office, in plain language.",
+   "idea": "One page per service: bring exactly this, fee, counter, typical queue time.",
+   "status": "Open",
+   "source": "",
+   "solutions": [
+    {
+     "text": "Take a queue number from home by SMS/web, see how many people are ahead, arrive when your turn is near.",
+     "handler": "Government",
+     "status": "Proposed",
+     "by": ""
+    },
+    {
+     "text": "Neighbourhood help desk checks your documents the day before so nobody queues twice for a missing photocopy.",
+     "handler": "Community",
+     "status": "Proposed",
+     "by": ""
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "title": "Rent listings with no real price",
+   "place": "Big cities",
+   "country": "Brazil",
+   "category": "Housing",
+   "who": "Renters searching online",
+   "frequency": "Monthly when moving",
+   "evidence": "Observation: listings hide condo fees and conditions until contact.",
+   "existing": "Listing portals, brokers.",
+   "gap": "Total monthly cost is not comparable across listings.",
+   "idea": "Listing standard: rent + fees + deposit in one number, enforced by the board.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p09",
+   "title": "The clinic is open — is the doctor in?",
+   "place": "Rural districts",
+   "country": "India",
+   "category": "Health",
+   "who": "Patients travelling to a primary clinic",
+   "frequency": "Weekly",
+   "evidence": "Observation: patients travel far and find the doctor absent; no live roster.",
+   "existing": "Word of mouth, phone calls that go unanswered.",
+   "gap": "No trustworthy same-day roster per clinic.",
+   "idea": "Clinic posts today's roster by 8am on a simple board; absence is visible.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p10",
+   "title": "School fees due, amount unclear until the gate",
+   "place": "Public & private schools",
+   "country": "Nigeria",
+   "category": "School",
+   "who": "Parents budgeting term fees",
+   "frequency": "Each term",
+   "evidence": "Observation: levies appear in pieces; parents learn totals late.",
+   "existing": "School letters, parent groups.",
+   "gap": "No single dated fee sheet per school that parents can plan against.",
+   "idea": "Published fee sheet per term, archived so changes are visible.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p11",
+   "title": "Flood on my street — passable or not?",
+   "place": "Jakarta & Bekasi",
+   "country": "Indonesia",
+   "category": "Weather",
+   "who": "Commuters, motorbike riders, parents",
+   "frequency": "Every rainy season, per storm",
+   "evidence": "Observation: flood info is scattered across social posts with old photos.",
+   "existing": "Social media, traffic radio, city apps.",
+   "gap": "No timestamped, street-level passable/not-passable status.",
+   "idea": "Residents post depth + photo + time; posts expire after 3 hours.",
+   "status": "Open",
+   "source": "",
+   "solutions": [
+    {
+     "text": "Residents pin water depth per street during rain (ankle/knee/waist) on a free map that clears after 3 hours.",
+     "handler": "Community",
+     "status": "Proposed",
+     "by": ""
+    },
+    {
+     "text": "City installs simple depth gauges at known flood points and publishes readings with road-closure status.",
+     "handler": "Government",
+     "status": "Proposed",
+     "by": ""
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "title": "Medicine in stock at the nearest pharmacy?",
+   "place": "Small cities",
+   "country": "Egypt",
+   "category": "Health",
+   "who": "Patients with a prescription in hand",
+   "frequency": "Monthly",
+   "evidence": "Observation: people visit pharmacy after pharmacy for one item.",
+   "existing": "Phoning around, pharmacist networks.",
+   "gap": "Stock is invisible; the search costs a day.",
+   "idea": "Pharmacies post in-stock for common medicines; patients reserve by message.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p13",
+   "title": "Wages paid late, no proof of hours",
+   "place": "Informal work",
+   "country": "Pakistan",
+   "category": "Work",
+   "who": "Day labourers, domestic workers, riders",
+   "frequency": "Weekly",
+   "evidence": "Observation: hours are kept in memory; disputes have no record.",
+   "existing": "Notebooks, employer word.",
+   "gap": "No simple shared record both sides accept.",
+   "idea": "SMS/WhatsApp timesheet both sides confirm daily; exportable proof.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p14",
+   "title": "Which office fixes this broken streetlight?",
+   "place": "Municipal areas",
+   "country": "Mexico",
+   "category": "Safety",
+   "who": "Residents on dark streets",
+   "frequency": "Monthly",
+   "evidence": "Observation: responsibility splits between city, utility, developer.",
+   "existing": "Phone hotlines, council visits.",
+   "gap": "No map of who owns which light, pole by pole.",
+   "idea": "Pole-number lookup: owner, report link, last repair date.",
+   "status": "Open",
+   "source": "",
+   "solutions": [
+    {
+     "text": "Every pole gets a painted ID number; one form (web/SMS) routes the report to the right office automatically and shows its status.",
+     "handler": "Government",
+     "status": "Proposed",
+     "by": ""
+    },
+    {
+     "text": "Local electricians' co-op takes small streetlight repairs under a fixed-price contract per pole.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": ""
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "title": "Cooking gas refill — price and availability",
+   "place": "Towns & villages",
+   "country": "Bangladesh",
+   "category": "Food & Prices",
+   "who": "Households using LPG cylinders",
+   "frequency": "Monthly",
+   "evidence": "Observation: refill price and stock vary by shop and week.",
+   "existing": "Shop visits, dealer calls.",
+   "gap": "No dated local price board for a basic necessity.",
+   "idea": "Dealer price board updated weekly, photo-verified.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p16",
+   "title": "Train delayed — by how much, really?",
+   "place": "Regional lines",
+   "country": "Germany",
+   "category": "Transport",
+   "who": "Commuters outside big hubs",
+   "frequency": "Daily",
+   "evidence": "Observation: departure boards show delay, not the reason or the knock-on.",
+   "existing": "Rail apps, station announcements.",
+   "gap": "Small stations get the least information when it matters most.",
+   "idea": "Plain-language disruption notes per line, written for riders not operators.",
+   "status": "Partially solved",
+   "source": "",
+   "solutions": [
+    {
+     "text": "National rail app already shows live delays; remaining gap is honest reasons and rebooking help in plain language.",
+     "handler": "Government",
+     "status": "Proven",
+     "by": ""
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "title": "Finding a trustworthy plumber nearby",
+   "place": "Neighbourhoods",
+   "country": "Vietnam",
+   "category": "Housing",
+   "who": "Homeowners with a leak today",
+   "frequency": "A few times a year",
+   "evidence": "Observation: recommendations live in closed groups; prices are a surprise.",
+   "existing": "Neighbour referrals, Facebook groups.",
+   "gap": "No open record of who did good work on your street, at what price.",
+   "idea": "Street-level trades board: job, price paid, neighbour vouches.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p18",
+   "title": "Exam dates and school closures, confirmed",
+   "place": "Districts",
+   "country": "Morocco",
+   "category": "School",
+   "who": "Students and parents",
+   "frequency": "Each term",
+   "evidence": "Observation: rumours outrun official notices.",
+   "existing": "School gate notices, social posts.",
+   "gap": "No single dated source parents trust over rumour.",
+   "idea": "One official board per district, every notice timestamped.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p19",
+   "title": "Mobile money agent has no cash float",
+   "place": "Trading centres",
+   "country": "Kenya",
+   "category": "Money",
+   "who": "People cashing out wages and remittances",
+   "frequency": "Weekly",
+   "evidence": "Observation: agents run out of float; customers walk shop to shop.",
+   "existing": "Trying the next agent.",
+   "gap": "Float status is invisible until you arrive.",
+   "idea": "Agents toggle 'cash available' status; map shows nearest with float.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p20",
+   "title": "Drain blocked before the rains",
+   "place": "Low-lying wards",
+   "country": "Bangladesh",
+   "category": "Weather",
+   "who": "Households on flood-prone lanes",
+   "frequency": "Each monsoon",
+   "evidence": "Observation: drains are cleared after flooding, not before.",
+   "existing": "City crews after complaints.",
+   "gap": "No pre-season checklist showing which drains were cleared, when.",
+   "idea": "Ward drain map with cleared date + photo, updated before monsoon.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p21",
+   "title": "Bus stop with no sign, no route, no shade",
+   "place": "Peri-urban areas",
+   "country": "Peru",
+   "category": "Transport",
+   "who": "Riders waiting where buses may stop",
+   "frequency": "Daily",
+   "evidence": "Observation: informal stops are known only to locals.",
+   "existing": "Asking drivers, following the crowd.",
+   "gap": "New residents cannot find or trust the stop.",
+   "idea": "Community-mapped stops with routes and first/last bus, printed on a pole card.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p22",
+   "title": "How long is the hospital queue right now?",
+   "place": "Public hospitals",
+   "country": "Thailand",
+   "category": "Health",
+   "who": "Outpatients deciding when to leave home",
+   "frequency": "Monthly",
+   "evidence": "Observation: queue length is learned on arrival.",
+   "existing": "Arriving at dawn to be safe.",
+   "gap": "No live, honest waiting estimate per department.",
+   "idea": "Department posts current queue number; patients estimate from home.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p23",
+   "title": "Scam calls pretending to be the bank",
+   "place": "Nationwide",
+   "country": "United Kingdom",
+   "category": "Safety",
+   "who": "Older residents especially",
+   "frequency": "Weekly",
+   "evidence": "Observation: scam scripts change faster than warnings.",
+   "existing": "Bank warnings, family advice.",
+   "gap": "Warnings are generic; the exact current script is not shared plainly.",
+   "idea": "Weekly plain-language 'script of the week' board, printable for fridge doors.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p24",
+   "title": "Heatwave: where is the nearest cool room?",
+   "place": "Cities in summer",
+   "country": "Australia",
+   "category": "Weather",
+   "who": "Older residents, outdoor workers",
+   "frequency": "Each heatwave",
+   "evidence": "Observation: libraries and halls open as refuges, but lists are hard to find fast.",
+   "existing": "Council websites, news.",
+   "gap": "No one-tap map of open, air-conditioned public places today.",
+   "idea": "Heat refuge map with today's opening hours, checked each morning.",
+   "status": "Open",
+   "source": "",
+   "solutions": [
+    {
+     "text": "Councils publish one map of air-conditioned public rooms (libraries, halls) with opening hours, updated each heatwave.",
+     "handler": "Government",
+     "status": "Proposed",
+     "by": ""
+    },
+    {
+     "text": "Shops and cafes opt in as 'cool stops' with a window sticker; list kept by a local volunteer page.",
+     "handler": "Community",
+     "status": "Proposed",
+     "by": ""
+    }
+   ]
+  },
+  {
+   "id": "p25",
+   "title": "Childcare place — any opening near home?",
+   "place": "Suburbs",
+   "country": "United States",
+   "category": "School",
+   "who": "Parents returning to work",
+   "frequency": "Once, then a long wait",
+   "evidence": "Observation: waitlists are opaque; openings travel by word of mouth.",
+   "existing": "Calling centres one by one.",
+   "gap": "No shared view of real openings and waitlist position.",
+   "idea": "Centres post openings; one waitlist parents can actually see.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p26",
+   "title": "Water tanker coming today or not?",
+   "place": "Water-stressed districts",
+   "country": "India",
+   "category": "Water & Power",
+   "who": "Households storing water",
+   "frequency": "Weekly in dry months",
+   "evidence": "Observation: tanker timing is rumour; containers wait all day.",
+   "existing": "Neighbour alerts, driver calls.",
+   "gap": "No published route or time window per street.",
+   "idea": "Tanker route board with today's streets and time windows.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p27",
+   "title": "Market stall fees — who charges what?",
+   "place": "Traditional markets",
+   "country": "Indonesia",
+   "category": "Work",
+   "who": "Traders renting a stall",
+   "frequency": "Monthly",
+   "evidence": "Observation: retribution and rent vary and are rarely written down.",
+   "existing": "Market office, fellow traders.",
+   "gap": "No public tariff a new trader can check before signing.",
+   "idea": "Published stall tariff per market, receipt photo archive.",
+   "status": "Open",
+   "source": "",
+   "solutions": [
+    {
+     "text": "Market management posts the official fee table at every gate and issues printed receipts with the fee code.",
+     "handler": "Government",
+     "status": "Proposed",
+     "by": ""
+    },
+    {
+     "text": "Traders' association keeps a shared notebook/page of what each stall actually paid this month.",
+     "handler": "Community",
+     "status": "Proposed",
+     "by": ""
+    }
+   ]
+  },
+  {
+   "id": "p28",
+   "title": "Lost documents: first step, in order",
+   "place": "Cities",
+   "country": "Philippines",
+   "category": "Documents",
+   "who": "Anyone who lost ID or licence",
+   "frequency": "Rare, but urgent",
+   "evidence": "Observation: steps differ per document; people queue at the wrong office first.",
+   "existing": "Asking friends, office counters.",
+   "gap": "No ordered checklist with fees and where each step happens.",
+   "idea": "One checklist per document: step, office, fee, days.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p29",
+   "title": "Roadworks on my route this week?",
+   "place": "Urban districts",
+   "country": "Japan",
+   "category": "Transport",
+   "who": "Drivers, cyclists, shop owners",
+   "frequency": "Weekly",
+   "evidence": "Observation: works are announced on paper near the site only.",
+   "existing": "Site boards, detour signs.",
+   "gap": "No map a resident can check before the week starts.",
+   "idea": "Ward works map: street, dates, who is digging and why.",
+   "status": "Partially solved",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p30",
+   "title": "Affordable funeral costs, itemised",
+   "place": "Towns",
+   "country": "South Africa",
+   "category": "Money",
+   "who": "Families arranging a burial quickly",
+   "frequency": "Rare, under pressure",
+   "evidence": "Observation: prices are quoted as one number at the worst moment.",
+   "existing": "Funeral parlour quotes.",
+   "gap": "No itemised comparison when families can least negotiate.",
+   "idea": "Itemised price board per parlour, updated and dated.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p31",
+   "title": "Elderly parent alone — daily check-in",
+   "place": "Ageing neighbourhoods",
+   "country": "Japan",
+   "category": "Health",
+   "who": "Adult children living far away",
+   "frequency": "Daily",
+   "evidence": "Observation: check-in services exist but are costly or app-heavy.",
+   "existing": "Family calls, neighbours, paid services.",
+   "gap": "No low-cost, low-tech daily 'I'm okay' signal both sides trust.",
+   "idea": "Morning button or missed-call signal; alert only if absent by noon.",
+   "status": "Partially solved",
+   "source": "",
+   "solutions": [
+    {
+     "text": "Daily check-in services (call or app tap) already exist; gap is price and language for families abroad.",
+     "handler": "Private",
+     "status": "Proven",
+     "by": ""
+    },
+    {
+     "text": "Neighbour rota: three nearby households each take two mornings a week to knock and say hello.",
+     "handler": "Community",
+     "status": "Proposed",
+     "by": ""
+    }
+   ]
+  },
+  {
+   "id": "p32",
+   "title": "Second-hand wheelchair, right size, nearby",
+   "place": "Cities",
+   "country": "Indonesia",
+   "category": "Health",
+   "who": "Families needing mobility aids fast",
+   "frequency": "Once, urgently",
+   "evidence": "Observation: listings exist but size and condition are unclear.",
+   "existing": "Marketplace listings, charity groups.",
+   "gap": "No trusted local board with measurements and condition.",
+   "idea": "Local aid board: item, size, condition photo, lend or sell.",
+   "status": "Open",
+   "source": "",
+   "solutions": [
+    {
+     "text": "Rental and second-hand listings with seat width, condition photos, and distance — searchable by size first, price second.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": ""
+    },
+    {
+     "text": "Community lending pool: donated chairs repaired by a local workshop and lent free with a deposit.",
+     "handler": "Community",
+     "status": "Proposed",
+     "by": ""
+    }
+   ]
+  },
+  {
+   "id": "p33",
+   "title": "Tap water brown after pipe work",
+   "place": "Old neighbourhoods",
+   "country": "United Kingdom",
+   "category": "Water & Power",
+   "who": "Households deciding to drink or wait",
+   "frequency": "After each repair",
+   "evidence": "Observation: advice is generic; street-level timing is unknown.",
+   "existing": "Utility website, neighbours.",
+   "gap": "No street-level 'flush until clear by when' notice.",
+   "idea": "Repair notice per street with expected clear time, updated.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p34",
+   "title": "Night market pitch — how to get one legally",
+   "place": "Cities",
+   "country": "Thailand",
+   "category": "Work",
+   "who": "Small food sellers starting out",
+   "frequency": "Once, then monthly",
+   "evidence": "Observation: pitch allocation is opaque to newcomers.",
+   "existing": "Market managers, other sellers.",
+   "gap": "No published process, fee, or waiting list.",
+   "idea": "Pitch board: process, fee, vacancies, dated.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p35",
+   "title": "Homework help in our language, free",
+   "place": "Multilingual districts",
+   "country": "Canada",
+   "category": "School",
+   "who": "Newcomer families",
+   "frequency": "Weekly",
+   "evidence": "Observation: help exists but is scattered across libraries and groups.",
+   "existing": "Library programmes, community groups.",
+   "gap": "No single board by language, subject, and evening.",
+   "idea": "Library-hosted board: language, subject, time, place.",
+   "status": "Open",
+   "source": "",
+   "solutions": []
+  },
+  {
+   "id": "p36",
+   "title": "Bin day changed for the holiday — which day now?",
+   "place": "Councils",
+   "country": "Australia",
+   "category": "Waste",
+   "who": "Every household on the street",
+   "frequency": "Each public holiday",
+   "evidence": "Observation: holiday collection changes are announced once and missed.",
+   "existing": "Council posts, neighbour bins as signal.",
+   "gap": "The change does not reach the fridge door in time.",
+   "idea": "Street-level holiday bin calendar, printable one page per year.",
+   "status": "Partially solved",
+   "source": "",
+   "solutions": [
+    {
+     "text": "Council sends one SMS/email the week before a holiday change, only to affected streets.",
+     "handler": "Government",
+     "status": "Proposed",
+     "by": ""
+    },
+    {
+     "text": "Street captain posts the changed day in the street chat; one reminder, no app needed.",
+     "handler": "Community",
+     "status": "Proposed",
+     "by": ""
+    }
+   ]
+  }
+ ]
+}
