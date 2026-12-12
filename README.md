@@ -95,3 +95,16 @@ that problem's `solutions` list:
 
 ## Licence
 MIT. Copy it for your town, school, or neighbourhood.
+
+## Vote + submit (social stage, honest limits)
+
+Citizens can tap **"I feel this too"** on any problem and sort the
+board by **Most felt (votes)**; they can **submit a solution** on a
+notice and **report a problem** from the form on the board — all text
+only, no account needed to copy the ready text, GitHub issue to file
+it publicly. The site is still static with no server: your vote lives
+in your browser on top of the public `votes` count in
+`data/problems.json` (starts at 0, counted by maintainers from public
+GitHub vote issues, never invented). The staged plan to a real shared
+counter and accounts — GitHub Issues first, then Supabase, Decidim/
+Consul only at city scale — is in `docs/backend-plan.md`.
