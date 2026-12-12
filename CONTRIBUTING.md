@@ -59,3 +59,16 @@ revenue numbers.
 Honest evidence only. No invented statistics — qualitative is fine, say
 "observation" when that is what it is. No ads, no self-promotion, no
 billion-dollar abstractions. Daily problems, daily fixes.
+
+## Vote, report, submit (no GitHub needed to copy)
+
+- **Vote:** tap "I feel this too" on a notice. It is saved in your
+  browser; "Record vote on GitHub" files it publicly so maintainers
+  can add it to the shared `votes` count (one per person per problem,
+  duplicates removed). Every problem starts at 0 — counts are never
+  invented or bought.
+- **Report a problem:** use the form on the board (problem, country >
+  city > area, category > sub-category from the taxonomy, who feels
+  it). Copy the ready text or send the prefilled GitHub issue.
+- **Submit a solution:** use the form on the notice (alias, handler,
+  text). Same copy-or-issue flow.
