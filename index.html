@@ -11,6 +11,8 @@
 .report-form .wide{grid-column:1/-1}
 .report-form input,.report-form select,.report-form textarea{font:inherit;padding:8px;border:1.5px solid #1a1a1a;background:#fffdf4}
 .social-note{border:2px dashed #c0392b;padding:10px 12px;background:#fff8e6}
+.src-label{display:inline-block;font-family:"Space Mono",monospace;font-size:.78em;font-weight:700;border:1.5px solid #1a1a1a;padding:2px 7px;margin:4px 0;background:#dff3ec}
+.src-label.unverified{background:#f3e2c7;color:#7a4a00}
 </style></head><body><div class="wrap">
 <div class="topbar"><span>Vol. 1 · Pilot edition</span><span>Everyday problems, worldwide</span><span>Open source · MIT</span></div>
 <header class="mast"><div class="kicker">The community noticeboard</div><h1>Still <span class="red">Broken</span></h1>
@@ -25,14 +27,22 @@
 <div><label for="subcategory">Sub-category</label><select id="subcategory"><option value="">All sub-categories</option></select></div>
 <div><label for="status">Problem status</label><select id="status"><option value="">Any status</option></select></div>
 <div><label for="sort">Sort the board</label><select id="sort"><option value="">Board order</option><option value="votes">Most felt (votes)</option><option value="solutions">Most solutions</option><option value="open">No solution yet first</option></select></div>
+<div><label for="verified">News source</label><select id="verified"><option value="">All problems</option><option value="1">Only verified news</option><option value="0">Not yet news-verified</option></select></div>
 <div><label for="handler">Solution handled by</label><select id="handler"><option value="">Anyone</option><option>Government</option><option>Private</option><option>Community</option><option value="__none">No solution yet</option></select></div></section>
+<section class="notice" id="rules"><h2>Our rule: verified news only — so we do not slander anyone</h2>
+<p><strong>Biar kita ga fitnah</strong> — so that we do not slander anyone. This board only states what <strong>verified news media</strong> reported, with clear attribution: <em>according to [outlet], [date]</em>. We add no accusation of our own. We do not name a person or company as being at fault unless verified news named them, and then we write it as attribution, not as our conclusion.</p>
+<p>A problem is pinned only when it has a news source you can check: outlet name, article title, date, and link. A citizen complaint with no news source does <strong>not</strong> appear as a problem. Citizens can still propose a problem <strong>with a news link attached</strong>, propose a text solution, and vote. Older pilot problems that came from observation are marked honestly <strong>“Belum terverifikasi berita” (not yet news-verified)</strong> — they are kept, not quietly deleted, and they must not contain accusations against any named party.</p>
+<p><strong>Which media pass?</strong> A news source passes when: (1) it has a clear legal entity and newsroom — company name, address, person in charge (in Indonesia, registration/verification with the Press Council, Dewan Pers, is a strong benchmark); (2) the story has a named reporter, an editor, a date, and a correction / right-of-reply mechanism; (3) it is not anonymous or disposable — an archived domain with a clear identity; (4) the story can be re-checked — live link, clear headline and date, sources named.</p>
+<p><strong>Tier 1</strong> — verified national/international media and news agencies (Kompas, Tempo, Detik, BBC, Reuters, AP, Antara) pass directly. <strong>Tier 2</strong> — local media with a clear newsroom passes, labelled with the outlet name as-is. <strong>Does not pass:</strong> personal blogs, social media, no newsroom, copy-paste without a source, no reporter or date. Being indexed by Google is <em>not</em> a requirement.</p>
+<p><strong>How we check:</strong> read the newsroom / about-us page; check Dewan Pers registration for Indonesian media; check the archive and domain age; check whether the outlet corrects its mistakes; and cross-check at least two outlets for sensitive problems.</p>
+<p><strong>No campaigning.</strong> No candidate names, no party names, no election appeals. <strong>Right of reply:</strong> a government, company, or person mentioned in a problem may pin their response and solution on the same notice. <strong>Moderation before pinning:</strong> nothing submitted appears automatically; a maintainer checks the news source first.</p></section>
 <section class="how">
 <div class="step"><b>1</b><h3>Read &amp; vote</h3><p>Each notice is a daily problem somewhere in the world. Tap <strong>“I feel this too”</strong> on the ones you live with — the most-felt problems rise to the top.</p></div>
 <div class="step"><b>2</b><h3>Submit a solution — text only</h3><p>Open a notice and propose a solution in plain words. No uploads, no photos, no account. Say who should handle it: <strong>Government</strong>, <strong>Private</strong>, or <strong>Community</strong>.</p></div>
 <div class="step"><b>3</b><h3>Send it in</h3><p>Copy the ready text, or send it as a GitHub issue with one click. A maintainer pins accepted solutions onto the notice, marked Proposed, In progress, or Proven.</p></div>
 </section>
 <section class="notice" id="report"><h2>Report a problem from your street</h2>
-<p>Citizens pin the problems; businesses, government and community take the solutions. Fill this in — text only, no account. Copy the ready text, or send it as a GitHub issue. Pick category &gt; sub-category from the ordered list so the board stays tidy.</p>
+<p>Propose a problem <strong>with a verified news link</strong> — a complaint without a news source cannot be pinned. Text only, no account. Copy the ready text, or send it as a GitHub issue. Pick category &gt; sub-category from the ordered list so the board stays tidy. No campaigning, no candidate or party names, no accusations beyond what the news reported.</p>
 <div class="report-form">
 <label class="wide">The problem, in one line *<input id="rp-title" type="text" placeholder="e.g. The market gate fee changes every week with no posted table"></label>
 <label>Country *<input id="rp-country" type="text" list="rp-countries" placeholder="Indonesia"><datalist id="rp-countries"></datalist></label>
@@ -42,6 +52,10 @@
 <label>Sub-category<select id="rp-subcategory"></select></label>
 <label>Who feels it? *<input id="rp-who" type="text" placeholder="e.g. Market traders and shoppers"></label>
 <label>How often?<input id="rp-frequency" type="text" placeholder="e.g. Every market day"></label>
+<label class="wide">Verified news link *<input id="rp-news-url" type="url" placeholder="https://… link to the news article (required)"></label>
+<label>News outlet *<input id="rp-news-outlet" type="text" placeholder="e.g. ANTARA, BBC, Kompas"></label>
+<label>Article title *<input id="rp-news-title" type="text" placeholder="Headline as published"></label>
+<label>Article date *<input id="rp-news-date" type="date"></label>
 <label>Your name or alias (optional)<input id="rp-by" type="text" placeholder="Anonymous is fine"></label>
 <label class="wide">What is missing / what have you tried?<textarea id="rp-gap" rows="3" placeholder="Honest evidence, no invented statistics. Say “observation” if that is what it is."></textarea></label>
 </div>

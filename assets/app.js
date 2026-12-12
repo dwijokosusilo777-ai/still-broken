@@ -24,6 +24,12 @@ function toggleVote(id){const v=myVotes();if(v[id])delete v[id];else v[id]=1;
 function openVoteIssue(id){const prob=byId(id);
  const body=`Vote: I feel this problem too.\n\nProblem: ${prob.title} (${locPath(prob)}) [${prob.id}]\nCategory: ${catPath(prob)}\n\nMaintainer: add +1 to "votes" for ${prob.id} in data/problems.json when counting public votes. One vote per person per problem — please check for duplicates.`;
  window.open(REPO+'/issues/new?title='+encodeURIComponent('Vote: '+prob.title)+'&body='+encodeURIComponent(body),'_blank','noopener');return false}
+function sourceLabel(p){const m=p.source_media;
+ if(m&&m.url)return `<span class="src-label">✓ Verified news (Tier ${esc(m.tier||2)}) · according to ${esc(m.outlet)}, ${esc(m.date)}</span>`;
+ return `<span class="src-label unverified">Belum terverifikasi berita · not yet news-verified</span>`}
+function sourceDetail(p){const m=p.source_media;
+ if(m&&m.url)return `<h3>News source</h3><p>According to <strong>${esc(m.outlet)}</strong>, ${esc(m.date)}: <a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.title)}</a>. This board states only what that report said, with attribution; it adds no accusation of its own. Anyone mentioned may pin a reply or solution on this notice.</p>`;
+ return `<h3>News source</h3><p><strong>Belum terverifikasi berita</strong> — this pilot entry came from observation, not verified news. It is kept honestly and must not contain accusations against any named party. Found a verified news report about it? Propose it with the link so it can be verified.</p>`}
 function handlerClass(h){return h==='Government'?'gov':h==='Private'?'priv':'comm'}
 function locPath(p){return [p.country,p.city,p.area].filter(Boolean).join(' › ')}
 function catPath(p){return p.category+(p.subcategory?' › '+p.subcategory:'')}
@@ -92,18 +98,20 @@ function openIssue(id){
 function reportText(){
  const v=id=>{const el=$(id);return el?el.value.trim():''};
  const title=v('#rp-title'),country=v('#rp-country'),city=v('#rp-city'),area=v('#rp-area'),
-  category=v('#rp-category'),subcategory=v('#rp-subcategory'),who=v('#rp-who'),
+  category=v('#rp-category'),subcategory=v('#rp-subcategory'),who=v('#rp-who'),newsUrl=v('#rp-news-url'),newsOutlet=v('#rp-news-outlet'),newsTitle=v('#rp-news-title'),newsDate=v('#rp-news-date'),
   frequency=v('#rp-frequency'),by=v('#rp-by'),gap=v('#rp-gap');
- const body=`New problem report\n\nTitle: ${title}\nCountry: ${country}\nCity: ${city}\nArea: ${area}\nCategory: ${category}${subcategory?' > '+subcategory:''}\nWho feels it: ${who}\nHow often: ${frequency}\nReported by: ${by||'Anonymous'}\n\nWhat is missing / tried so far:\n${gap}\n\nMaintainer: file under the taxonomy (data/taxonomy.json), honest evidence only, votes starts at 0.`;
- return {title,country,who,body};
+ const body=`New problem report (verified news required)\n\nNews outlet: ${newsOutlet}\nArticle title: ${newsTitle}\nArticle date: ${newsDate}\nNews link: ${newsUrl}\n\nTitle: ${title}\nCountry: ${country}\nCity: ${city}\nArea: ${area}\nCategory: ${category}${subcategory?' > '+subcategory:''}\nWho feels it: ${who}\nHow often: ${frequency}\nReported by: ${by||'Anonymous'}\n\nWhat is missing / tried so far:\n${gap}\n\nMaintainer: check the news link first (anti-fitnah rule: state only what the outlet reported, with attribution; no campaigning, no candidate/party names, right of reply). File under the taxonomy (data/taxonomy.json), votes starts at 0.`;
+ return {title,country,who,newsUrl,newsOutlet,newsTitle,newsDate,body};
 }
 function copyReport(){const r=reportText(),ok=$('#rp-ok');
  if(!r.title||!r.country||!r.who){ok.textContent='Fill the problem, country, and who feels it first — the rest can be short.';return}
+ if(!r.newsUrl||!r.newsOutlet||!r.newsTitle||!r.newsDate){ok.textContent='A verified news link is required: outlet, article title, date, and link. A complaint without a news source cannot be pinned — biar kita ga fitnah.';return}
  const done=()=>{ok.textContent='Copied. Paste it into a GitHub issue or send it to the maintainer — no GitHub account needed to copy.'};
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(r.body).then(done,()=>fallbackCopy(r.body,done))}
  else fallbackCopy(r.body,done);}
 function openReportIssue(){const r=reportText(),ok=$('#rp-ok');
  if(!r.title||!r.country||!r.who){ok.textContent='Fill the problem, country, and who feels it first — the rest can be short.';return false}
+ if(!r.newsUrl||!r.newsOutlet||!r.newsTitle||!r.newsDate){ok.textContent='A verified news link is required: outlet, article title, date, and link. A complaint without a news source cannot be pinned — biar kita ga fitnah.';return false}
  window.open(REPO+'/issues/new?title='+encodeURIComponent('Problem: '+r.title)+'&body='+encodeURIComponent(r.body),'_blank','noopener');return false}
 function setupReportForm(){
  const catEl=$('#rp-category'),subEl=$('#rp-subcategory');if(!catEl||!subEl)return;
@@ -119,9 +127,10 @@ function setupReportForm(){
   dl.innerHTML=[...countries].sort().map(c=>`<option value="${esc(c)}">`).join('');}
 }
 function render(){
- const q=$('#q').value.toLowerCase(),c=$('#country').value,city=$('#city')?$('#city').value:'',cat=$('#category').value,sub=$('#subcategory')?$('#subcategory').value:'',st=$('#status').value,han=$('#handler').value;
+ const q=$('#q').value.toLowerCase(),c=$('#country').value,city=$('#city')?$('#city').value:'',cat=$('#category').value,sub=$('#subcategory')?$('#subcategory').value:'',st=$('#status').value,han=$('#handler').value,ver=$('#verified')?$('#verified').value:'';
  let list=DATA.filter(p=>(!c||p.country===c)&&(!city||p.city===city)&&(!cat||p.category===cat)&&(!sub||p.subcategory===sub)&&(!st||p.status===st)
   &&(!han||(han==='__none'?!solCount(p):(p.solutions||[]).some(s=>s.handler===han)))
+  &&(ver===''||String(p.news_verified?1:0)===ver)
   &&(!q||JSON.stringify(p).toLowerCase().includes(q)));
  const sortMode=$('#sort')?$('#sort').value:'';
  if(sortMode==='votes')list=[...list].sort((a,b)=>voteCount(b)-voteCount(a)||solCount(a)-solCount(b));
@@ -129,18 +138,19 @@ function render(){
  else if(sortMode==='open')list=[...list].sort((a,b)=>(solCount(a)?1:0)-(solCount(b)?1:0)||voteCount(b)-voteCount(a));
  const totalSol=DATA.reduce((n,p)=>n+solCount(p),0);
  const totalVotes=DATA.reduce((n,prob)=>n+voteCount(prob),0);
- $('#count').textContent=list.length+' of '+DATA.length+' problems pinned · '+totalSol+' text solutions · '+totalVotes+' “I feel this too” votes (public count + your browser)';
+ const verCount=DATA.filter(p=>p.news_verified).length;
+ $('#count').textContent=list.length+' of '+DATA.length+' problems pinned · '+verCount+' verified by news · '+totalSol+' text solutions · '+totalVotes+' “I feel this too” votes (public count + your browser)';
  $('#empty').style.display=list.length?'none':'block';
  $('#board').innerHTML=list.map(p=>`<article class="card" id="notice-${p.id}">
   <span class="cat">${esc(catPath(p))}</span><span class="status ${p.status==='Partially solved'?'part':''}">${esc(p.status)}</span>
-  <h2>${esc(p.title)}</h2><div class="place">${esc(locPath(p))}</div>
+  <h2>${esc(p.title)}</h2><div class="place">${esc(locPath(p))}</div>${sourceLabel(p)}
   <p class="meta"><strong>Who:</strong> ${esc(p.who)}<br><strong>How often:</strong> ${esc(p.frequency)}</p>
   <p class="gap"><strong>The gap:</strong> ${esc(p.gap)}</p>
   <p class="idea"><strong>A fix a local could build:</strong> ${esc(p.idea)}</p>
   <p class="solcount">${solCount(p)?solCount(p)+' solution'+(solCount(p)>1?'s':'')+' pinned — '+[...new Set(p.solutions.map(s=>s.handler))].join(' · '):'No solution pinned yet'}</p>
   ${voteHtml(p)}
   <button class="toggle" onclick="this.nextElementSibling.classList.toggle('open')">Read the notice · solutions</button>
-  <div class="detail"><h3>Evidence</h3><p>${esc(p.evidence)}</p><h3>What exists now</h3><p>${esc(p.existing)}</p>
+  <div class="detail">${sourceDetail(p)}<h3>Evidence</h3><p>${esc(p.evidence)}</p><h3>What exists now</h3><p>${esc(p.existing)}</p>
   ${p.source?`<p><a href="${esc(p.source)}" target="_blank" rel="noopener">Source / working example</a></p>`:''}
   ${businessHtml(p)}${relatedHtml(p)}${solutionsHtml(p)}${formHtml(p)}</div></article>`).join('');
 }
@@ -154,7 +164,7 @@ async function init(){
  syncCity();syncSub();setupReportForm();
  $('#country').addEventListener('input',()=>{syncCity();render()});
  $('#category').addEventListener('input',()=>{syncSub();render()});
- ['#q','#city','#subcategory','#status','#handler','#sort'].forEach(s=>{const el=$(s);if(el)el.addEventListener('input',render)});render();openFromHash();
+ ['#q','#city','#subcategory','#status','#handler','#sort','#verified'].forEach(s=>{const el=$(s);if(el)el.addEventListener('input',render)});render();openFromHash();
 }
 init();
 

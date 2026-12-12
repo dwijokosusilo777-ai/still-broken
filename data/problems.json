@@ -52,7 +52,15 @@
     "customer": "Households at bin night; councils wanting fewer contamination fines and calls; print shops selling fridge cards.",
     "monetisation": "Ads (AdSense) on answer pages, council contract for data publishing, printed fridge cards sold at cost-plus."
    },
-   "votes": 0
+   "votes": 0,
+   "source_media": {
+    "outlet": "The Local Journal",
+    "title": "Shire of Moora warns residents to keep nappies and food scraps out of recycling bins",
+    "date": "2026-12-02",
+    "url": "https://www.localjournal.com.au/stories/2026/12/02/shire-of-moora-warns-residents-to-keep-nappies-and-food-scraps-out-of-recycling-bins",
+    "tier": 2
+   },
+   "news_verified": true
   },
   {
    "id": "p02",
@@ -103,7 +111,15 @@
     "customer": "Shoppers and small warung owners buying daily; market managers and local government food desks.",
     "monetisation": "Ads from staple brands, subscription price alerts for warungs, government contract for price publication."
    },
-   "votes": 0
+   "votes": 0,
+   "source_media": {
+    "outlet": "VIVA via jawawa.id",
+    "title": "Red Bird’s Eye Chilli Hits Rp105,000, Far More Expensive Than Eggs and Rice",
+    "date": "2026-10-13",
+    "url": "https://jawawa.id/newsitem/red-birds-eye-chilli-hits-rp105-000-far-more-expensive-than-eggs-and-rice-1791867087",
+    "tier": 2
+   },
+   "news_verified": true
   },
   {
    "id": "p03",
@@ -143,7 +159,9 @@
     "p21"
    ],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p04",
@@ -190,7 +208,15 @@
     "p36"
    ],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": {
+    "outlet": "People Daily Digital",
+    "title": "Nairobi garbage crisis: Human Rights Activist Davies Okombo faults govt over waste management",
+    "date": "2026-12-10",
+    "url": "https://peopledaily.digital/inside-politics/nairobi-garbage-crisis-human-rights-activist-davies-okombo-faults-govt-over-waste-management",
+    "tier": 2
+   },
+   "news_verified": true
   },
   {
    "id": "p05",
@@ -216,7 +242,15 @@
     "customer": "Households deciding whether to boil/buy water; water sellers and filter brands; local government health desks.",
     "monetisation": "Government/NGO contract for testing + publishing, ads/sponsorship from filter and bottled-water brands, SMS alert subscription."
    },
-   "votes": 0
+   "votes": 0,
+   "source_media": {
+    "outlet": "The Manila Times",
+    "title": "Food and waterborne illnesses under control, assures Magalong",
+    "date": "2026-12-11",
+    "url": "https://s14255.pcdn.co/2026/12/11/regions/food-and-waterborne-illnesses-under-control-assures-magalong/2487946",
+    "tier": 2
+   },
+   "news_verified": true
   },
   {
    "id": "p06",
@@ -255,7 +289,15 @@
     "p14"
    ],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": {
+    "outlet": "SA Gov Info (citing Eskom statement)",
+    "title": "Load Shedding Today: Status, Stages and Schedules in SA",
+    "date": "2026-11-06",
+    "url": "https://sagovinfo.co.za/load-shedding-today-south-africa/",
+    "tier": 2
+   },
+   "news_verified": true
   },
   {
    "id": "p07",
@@ -294,7 +336,9 @@
     "p28"
    ],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p08",
@@ -320,7 +364,9 @@
     "customer": "Renters who waste trips and deposits; honest landlords who want serious applicants.",
     "monetisation": "Per-verified-listing fee from landlords, commission on a signed lease, featured verified listings."
    },
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p09",
@@ -342,7 +388,9 @@
    "area": "Rural districts",
    "related_problems": [],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p10",
@@ -364,7 +412,9 @@
    "area": "Public & private schools",
    "related_problems": [],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p11",
@@ -407,7 +457,15 @@
     "customer": "Commuters, ojol and delivery fleets; city disaster desks; insurers and logistics firms.",
     "monetisation": "Fleet subscription for live passability alerts, government contract, ads from rain/vehicle services."
    },
-   "votes": 0
+   "votes": 0,
+   "source_media": {
+    "outlet": "ANTARA via jawawa.id",
+    "title": "One Neighbourhood Unit in South Jakarta Still Flooded to a Depth of 30 Centimetres",
+    "date": "2026-12-02",
+    "url": "https://jawawa.id/newsitem/one-neighbourhood-unit-in-south-jakarta-still-flooded-to-a-depth-of-30-centimetres-1796176348",
+    "tier": 1
+   },
+   "news_verified": true
   },
   {
    "id": "p12",
@@ -433,7 +491,9 @@
     "customer": "Patients and families who need medicine today; pharmacies that want the sale instead of a competitor.",
     "monetisation": "Per-order commission from pharmacies, small reservation fee, subscription for chronic-medicine reminders."
    },
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p13",
@@ -459,7 +519,9 @@
     "customer": "Workers who need proof; small employers who want fewer disputes; unions and NGOs.",
     "monetisation": "Freemium worker app, per-employer subscription for payroll records, NGO/union contracts."
    },
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p14",
@@ -498,7 +560,9 @@
     "p06"
    ],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p15",
@@ -522,7 +586,9 @@
     "p02"
    ],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p16",
@@ -555,7 +621,15 @@
     "p21"
    ],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": {
+    "outlet": "NRB",
+    "title": "Deutsche Bahn delays leave four in ten trains late",
+    "date": "2026-09-20",
+    "url": "https://nrb.bg/en/deutsche-bahn-delays-leave-four-in-ten-trains-late/",
+    "tier": 2
+   },
+   "news_verified": true
   },
   {
    "id": "p17",
@@ -581,7 +655,9 @@
     "customer": "Households with a leak today; good tradespeople who want steady work without paying for ads.",
     "monetisation": "Commission per completed job, call-out booking fee, subscription for landlords covering several units."
    },
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p18",
@@ -603,7 +679,9 @@
    "area": "Districts",
    "related_problems": [],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p19",
@@ -629,7 +707,9 @@
     "customer": "Customers who need cash today; agents who lose business when float is empty.",
     "monetisation": "Per-referral fee from agents, float-forecasting subscription for agent networks, ads from banks/telcos."
    },
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p20",
@@ -661,7 +741,9 @@
     "p11"
    ],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p21",
@@ -694,7 +776,9 @@
     "p16"
    ],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p22",
@@ -720,7 +804,9 @@
     "customer": "Patients choosing when/where to go; private hospitals competing on shorter waits.",
     "monetisation": "Subscription sold to hospitals for queue display + booking, per-booking fee, insurer partnerships."
    },
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p23",
@@ -742,7 +828,15 @@
    "area": "Nationwide",
    "related_problems": [],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": {
+    "outlet": "Nottinghamshire Police",
+    "title": "WhatsApp scam sees victims lose hundreds of pounds",
+    "date": "2026-11",
+    "url": "https://www.nottinghamshire.police.uk/news/nottinghamshire/news/news/2026/november/whatsapp-scam-sees-victims-lose-hundreds-of-pounds/",
+    "tier": 2
+   },
+   "news_verified": true
   },
   {
    "id": "p24",
@@ -779,7 +873,15 @@
    "area": "Cities in summer",
    "related_problems": [],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": {
+    "outlet": "Weatherzone",
+    "title": "Heatwave spreading across Australia – here’s how hot it will get this weekend",
+    "date": "2026-12-11",
+    "url": "https://www.weatherzone.com/au/news/heatwave-spreading-across-australia--heres-how-hot-it-will-get-this-weekend/1891700",
+    "tier": 2
+   },
+   "news_verified": true
   },
   {
    "id": "p25",
@@ -805,7 +907,15 @@
     "customer": "Parents who must return to work; childcare centres with empty places losing revenue daily.",
     "monetisation": "Per-filled-place fee from centres, parent subscription for alerts, employer benefit contracts."
    },
-   "votes": 0
+   "votes": 0,
+   "source_media": {
+    "outlet": "The 19th via Her Agenda",
+    "title": "Record High Waitlists For Childcare Assistance Have Shut Women Out Of Work And Promotions",
+    "date": "2026-12-07",
+    "url": "https://heragenda.com/p/record-high-waitlists-for-childcare-assistance-have-shut-women-out-of-work-and-promotions/",
+    "tier": 2
+   },
+   "news_verified": true
   },
   {
    "id": "p26",
@@ -831,7 +941,9 @@
     "customer": "Households and housing blocks buying water; tanker owners with empty return trips.",
     "monetisation": "Commission per delivered load, priority booking fee in dry weeks, subscription for housing associations."
    },
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p27",
@@ -871,7 +983,9 @@
     "p34"
    ],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p28",
@@ -903,7 +1017,9 @@
     "p07"
    ],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p29",
@@ -925,7 +1041,9 @@
    "area": "Urban districts",
    "related_problems": [],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p30",
@@ -951,7 +1069,9 @@
     "customer": "Families arranging a funeral; honest undertakers who win on transparent pricing.",
     "monetisation": "Per-referral commission, featured itemised listings, pre-paid plan partnerships (with clear consumer protection)."
    },
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p31",
@@ -990,7 +1110,15 @@
     "p32"
    ],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": {
+    "outlet": "TechSpot",
+    "title": "Japan’s government is funding AI robots to keep seniors company",
+    "date": "2026-12-11",
+    "url": "https://www.techspot.com/community/topics/japans-government-is-funding-ai-robots-to-keep-seniors-company.299812/",
+    "tier": 2
+   },
+   "news_verified": true
   },
   {
    "id": "p32",
@@ -1029,7 +1157,9 @@
     "p31"
    ],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p33",
@@ -1051,7 +1181,9 @@
    "area": "Old neighbourhoods",
    "related_problems": [],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p34",
@@ -1075,7 +1207,9 @@
     "p27"
    ],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p35",
@@ -1097,7 +1231,9 @@
    "area": "Multilingual districts",
    "related_problems": [],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p36",
@@ -1136,7 +1272,9 @@
     "p01"
    ],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p37",
@@ -1189,7 +1327,15 @@
     "customer": "Commuters and ojol/delivery fleets who lose paid hours in traffic; city governments that need the policy packaged and explained.",
     "monetisation": "B2B subscription for fleets (route + cost alerts), government contract for policy communication, and ads from transport services. The charge itself is government revenue, not the business's."
    },
-   "votes": 0
+   "votes": 0,
+   "source_media": {
+    "outlet": "jawawa.id",
+    "title": "DKI Jakarta Government and Police Take Steps to Ease Cakung-Cilincing Container Congestion",
+    "date": "2026-07-23",
+    "url": "https://jawawa.id/newsitem/dki-jakarta-government-and-police-take-steps-to-ease-cakung-cilincing-container-congestion-1784908379",
+    "tier": 2
+   },
+   "news_verified": true
   },
   {
    "id": "p38",
@@ -1222,7 +1368,15 @@
     }
    ],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": {
+    "outlet": "Bahrain Telegraph",
+    "title": "TfL Budget Deficit Widens as EV Congestion Charge Exemption Ends",
+    "date": "2026-12-10",
+    "url": "https://www.bahraintelegraph.bh/Economy/962617-tfl-budget-deficit-widens-as-ev-congestion-charge-exemption-ends.html",
+    "tier": 2
+   },
+   "news_verified": true
   },
   {
    "id": "p39",
@@ -1255,7 +1409,9 @@
     }
    ],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": null,
+   "news_verified": false
   },
   {
    "id": "p40",
@@ -1288,8 +1444,35 @@
     }
    ],
    "business_idea": null,
-   "votes": 0
+   "votes": 0,
+   "source_media": {
+    "outlet": "Singapore Business Review",
+    "title": "ERP 2 rollout enters mandatory phase in 2027",
+    "date": "2026-12-07",
+    "url": "https://sbr.com.sg/transport-logistics/news/erp-2-rollout-enters-mandatory-phase-in-2027",
+    "tier": 2
+   },
+   "news_verified": true
   }
  ],
- "votes_note": "votes = public votes counted by maintainers from GitHub vote issues; starts at 0, never invented. The website adds your own browser vote on top locally until a shared backend exists (see docs/backend-plan.md)."
+ "votes_note": "votes = public votes counted by maintainers from GitHub vote issues; starts at 0, never invented. The website adds your own browser vote on top locally until a shared backend exists (see docs/backend-plan.md).",
+ "source_rule": "Problems are pinned only with verified news media (outlet, title, date, url). Older pilot entries without one are marked news_verified:false / Belum terverifikasi berita, kept honestly, and must not contain accusations against a named party. Anti-fitnah: the board states only what verified media reported, with attribution (according to [outlet], [date]); it adds no accusation of its own.",
+ "media_verification_checklist": {
+  "pass": [
+   "Clear legal entity / newsroom (company name, address, person in charge; in Indonesia, Dewan Pers registration/verification is a strong benchmark)",
+   "Named reporter + editor + date + a correction / right-of-reply mechanism",
+   "Not anonymous or disposable (archived domain, clear identity)",
+   "The story can be re-checked (live link, clear headline/date, sources named)"
+  ],
+  "tier1": "Verified national/international media + news agencies (Kompas, Tempo, Detik, BBC, Reuters, AP, Antara) pass directly",
+  "tier2": "Local media with a clear newsroom passes, labelled with the outlet name as-is",
+  "fail": "Personal blogs, social media, no newsroom, copy-paste without source, no reporter/date. Being indexed by Google is NOT a requirement.",
+  "how_to_verify": [
+   "Check the newsroom / about-us page",
+   "Check Dewan Pers registration for Indonesian media",
+   "Check the archive and domain age",
+   "Check whether the outlet corrects its mistakes",
+   "Cross-check at least two outlets for sensitive problems"
+  ]
+ }
 }

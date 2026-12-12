@@ -108,3 +108,54 @@ in your browser on top of the public `votes` count in
 GitHub vote issues, never invented). The staged plan to a real shared
 counter and accounts — GitHub Issues first, then Supabase, Decidim/
 Consul only at city scale — is in `docs/backend-plan.md`.
+
+## Source rule: verified news only — anti-fitnah
+
+**Biar kita ga fitnah** — so that we do not slander anyone.
+
+- A problem is pinned only when verified news media reported it, with a
+  checkable source: `source_media: {outlet, title, date, url}` and
+  `news_verified: true`.
+- The board states only what that media reported, with clear attribution:
+  *according to [outlet], [date]*. It adds no accusation of its own.
+- A person or company is never named as being at fault unless verified news
+  named them — and then it is written as attribution, not as our conclusion.
+- A citizen complaint with no news source does not appear as a problem.
+  Citizens can propose a problem **with a news link attached**, propose a
+  text solution, and vote.
+- Older pilot problems from observation are marked honestly
+  **“Belum terverifikasi berita”** (`news_verified: false`,
+  `source_media: null`). They are kept, not quietly deleted, and must not
+  contain accusations against any named party.
+- **No campaigning:** no candidate names, no party names, no election appeals.
+- **Right of reply:** a government, company, or person mentioned may pin
+  their response and solution on the same notice.
+- **Moderation before pinning:** nothing submitted appears automatically; a
+  maintainer checks the news source first.
+
+### Media verification checklist
+
+A news source passes when:
+
+1. It has a clear legal entity / newsroom — company name, address, person in
+   charge. In Indonesia, registration/verification with the Press Council
+   (Dewan Pers) is a strong benchmark.
+2. The story has a named reporter + editor + date + a correction /
+   right-of-reply mechanism.
+3. It is not anonymous or disposable — an archived domain, clear identity.
+4. The story can be re-checked — live link, clear headline/date, sources named.
+
+Tiers:
+
+- **Tier 1** — verified national/international media + news agencies
+  (Kompas, Tempo, Detik, BBC, Reuters, AP, Antara) pass directly.
+- **Tier 2** — local media with a clear newsroom passes, labelled with the
+  outlet name as-is (`source_media.tier: 2`).
+- **Does not pass** — personal blogs, social media, no newsroom, copy-paste
+  without a source, no reporter/date. Being indexed by Google is **not** a
+  requirement.
+
+How to verify in practice: check the newsroom / about-us page; check Dewan
+Pers registration for Indonesian media; check the archive and domain age;
+check whether the outlet corrects its mistakes; cross-check at least two
+outlets for sensitive problems.
