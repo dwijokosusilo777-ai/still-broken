@@ -1,45 +1,37 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Still Broken — Graph of Problems &amp; Solutions</title><meta name="description" content="An Obsidian-style graph of everyday problems citizens complain about, connected to the solutions taken by business, government and community. Pulsing red dots have no solution yet — open opportunities.">
+<title>Still Broken — One problem, its solutions</title><meta name="description" content="Pick one everyday problem and see its solutions around it, plus the same problem in other countries. Red means nobody has pinned a solution yet — an open opportunity.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Libre+Franklin:wght@400;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css"></head><body><div class="wrap">
 <div class="topbar"><span>Vol. 1 · Pilot edition</span><span>Everyday problems, worldwide</span><span>Open source · MIT</span></div>
-<header class="mast"><div class="kicker">The community noticeboard · graph view</div><h1>Still <span class="red">Broken</span></h1>
-<p class="standfirst"><strong>Citizens</strong> pin the daily problems they keep complaining about. <strong>Businesses, government and community</strong> take the solutions. Every dot is a problem, a solution, a handler, a country, a city, a category or a sub-category. A thick red dashed line means “copies a fix that already works over there” — Jakarta traffic copies London, Singapore and Bogotá. The pulsing red dots have no solution yet: each one is an open opportunity for a business to solve.</p>
-<nav class="graph-nav"><a href="index.html">Noticeboard</a><a class="on" href="graf.html">Graph · problems ↔ solutions</a></nav>
-<p class="count" id="graph-counts" style="text-align:center"></p></header>
+<header class="mast"><div class="kicker">The community noticeboard</div><h1>Still <span class="red">Broken</span></h1>
+<nav class="graph-nav"><a href="index.html">Noticeboard</a><a class="on" href="graf.html">One problem, its solutions</a></nav></header>
 <div class="rule"></div>
-<section class="controls graph-filters">
-<div><label for="g-country">Country</label><select id="g-country"><option value="">All countries</option></select></div>
-<div><label for="g-city">City (in that country)</label><select id="g-city"><option value="">All cities</option></select></div>
-<div><label for="g-category">Category</label><select id="g-category"><option value="">All categories</option></select></div>
-<div><label for="g-subcategory">Sub-category</label><select id="g-subcategory"><option value="">All sub-categories</option></select></div>
-</section>
-<section class="graph-shell">
-<div class="graph-stage">
-<canvas id="graph" aria-label="Network graph connecting everyday problems to their solutions and handlers"></canvas>
-<div class="graph-tools">
-<input id="graph-q" type="search" placeholder="Search the graph…" aria-label="Search the graph">
-<button type="button" class="toggle" id="graph-needs">Show me an open opportunity</button>
-<button type="button" class="toggle ghost" id="graph-reset">Reset view</button>
+<p class="graph-how"><strong>Click a problem to see its solutions.</strong> The problem sits in the middle, its solutions circle it, and the same problem in other countries sits on the outer ring. Click any of those to make it the middle.</p>
+<div class="graph-legend2" aria-label="How to read the colours">
+<span><i class="sw red-sw"></i><strong>Red</strong> = no solution yet — open opportunity</span>
+<span><i class="sw ink-sw"></i>Problem</span>
+<span><i class="sw card-sw"></i>Solution</span>
+<span><span class="copy-line">- - -&gt;</span> copies a fix that works in another country</span>
 </div>
-<div class="graph-checks">
-<label><input type="checkbox" data-show="solution" checked> Solutions</label>
-<label><input type="checkbox" data-show="handler" checked> Handlers</label>
-<label><input type="checkbox" data-show="country" checked> Countries</label>
-<label><input type="checkbox" data-show="category" checked> Categories</label>
-<label><input type="checkbox" data-show="city" checked> Cities</label>
-<label><input type="checkbox" data-show="subcategory" checked> Sub-categories</label>
+<section class="simple-shell">
+<aside class="problem-picker" aria-label="Choose a problem">
+<div class="picker-btns" role="group" aria-label="Which problems to list">
+<button type="button" id="pick-all" class="pick-btn on">All problems</button>
+<button type="button" id="pick-opp" class="pick-btn">Business opportunities</button>
 </div>
-<div class="graph-legend">
-<span class="dot needs"></span>Problem, <strong>no solution yet</strong> — opportunity<br>
-<span class="dot solved"></span>Problem with solutions pinned<br>
-<span class="dot sol"></span>Solution (text, pinned)<br>
-<span class="dia priv"></span>Private · business&nbsp; <span class="dia gov"></span>Government&nbsp; <span class="dia comm"></span>Community<br>
-<span class="dot country"></span>Country &gt; city&nbsp;&nbsp;<span class="dot cat"></span>Category &gt; sub-category<br><span style="color:var(--red);font-weight:700">- - -&gt;</span> copies a proven fix from another country
-</div>
+<label class="picker-label" for="pick-country">Country</label>
+<select id="pick-country"><option value="">Every country</option></select>
+<label class="picker-label" for="pick-q">Search</label>
+<input id="pick-q" type="search" placeholder="bin, queue, water, rent…">
+<p class="picker-count" id="pick-count"></p>
+<div class="problem-list" id="problem-list"></div>
+<label class="related-toggle"><input type="checkbox" id="show-related" checked> Show the same problem in other countries</label>
+</aside>
+<div class="graph-stage simple-stage">
+<canvas id="graph" aria-label="One problem in the middle, its solutions around it, and the same problem in other countries on the outer ring. Use the problem list beside it to choose."></canvas>
 </div>
 <aside id="panel" aria-live="polite"></aside>
 </section>
-<section class="notice"><h2>Two sides of the board</h2><p><strong>Citizens</strong> bring the complaints: the bin, the bus, the queue, the water, the price of rice. <strong>Businesses</strong> (and government desks, and community groups) take the fixes — in plain text, on the notice itself. A problem with no solution pinned is not a dead end; it is a customer need nobody is serving yet. Open its notice from the graph and propose the fix.</p></section>
+<section class="notice"><h2>Two sides of the board</h2><p><strong>Citizens</strong> bring the complaints: the bin, the bus, the queue, the water, the price of rice. <strong>Businesses</strong> (and government desks, and community groups) take the fixes — in plain text, on the notice itself. A problem with no solution pinned is not a dead end; it is a customer need nobody is serving yet. Pick it from the list, read its story, and propose the fix.</p></section>
 <footer><strong>Still Broken — Everyday Problems Atlas.</strong> A pilot. Entries are qualitative and honest about evidence; where no verified figure exists, none is claimed. Code and data under the MIT licence. Built to be copied by any town, school, or neighbourhood.</footer>
 </div><script src="assets/graph.js"></script></body></html>

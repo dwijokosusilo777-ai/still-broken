@@ -100,3 +100,35 @@ footer{margin-top:60px;border-top:6px solid var(--ink);padding-top:18px;line-hei
 .caption{font-size:15.5px;line-height:1.65;background:var(--card);border:2px dashed var(--ink);padding:11px 13px;margin:12px 0}
 
 .biz{background:#fdf3d7;border:2px solid var(--ink);box-shadow:4px 4px 0 rgba(28,23,16,.85);padding:10px 13px;margin:12px 0}.biz h3{margin-top:2px}
+
+/* simple graph: one problem in the middle, solutions around it.
+   Red means exactly one thing here: no solution yet. */
+.graph-how{font-size:18px;line-height:1.55;text-align:center;max-width:760px;margin:18px auto 10px}
+.graph-legend2{display:flex;gap:10px 22px;flex-wrap:wrap;justify-content:center;font-family:"Space Mono",monospace;font-size:12.5px;margin:8px 0 4px}
+.graph-legend2 .sw{display:inline-block;width:15px;height:15px;border:2px solid var(--ink);border-radius:4px;vertical-align:-3px;margin-right:7px}
+.graph-legend2 .red-sw{background:var(--red)} .graph-legend2 .ink-sw{background:var(--ink)} .graph-legend2 .card-sw{background:var(--card)}
+.graph-legend2 .copy-line{color:var(--red);font-weight:700;margin-right:7px}
+.simple-shell{display:grid;grid-template-columns:270px 1fr 330px;gap:18px;margin-top:16px;align-items:start}
+@media(max-width:1080px){.simple-shell{grid-template-columns:240px 1fr}.simple-shell #panel{grid-column:1/-1}}
+@media(max-width:720px){.simple-shell{grid-template-columns:1fr}}
+.simple-stage{position:relative}
+.simple-stage #graph{height:min(72vh,660px);min-height:480px;cursor:default}
+.problem-picker{background:var(--card);border:2px solid var(--ink);box-shadow:6px 6px 0 rgba(28,23,16,.85);padding:16px;position:relative}
+.problem-picker:before{content:"";position:absolute;top:-13px;left:50%;transform:translateX(-50%) rotate(-2deg);width:110px;height:26px;background:rgba(227,168,28,.55);border-left:2px dashed rgba(28,23,16,.35);border-right:2px dashed rgba(28,23,16,.35)}
+.picker-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.pick-btn{background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:10px 6px;font-family:"Space Mono",monospace;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.05em;cursor:pointer;line-height:1.35}
+.pick-btn:hover{background:var(--mustard)} .pick-btn.on{background:var(--ink);color:var(--paper)}
+.picker-label{display:block;font-family:"Space Mono",monospace;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;margin:10px 0 4px}
+.problem-picker select,.problem-picker input[type=search]{width:100%;padding:9px 10px;border:2px solid var(--ink);background:#fff;font-family:inherit;font-size:15px}
+.picker-count{font-size:13.5px;color:#4c3f28;line-height:1.45;margin:12px 0 8px}
+.problem-list{display:flex;flex-direction:column;gap:7px;max-height:430px;overflow-y:auto;padding-right:2px}
+@media(max-width:720px){.problem-list{max-height:240px}}
+.problem-item{text-align:left;background:var(--paper);border:2px solid var(--ink);padding:9px 11px;cursor:pointer;font-family:inherit}
+.problem-item:hover{background:#fdf3d7;transform:translate(-1px,-1px);box-shadow:3px 3px 0 rgba(28,23,16,.85)}
+.problem-item.on{background:var(--ink);color:var(--paper)}
+.problem-item.needs{border-left:7px solid var(--red)}
+.pi-title{display:block;font-weight:700;font-size:14.5px;line-height:1.3}
+.pi-meta{display:block;font-family:"Space Mono",monospace;font-size:11px;margin-top:3px;opacity:.85}
+.pi-meta strong{color:var(--red)} .problem-item.on .pi-meta strong{color:#ffb3a3}
+.related-toggle{display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.4;margin-top:14px;cursor:pointer}
+.related-toggle input{width:18px;height:18px;margin-top:1px;flex:none}
