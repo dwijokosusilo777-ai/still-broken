@@ -60,7 +60,7 @@ function solutionsHtml(p){
 }
 function formHtml(p){
  return `<div class="propose"><h3>Submit a solution — text only</h3>
- <p class="howto">No account, no uploads, no photos. Write the fix in plain words, say who should handle it, then copy the text or send it as a GitHub issue. A maintainer pins accepted solutions onto this notice.</p>
+ <p class="howto">No account, no uploads, no photos. Write the fix in plain words, say who should handle it, then copy the text or send it as a GitHub issue. It joins the monthly queue — at most 100 submissions reviewed per month, moderation on the 1st, extras wait for next month. The moderator pins accepted solutions onto this notice.</p>
  <div class="propose-row">
   <label>Your name or alias (optional)<input id="by-${p.id}" type="text" placeholder="Anonymous is fine"></label>
   <label>Who should handle it?<select id="han-${p.id}">${HANDLERS.map(h=>`<option>${h}</option>`).join('')}</select></label>
@@ -81,7 +81,7 @@ function solutionText(id){
 function copySolution(id){
  const s=solutionText(id),ok=$('#ok-'+id);
  if(!s.text){ok.textContent='Write the solution first — one or two plain sentences is enough.';return}
- const done=()=>{ok.textContent='Copied. Paste it into a GitHub issue, a message to the maintainer, or anywhere text goes.'};
+ const done=()=>{ok.textContent='Copied. Paste it into a GitHub issue or send it to the maintainer — it joins the monthly queue (100 reviewed per month, moderation on the 1st).'};
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s.body).then(done,()=>fallbackCopy(s.body,done))}
  else fallbackCopy(s.body,done);
 }
@@ -97,10 +97,10 @@ function openIssue(id){
 }
 function reportText(){
  const v=id=>{const el=$(id);return el?el.value.trim():''};
- const title=v('#rp-title'),country=v('#rp-country'),city=v('#rp-city'),area=v('#rp-area'),
-  category=v('#rp-category'),subcategory=v('#rp-subcategory'),who=v('#rp-who'),newsUrl=v('#rp-news-url'),newsOutlet=v('#rp-news-outlet'),newsTitle=v('#rp-news-title'),newsDate=v('#rp-news-date'),
+ const title=v('#rp-title'),country=v('#rp-country'),place=v('#rp-place'),
+  category=v('#rp-category'),who=v('#rp-who'),newsUrl=v('#rp-news-url'),newsOutlet=v('#rp-news-outlet'),newsTitle=v('#rp-news-title'),newsDate=v('#rp-news-date'),
   frequency=v('#rp-frequency'),by=v('#rp-by'),gap=v('#rp-gap');
- const body=`New problem report (verified news required)\n\nNews outlet: ${newsOutlet}\nArticle title: ${newsTitle}\nArticle date: ${newsDate}\nNews link: ${newsUrl}\n\nTitle: ${title}\nCountry: ${country}\nCity: ${city}\nArea: ${area}\nCategory: ${category}${subcategory?' > '+subcategory:''}\nWho feels it: ${who}\nHow often: ${frequency}\nReported by: ${by||'Anonymous'}\n\nWhat is missing / tried so far:\n${gap}\n\nMaintainer: check the news link first (anti-fitnah rule: state only what the outlet reported, with attribution; no campaigning, no candidate/party names, right of reply). File under the taxonomy (data/taxonomy.json), votes starts at 0.`;
+ const body=`New problem report (verified news required)\n\nNews outlet: ${newsOutlet}\nArticle title: ${newsTitle}\nArticle date: ${newsDate}\nNews link: ${newsUrl}\n\nTitle: ${title}\nCountry: ${country}\nCity / area (detail for the description): ${place}\nCategory: ${category}\nWho feels it: ${who}\nHow often: ${frequency}\nReported by: ${by||'Anonymous'}\n\nWhat is missing / tried so far:\n${gap}\n\nMaintainer: monthly queue — at most 100 submissions reviewed per month, moderation on the 1st, extras queue for next month. Check the news link first (anti-fitnah rule: state only what the outlet reported, with attribution; no campaigning, no candidate/party names, right of reply). Country is the main filter; city/area detail goes in the description. Votes starts at 0.`;
  return {title,country,who,newsUrl,newsOutlet,newsTitle,newsDate,body};
 }
 function copyReport(){const r=reportText(),ok=$('#rp-ok');
@@ -114,21 +114,18 @@ function openReportIssue(){const r=reportText(),ok=$('#rp-ok');
  if(!r.newsUrl||!r.newsOutlet||!r.newsTitle||!r.newsDate){ok.textContent='A verified news link is required: outlet, article title, date, and link. A complaint without a news source cannot be pinned — biar kita ga fitnah.';return false}
  window.open(REPO+'/issues/new?title='+encodeURIComponent('Problem: '+r.title)+'&body='+encodeURIComponent(r.body),'_blank','noopener');return false}
 function setupReportForm(){
- const catEl=$('#rp-category'),subEl=$('#rp-subcategory');if(!catEl||!subEl)return;
+ const catEl=$('#rp-category');if(!catEl)return;
  const cats=TAXONOMY&&TAXONOMY.categories?TAXONOMY.categories:{};
- DATA.forEach(prob=>{if(!cats[prob.category])cats[prob.category]=[];
-  if(prob.subcategory&&!cats[prob.category].includes(prob.subcategory))cats[prob.category].push(prob.subcategory)});
+ DATA.forEach(prob=>{if(!cats[prob.category])cats[prob.category]=[]});
  catEl.innerHTML=Object.keys(cats).sort().map(c=>`<option>${esc(c)}</option>`).join('');
- const sync=()=>{subEl.innerHTML=(cats[catEl.value]||[]).map(x=>`<option>${esc(x)}</option>`).join('')};
- catEl.addEventListener('input',sync);sync();
  const dl=$('#rp-countries');
  if(dl){const countries=new Set(DATA.map(prob=>prob.country));
   if(TAXONOMY&&TAXONOMY.locations&&TAXONOMY.locations.countries)Object.keys(TAXONOMY.locations.countries).forEach(c=>countries.add(c));
   dl.innerHTML=[...countries].sort().map(c=>`<option value="${esc(c)}">`).join('');}
 }
 function render(){
- const q=$('#q').value.toLowerCase(),c=$('#country').value,city=$('#city')?$('#city').value:'',cat=$('#category').value,sub=$('#subcategory')?$('#subcategory').value:'',st=$('#status').value,han=$('#handler').value,ver=$('#verified')?$('#verified').value:'';
- let list=DATA.filter(p=>(!c||p.country===c)&&(!city||p.city===city)&&(!cat||p.category===cat)&&(!sub||p.subcategory===sub)&&(!st||p.status===st)
+ const q=$('#q').value.toLowerCase(),c=$('#country').value,cat=$('#category').value,st=$('#status').value,han=$('#handler').value,ver=$('#verified')?$('#verified').value:'';
+ let list=DATA.filter(p=>(!c||p.country===c)&&(!cat||p.category===cat)&&(!st||p.status===st)
   &&(!han||(han==='__none'?!solCount(p):(p.solutions||[]).some(s=>s.handler===han)))
   &&(ver===''||String(p.news_verified?1:0)===ver)
   &&(!q||JSON.stringify(p).toLowerCase().includes(q)));
@@ -158,13 +155,8 @@ async function init(){
  if(!DATA){const r=await fetch('data/problems.json');DATA=(await r.json()).problems}
  if(!TAXONOMY){try{const tr=await fetch('data/taxonomy.json');TAXONOMY=await tr.json()}catch(e){}}
  fill('#country',DATA.map(p=>p.country));fill('#category',DATA.map(p=>p.category));fill('#status',DATA.map(p=>p.status));
- const refill=(id,vals,label)=>{const el=$(id);if(!el)return;const cur=el.value;el.innerHTML='<option value="">'+label+'</option>';[...new Set(vals.filter(Boolean))].sort().forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;el.appendChild(o)});el.value=[...el.options].some(o=>o.value===cur)?cur:''};
- const syncCity=()=>refill('#city',DATA.filter(p=>!$('#country').value||p.country===$('#country').value).map(p=>p.city),'All cities');
- const syncSub=()=>refill('#subcategory',DATA.filter(p=>!$('#category').value||p.category===$('#category').value).map(p=>p.subcategory),'All sub-categories');
- syncCity();syncSub();setupReportForm();
- $('#country').addEventListener('input',()=>{syncCity();render()});
- $('#category').addEventListener('input',()=>{syncSub();render()});
- ['#q','#city','#subcategory','#status','#handler','#sort','#verified'].forEach(s=>{const el=$(s);if(el)el.addEventListener('input',render)});render();openFromHash();
+ setupReportForm();
+ ['#q','#country','#category','#status','#handler','#sort','#verified'].forEach(s=>{const el=$(s);if(el)el.addEventListener('input',render)});render();openFromHash();
 }
 init();
 

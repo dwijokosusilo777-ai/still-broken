@@ -1,0 +1,523 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Still Broken — Everyday Problems Atlas</title><meta name="description" content="An open-source noticeboard connecting everyday problems with text-only solutions — handled by government, private business, or the community.">
+<link rel="canonical" href="https://dwijokosusilo777-ai.github.io/still-broken/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Still Broken">
+<meta property="og:title" content="Still Broken — Everyday Problems Atlas">
+<meta property="og:description" content="An open-source noticeboard connecting everyday problems with text-only solutions — handled by government, private business, or the community. Problems are based on verified news only.">
+<meta property="og:url" content="https://dwijokosusilo777-ai.github.io/still-broken/">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="Still Broken — Everyday Problems Atlas">
+<meta name="twitter:description" content="40 everyday problems from 23 countries, pinned on one open board, waiting for text-only solutions. Verified news only — so we do not slander anyone.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Still Broken — Everyday Problems Atlas","url":"https://dwijokosusilo777-ai.github.io/still-broken/","description":"Open-source noticeboard connecting everyday problems worldwide with text-only solutions from government, private business, or the community. Staying small on purpose: country is the main filter, at most 100 submissions reviewed per month, moderated once a month.","license":"https://opensource.org/licenses/MIT"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Libre+Franklin:wght@400;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+
+:root{--paper:#f3ead3;--paper2:#efe3c2;--ink:#1c1710;--red:#b5341c;--mustard:#e3a81c;--teal:#14584f;--blue:#274c77;--card:#fffaf0;--line:#1c1710}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);background-image:radial-gradient(#d8c99a 1px,transparent 1px);background-size:22px 22px;color:var(--ink);font-family:"Libre Franklin",system-ui,sans-serif}
+a{color:var(--teal)} .wrap{max-width:1180px;margin:0 auto;padding:0 18px 70px}
+.topbar{border-bottom:3px double var(--ink);padding:10px 0 8px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.mast{text-align:center;padding:26px 0 8px}.kicker{font-family:"Space Mono",monospace;letter-spacing:.35em;text-transform:uppercase;font-size:12px;color:var(--red);font-weight:700}
+h1{font-family:"Archivo Black",sans-serif;font-size:clamp(52px,10vw,118px);line-height:.9;margin:8px 0 4px;letter-spacing:-.01em;text-transform:uppercase}
+h1 .red{color:var(--red)} .standfirst{max-width:720px;margin:10px auto;font-size:19px;line-height:1.45}
+.rule{border-top:6px solid var(--ink);border-bottom:1.5px solid var(--ink);height:5px;margin:18px 0}
+.stamps{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.stamp{border:2.5px solid var(--red);color:var(--red);padding:5px 12px;font-family:"Space Mono",monospace;font-weight:700;letter-spacing:.12em;text-transform:uppercase;transform:rotate(-2deg);border-radius:3px;background:rgba(255,250,240,.6)}
+.stamp.teal{border-color:var(--teal);color:var(--teal);transform:rotate(1.5deg)} .stamp.blue{border-color:var(--blue);color:var(--blue);transform:rotate(-1deg)}
+.controls{position:sticky;top:0;z-index:5;background:var(--paper);border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:14px;margin:26px 0 8px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px}
+@media(max-width:820px){.controls{grid-template-columns:1fr 1fr}}
+label{font-family:"Space Mono",monospace;font-size:11px;letter-spacing:.15em;text-transform:uppercase;display:block;margin-bottom:5px}
+input,select{width:100%;padding:11px;border:2px solid var(--ink);background:var(--card);font:inherit;border-radius:0}
+.count{font-family:"Space Mono",monospace;font-size:13px;margin:14px 2px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:26px 22px;margin-top:10px}
+.card{position:relative;background:var(--card);border:2px solid var(--ink);box-shadow:6px 6px 0 rgba(28,23,16,.85);padding:26px 20px 18px;transform:rotate(var(--tilt,-.6deg))}
+.card:nth-child(3n){--tilt:.7deg}.card:nth-child(4n){--tilt:-1deg}.card:hover{transform:rotate(0)}
+.card:before{content:"";position:absolute;top:-13px;left:50%;transform:translateX(-50%) rotate(-2deg);width:110px;height:26px;background:rgba(227,168,28,.55);border-left:2px dashed rgba(28,23,16,.35);border-right:2px dashed rgba(28,23,16,.35)}
+.cat{display:inline-block;background:var(--mustard);border:2px solid var(--ink);padding:3px 9px;font-family:"Space Mono",monospace;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.status{float:right;font-family:"Space Mono",monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--red);border:2px solid var(--red);padding:3px 8px;transform:rotate(2deg)}
+.status.part{color:var(--teal);border-color:var(--teal)}
+.card h2{font-family:"Archivo Black",sans-serif;font-size:24px;line-height:1.12;margin:14px 0 8px}
+.place{font-family:"Space Mono",monospace;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:#5a4a2f}
+.card p{line-height:1.5;margin:10px 0}.gap{border-left:5px solid var(--red);padding-left:12px}.idea{border-left:5px solid var(--teal);padding-left:12px}
+.meta{font-size:14px;color:#4c3f28}.toggle{margin-top:12px;background:var(--ink);color:var(--paper);border:2px solid var(--ink);padding:9px 14px;font-family:"Space Mono",monospace;font-weight:700;cursor:pointer;text-transform:uppercase;letter-spacing:.08em}
+.toggle:hover{background:var(--red)} .detail{display:none;border-top:2px dashed var(--ink);margin-top:14px;padding-top:6px}.detail.open{display:block}
+.detail h3{font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin:14px 0 4px;color:var(--red)}
+footer{margin-top:60px;border-top:6px solid var(--ink);padding-top:18px;line-height:1.6}
+.notice{background:var(--ink);color:var(--paper);padding:22px;margin-top:34px;box-shadow:6px 6px 0 var(--red)}
+.notice h2{font-family:"Archivo Black",sans-serif;margin:0 0 8px;text-transform:uppercase}.notice code{background:#33291a;padding:2px 6px;color:var(--mustard)}
+.empty{display:none;text-align:center;font-family:"Space Mono",monospace;padding:50px 0}
+
+/* solutions: problem <-> fix, text only */
+.controls{grid-template-columns:2fr 1fr 1fr 1fr 1fr}
+@media(max-width:820px){.controls{grid-template-columns:1fr 1fr}}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:22px 0 4px}
+.how .step{background:var(--card);border:2px solid var(--ink);box-shadow:5px 5px 0 rgba(28,23,16,.85);padding:16px 18px}
+.how .step b{font-family:"Archivo Black",sans-serif;font-size:30px;color:var(--red);display:block;line-height:1}
+.how .step h3{font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.15em;text-transform:uppercase;margin:8px 0 6px}
+.how .step p{margin:0;line-height:1.5;font-size:15px}
+.solcount{font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--teal);font-weight:700}
+.sol{border:2px solid var(--ink);background:#fff;padding:12px 14px;margin:10px 0;box-shadow:4px 4px 0 rgba(28,23,16,.7)}
+.sol p{margin:8px 0 2px}
+.handler{display:inline-block;font-family:"Space Mono",monospace;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border:2px solid var(--ink);padding:3px 9px;color:#fff}
+.handler.gov{background:var(--blue)} .handler.priv{background:var(--mustard);color:var(--ink)} .handler.comm{background:var(--teal)}
+.solstatus{float:right;font-family:"Space Mono",monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--red);border:2px solid var(--red);padding:3px 8px;transform:rotate(2deg)}
+.solby{font-family:"Space Mono",monospace;font-size:12px;color:#5a4a2f}
+.nosol{border:2px dashed var(--ink);padding:12px 14px;background:rgba(227,168,28,.18)}
+.propose{border-top:2px dashed var(--ink);margin-top:16px;padding-top:6px}
+.propose .howto{font-size:14px;line-height:1.5;color:#4c3f28}
+.propose textarea{width:100%;padding:11px;border:2px solid var(--ink);background:#fff;font:inherit;border-radius:0;resize:vertical}
+.propose-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+@media(max-width:520px){.propose-row{grid-template-columns:1fr}}
+.propose-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.propose-btns .toggle{margin-top:0;text-decoration:none;display:inline-block}
+.toggle.ghost{background:var(--card);color:var(--ink)} .toggle.ghost:hover{background:var(--mustard)}
+.copied{font-family:"Space Mono",monospace;font-size:12px;color:var(--teal);min-height:16px}
+
+/* graph view: citizens pin problems, business/government/community take solutions */
+.graph-nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:18px 0 4px}
+.graph-nav a{font-family:"Space Mono",monospace;font-weight:700;text-transform:uppercase;letter-spacing:.1em;text-decoration:none;border:2px solid var(--ink);padding:9px 16px;background:var(--card);color:var(--ink);box-shadow:4px 4px 0 rgba(28,23,16,.85)}
+.graph-nav a.on{background:var(--ink);color:var(--paper)} .graph-nav a:hover{background:var(--mustard);color:var(--ink)}
+.graph-shell{display:grid;grid-template-columns:1fr 340px;gap:18px;margin-top:16px;align-items:start}
+@media(max-width:900px){.graph-shell{grid-template-columns:1fr}}
+.graph-stage{position:relative;border:2.5px solid var(--ink);box-shadow:7px 7px 0 rgba(28,23,16,.85);background:var(--paper2);background-image:radial-gradient(#d8c99a 1px,transparent 1px);background-size:22px 22px}
+#graph{display:block;width:100%;height:min(74vh,720px);min-height:460px;touch-action:none;cursor:grab}
+.graph-tools{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;pointer-events:none}
+.graph-tools>*{pointer-events:auto}
+.graph-tools input[type=search]{width:190px;padding:8px 10px}
+.graph-tools .toggle{margin-top:0;padding:8px 12px}
+.graph-checks{position:absolute;left:10px;bottom:10px;display:flex;gap:6px;flex-wrap:wrap}
+.graph-checks label{display:flex;align-items:center;gap:5px;background:var(--card);border:2px solid var(--ink);padding:5px 9px;margin:0;cursor:pointer}
+.graph-checks input{width:auto}
+.graph-legend{position:absolute;right:10px;bottom:10px;background:rgba(255,250,240,.94);border:2px solid var(--ink);padding:9px 12px;font-family:"Space Mono",monospace;font-size:11.5px;line-height:1.9;max-width:250px}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid var(--ink);vertical-align:-2px;margin-right:6px}
+.dot.needs{background:var(--red);border-color:var(--red);box-shadow:0 0 0 3px rgba(181,52,28,.35)}
+.dot.solved{background:var(--teal)} .dot.sol{background:var(--card)}
+.dot.country{border-radius:0;background:var(--card);border-color:var(--blue)}
+.dot.cat{background:var(--mustard)}
+.dia{display:inline-block;width:11px;height:11px;transform:rotate(45deg);border:2px solid var(--ink);vertical-align:-1px;margin:0 7px 0 2px}
+.dia.gov{background:var(--blue)} .dia.priv{background:var(--mustard)} .dia.comm{background:var(--teal)}
+#panel{background:var(--card);border:2px solid var(--ink);box-shadow:6px 6px 0 rgba(28,23,16,.85);padding:20px;position:relative}
+#panel:before{content:"";position:absolute;top:-13px;left:50%;transform:translateX(-50%) rotate(-2deg);width:110px;height:26px;background:rgba(227,168,28,.55);border-left:2px dashed rgba(28,23,16,.35);border-right:2px dashed rgba(28,23,16,.35)}
+#panel h2{font-family:"Archivo Black",sans-serif;font-size:23px;line-height:1.15;margin:12px 0 6px}
+#panel p{line-height:1.55}
+.panel-h{font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin:4px 0 10px}
+.panel-sol{font-size:17px;line-height:1.55}
+.panel-item{margin:8px 0}
+.needs-tag{font-family:"Space Mono",monospace;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--red);border:2px dashed var(--red);padding:2px 7px}
+.graph-jump{text-decoration:none;display:inline-block}
+
+/* taxonomy paths + cross-country links */
+.basedon{font-family:"Space Mono",monospace;font-size:12.5px;background:#f7e8c8;border-left:4px solid var(--red);padding:7px 9px;margin:8px 0}
+.related{font-size:14px;line-height:1.7}.related span{color:#6b5a3e;font-family:"Space Mono",monospace;font-size:12px}
+.graph-filters{margin-top:14px}
+.controls{flex-wrap:wrap}
+
+.caption{font-size:15.5px;line-height:1.65;background:var(--card);border:2px dashed var(--ink);padding:11px 13px;margin:12px 0}
+
+.biz{background:#fdf3d7;border:2px solid var(--ink);box-shadow:4px 4px 0 rgba(28,23,16,.85);padding:10px 13px;margin:12px 0}.biz h3{margin-top:2px}
+
+/* simple graph: one problem in the middle, solutions around it.
+   Red means exactly one thing here: no solution yet. */
+.graph-how{font-size:18px;line-height:1.55;text-align:center;max-width:760px;margin:18px auto 10px}
+.graph-legend2{display:flex;gap:10px 22px;flex-wrap:wrap;justify-content:center;font-family:"Space Mono",monospace;font-size:12.5px;margin:8px 0 4px}
+.graph-legend2 .sw{display:inline-block;width:15px;height:15px;border:2px solid var(--ink);border-radius:4px;vertical-align:-3px;margin-right:7px}
+.graph-legend2 .red-sw{background:var(--red)} .graph-legend2 .ink-sw{background:var(--ink)} .graph-legend2 .card-sw{background:var(--card)}
+.graph-legend2 .copy-line{color:var(--red);font-weight:700;margin-right:7px}
+.simple-shell{display:grid;grid-template-columns:270px 1fr 330px;gap:18px;margin-top:16px;align-items:start}
+@media(max-width:1080px){.simple-shell{grid-template-columns:240px 1fr}.simple-shell #panel{grid-column:1/-1}}
+@media(max-width:720px){.simple-shell{grid-template-columns:1fr}}
+.simple-stage{position:relative}
+.simple-stage #graph{height:min(72vh,660px);min-height:480px;cursor:default}
+.problem-picker{background:var(--card);border:2px solid var(--ink);box-shadow:6px 6px 0 rgba(28,23,16,.85);padding:16px;position:relative}
+.problem-picker:before{content:"";position:absolute;top:-13px;left:50%;transform:translateX(-50%) rotate(-2deg);width:110px;height:26px;background:rgba(227,168,28,.55);border-left:2px dashed rgba(28,23,16,.35);border-right:2px dashed rgba(28,23,16,.35)}
+.picker-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.pick-btn{background:var(--paper);color:var(--ink);border:2px solid var(--ink);padding:10px 6px;font-family:"Space Mono",monospace;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.05em;cursor:pointer;line-height:1.35}
+.pick-btn:hover{background:var(--mustard)} .pick-btn.on{background:var(--ink);color:var(--paper)}
+.picker-label{display:block;font-family:"Space Mono",monospace;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;margin:10px 0 4px}
+.problem-picker select,.problem-picker input[type=search]{width:100%;padding:9px 10px;border:2px solid var(--ink);background:#fff;font-family:inherit;font-size:15px}
+.picker-count{font-size:13.5px;color:#4c3f28;line-height:1.45;margin:12px 0 8px}
+.problem-list{display:flex;flex-direction:column;gap:7px;max-height:430px;overflow-y:auto;padding-right:2px}
+@media(max-width:720px){.problem-list{max-height:240px}}
+.problem-item{text-align:left;background:var(--paper);border:2px solid var(--ink);padding:9px 11px;cursor:pointer;font-family:inherit}
+.problem-item:hover{background:#fdf3d7;transform:translate(-1px,-1px);box-shadow:3px 3px 0 rgba(28,23,16,.85)}
+.problem-item.on{background:var(--ink);color:var(--paper)}
+.problem-item.needs{border-left:7px solid var(--red)}
+.pi-title{display:block;font-weight:700;font-size:14.5px;line-height:1.3}
+.pi-meta{display:block;font-family:"Space Mono",monospace;font-size:11px;margin-top:3px;opacity:.85}
+.pi-meta strong{color:var(--red)} .problem-item.on .pi-meta strong{color:#ffb3a3}
+.related-toggle{display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.4;margin-top:14px;cursor:pointer}
+.related-toggle input{width:18px;height:18px;margin-top:1px;flex:none}
+
+</style><style>
+.vote-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.vote-btn{font:inherit;font-weight:800;cursor:pointer;border:2px solid #1a1a1a;background:#fff8e6;padding:7px 12px;border-radius:999px;box-shadow:2px 2px 0 #1a1a1a}
+.vote-btn.voted{background:#c0392b;color:#fff}
+.vote-note{font-size:.82em;opacity:.75}
+.report-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin-top:12px}
+.report-form label{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:.92em}
+.report-form .wide{grid-column:1/-1}
+.report-form input,.report-form select,.report-form textarea{font:inherit;padding:8px;border:1.5px solid #1a1a1a;background:#fffdf4}
+.social-note{border:2px dashed #c0392b;padding:10px 12px;background:#fff8e6}
+.src-label{display:inline-block;font-family:"Space Mono",monospace;font-size:.78em;font-weight:700;border:1.5px solid #1a1a1a;padding:2px 7px;margin:4px 0;background:#dff3ec}
+.src-label.unverified{background:#f3e2c7;color:#7a4a00}
+</style></head><body><div class="wrap">
+<div class="topbar"><span>Vol. 1 · Pilot edition</span><span>Everyday problems, worldwide</span><span>Open source · MIT</span></div>
+<header class="mast"><div class="kicker">The community noticeboard</div><h1>Still <span class="red">Broken</span></h1>
+<p class="standfirst">Not billion-dollar problems. The daily ones: the bin, the bus, the queue, the water, the price of rice. <strong>Citizens</strong> pin the problems they keep complaining about; <strong>businesses, government and community</strong> take the solutions, in plain text. A problem with no solution pinned yet is an open opportunity — a customer need nobody is serving.</p>
+<div class="stamps"><span class="stamp">Open source</span><span class="stamp teal">40 problems pinned</span><span class="stamp blue">39 solutions proposed</span></div></header>
+<nav class="graph-nav"><a class="on" href="index.html">Noticeboard</a><a href="graf.html">Graph · problems ↔ solutions</a></nav>
+<div class="rule"></div>
+<section class="controls"><div><label for="q">Search the board</label><input id="q" type="search" placeholder="bin, queue, water, rent…"></div>
+<div><label for="country">Country — main filter</label><select id="country"><option value="">All countries</option></select></div>
+<div><label for="category">Category</label><select id="category"><option value="">All categories</option></select></div>
+<div><label for="status">Problem status</label><select id="status"><option value="">Any status</option></select></div>
+<div><label for="sort">Sort the board</label><select id="sort"><option value="">Board order</option><option value="votes">Most felt (votes)</option><option value="solutions">Most solutions</option><option value="open">No solution yet first</option></select></div>
+<div><label for="verified">News source</label><select id="verified"><option value="">All problems</option><option value="1">Only verified news</option><option value="0">Not yet news-verified</option></select></div>
+<div><label for="handler">Solution handled by</label><select id="handler"><option value="">Anyone</option><option>Government</option><option>Private</option><option>Community</option><option value="__none">No solution yet</option></select></div></section>
+<section class="notice" id="rules"><h2>Our rule: verified news only — so we do not slander anyone</h2>
+<p><strong>Biar kita ga fitnah</strong> — so that we do not slander anyone. This board only states what <strong>verified news media</strong> reported, with clear attribution: <em>according to [outlet], [date]</em>. We add no accusation of our own. We do not name a person or company as being at fault unless verified news named them, and then we write it as attribution, not as our conclusion.</p>
+<p>A problem is pinned only when it has a news source you can check: outlet name, article title, date, and link. A citizen complaint with no news source does <strong>not</strong> appear as a problem. Citizens can still propose a problem <strong>with a news link attached</strong>, propose a text solution, and vote. Older pilot problems that came from observation are marked honestly <strong>“Belum terverifikasi berita” (not yet news-verified)</strong> — they are kept, not quietly deleted, and they must not contain accusations against any named party.</p>
+<p><strong>Which media pass?</strong> A news source passes when: (1) it has a clear legal entity and newsroom — company name, address, person in charge (in Indonesia, registration/verification with the Press Council, Dewan Pers, is a strong benchmark); (2) the story has a named reporter, an editor, a date, and a correction / right-of-reply mechanism; (3) it is not anonymous or disposable — an archived domain with a clear identity; (4) the story can be re-checked — live link, clear headline and date, sources named.</p>
+<p><strong>Tier 1</strong> — verified national/international media and news agencies (Kompas, Tempo, Detik, BBC, Reuters, AP, Antara) pass directly. <strong>Tier 2</strong> — local media with a clear newsroom passes, labelled with the outlet name as-is. <strong>Does not pass:</strong> personal blogs, social media, no newsroom, copy-paste without a source, no reporter or date. Being indexed by Google is <em>not</em> a requirement.</p>
+<p><strong>How we check:</strong> read the newsroom / about-us page; check Dewan Pers registration for Indonesian media; check the archive and domain age; check whether the outlet corrects its mistakes; and cross-check at least two outlets for sensitive problems.</p>
+<p><strong>No campaigning.</strong> No candidate names, no party names, no election appeals. <strong>Right of reply:</strong> a government, company, or person mentioned in a problem may pin their response and solution on the same notice. <strong>Moderation before pinning:</strong> nothing submitted appears automatically; a maintainer checks the news source first.</p></section>
+<section class="notice" id="stay-small"><h2>Staying small on purpose</h2>
+<p>This board is deliberately small and simple, so a few volunteers can run it well for years:</p>
+<p><strong>Country is the main filter.</strong> Pick a country and see its problems. The city, neighbourhood, market, or route is written inside each problem's description — there is no complicated country &gt; city &gt; area filing for contributors to learn. Even the smallest social problem is still recorded, under its country.</p>
+<p><strong>At most 100 submissions reviewed per month.</strong> Anyone can submit a problem (with a verified news link) or a text solution. We review up to 100 submissions a month; anything beyond that waits in the queue for the next month. Nothing is thrown away for arriving late — it is reviewed in order.</p>
+<p><strong>Moderation once a month, on the 1st.</strong> On the 1st of each month the moderator reviews the queue and announces the result on this board: how many came in, how many were pinned, how many were turned down, and why. The community can propose, flag, and vote — <strong>“I feel this too”</strong> is a signal of how widely a problem is felt, never proof that a claim is true. The final decision is the moderator's.</p>
+<p><strong>The anti-slander rule does not shrink.</strong> Only problems based on verified news media are pinned, with attribution and a checkable link (outlet, article title, date). No campaigning, no candidate or party names, right of reply for anyone mentioned, and nothing appears before moderation.</p></section>
+<section class="how">
+<div class="step"><b>1</b><h3>Read &amp; vote</h3><p>Each notice is a daily problem somewhere in the world. Tap <strong>“I feel this too”</strong> on the ones you live with — the most-felt problems rise to the top.</p></div>
+<div class="step"><b>2</b><h3>Submit a solution — text only</h3><p>Open a notice and propose a solution in plain words. No uploads, no photos, no account. Say who should handle it: <strong>Government</strong>, <strong>Private</strong>, or <strong>Community</strong>.</p></div>
+<div class="step"><b>3</b><h3>Send it in</h3><p>Copy the ready text, or send it as a GitHub issue with one click. Submissions join the monthly queue (at most 100 reviewed per month; extras wait for next month, nothing is lost). On the 1st, the moderator pins accepted solutions onto the notice, marked Proposed, In progress, or Proven, and announces how many came in, were pinned, or were turned down and why.</p></div>
+</section>
+<section class="notice" id="report"><h2>Report a problem from your street</h2>
+<p>Propose a problem <strong>with a verified news link</strong> — a complaint without a news source cannot be pinned. Text only, no account. Copy the ready text, or send it as a GitHub issue. Country is the only filing that matters — write the city or area inside the description. Submissions join the monthly queue: at most 100 are reviewed per month, reviewed on the 1st, and anything beyond that waits for the next month without being lost. No campaigning, no candidate or party names, no accusations beyond what the news reported.</p>
+<div class="report-form">
+<label class="wide">The problem, in one line *<input id="rp-title" type="text" placeholder="e.g. The market gate fee changes every week with no posted table"></label>
+<label>Country *<input id="rp-country" type="text" list="rp-countries" placeholder="Indonesia"><datalist id="rp-countries"></datalist></label>
+<label>City / area (goes in the description)<input id="rp-place" type="text" placeholder="e.g. Bekasi, a market, a bus route — only if you know it, never guess"></label>
+<label>Category<select id="rp-category"></select></label>
+<label>Who feels it? *<input id="rp-who" type="text" placeholder="e.g. Market traders and shoppers"></label>
+<label>How often?<input id="rp-frequency" type="text" placeholder="e.g. Every market day"></label>
+<label class="wide">Verified news link *<input id="rp-news-url" type="url" placeholder="https://… link to the news article (required)"></label>
+<label>News outlet *<input id="rp-news-outlet" type="text" placeholder="e.g. ANTARA, BBC, Kompas"></label>
+<label>Article title *<input id="rp-news-title" type="text" placeholder="Headline as published"></label>
+<label>Article date *<input id="rp-news-date" type="date"></label>
+<label>Your name or alias (optional)<input id="rp-by" type="text" placeholder="Anonymous is fine"></label>
+<label class="wide">What is missing / what have you tried?<textarea id="rp-gap" rows="3" placeholder="Honest evidence, no invented statistics. Say “observation” if that is what it is."></textarea></label>
+</div>
+<div class="propose-btns" style="margin-top:12px">
+<button type="button" class="toggle" onclick="copyReport()">Copy ready text</button>
+<a class="toggle ghost" href="#" target="_blank" rel="noopener" onclick="return openReportIssue()">Send via GitHub issue</a>
+</div><p class="copied" id="rp-ok"></p>
+<p class="social-note"><strong>Honest stage note:</strong> this board is still a static open-source site with no server yet. Your “I feel this too” vote is saved in your own browser and shown on top of the public count; tapping “Record vote on GitHub” files it publicly so maintainers can add it to the shared count in <code>data/problems.json</code>. A real shared counter with accounts is the next backend stage — the plan is in <code>docs/backend-plan.md</code> in the repo. No vote numbers here are invented: every problem starts at 0.</p>
+</section>
+<p class="count" id="count"></p><main class="board" id="board"></main><p class="empty" id="empty">Nothing pinned matches. Try fewer filters — or pin this problem yourself.</p>
+<noscript><section class="notice"><h2>All 40 problems on the board</h2><ul><li><strong>Which bin does this go in?</strong> — 88 councils, Australia. Rules change by suburb and item; long official pages are hard to search at the bin.</li><li><strong>What is the fair price of rice and chillies today?</strong> — Bekasi &amp; Jakarta markets, Indonesia. No trusted, same-day, per-market price a shopper can check before leaving home.</li><li><strong>The bus comes — but when, exactly?</strong> — Secondary cities, Indonesia. Smaller cities have no live position or even a reliable first/last bus time.</li><li><strong>Rubbish not collected, nobody to tell</strong> — Dense neighbourhoods, Kenya. No public map showing which streets were missed and who is responsible.</li><li><strong>Is the water safe to drink today?</strong> — Small towns, Philippines. No single dated, place-specific answer a family can check in the morning.</li><li><strong>Power cut tonight — planned or a fault?</strong> — Many provinces, South Africa. Schedule changes and local faults are not explained in one plain place.</li><li><strong>Queueing all morning for one document</strong> — District offices, Indonesia. No checked list of exact documents per service, per office, in plain language.</li><li><strong>Rent listings with no real price</strong> — Big cities, Brazil. Total monthly cost is not comparable across listings.</li><li><strong>The clinic is open — is the doctor in?</strong> — Rural districts, India. No trustworthy same-day roster per clinic.</li><li><strong>School fees due, amount unclear until the gate</strong> — Public &amp; private schools, Nigeria. No single dated fee sheet per school that parents can plan against.</li><li><strong>Flood on my street — passable or not?</strong> — Jakarta &amp; Bekasi, Indonesia. No timestamped, street-level passable/not-passable status.</li><li><strong>Medicine in stock at the nearest pharmacy?</strong> — Small cities, Egypt. Stock is invisible; the search costs a day.</li><li><strong>Wages paid late, no proof of hours</strong> — Informal work, Pakistan. No simple shared record both sides accept.</li><li><strong>Which office fixes this broken streetlight?</strong> — Municipal areas, Mexico. No map of who owns which light, pole by pole.</li><li><strong>Cooking gas refill — price and availability</strong> — Towns &amp; villages, Bangladesh. No dated local price board for a basic necessity.</li><li><strong>Train delayed — by how much, really?</strong> — Regional lines, Germany. Small stations get the least information when it matters most.</li><li><strong>Finding a trustworthy plumber nearby</strong> — Neighbourhoods, Vietnam. No open record of who did good work on your street, at what price.</li><li><strong>Exam dates and school closures, confirmed</strong> — Districts, Morocco. No single dated source parents trust over rumour.</li><li><strong>Mobile money agent has no cash float</strong> — Trading centres, Kenya. Float status is invisible until you arrive.</li><li><strong>Drain blocked before the rains</strong> — Low-lying wards, Bangladesh. No pre-season checklist showing which drains were cleared, when.</li><li><strong>Bus stop with no sign, no route, no shade</strong> — Peri-urban areas, Peru. New residents cannot find or trust the stop.</li><li><strong>How long is the hospital queue right now?</strong> — Public hospitals, Thailand. No live, honest waiting estimate per department.</li><li><strong>Scam calls pretending to be the bank</strong> — Nationwide, United Kingdom. Warnings are generic; the exact current script is not shared plainly.</li><li><strong>Heatwave: where is the nearest cool room?</strong> — Cities in summer, Australia. No one-tap map of open, air-conditioned public places today.</li><li><strong>Childcare place — any opening near home?</strong> — Suburbs, United States. No shared view of real openings and waitlist position.</li><li><strong>Water tanker coming today or not?</strong> — Water-stressed districts, India. No published route or time window per street.</li><li><strong>Market stall fees — who charges what?</strong> — Traditional markets, Indonesia. No public tariff a new trader can check before signing.</li><li><strong>Lost documents: first step, in order</strong> — Cities, Philippines. No ordered checklist with fees and where each step happens.</li><li><strong>Roadworks on my route this week?</strong> — Urban districts, Japan. No map a resident can check before the week starts.</li><li><strong>Affordable funeral costs, itemised</strong> — Towns, South Africa. No itemised comparison when families can least negotiate.</li><li><strong>Elderly parent alone — daily check-in</strong> — Ageing neighbourhoods, Japan. No low-cost, low-tech daily &#x27;I&#x27;m okay&#x27; signal both sides trust.</li><li><strong>Second-hand wheelchair, right size, nearby</strong> — Cities, Indonesia. No trusted local board with measurements and condition.</li><li><strong>Tap water brown after pipe work</strong> — Old neighbourhoods, United Kingdom. No street-level &#x27;flush until clear by when&#x27; notice.</li><li><strong>Night market pitch — how to get one legally</strong> — Cities, Thailand. No published process, fee, or waiting list.</li><li><strong>Homework help in our language, free</strong> — Multilingual districts, Canada. No single board by language, subject, and evening.</li><li><strong>Bin day changed for the holiday — which day now?</strong> — Councils, Australia. The change does not reach the fridge door in time.</li><li><strong>Traffic jam every day — is there a faster way across town?</strong> — Jakarta, Indonesia. Road space is shared by everyone at once; buses sit in the same jam as cars, so switching does not reliably save time.</li><li><strong>Driving into the centre at peak hour costs money — on purpose</strong> — London, United Kingdom. Still debated: who is exempt, boundary effects, and whether the charge keeps up as traffic patterns change.</li><li><strong>Buses in their own lanes move a whole city</strong> — Bogotá, Colombia. Crowding at peak hours and coverage beyond trunk corridors remain daily complaints.</li><li><strong>Road price rises when the road is busiest</strong> — Singapore, Singapore. Fairness and privacy debates continue; it works alongside strong public transport, which copiers must also build.</li></ul><p>Enable JavaScript to filter by country, vote, and propose a text-only solution. Staying small on purpose: country is the main filter, at most 100 submissions are reviewed per month, and moderation happens once a month on the 1st. Problems are based on verified news only — so we do not slander anyone.</p></section></noscript><section class="notice"><h2>Pin a problem, or pin the fix</h2><p>This board is open source and runs on text alone. <strong>Problems:</strong> add one entry to <code>data/problems.json</code> — title, country (the main filter — write the city/area detail inside the description), category picked from <code>data/taxonomy.json</code> (do not invent spellings), who it hurts, how often, honest evidence, what exists, and the gap, plus the verified news source (outlet, title, date, link). At most 100 submissions are reviewed per month, on the 1st; the rest queue for the next month. <strong>Solutions:</strong> use the form on any notice, or add a text entry to that problem's <code>solutions</code> list with its handler (Government / Private / Community) and status. Copying a fix that works in another country? Link it: <code>related_problems</code> on the problem and <code>based_on: "p38#0"</code> on the solution — e.g. Jakarta traffic copies London, Singapore and Bogotá. No invented statistics. Open a pull request or a GitHub issue — or copy the whole board and start your own town's.</p></section>
+<footer><strong>Still Broken — Everyday Problems Atlas.</strong> A pilot. Entries are qualitative and honest about evidence; where no verified figure exists, none is claimed. Code and data under the MIT licence. Built to be copied by any town, school, or neighbourhood.</footer>
+</div><script>window.PROBLEMS=[{"id": "p01", "title": "Which bin does this go in?", "place": "88 councils", "country": "Australia", "category": "Waste", "who": "Households sorting kerbside bins", "frequency": "Weekly, at bin night", "evidence": "BinCheck AU pilot: 88 councils and 3,245 item answers collected from official council guides; rules differ by council.", "existing": "Council A\u2013Z web pages, fridge magnets, state guides.", "gap": "Rules change by suburb and item; long official pages are hard to search at the bin.", "idea": "Per-item, per-council answer pages with source and checked date \u2014 BinCheck AU is a working example.", "status": "Partially solved", "source": "https://dwijokosusilo777-ai.github.io/bincheck-au/", "solutions": [{"text": "BinCheck AU: one searchable page per item per council (88 councils, 3,245 answers), each citing the official council guide and checked date. Live and free.", "handler": "Community", "status": "Proven", "by": "BinCheck AU pilot", "based_on": ""}, {"text": "Councils publish their A\u2013Z bin rules as open, machine-readable data so any app or neighbour can reuse them without re-typing.", "handler": "Government", "status": "Proposed", "by": "", "based_on": ""}, {"text": "Printed fridge card per suburb with the 20 most-confused items, sold at cost by local print shops.", "handler": "Private", "status": "Proposed", "by": "", "based_on": ""}], "subcategory": "Which bin", "city": "", "area": "88 councils", "related_problems": ["p36", "p04"], "business_idea": {"gap": "Per-item, per-council bin answers were scattered across long official pages; councils rarely publish them as reusable open data, so every suburb re-answers the same questions.", "customer": "Households at bin night; councils wanting fewer contamination fines and calls; print shops selling fridge cards.", "monetisation": "Ads (AdSense) on answer pages, council contract for data publishing, printed fridge cards sold at cost-plus."}, "votes": 0, "source_media": {"outlet": "The Local Journal", "title": "Shire of Moora warns residents to keep nappies and food scraps out of recycling bins", "date": "2026-12-02", "url": "https://www.localjournal.com.au/stories/2026/12/02/shire-of-moora-warns-residents-to-keep-nappies-and-food-scraps-out-of-recycling-bins", "tier": 2}, "news_verified": true}, {"id": "p02", "title": "What is the fair price of rice and chillies today?", "place": "Bekasi & Jakarta markets", "country": "Indonesia", "category": "Food & Prices", "who": "Home cooks, warung owners, market shoppers", "frequency": "Daily", "evidence": "Observation: prices vary stall to stall; official price panels exist but are not stall-level. No verified daily figure claimed here.", "existing": "Government price panels, market gossip, WhatsApp groups.", "gap": "No trusted, same-day, per-market price a shopper can check before leaving home.", "idea": "Volunteer price reporters per market, photo of the stall board, simple daily table.", "status": "Open", "source": "", "solutions": [{"text": "Market office posts yesterday's closing prices on a board at each market gate, photographed daily to a free public page.", "handler": "Government", "status": "Proposed", "by": "", "based_on": ""}, {"text": "Trader WhatsApp group shares morning prices; one volunteer copies them into a simple daily table anyone can open.", "handler": "Community", "status": "Proposed", "by": "", "based_on": ""}, {"text": "Small price-check page funded by stall ads, showing today's range per market, not one fake exact price.", "handler": "Private", "status": "Proposed", "by": "", "based_on": ""}], "subcategory": "Market prices", "city": "Jakarta & Bekasi", "area": "Traditional markets", "related_problems": ["p15", "p27"], "business_idea": {"gap": "Fair market prices for rice and chillies change daily and shoppers cannot check them before bargaining; price data exists but not in a form a shopper uses at the stall.", "customer": "Shoppers and small warung owners buying daily; market managers and local government food desks.", "monetisation": "Ads from staple brands, subscription price alerts for warungs, government contract for price publication."}, "votes": 0, "source_media": {"outlet": "VIVA via jawawa.id", "title": "Red Bird\u2019s Eye Chilli Hits Rp105,000, Far More Expensive Than Eggs and Rice", "date": "2026-10-13", "url": "https://jawawa.id/newsitem/red-birds-eye-chilli-hits-rp105-000-far-more-expensive-than-eggs-and-rice-1791867087", "tier": 2}, "news_verified": true}, {"id": "p03", "title": "The bus comes \u2014 but when, exactly?", "place": "Secondary cities", "country": "Indonesia", "category": "Transport", "who": "Angkot and city-bus riders", "frequency": "Daily", "evidence": "Observation: many routes run on habit, not a published timetable riders can check.", "existing": "Driver knowledge, asking at the stop, some city apps in big metros.", "gap": "Smaller cities have no live position or even a reliable first/last bus time.", "idea": "Driver-shared live location plus a printed route card with landmark stops.", "status": "Open", "source": "", "solutions": [{"text": "Drivers or conductors tap a free phone app at each terminal departure; riders see 'last bus left 12 min ago' per route.", "handler": "Community", "status": "Proposed", "by": "", "based_on": ""}, {"text": "City transport office publishes route timetables as open data and requires operators to report departures.", "handler": "Government", "status": "Proposed", "by": "", "based_on": ""}], "subcategory": "Public transport times", "city": "", "area": "Secondary cities", "related_problems": ["p16", "p21"], "business_idea": null, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p04", "title": "Rubbish not collected, nobody to tell", "place": "Dense neighbourhoods", "country": "Kenya", "category": "Waste", "who": "Residents on uncollected streets", "frequency": "Weekly", "evidence": "Observation pattern reported in many cities: missed collection with no easy reporting channel. No statistic claimed.", "existing": "Private collectors, burning, dumping.", "gap": "No public map showing which streets were missed and who is responsible.", "idea": "Street-level missed-collection report board, photo + date, visible to the ward office.", "status": "Open", "source": "", "solutions": [{"text": "One free SMS/WhatsApp number per estate: residents report a missed collection, reports appear on a public list the contractor must clear.", "handler": "Government", "status": "Proposed", "by": "", "based_on": ""}, {"text": "Youth group runs a paid weekly backup collection for streets the truck skipped, priced per bag.", "handler": "Private", "status": "Proposed", "by": "", "based_on": ""}, {"text": "Copy the BinCheck pattern: one plain page per neighbourhood saying collection day, what is taken, and who to tell when it is missed \u2014 adapted to informal collectors, not councils.", "handler": "Community", "status": "Proposed", "by": "", "based_on": "p01#0"}], "subcategory": "Collection missed", "city": "", "area": "Dense neighbourhoods", "related_problems": ["p01", "p36"], "business_idea": null, "votes": 0, "source_media": {"outlet": "People Daily Digital", "title": "Nairobi garbage crisis: Human Rights Activist Davies Okombo faults govt over waste management", "date": "2026-12-10", "url": "https://peopledaily.digital/inside-politics/nairobi-garbage-crisis-human-rights-activist-davies-okombo-faults-govt-over-waste-management", "tier": 2}, "news_verified": true}, {"id": "p05", "title": "Is the water safe to drink today?", "place": "Small towns", "country": "Philippines", "category": "Water & Power", "who": "Households on local water systems", "frequency": "Daily", "evidence": "Observation: boil notices travel by word of mouth; households guess.", "existing": "Boil-water advisories, bottled water, filters.", "gap": "No single dated, place-specific answer a family can check in the morning.", "idea": "Water district posts one daily status line per barangay; SMS mirror for offline homes.", "status": "Open", "source": "", "solutions": [], "subcategory": "Drinking water", "city": "", "area": "Small towns", "related_problems": [], "business_idea": {"gap": "No daily, street-level answer to 'is today's water safe?' \u2014 testing exists, publishing it where people drink does not.", "customer": "Households deciding whether to boil/buy water; water sellers and filter brands; local government health desks.", "monetisation": "Government/NGO contract for testing + publishing, ads/sponsorship from filter and bottled-water brands, SMS alert subscription."}, "votes": 0, "source_media": {"outlet": "The Manila Times", "title": "Food and waterborne illnesses under control, assures Magalong", "date": "2026-12-11", "url": "https://s14255.pcdn.co/2026/12/11/regions/food-and-waterborne-illnesses-under-control-assures-magalong/2487946", "tier": 2}, "news_verified": true}, {"id": "p06", "title": "Power cut tonight \u2014 planned or a fault?", "place": "Many provinces", "country": "South Africa", "category": "Water & Power", "who": "Everyone planning cooking, work, study", "frequency": "Weekly", "evidence": "Load-shedding schedules exist nationally; local fault vs planned cuts still confuse households.", "existing": "Utility apps and schedules.", "gap": "Schedule changes and local faults are not explained in one plain place.", "idea": "One street-level page: planned cut, fault, or unknown \u2014 with last-updated time.", "status": "Partially solved", "source": "", "solutions": [{"text": "Load-shedding schedule apps already warn households before planned cuts; the gap is unplanned faults, which need the utility's live fault feed.", "handler": "Private", "status": "Proven", "by": "", "based_on": ""}, {"text": "Utility publishes a live fault map with estimated restore times, in plain language, per suburb.", "handler": "Government", "status": "Proposed", "by": "", "based_on": ""}], "subcategory": "Power cuts", "city": "", "area": "Many provinces", "related_problems": ["p14"], "business_idea": null, "votes": 0, "source_media": {"outlet": "SA Gov Info (citing Eskom statement)", "title": "Load Shedding Today: Status, Stages and Schedules in SA", "date": "2026-11-06", "url": "https://sagovinfo.co.za/load-shedding-today-south-africa/", "tier": 2}, "news_verified": true}, {"id": "p07", "title": "Queueing all morning for one document", "place": "District offices", "country": "Indonesia", "category": "Documents", "who": "Residents renewing ID, family card, permits", "frequency": "A few times a year, half a day each", "evidence": "Observation: requirements are often learned at the counter, after queueing.", "existing": "Office noticeboards, brokers, community WhatsApp.", "gap": "No checked list of exact documents per service, per office, in plain language.", "idea": "One page per service: bring exactly this, fee, counter, typical queue time.", "status": "Open", "source": "", "solutions": [{"text": "Take a queue number from home by SMS/web, see how many people are ahead, arrive when your turn is near.", "handler": "Government", "status": "Proposed", "by": "", "based_on": ""}, {"text": "Neighbourhood help desk checks your documents the day before so nobody queues twice for a missing photocopy.", "handler": "Community", "status": "Proposed", "by": "", "based_on": ""}], "subcategory": "Queues & appointments", "city": "", "area": "District offices", "related_problems": ["p28"], "business_idea": null, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p08", "title": "Rent listings with no real price", "place": "Big cities", "country": "Brazil", "category": "Housing", "who": "Renters searching online", "frequency": "Monthly when moving", "evidence": "Observation: listings hide condo fees and conditions until contact.", "existing": "Listing portals, brokers.", "gap": "Total monthly cost is not comparable across listings.", "idea": "Listing standard: rent + fees + deposit in one number, enforced by the board.", "status": "Open", "source": "", "solutions": [], "subcategory": "Rent listings", "city": "", "area": "Big cities", "related_problems": [], "business_idea": {"gap": "Rent listings hide the real price until late; no local service verifies the true total (rent + fees + deposit) before a viewing trip.", "customer": "Renters who waste trips and deposits; honest landlords who want serious applicants.", "monetisation": "Per-verified-listing fee from landlords, commission on a signed lease, featured verified listings."}, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p09", "title": "The clinic is open \u2014 is the doctor in?", "place": "Rural districts", "country": "India", "category": "Health", "who": "Patients travelling to a primary clinic", "frequency": "Weekly", "evidence": "Observation: patients travel far and find the doctor absent; no live roster.", "existing": "Word of mouth, phone calls that go unanswered.", "gap": "No trustworthy same-day roster per clinic.", "idea": "Clinic posts today's roster by 8am on a simple board; absence is visible.", "status": "Open", "source": "", "solutions": [], "subcategory": "Clinics & doctors", "city": "", "area": "Rural districts", "related_problems": [], "business_idea": null, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p10", "title": "School fees due, amount unclear until the gate", "place": "Public & private schools", "country": "Nigeria", "category": "School", "who": "Parents budgeting term fees", "frequency": "Each term", "evidence": "Observation: levies appear in pieces; parents learn totals late.", "existing": "School letters, parent groups.", "gap": "No single dated fee sheet per school that parents can plan against.", "idea": "Published fee sheet per term, archived so changes are visible.", "status": "Open", "source": "", "solutions": [], "subcategory": "School fees", "city": "", "area": "Public & private schools", "related_problems": [], "business_idea": null, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p11", "title": "Flood on my street \u2014 passable or not?", "place": "Jakarta & Bekasi", "country": "Indonesia", "category": "Weather", "who": "Commuters, motorbike riders, parents", "frequency": "Every rainy season, per storm", "evidence": "Observation: flood info is scattered across social posts with old photos.", "existing": "Social media, traffic radio, city apps.", "gap": "No timestamped, street-level passable/not-passable status.", "idea": "Residents post depth + photo + time; posts expire after 3 hours.", "status": "Open", "source": "", "solutions": [{"text": "Residents pin water depth per street during rain (ankle/knee/waist) on a free map that clears after 3 hours.", "handler": "Community", "status": "Proposed", "by": "", "based_on": ""}, {"text": "City installs simple depth gauges at known flood points and publishes readings with road-closure status.", "handler": "Government", "status": "Proposed", "by": "", "based_on": ""}], "subcategory": "Flooding", "city": "Jakarta & Bekasi", "area": "Flood-prone streets", "related_problems": ["p20"], "business_idea": {"gap": "Flood passability is reported street by street by residents but not collected into one trusted, expiring map drivers and ojol can check.", "customer": "Commuters, ojol and delivery fleets; city disaster desks; insurers and logistics firms.", "monetisation": "Fleet subscription for live passability alerts, government contract, ads from rain/vehicle services."}, "votes": 0, "source_media": {"outlet": "ANTARA via jawawa.id", "title": "One Neighbourhood Unit in South Jakarta Still Flooded to a Depth of 30 Centimetres", "date": "2026-12-02", "url": "https://jawawa.id/newsitem/one-neighbourhood-unit-in-south-jakarta-still-flooded-to-a-depth-of-30-centimetres-1796176348", "tier": 1}, "news_verified": true}, {"id": "p12", "title": "Medicine in stock at the nearest pharmacy?", "place": "Small cities", "country": "Egypt", "category": "Health", "who": "Patients with a prescription in hand", "frequency": "Monthly", "evidence": "Observation: people visit pharmacy after pharmacy for one item.", "existing": "Phoning around, pharmacist networks.", "gap": "Stock is invisible; the search costs a day.", "idea": "Pharmacies post in-stock for common medicines; patients reserve by message.", "status": "Open", "source": "", "solutions": [], "subcategory": "Medicine stock", "city": "", "area": "Small cities", "related_problems": [], "business_idea": {"gap": "Nobody nearby can say which pharmacy actually has the medicine in stock right now; people travel shop to shop.", "customer": "Patients and families who need medicine today; pharmacies that want the sale instead of a competitor.", "monetisation": "Per-order commission from pharmacies, small reservation fee, subscription for chronic-medicine reminders."}, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p13", "title": "Wages paid late, no proof of hours", "place": "Informal work", "country": "Pakistan", "category": "Work", "who": "Day labourers, domestic workers, riders", "frequency": "Weekly", "evidence": "Observation: hours are kept in memory; disputes have no record.", "existing": "Notebooks, employer word.", "gap": "No simple shared record both sides accept.", "idea": "SMS/WhatsApp timesheet both sides confirm daily; exportable proof.", "status": "Open", "source": "", "solutions": [], "subcategory": "Wages & hours", "city": "", "area": "Informal work", "related_problems": [], "business_idea": {"gap": "Informal workers have no proof of hours, so late/short wages cannot be disputed; no simple hours log both sides accept.", "customer": "Workers who need proof; small employers who want fewer disputes; unions and NGOs.", "monetisation": "Freemium worker app, per-employer subscription for payroll records, NGO/union contracts."}, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p14", "title": "Which office fixes this broken streetlight?", "place": "Municipal areas", "country": "Mexico", "category": "Safety", "who": "Residents on dark streets", "frequency": "Monthly", "evidence": "Observation: responsibility splits between city, utility, developer.", "existing": "Phone hotlines, council visits.", "gap": "No map of who owns which light, pole by pole.", "idea": "Pole-number lookup: owner, report link, last repair date.", "status": "Open", "source": "", "solutions": [{"text": "Every pole gets a painted ID number; one form (web/SMS) routes the report to the right office automatically and shows its status.", "handler": "Government", "status": "Proposed", "by": "", "based_on": ""}, {"text": "Local electricians' co-op takes small streetlight repairs under a fixed-price contract per pole.", "handler": "Private", "status": "Proposed", "by": "", "based_on": ""}], "subcategory": "Street lighting", "city": "", "area": "Municipal areas", "related_problems": ["p06"], "business_idea": null, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p15", "title": "Cooking gas refill \u2014 price and availability", "place": "Towns & villages", "country": "Bangladesh", "category": "Food & Prices", "who": "Households using LPG cylinders", "frequency": "Monthly", "evidence": "Observation: refill price and stock vary by shop and week.", "existing": "Shop visits, dealer calls.", "gap": "No dated local price board for a basic necessity.", "idea": "Dealer price board updated weekly, photo-verified.", "status": "Open", "source": "", "solutions": [], "subcategory": "Cooking fuel", "city": "", "area": "Towns & villages", "related_problems": ["p02"], "business_idea": null, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p16", "title": "Train delayed \u2014 by how much, really?", "place": "Regional lines", "country": "Germany", "category": "Transport", "who": "Commuters outside big hubs", "frequency": "Daily", "evidence": "Observation: departure boards show delay, not the reason or the knock-on.", "existing": "Rail apps, station announcements.", "gap": "Small stations get the least information when it matters most.", "idea": "Plain-language disruption notes per line, written for riders not operators.", "status": "Partially solved", "source": "", "solutions": [{"text": "National rail app already shows live delays; remaining gap is honest reasons and rebooking help in plain language.", "handler": "Government", "status": "Proven", "by": "", "based_on": ""}], "subcategory": "Public transport times", "city": "", "area": "Regional lines", "related_problems": ["p03", "p21"], "business_idea": null, "votes": 0, "source_media": {"outlet": "NRB", "title": "Deutsche Bahn delays leave four in ten trains late", "date": "2026-09-20", "url": "https://nrb.bg/en/deutsche-bahn-delays-leave-four-in-ten-trains-late/", "tier": 2}, "news_verified": true}, {"id": "p17", "title": "Finding a trustworthy plumber nearby", "place": "Neighbourhoods", "country": "Vietnam", "category": "Housing", "who": "Homeowners with a leak today", "frequency": "A few times a year", "evidence": "Observation: recommendations live in closed groups; prices are a surprise.", "existing": "Neighbour referrals, Facebook groups.", "gap": "No open record of who did good work on your street, at what price.", "idea": "Street-level trades board: job, price paid, neighbour vouches.", "status": "Open", "source": "", "solutions": [], "subcategory": "Finding tradespeople", "city": "", "area": "Neighbourhoods", "related_problems": [], "business_idea": {"gap": "Trustworthy plumbers exist but are invisible; no neighbourhood service with real reviews, fixed call-out prices and a guarantee.", "customer": "Households with a leak today; good tradespeople who want steady work without paying for ads.", "monetisation": "Commission per completed job, call-out booking fee, subscription for landlords covering several units."}, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p18", "title": "Exam dates and school closures, confirmed", "place": "Districts", "country": "Morocco", "category": "School", "who": "Students and parents", "frequency": "Each term", "evidence": "Observation: rumours outrun official notices.", "existing": "School gate notices, social posts.", "gap": "No single dated source parents trust over rumour.", "idea": "One official board per district, every notice timestamped.", "status": "Open", "source": "", "solutions": [], "subcategory": "Dates & closures", "city": "", "area": "Districts", "related_problems": [], "business_idea": null, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p19", "title": "Mobile money agent has no cash float", "place": "Trading centres", "country": "Kenya", "category": "Money", "who": "People cashing out wages and remittances", "frequency": "Weekly", "evidence": "Observation: agents run out of float; customers walk shop to shop.", "existing": "Trying the next agent.", "gap": "Float status is invisible until you arrive.", "idea": "Agents toggle 'cash available' status; map shows nearest with float.", "status": "Open", "source": "", "solutions": [], "subcategory": "Mobile money", "city": "", "area": "Trading centres", "related_problems": [], "business_idea": {"gap": "Mobile-money agents run out of cash float and customers only find out at the counter; no live map of which agent can pay out now.", "customer": "Customers who need cash today; agents who lose business when float is empty.", "monetisation": "Per-referral fee from agents, float-forecasting subscription for agent networks, ads from banks/telcos."}, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p20", "title": "Drain blocked before the rains", "place": "Low-lying wards", "country": "Bangladesh", "category": "Weather", "who": "Households on flood-prone lanes", "frequency": "Each monsoon", "evidence": "Observation: drains are cleared after flooding, not before.", "existing": "City crews after complaints.", "gap": "No pre-season checklist showing which drains were cleared, when.", "idea": "Ward drain map with cleared date + photo, updated before monsoon.", "status": "Open", "source": "", "solutions": [{"text": "Adapt Jakarta's street-by-street flood reporting: residents pin blocked drains on a simple ward list before the rains, and the ward marks each one cleared or still blocked.", "handler": "Community", "status": "Proposed", "by": "", "based_on": "p11#0"}], "subcategory": "Drains before rain", "city": "", "area": "Low-lying wards", "related_problems": ["p11"], "business_idea": null, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p21", "title": "Bus stop with no sign, no route, no shade", "place": "Peri-urban areas", "country": "Peru", "category": "Transport", "who": "Riders waiting where buses may stop", "frequency": "Daily", "evidence": "Observation: informal stops are known only to locals.", "existing": "Asking drivers, following the crowd.", "gap": "New residents cannot find or trust the stop.", "idea": "Community-mapped stops with routes and first/last bus, printed on a pole card.", "status": "Open", "source": "", "solutions": [{"text": "Copy the Indonesian secondary-city bus idea \u2014 make departures visible before you travel \u2014 adapted as one weatherproof sign per stop with route, first/last bus and a phone number, photographed and pinned online.", "handler": "Community", "status": "Proposed", "by": "", "based_on": "p03#0"}], "subcategory": "Stops & routes", "city": "", "area": "Peri-urban areas", "related_problems": ["p03", "p16"], "business_idea": null, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p22", "title": "How long is the hospital queue right now?", "place": "Public hospitals", "country": "Thailand", "category": "Health", "who": "Outpatients deciding when to leave home", "frequency": "Monthly", "evidence": "Observation: queue length is learned on arrival.", "existing": "Arriving at dawn to be safe.", "gap": "No live, honest waiting estimate per department.", "idea": "Department posts current queue number; patients estimate from home.", "status": "Open", "source": "", "solutions": [], "subcategory": "Hospital queues", "city": "", "area": "Public hospitals", "related_problems": [], "business_idea": {"gap": "Hospital queue length is invisible until you arrive; no honest live wait-time board per department.", "customer": "Patients choosing when/where to go; private hospitals competing on shorter waits.", "monetisation": "Subscription sold to hospitals for queue display + booking, per-booking fee, insurer partnerships."}, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p23", "title": "Scam calls pretending to be the bank", "place": "Nationwide", "country": "United Kingdom", "category": "Safety", "who": "Older residents especially", "frequency": "Weekly", "evidence": "Observation: scam scripts change faster than warnings.", "existing": "Bank warnings, family advice.", "gap": "Warnings are generic; the exact current script is not shared plainly.", "idea": "Weekly plain-language 'script of the week' board, printable for fridge doors.", "status": "Open", "source": "", "solutions": [], "subcategory": "Scams", "city": "", "area": "Nationwide", "related_problems": [], "business_idea": null, "votes": 0, "source_media": {"outlet": "Nottinghamshire Police", "title": "WhatsApp scam sees victims lose hundreds of pounds", "date": "2026-11", "url": "https://www.nottinghamshire.police.uk/news/nottinghamshire/news/news/2026/november/whatsapp-scam-sees-victims-lose-hundreds-of-pounds/", "tier": 2}, "news_verified": true}, {"id": "p24", "title": "Heatwave: where is the nearest cool room?", "place": "Cities in summer", "country": "Australia", "category": "Weather", "who": "Older residents, outdoor workers", "frequency": "Each heatwave", "evidence": "Observation: libraries and halls open as refuges, but lists are hard to find fast.", "existing": "Council websites, news.", "gap": "No one-tap map of open, air-conditioned public places today.", "idea": "Heat refuge map with today's opening hours, checked each morning.", "status": "Open", "source": "", "solutions": [{"text": "Councils publish one map of air-conditioned public rooms (libraries, halls) with opening hours, updated each heatwave.", "handler": "Government", "status": "Proposed", "by": "", "based_on": ""}, {"text": "Shops and cafes opt in as 'cool stops' with a window sticker; list kept by a local volunteer page.", "handler": "Community", "status": "Proposed", "by": "", "based_on": ""}], "subcategory": "Heat", "city": "", "area": "Cities in summer", "related_problems": [], "business_idea": null, "votes": 0, "source_media": {"outlet": "Weatherzone", "title": "Heatwave spreading across Australia \u2013 here\u2019s how hot it will get this weekend", "date": "2026-12-11", "url": "https://www.weatherzone.com/au/news/heatwave-spreading-across-australia--heres-how-hot-it-will-get-this-weekend/1891700", "tier": 2}, "news_verified": true}, {"id": "p25", "title": "Childcare place \u2014 any opening near home?", "place": "Suburbs", "country": "United States", "category": "School", "who": "Parents returning to work", "frequency": "Once, then a long wait", "evidence": "Observation: waitlists are opaque; openings travel by word of mouth.", "existing": "Calling centres one by one.", "gap": "No shared view of real openings and waitlist position.", "idea": "Centres post openings; one waitlist parents can actually see.", "status": "Open", "source": "", "solutions": [], "subcategory": "Childcare", "city": "", "area": "Suburbs", "related_problems": [], "business_idea": {"gap": "Childcare openings near home are scattered across phone calls and waiting lists; no live vacancy board parents can trust.", "customer": "Parents who must return to work; childcare centres with empty places losing revenue daily.", "monetisation": "Per-filled-place fee from centres, parent subscription for alerts, employer benefit contracts."}, "votes": 0, "source_media": {"outlet": "The 19th via Her Agenda", "title": "Record High Waitlists For Childcare Assistance Have Shut Women Out Of Work And Promotions", "date": "2026-12-07", "url": "https://heragenda.com/p/record-high-waitlists-for-childcare-assistance-have-shut-women-out-of-work-and-promotions/", "tier": 2}, "news_verified": true}, {"id": "p26", "title": "Water tanker coming today or not?", "place": "Water-stressed districts", "country": "India", "category": "Water & Power", "who": "Households storing water", "frequency": "Weekly in dry months", "evidence": "Observation: tanker timing is rumour; containers wait all day.", "existing": "Neighbour alerts, driver calls.", "gap": "No published route or time window per street.", "idea": "Tanker route board with today's streets and time windows.", "status": "Open", "source": "", "solutions": [], "subcategory": "Water supply", "city": "", "area": "Water-stressed districts", "related_problems": [], "business_idea": {"gap": "Water tanker arrival is rumour, not schedule; no booking board matching streets that need water with tankers that have it.", "customer": "Households and housing blocks buying water; tanker owners with empty return trips.", "monetisation": "Commission per delivered load, priority booking fee in dry weeks, subscription for housing associations."}, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p27", "title": "Market stall fees \u2014 who charges what?", "place": "Traditional markets", "country": "Indonesia", "category": "Work", "who": "Traders renting a stall", "frequency": "Monthly", "evidence": "Observation: retribution and rent vary and are rarely written down.", "existing": "Market office, fellow traders.", "gap": "No public tariff a new trader can check before signing.", "idea": "Published stall tariff per market, receipt photo archive.", "status": "Open", "source": "", "solutions": [{"text": "Market management posts the official fee table at every gate and issues printed receipts with the fee code.", "handler": "Government", "status": "Proposed", "by": "", "based_on": ""}, {"text": "Traders' association keeps a shared notebook/page of what each stall actually paid this month.", "handler": "Community", "status": "Proposed", "by": "", "based_on": ""}], "subcategory": "Market stalls", "city": "", "area": "Traditional markets", "related_problems": ["p02", "p34"], "business_idea": null, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p28", "title": "Lost documents: first step, in order", "place": "Cities", "country": "Philippines", "category": "Documents", "who": "Anyone who lost ID or licence", "frequency": "Rare, but urgent", "evidence": "Observation: steps differ per document; people queue at the wrong office first.", "existing": "Asking friends, office counters.", "gap": "No ordered checklist with fees and where each step happens.", "idea": "One checklist per document: step, office, fee, days.", "status": "Open", "source": "", "solutions": [{"text": "Adapt the Indonesian document-queue fix: one ordered checklist per lost document \u2014 first office, papers to bring, fee, expected wait \u2014 so nobody queues at the wrong desk.", "handler": "Community", "status": "Proposed", "by": "", "based_on": "p07#1"}], "subcategory": "Lost documents", "city": "", "area": "Cities", "related_problems": ["p07"], "business_idea": null, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p29", "title": "Roadworks on my route this week?", "place": "Urban districts", "country": "Japan", "category": "Transport", "who": "Drivers, cyclists, shop owners", "frequency": "Weekly", "evidence": "Observation: works are announced on paper near the site only.", "existing": "Site boards, detour signs.", "gap": "No map a resident can check before the week starts.", "idea": "Ward works map: street, dates, who is digging and why.", "status": "Partially solved", "source": "", "solutions": [], "subcategory": "Roadworks", "city": "", "area": "Urban districts", "related_problems": [], "business_idea": null, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p30", "title": "Affordable funeral costs, itemised", "place": "Towns", "country": "South Africa", "category": "Money", "who": "Families arranging a burial quickly", "frequency": "Rare, under pressure", "evidence": "Observation: prices are quoted as one number at the worst moment.", "existing": "Funeral parlour quotes.", "gap": "No itemised comparison when families can least negotiate.", "idea": "Itemised price board per parlour, updated and dated.", "status": "Open", "source": "", "solutions": [], "subcategory": "Funeral costs", "city": "", "area": "Towns", "related_problems": [], "business_idea": {"gap": "Funeral costs are quoted as one opaque number at the worst moment; no itemised price comparison families can check calmly.", "customer": "Families arranging a funeral; honest undertakers who win on transparent pricing.", "monetisation": "Per-referral commission, featured itemised listings, pre-paid plan partnerships (with clear consumer protection)."}, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p31", "title": "Elderly parent alone \u2014 daily check-in", "place": "Ageing neighbourhoods", "country": "Japan", "category": "Health", "who": "Adult children living far away", "frequency": "Daily", "evidence": "Observation: check-in services exist but are costly or app-heavy.", "existing": "Family calls, neighbours, paid services.", "gap": "No low-cost, low-tech daily 'I'm okay' signal both sides trust.", "idea": "Morning button or missed-call signal; alert only if absent by noon.", "status": "Partially solved", "source": "", "solutions": [{"text": "Daily check-in services (call or app tap) already exist; gap is price and language for families abroad.", "handler": "Private", "status": "Proven", "by": "", "based_on": ""}, {"text": "Neighbour rota: three nearby households each take two mornings a week to knock and say hello.", "handler": "Community", "status": "Proposed", "by": "", "based_on": ""}], "subcategory": "Elderly care", "city": "", "area": "Ageing neighbourhoods", "related_problems": ["p32"], "business_idea": null, "votes": 0, "source_media": {"outlet": "TechSpot", "title": "Japan\u2019s government is funding AI robots to keep seniors company", "date": "2026-12-11", "url": "https://www.techspot.com/community/topics/japans-government-is-funding-ai-robots-to-keep-seniors-company.299812/", "tier": 2}, "news_verified": true}, {"id": "p32", "title": "Second-hand wheelchair, right size, nearby", "place": "Cities", "country": "Indonesia", "category": "Health", "who": "Families needing mobility aids fast", "frequency": "Once, urgently", "evidence": "Observation: listings exist but size and condition are unclear.", "existing": "Marketplace listings, charity groups.", "gap": "No trusted local board with measurements and condition.", "idea": "Local aid board: item, size, condition photo, lend or sell.", "status": "Open", "source": "", "solutions": [{"text": "Rental and second-hand listings with seat width, condition photos, and distance \u2014 searchable by size first, price second.", "handler": "Private", "status": "Proposed", "by": "", "based_on": ""}, {"text": "Community lending pool: donated chairs repaired by a local workshop and lent free with a deposit.", "handler": "Community", "status": "Proposed", "by": "", "based_on": ""}], "subcategory": "Mobility aids", "city": "", "area": "Cities", "related_problems": ["p31"], "business_idea": null, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p33", "title": "Tap water brown after pipe work", "place": "Old neighbourhoods", "country": "United Kingdom", "category": "Water & Power", "who": "Households deciding to drink or wait", "frequency": "After each repair", "evidence": "Observation: advice is generic; street-level timing is unknown.", "existing": "Utility website, neighbours.", "gap": "No street-level 'flush until clear by when' notice.", "idea": "Repair notice per street with expected clear time, updated.", "status": "Open", "source": "", "solutions": [], "subcategory": "Brown water", "city": "", "area": "Old neighbourhoods", "related_problems": [], "business_idea": null, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p34", "title": "Night market pitch \u2014 how to get one legally", "place": "Cities", "country": "Thailand", "category": "Work", "who": "Small food sellers starting out", "frequency": "Once, then monthly", "evidence": "Observation: pitch allocation is opaque to newcomers.", "existing": "Market managers, other sellers.", "gap": "No published process, fee, or waiting list.", "idea": "Pitch board: process, fee, vacancies, dated.", "status": "Open", "source": "", "solutions": [], "subcategory": "Permits & pitches", "city": "", "area": "Cities", "related_problems": ["p27"], "business_idea": null, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p35", "title": "Homework help in our language, free", "place": "Multilingual districts", "country": "Canada", "category": "School", "who": "Newcomer families", "frequency": "Weekly", "evidence": "Observation: help exists but is scattered across libraries and groups.", "existing": "Library programmes, community groups.", "gap": "No single board by language, subject, and evening.", "idea": "Library-hosted board: language, subject, time, place.", "status": "Open", "source": "", "solutions": [], "subcategory": "Homework help", "city": "", "area": "Multilingual districts", "related_problems": [], "business_idea": null, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p36", "title": "Bin day changed for the holiday \u2014 which day now?", "place": "Councils", "country": "Australia", "category": "Waste", "who": "Every household on the street", "frequency": "Each public holiday", "evidence": "Observation: holiday collection changes are announced once and missed.", "existing": "Council posts, neighbour bins as signal.", "gap": "The change does not reach the fridge door in time.", "idea": "Street-level holiday bin calendar, printable one page per year.", "status": "Partially solved", "source": "", "solutions": [{"text": "Council sends one SMS/email the week before a holiday change, only to affected streets.", "handler": "Government", "status": "Proposed", "by": "", "based_on": "p01#0"}, {"text": "Street captain posts the changed day in the street chat; one reminder, no app needed.", "handler": "Community", "status": "Proposed", "by": "", "based_on": ""}], "subcategory": "Bin day & schedule", "city": "", "area": "Councils", "related_problems": ["p01"], "business_idea": null, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p37", "title": "Traffic jam every day \u2014 is there a faster way across town?", "place": "Jakarta", "country": "Indonesia", "city": "Jakarta", "area": "Citywide, main corridors", "category": "Transport", "subcategory": "Congestion", "who": "Commuters, ojol riders, delivery drivers, parents on school runs", "frequency": "Every weekday, morning and evening peaks", "evidence": "Observation: the same corridors jam daily; citizens compare notes on which route is moving. No verified figure claimed here.", "existing": "TransJakarta busway on some corridors, odd-even plate rules on some roads, MRT and KRL on fixed lines.", "gap": "Road space is shared by everyone at once; buses sit in the same jam as cars, so switching does not reliably save time.", "idea": "Copy what already works elsewhere, adapted: charge cars for the busiest centre at peak hours and spend it on bus lanes that actually stay clear \u2014 see the linked London, Singapore and Bogot\u00e1 notices.", "status": "Open", "source": "", "related_problems": ["p38", "p39", "p40", "p03"], "solutions": [{"text": "Copy London's congestion charge, adapted: charge private cars entering the busiest centre at peak hours, publish the boundary and hours plainly, and ring-fence the money for buses. London has run this since 2003 \u2014 that it works there does not guarantee it fits Jakarta; exemptions, ojol and enforcement must be designed locally.", "handler": "Government", "status": "Proposed", "by": "", "based_on": "p38#0"}, {"text": "Copy Bogot\u00e1's TransMilenio / Curitiba's busway pattern, adapted: dedicated bus lanes physically separated from car traffic on the worst corridors, level boarding, one flat fare. It already runs at scale there; Jakarta's TransJakarta is a start, the gap is lanes that cars cannot enter.", "handler": "Government", "status": "Proposed", "by": "", "based_on": "p39#0"}, {"text": "Copy Singapore's electronic road pricing idea, adapted: prices that rise at the busiest hour and fall when roads are clear, shown on signs before drivers commit. Singapore has run road pricing for decades; the local work is fair pricing and a real bus alternative first.", "handler": "Government", "status": "Proposed", "by": "", "based_on": "p40#0"}], "business_idea": {"gap": "No trusted, plain-language service tells Jakarta drivers and riders the real cost and time of each option before they leave, and no local business yet packages congestion-charge / busway know-how for other Indonesian cities.", "customer": "Commuters and ojol/delivery fleets who lose paid hours in traffic; city governments that need the policy packaged and explained.", "monetisation": "B2B subscription for fleets (route + cost alerts), government contract for policy communication, and ads from transport services. The charge itself is government revenue, not the business's."}, "votes": 0, "source_media": {"outlet": "jawawa.id", "title": "DKI Jakarta Government and Police Take Steps to Ease Cakung-Cilincing Container Congestion", "date": "2026-07-23", "url": "https://jawawa.id/newsitem/dki-jakarta-government-and-police-take-steps-to-ease-cakung-cilincing-container-congestion-1784908379", "tier": 2}, "news_verified": true}, {"id": "p38", "title": "Driving into the centre at peak hour costs money \u2014 on purpose", "place": "London", "country": "United Kingdom", "city": "London", "area": "Central London charging zone", "category": "Transport", "subcategory": "Congestion", "who": "Drivers entering central London on weekday daytimes", "frequency": "Weekday charging hours", "evidence": "London's congestion charge has operated since 2003, run by Transport for London; it is a working, long-running example, not a proposal.", "existing": "A daily charge for driving in the central zone during charging hours, enforced by cameras, with exemptions and discounts.", "gap": "Still debated: who is exempt, boundary effects, and whether the charge keeps up as traffic patterns change.", "idea": "A reference notice: other cities copy the mechanism and adapt the boundary, price and exemptions to local incomes and alternatives.", "status": "Partially solved", "source": "https://tfl.gov.uk/modes/driving/congestion-charge", "related_problems": ["p37", "p40"], "solutions": [{"text": "Congestion charge: pay to drive in the central zone at busy times; revenue supports transport. Running in London since 2003.", "handler": "Government", "status": "Proven", "by": "Transport for London", "based_on": ""}], "business_idea": null, "votes": 0, "source_media": {"outlet": "Bahrain Telegraph", "title": "TfL Budget Deficit Widens as EV Congestion Charge Exemption Ends", "date": "2026-12-10", "url": "https://www.bahraintelegraph.bh/Economy/962617-tfl-budget-deficit-widens-as-ev-congestion-charge-exemption-ends.html", "tier": 2}, "news_verified": true}, {"id": "p39", "title": "Buses in their own lanes move a whole city", "place": "Bogot\u00e1", "country": "Colombia", "city": "Bogot\u00e1", "area": "TransMilenio trunk corridors", "category": "Transport", "subcategory": "Congestion", "who": "Bus riders crossing a large, congested city", "frequency": "Daily, all day", "evidence": "Bogot\u00e1's TransMilenio bus rapid transit (modelled on Curitiba, Brazil) has operated since 2000 with physically separated bus lanes and enclosed stations.", "existing": "Dedicated bus lanes, level-boarding stations, feeder buses, one integrated fare.", "gap": "Crowding at peak hours and coverage beyond trunk corridors remain daily complaints.", "idea": "A reference notice: copy the separated-lane + station pattern where a metro is too slow or costly to build first.", "status": "Partially solved", "source": "", "related_problems": ["p37", "p03"], "solutions": [{"text": "Bus rapid transit: buses run in lanes cars cannot enter, board level at enclosed stations, one fare with feeders. Running in Bogot\u00e1 since 2000, modelled on Curitiba.", "handler": "Government", "status": "Proven", "by": "TransMilenio", "based_on": ""}], "business_idea": null, "votes": 0, "source_media": null, "news_verified": false}, {"id": "p40", "title": "Road price rises when the road is busiest", "place": "Singapore", "country": "Singapore", "city": "Singapore", "area": "Expressways and central area gantries", "category": "Transport", "subcategory": "Congestion", "who": "Drivers on priced roads at peak hours", "frequency": "Peak hours, prices vary by time and place", "evidence": "Singapore has priced road use since 1975 (area licensing) and electronic road pricing since 1998 \u2014 a decades-long working example.", "existing": "Electronic gantries charge per entry, with rates that vary by road and time of day.", "gap": "Fairness and privacy debates continue; it works alongside strong public transport, which copiers must also build.", "idea": "A reference notice: copy time-varying pricing only together with a real public-transport alternative.", "status": "Partially solved", "source": "", "related_problems": ["p37", "p38"], "solutions": [{"text": "Electronic road pricing: automatic per-entry charges that rise at the busiest times and fall when roads clear. Running in Singapore in electronic form since 1998.", "handler": "Government", "status": "Proven", "by": "Land Transport Authority", "based_on": ""}], "business_idea": null, "votes": 0, "source_media": {"outlet": "Singapore Business Review", "title": "ERP 2 rollout enters mandatory phase in 2027", "date": "2026-12-07", "url": "https://sbr.com.sg/transport-logistics/news/erp-2-rollout-enters-mandatory-phase-in-2027", "tier": 2}, "news_verified": true}];window.TAXONOMY={
+ "version": 1,
+ "note": "Pick from these lists. Do not invent a new sub-category or city spelling in a problem entry — propose it first (see CONTRIBUTING.md).",
+ "locations": {
+  "rule": "Country > City > Area. City is the named city/town if known, else empty. Area is the neighbourhood, market, office, route or 'citywide'. Never guess a city.",
+  "countries": {
+   "Australia": {},
+   "Bangladesh": {},
+   "Brazil": {},
+   "Canada": {},
+   "Colombia": {
+    "Bogotá": [
+     "TransMilenio trunk corridors"
+    ]
+   },
+   "Egypt": {},
+   "Germany": {},
+   "India": {},
+   "Indonesia": {
+    "Jakarta & Bekasi": [
+     "Traditional markets",
+     "Flood-prone streets"
+    ],
+    "Jakarta": [
+     "Citywide, main corridors"
+    ]
+   },
+   "Japan": {},
+   "Kenya": {},
+   "Mexico": {},
+   "Morocco": {},
+   "Nigeria": {},
+   "Pakistan": {},
+   "Peru": {},
+   "Philippines": {},
+   "Singapore": {
+    "Singapore": [
+     "Expressways and central area gantries"
+    ]
+   },
+   "South Africa": {},
+   "Thailand": {},
+   "United Kingdom": {
+    "London": [
+     "Central London charging zone"
+    ]
+   },
+   "United States": {},
+   "Vietnam": {}
+  }
+ },
+ "categories": {
+  "Waste": [
+   "Which bin",
+   "Collection missed",
+   "Bin day & schedule",
+   "Recycling drop-off"
+  ],
+  "Food & Prices": [
+   "Market prices",
+   "Cooking fuel",
+   "Food access"
+  ],
+  "Transport": [
+   "Congestion",
+   "Public transport times",
+   "Stops & routes",
+   "Roadworks",
+   "Parking"
+  ],
+  "Water & Power": [
+   "Drinking water",
+   "Water supply",
+   "Power cuts",
+   "Brown water"
+  ],
+  "Housing": [
+   "Rent listings",
+   "Finding tradespeople",
+   "Repairs"
+  ],
+  "Documents": [
+   "Queues & appointments",
+   "Lost documents",
+   "Fees & forms"
+  ],
+  "Health": [
+   "Clinics & doctors",
+   "Medicine stock",
+   "Hospital queues",
+   "Elderly care",
+   "Mobility aids"
+  ],
+  "School": [
+   "School fees",
+   "Dates & closures",
+   "Childcare",
+   "Homework help"
+  ],
+  "Weather": [
+   "Flooding",
+   "Heat",
+   "Drains before rain"
+  ],
+  "Safety": [
+   "Street lighting",
+   "Scams",
+   "Road safety"
+  ],
+  "Money": [
+   "Mobile money",
+   "Funeral costs",
+   "Fees & charges"
+  ],
+  "Work": [
+   "Wages & hours",
+   "Market stalls",
+   "Permits & pitches"
+  ]
+ },
+ "handlers": [
+  "Government",
+  "Private",
+  "Community"
+ ],
+ "solution_status": [
+  "Proposed",
+  "In progress",
+  "Proven"
+ ],
+ "links": {
+  "related_problems": "ids of similar problems, ideally in another country, e.g. [\"p38\"]",
+  "based_on": "on a solution: \"p38#0\" = this solution copies/adapts solution 0 of problem p38. Say what must change locally."
+ }
+};</script><script>
+const $=s=>document.querySelector(s);
+/* Maintainer: set this to the public GitHub repo once it exists.
+   The "Propose a solution" form builds a prefilled GitHub Issue link from it.
+   Until then the copy-text button still works with no backend at all. */
+const REPO='https://github.com/dwijokosusilo777-ai/still-broken';
+let DATA=window.PROBLEMS||null;
+const HANDLERS=['Government','Private','Community'];
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function fill(id,vals){const el=$(id);[...new Set(vals)].sort().forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;el.appendChild(o)})}
+function solCount(p){return (p.solutions||[]).length}
+let TAXONOMY=window.TAXONOMY||null;
+function myVotes(){try{return JSON.parse(localStorage.getItem('sb-votes-v1')||'{}')}catch(e){return{}}}
+function voteCount(p){return (p.votes||0)+(myVotes()[p.id]?1:0)}
+function voteHtml(p){const mine=!!myVotes()[p.id];
+ return `<div class="vote-row"><button type="button" class="vote-btn${mine?' voted':''}" id="vote-${p.id}" onclick="toggleVote('${p.id}')">${mine?'✓ You feel this too':'✋ I feel this too'} · ${voteCount(p)}</button><a class="vote-note" href="#" onclick="return openVoteIssue('${p.id}')">Record vote on GitHub</a></div>`}
+function toggleVote(id){const v=myVotes();if(v[id])delete v[id];else v[id]=1;
+ try{localStorage.setItem('sb-votes-v1',JSON.stringify(v))}catch(e){}
+ const sortEl=$('#sort');
+ if(sortEl&&sortEl.value==='votes'){const open=[...document.querySelectorAll('.card .detail.open')].map(d=>d.closest('.card').id);render();
+  open.forEach(cid=>{const c=document.getElementById(cid);if(c)c.querySelector('.detail').classList.add('open')});}
+ else{const btn=$('#vote-'+id),prob=byId(id);if(btn&&prob){const mine=!!v[id];
+  btn.className='vote-btn'+(mine?' voted':'');
+  btn.textContent=(mine?'✓ You feel this too':'✋ I feel this too')+' · '+voteCount(prob);}}}
+function openVoteIssue(id){const prob=byId(id);
+ const body=`Vote: I feel this problem too.\n\nProblem: ${prob.title} (${locPath(prob)}) [${prob.id}]\nCategory: ${catPath(prob)}\n\nMaintainer: add +1 to "votes" for ${prob.id} in data/problems.json when counting public votes. One vote per person per problem — please check for duplicates.`;
+ window.open(REPO+'/issues/new?title='+encodeURIComponent('Vote: '+prob.title)+'&body='+encodeURIComponent(body),'_blank','noopener');return false}
+function sourceLabel(p){const m=p.source_media;
+ if(m&&m.url)return `<span class="src-label">✓ Verified news (Tier ${esc(m.tier||2)}) · according to ${esc(m.outlet)}, ${esc(m.date)}</span>`;
+ return `<span class="src-label unverified">Belum terverifikasi berita · not yet news-verified</span>`}
+function sourceDetail(p){const m=p.source_media;
+ if(m&&m.url)return `<h3>News source</h3><p>According to <strong>${esc(m.outlet)}</strong>, ${esc(m.date)}: <a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.title)}</a>. This board states only what that report said, with attribution; it adds no accusation of its own. Anyone mentioned may pin a reply or solution on this notice.</p>`;
+ return `<h3>News source</h3><p><strong>Belum terverifikasi berita</strong> — this pilot entry came from observation, not verified news. It is kept honestly and must not contain accusations against any named party. Found a verified news report about it? Propose it with the link so it can be verified.</p>`}
+function handlerClass(h){return h==='Government'?'gov':h==='Private'?'priv':'comm'}
+function locPath(p){return [p.country,p.city,p.area].filter(Boolean).join(' › ')}
+function catPath(p){return p.category+(p.subcategory?' › '+p.subcategory:'')}
+function byId(id){return DATA.find(x=>x.id===id)}
+function basedOnHtml(sol){
+ if(!sol.based_on)return '';
+ const [pid,idx]=sol.based_on.split('#');const src=byId(pid);if(!src)return '';
+ return `<p class="basedon">↪ Copies / adapts a fix from <a href="#notice-${src.id}">${esc(src.title)}</a> (${esc(locPath(src))}) — check what must change locally.</p>`;
+}
+function relatedHtml(p){
+ const rel=(p.related_problems||[]).map(byId).filter(Boolean);if(!rel.length)return '';
+ return `<h3>Same problem, other places</h3><p class="related">`+rel.map(r=>`<a href="#notice-${r.id}">${esc(r.title)}</a> <span>(${esc(locPath(r))} · ${esc(catPath(r))})</span>`).join('<br>')+'</p>';
+}
+
+function businessHtml(p){
+ const b=p.business_idea;if(!b)return '';
+ return `<div class="biz"><h3>Business idea — the supply gap</h3>
+ <p><strong>What is scarce / not built yet:</strong> ${esc(b.gap)}</p>
+ <p><strong>Who would pay:</strong> ${esc(b.customer)}</p>
+ <p><strong>How it makes money:</strong> ${esc(b.monetisation)}</p></div>`;
+}
+function solutionsHtml(p){
+ if(!solCount(p))return `<h3>Solutions pinned so far</h3><p class="nosol">None yet. This notice is waiting for its first fix — yours could be it, in plain text.</p>`;
+ return `<h3>Solutions pinned so far (${solCount(p)})</h3>`+p.solutions.map(s=>`
+  <div class="sol"><span class="handler ${handlerClass(s.handler)}">${esc(s.handler)}</span>
+  <span class="solstatus">${esc(s.status)}</span>
+  <p>${esc(s.text)}</p>${basedOnHtml(s)}${s.by?`<p class="solby">— ${esc(s.by)}</p>`:''}</div>`).join('');
+}
+function formHtml(p){
+ return `<div class="propose"><h3>Submit a solution — text only</h3>
+ <p class="howto">No account, no uploads, no photos. Write the fix in plain words, say who should handle it, then copy the text or send it as a GitHub issue. It joins the monthly queue — at most 100 submissions reviewed per month, moderation on the 1st, extras wait for next month. The moderator pins accepted solutions onto this notice.</p>
+ <div class="propose-row">
+  <label>Your name or alias (optional)<input id="by-${p.id}" type="text" placeholder="Anonymous is fine"></label>
+  <label>Who should handle it?<select id="han-${p.id}">${HANDLERS.map(h=>`<option>${h}</option>`).join('')}</select></label>
+ </div>
+ <label>Your solution<textarea id="sol-${p.id}" rows="3" placeholder="e.g. Council posts the fee table at every market gate…"></textarea></label>
+ <div class="propose-btns">
+  <button type="button" class="toggle" onclick="copySolution('${p.id}')">Copy ready text</button>
+  <a class="toggle ghost" id="gh-${p.id}" href="#" target="_blank" rel="noopener" onclick="return openIssue('${p.id}')">Send via GitHub issue</a>
+ </div>
+ <p class="copied" id="ok-${p.id}"></p></div>`;
+}
+function solutionText(id){
+ const p=DATA.find(x=>x.id===id);
+ const text=$('#sol-'+id).value.trim(),handler=$('#han-'+id).value,by=$('#by-'+id).value.trim();
+ return {p,text,handler,by,
+  body:`Solution for: ${p.title} (${locPath(p)}) [${p.id}]\nCategory: ${catPath(p)}\nCopies/adapts (based_on, e.g. p38#0, optional): \nHandler: ${handler}\nStatus: Proposed\nBy: ${by||'Anonymous'}\n\n${text}`};
+}
+function copySolution(id){
+ const s=solutionText(id),ok=$('#ok-'+id);
+ if(!s.text){ok.textContent='Write the solution first — one or two plain sentences is enough.';return}
+ const done=()=>{ok.textContent='Copied. Paste it into a GitHub issue or send it to the maintainer — it joins the monthly queue (100 reviewed per month, moderation on the 1st).'};
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s.body).then(done,()=>fallbackCopy(s.body,done))}
+ else fallbackCopy(s.body,done);
+}
+function fallbackCopy(text,done){
+ const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);
+ ta.select();try{document.execCommand('copy')}catch(e){}ta.remove();done();
+}
+function openIssue(id){
+ const s=solutionText(id),ok=$('#ok-'+id);
+ if(!s.text){ok.textContent='Write the solution first — one or two plain sentences is enough.';return false}
+ const url=REPO+'/issues/new?title='+encodeURIComponent('Solution: '+s.p.title)+'&body='+encodeURIComponent(s.body);
+ window.open(url,'_blank','noopener');return false;
+}
+function reportText(){
+ const v=id=>{const el=$(id);return el?el.value.trim():''};
+ const title=v('#rp-title'),country=v('#rp-country'),place=v('#rp-place'),
+  category=v('#rp-category'),who=v('#rp-who'),newsUrl=v('#rp-news-url'),newsOutlet=v('#rp-news-outlet'),newsTitle=v('#rp-news-title'),newsDate=v('#rp-news-date'),
+  frequency=v('#rp-frequency'),by=v('#rp-by'),gap=v('#rp-gap');
+ const body=`New problem report (verified news required)\n\nNews outlet: ${newsOutlet}\nArticle title: ${newsTitle}\nArticle date: ${newsDate}\nNews link: ${newsUrl}\n\nTitle: ${title}\nCountry: ${country}\nCity / area (detail for the description): ${place}\nCategory: ${category}\nWho feels it: ${who}\nHow often: ${frequency}\nReported by: ${by||'Anonymous'}\n\nWhat is missing / tried so far:\n${gap}\n\nMaintainer: monthly queue — at most 100 submissions reviewed per month, moderation on the 1st, extras queue for next month. Check the news link first (anti-fitnah rule: state only what the outlet reported, with attribution; no campaigning, no candidate/party names, right of reply). Country is the main filter; city/area detail goes in the description. Votes starts at 0.`;
+ return {title,country,who,newsUrl,newsOutlet,newsTitle,newsDate,body};
+}
+function copyReport(){const r=reportText(),ok=$('#rp-ok');
+ if(!r.title||!r.country||!r.who){ok.textContent='Fill the problem, country, and who feels it first — the rest can be short.';return}
+ if(!r.newsUrl||!r.newsOutlet||!r.newsTitle||!r.newsDate){ok.textContent='A verified news link is required: outlet, article title, date, and link. A complaint without a news source cannot be pinned — biar kita ga fitnah.';return}
+ const done=()=>{ok.textContent='Copied. Paste it into a GitHub issue or send it to the maintainer — no GitHub account needed to copy.'};
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(r.body).then(done,()=>fallbackCopy(r.body,done))}
+ else fallbackCopy(r.body,done);}
+function openReportIssue(){const r=reportText(),ok=$('#rp-ok');
+ if(!r.title||!r.country||!r.who){ok.textContent='Fill the problem, country, and who feels it first — the rest can be short.';return false}
+ if(!r.newsUrl||!r.newsOutlet||!r.newsTitle||!r.newsDate){ok.textContent='A verified news link is required: outlet, article title, date, and link. A complaint without a news source cannot be pinned — biar kita ga fitnah.';return false}
+ window.open(REPO+'/issues/new?title='+encodeURIComponent('Problem: '+r.title)+'&body='+encodeURIComponent(r.body),'_blank','noopener');return false}
+function setupReportForm(){
+ const catEl=$('#rp-category');if(!catEl)return;
+ const cats=TAXONOMY&&TAXONOMY.categories?TAXONOMY.categories:{};
+ DATA.forEach(prob=>{if(!cats[prob.category])cats[prob.category]=[]});
+ catEl.innerHTML=Object.keys(cats).sort().map(c=>`<option>${esc(c)}</option>`).join('');
+ const dl=$('#rp-countries');
+ if(dl){const countries=new Set(DATA.map(prob=>prob.country));
+  if(TAXONOMY&&TAXONOMY.locations&&TAXONOMY.locations.countries)Object.keys(TAXONOMY.locations.countries).forEach(c=>countries.add(c));
+  dl.innerHTML=[...countries].sort().map(c=>`<option value="${esc(c)}">`).join('');}
+}
+function render(){
+ const q=$('#q').value.toLowerCase(),c=$('#country').value,cat=$('#category').value,st=$('#status').value,han=$('#handler').value,ver=$('#verified')?$('#verified').value:'';
+ let list=DATA.filter(p=>(!c||p.country===c)&&(!cat||p.category===cat)&&(!st||p.status===st)
+  &&(!han||(han==='__none'?!solCount(p):(p.solutions||[]).some(s=>s.handler===han)))
+  &&(ver===''||String(p.news_verified?1:0)===ver)
+  &&(!q||JSON.stringify(p).toLowerCase().includes(q)));
+ const sortMode=$('#sort')?$('#sort').value:'';
+ if(sortMode==='votes')list=[...list].sort((a,b)=>voteCount(b)-voteCount(a)||solCount(a)-solCount(b));
+ else if(sortMode==='solutions')list=[...list].sort((a,b)=>solCount(b)-solCount(a));
+ else if(sortMode==='open')list=[...list].sort((a,b)=>(solCount(a)?1:0)-(solCount(b)?1:0)||voteCount(b)-voteCount(a));
+ const totalSol=DATA.reduce((n,p)=>n+solCount(p),0);
+ const totalVotes=DATA.reduce((n,prob)=>n+voteCount(prob),0);
+ const verCount=DATA.filter(p=>p.news_verified).length;
+ $('#count').textContent=list.length+' of '+DATA.length+' problems pinned · '+verCount+' verified by news · '+totalSol+' text solutions · '+totalVotes+' “I feel this too” votes (public count + your browser)';
+ $('#empty').style.display=list.length?'none':'block';
+ $('#board').innerHTML=list.map(p=>`<article class="card" id="notice-${p.id}">
+  <span class="cat">${esc(catPath(p))}</span><span class="status ${p.status==='Partially solved'?'part':''}">${esc(p.status)}</span>
+  <h2>${esc(p.title)}</h2><div class="place">${esc(locPath(p))}</div>${sourceLabel(p)}
+  <p class="meta"><strong>Who:</strong> ${esc(p.who)}<br><strong>How often:</strong> ${esc(p.frequency)}</p>
+  <p class="gap"><strong>The gap:</strong> ${esc(p.gap)}</p>
+  <p class="idea"><strong>A fix a local could build:</strong> ${esc(p.idea)}</p>
+  <p class="solcount">${solCount(p)?solCount(p)+' solution'+(solCount(p)>1?'s':'')+' pinned — '+[...new Set(p.solutions.map(s=>s.handler))].join(' · '):'No solution pinned yet'}</p>
+  ${voteHtml(p)}
+  <button class="toggle" onclick="this.nextElementSibling.classList.toggle('open')">Read the notice · solutions</button>
+  <div class="detail">${sourceDetail(p)}<h3>Evidence</h3><p>${esc(p.evidence)}</p><h3>What exists now</h3><p>${esc(p.existing)}</p>
+  ${p.source?`<p><a href="${esc(p.source)}" target="_blank" rel="noopener">Source / working example</a></p>`:''}
+  ${businessHtml(p)}${relatedHtml(p)}${solutionsHtml(p)}${formHtml(p)}</div></article>`).join('');
+}
+async function init(){
+ if(!DATA){const r=await fetch('data/problems.json');DATA=(await r.json()).problems}
+ if(!TAXONOMY){try{const tr=await fetch('data/taxonomy.json');TAXONOMY=await tr.json()}catch(e){}}
+ fill('#country',DATA.map(p=>p.country));fill('#category',DATA.map(p=>p.category));fill('#status',DATA.map(p=>p.status));
+ setupReportForm();
+ ['#q','#country','#category','#status','#handler','#sort','#verified'].forEach(s=>{const el=$(s);if(el)el.addEventListener('input',render)});render();openFromHash();
+}
+init();
+
+function openFromHash(){
+ const m=location.hash.match(/^#notice-(.+)$/); if(!m)return;
+ const card=document.getElementById('notice-'+m[1]); if(!card)return;
+ const d=card.querySelector('.detail'); if(d)d.classList.add('open');
+ setTimeout(()=>card.scrollIntoView({behavior:'smooth',block:'start'}),60);
+}
+window.addEventListener('hashchange',openFromHash);
+
+</script></body></html>

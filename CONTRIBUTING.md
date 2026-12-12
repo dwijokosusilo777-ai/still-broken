@@ -4,22 +4,37 @@ Two ways in, both text only. No uploads, no photos, no account needed to
 propose — the form on each notice gives you ready-to-paste text or a
 prefilled GitHub issue.
 
+## Staying small on purpose — read this first
+
+- **Country is the main filter.** File a problem under its country and write
+  the city, neighbourhood, market, or route inside the description. There is
+  no country > city > area tree to learn. Even the smallest social problem
+  is recorded, under its country.
+- **At most 100 submissions are reviewed per month.** Problems and text
+  solutions both count. Anything beyond 100 waits in the queue for the next
+  month, in order — nothing is lost for arriving late.
+- **Moderation happens once a month, on the 1st.** The moderator announces
+  the result: how many came in, how many were pinned, how many were turned
+  down, and why. The community can propose, flag, and vote; votes are a
+  signal of how widely a problem is felt, never proof of truth. The final
+  decision is the moderator's.
+- **Anti-fitnah stays:** verified news only, with outlet + article title +
+  date + link, attribution only, no campaigning or candidate/party names,
+  right of reply, moderation before anything appears (details below).
+
 ## Pin a problem
 Add one object to `data/problems.json`: a real, everyday problem — title,
 place, who it hurts, how often, honest evidence, what exists now, the gap,
 a fix a local could build, status (`Open` / `Partially solved`), source
 link or empty, and `"solutions": []`.
 
-File it in the ordered taxonomy (`data/taxonomy.json`) — pick, do not invent:
+File it simply (`data/taxonomy.json`) — pick, do not invent:
 
-- **Location: Country > City > Area.** `country` always; `city` only if you
-  know the named city/town (else `""` — never guess); `area` is the
-  neighbourhood, market, office, route, or `Citywide`.
-- **Category > Sub-category.** e.g. `Transport > Congestion`,
-  `Waste > Which bin`. Use the exact spelling from the taxonomy.
-- **New sub-category or city?** Open an issue proposing it first, with one
-  real problem that needs it. Maintainers add it to `taxonomy.json` so the
-  board stays ordered instead of sprouting near-duplicates.
+- **Country is the main filter.** `country` always; write the city,
+  neighbourhood, market, or route in `place`/the description (only if you
+  know it — never guess).
+- **Category.** e.g. `Transport`, `Waste`. Use the exact spelling from the
+  taxonomy; the moderator adds finer detail if needed.
 - **Same problem elsewhere?** Link it: `"related_problems": ["p38"]` —
   ideally the same problem in another country, so citizens and businesses
   can see how it was handled there.
@@ -67,9 +82,10 @@ billion-dollar abstractions. Daily problems, daily fixes.
   can add it to the shared `votes` count (one per person per problem,
   duplicates removed). Every problem starts at 0 — counts are never
   invented or bought.
-- **Report a problem:** use the form on the board (problem, country >
-  city > area, category > sub-category from the taxonomy, who feels
-  it). Copy the ready text or send the prefilled GitHub issue.
+- **Report a problem:** use the form on the board (problem, country, city/
+  area detail for the description, category, who feels it, verified news
+  link). Copy the ready text or send the prefilled GitHub issue. It joins
+  the monthly queue: 100 reviewed per month, moderation on the 1st.
 - **Submit a solution:** use the form on the notice (alias, handler,
   text). Same copy-or-issue flow.
 

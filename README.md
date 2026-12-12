@@ -10,8 +10,8 @@ the solutions. A problem with no solution pinned yet is an open
 opportunity — a customer need nobody is serving.
 
 **Pilot:** 40 problems across 23 countries, 39 solutions pinned. Problems are
-filed in an ordered taxonomy — **Country > City > Area** and
-**Category > Sub-category** (see `data/taxonomy.json`) — and similar
+filed by **country** (the main filter; city/area detail lives in the
+description) and **category** (see `data/taxonomy.json`) — and similar
 problems are linked across countries (`related_problems`). A solution that
 copies a fix proven elsewhere links back with `based_on` (e.g. Jakarta
 traffic copies London's congestion charge, Singapore's road pricing and
@@ -24,6 +24,34 @@ Problems with a scarce supply of solutions also carry a **business idea**
 — honest and plausible, no invented market numbers. BinCheck AU (Australia, "Which bin does this go in?") is the
 worked example of a community solution already proven in part.
 
+## Staying small on purpose (the operating model)
+
+This board is deliberately small and simple, so a few volunteers can run it
+well for years — open source (MIT), with ads (AdSense) as the intended way to
+cover its small costs, not growth at any price.
+
+- **Country is the main filter.** Visitors pick a country and see its
+  problems. The city, neighbourhood, market, or route is written inside each
+  problem's description — contributors do not file into a complicated
+  country > city > area tree. Even the smallest social problem is still
+  recorded, under its country. (Older pilot entries keep their city/area
+  fields in the data; they show in the description, not as filters.)
+- **At most 100 submissions reviewed per month.** Anyone can submit a
+  problem (with a verified news link) or a text-only solution. Up to 100
+  submissions are reviewed each month; anything beyond that waits in the
+  queue for the next month, in order. Nothing is thrown away for arriving
+  late.
+- **Moderation once a month, on the 1st.** The moderator reviews the queue
+  and announces the result on the board: how many came in, how many were
+  pinned, how many were turned down, and why. The community can propose,
+  flag, and vote — "I feel this too" is a signal of how widely a problem is
+  felt, never proof that a claim is true. The final decision is the
+  moderator's.
+- **The anti-fitnah rule does not shrink.** Only problems based on verified
+  news media are pinned, with attribution and a checkable link (outlet,
+  article title, date). No campaigning, no candidate or party names, right
+  of reply for anyone mentioned, moderation before anything appears.
+
 ## How a solution gets pinned (text only, no backend)
 
 1. Open any problem notice on the board.
@@ -32,8 +60,11 @@ worked example of a community solution already proven in part.
    if you like. No uploads, no photos, no account.
 3. **Copy ready text** puts a formatted proposal on your clipboard — paste it
    anywhere. **Send via GitHub issue** opens a prefilled issue in the repo.
-4. A maintainer reviews it and pins accepted solutions onto the notice with a
-   status: `Proposed`, `In progress`, or `Proven`.
+4. It joins the monthly queue: at most 100 submissions are reviewed per
+   month, moderation happens on the 1st, and extras queue for the next
+   month. The moderator pins accepted solutions onto the notice with a
+   status: `Proposed`, `In progress`, or `Proven`, and announces how many
+   came in, were pinned, or were turned down and why.
 
 The site is fully static (GitHub Pages friendly). There is no server and no
 database; the board itself is the open data file.
@@ -49,15 +80,17 @@ push this folder to a repo, enable Pages on the main branch.
 
 ## Structure
 - `index.html` — the noticeboard
-- `graf.html` + `assets/graph.js` — Obsidian-style graph view: problems,
-  solutions, handlers, countries and categories as connected dots.
-  Pulsing red problems have no solution yet (open opportunities);
-  click any dot for its notice. Pure canvas, no library.
+- `graf.html` + `assets/graph.js` — simple mind-map view: pick one problem
+  (filter by country), its solutions circle it, the same problem in other
+  countries sits on the outer ring. Red = no solution yet (open
+  opportunity). Pure canvas, no library.
+- `robots.txt`, `sitemap.xml`, `favicon.svg` — search-engine basics pointing
+  at the live GitHub Pages address.
 - `assets/style.css`, `assets/app.js` — no framework, no build step
 - `data/problems.json` — all problems and their pinned solutions, open data
-- `data/taxonomy.json` — the ordered lists: Country > City > Area,
-  Category > Sub-category, handlers, statuses, link fields. Pick from it;
-  do not invent spellings
+- `data/taxonomy.json` — the ordered lists: countries, categories,
+  handlers, statuses, link fields. Country is the main filter; pick from
+  the lists, do not invent spellings
 - `preview.html` — standalone single-file preview (regenerate after edits:
   inline the CSS, the JSON as `window.PROBLEMS`, and `app.js` into index.html)
 
@@ -67,9 +100,10 @@ Add one object to `data/problems.json` with: `id`, `title`, `place`,
 `evidence`, `existing`, `gap`, `idea`, `status` (`Open` or
 `Partially solved`), `source` (link or empty), `related_problems` (ids of
 the same problem in other places), and `solutions` (start with `[]`).
-Pick `city`/`area` and `subcategory` from `data/taxonomy.json`; leave `city`
-empty if you do not know it — never guess. To propose a new sub-category
-or city, open an issue first so the list stays ordered. Honest evidence only — no invented
+`country` is the filing that matters; write the city/area detail in
+`place`/the description (leave it empty if you do not know it — never
+guess). New submissions join the monthly queue (100 reviewed per month,
+moderation on the 1st). Honest evidence only — no invented
 statistics. Then open a pull request.
 
 ## Contribute a solution (text only)
