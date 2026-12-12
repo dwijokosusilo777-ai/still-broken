@@ -6,9 +6,23 @@ prefilled GitHub issue.
 
 ## Pin a problem
 Add one object to `data/problems.json`: a real, everyday problem — title,
-place, country, category, who it hurts, how often, honest evidence, what
-exists now, the gap, a fix a local could build, status (`Open` /
-`Partially solved`), source link or empty, and `"solutions": []`.
+place, who it hurts, how often, honest evidence, what exists now, the gap,
+a fix a local could build, status (`Open` / `Partially solved`), source
+link or empty, and `"solutions": []`.
+
+File it in the ordered taxonomy (`data/taxonomy.json`) — pick, do not invent:
+
+- **Location: Country > City > Area.** `country` always; `city` only if you
+  know the named city/town (else `""` — never guess); `area` is the
+  neighbourhood, market, office, route, or `Citywide`.
+- **Category > Sub-category.** e.g. `Transport > Congestion`,
+  `Waste > Which bin`. Use the exact spelling from the taxonomy.
+- **New sub-category or city?** Open an issue proposing it first, with one
+  real problem that needs it. Maintainers add it to `taxonomy.json` so the
+  board stays ordered instead of sprouting near-duplicates.
+- **Same problem elsewhere?** Link it: `"related_problems": ["p38"]` —
+  ideally the same problem in another country, so citizens and businesses
+  can see how it was handled there.
 
 ## Pin a solution
 Use the "Propose a solution" form on the problem's notice, or add one object
@@ -18,7 +32,8 @@ to its `solutions` list by pull request:
 { "text": "One or two plain sentences. What happens, who does it, how often.",
   "handler": "Government | Private | Community",
   "status": "Proposed | In progress | Proven",
-  "by": "name or alias (optional)" }
+  "by": "name or alias (optional)",
+  "based_on": "p38#0 (optional — copies solution 0 of problem p38)" }
 ```
 
 - Pick the handler who can actually do it: **Government** (council, agency,
@@ -26,6 +41,10 @@ to its `solutions` list by pull request:
   **Community** (neighbours, volunteers, associations).
 - Mark `Proven` only if it already works somewhere — name the place.
   `In progress` means someone is really building or doing it now.
+- Copying a fix from another country is encouraged — that is the point of
+  the board. Link it with `based_on` (e.g. Jakarta traffic based on
+  London `p38#0`, Bogotá `p39#0`, Singapore `p40#0`) and say honestly what
+  must change locally. Proven there is not proven here.
 - Keep it small and local enough to start this month.
 
 ## House rules (both)

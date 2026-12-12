@@ -90,3 +90,11 @@ footer{margin-top:60px;border-top:6px solid var(--ink);padding-top:18px;line-hei
 .panel-item{margin:8px 0}
 .needs-tag{font-family:"Space Mono",monospace;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--red);border:2px dashed var(--red);padding:2px 7px}
 .graph-jump{text-decoration:none;display:inline-block}
+
+/* taxonomy paths + cross-country links */
+.basedon{font-family:"Space Mono",monospace;font-size:12.5px;background:#f7e8c8;border-left:4px solid var(--red);padding:7px 9px;margin:8px 0}
+.related{font-size:14px;line-height:1.7}.related span{color:#6b5a3e;font-family:"Space Mono",monospace;font-size:12px}
+.graph-filters{margin-top:14px}
+.controls{flex-wrap:wrap}
+
+.caption{font-size:15.5px;line-height:1.65;background:var(--card);border:2px dashed var(--ink);padding:11px 13px;margin:12px 0}

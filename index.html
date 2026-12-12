@@ -5,12 +5,14 @@
 <div class="topbar"><span>Vol. 1 · Pilot edition</span><span>Everyday problems, worldwide</span><span>Open source · MIT</span></div>
 <header class="mast"><div class="kicker">The community noticeboard</div><h1>Still <span class="red">Broken</span></h1>
 <p class="standfirst">Not billion-dollar problems. The daily ones: the bin, the bus, the queue, the water, the price of rice. <strong>Citizens</strong> pin the problems they keep complaining about; <strong>businesses, government and community</strong> take the solutions, in plain text. A problem with no solution pinned yet is an open opportunity — a customer need nobody is serving.</p>
-<div class="stamps"><span class="stamp">Open source</span><span class="stamp teal">36 problems pinned</span><span class="stamp blue">29 solutions proposed</span></div></header>
+<div class="stamps"><span class="stamp">Open source</span><span class="stamp teal">40 problems pinned</span><span class="stamp blue">39 solutions proposed</span></div></header>
 <nav class="graph-nav"><a class="on" href="index.html">Noticeboard</a><a href="graf.html">Graph · problems ↔ solutions</a></nav>
 <div class="rule"></div>
 <section class="controls"><div><label for="q">Search the board</label><input id="q" type="search" placeholder="bin, queue, water, rent…"></div>
 <div><label for="country">Country</label><select id="country"><option value="">All countries</option></select></div>
+<div><label for="city">City (in that country)</label><select id="city"><option value="">All cities</option></select></div>
 <div><label for="category">Category</label><select id="category"><option value="">All categories</option></select></div>
+<div><label for="subcategory">Sub-category</label><select id="subcategory"><option value="">All sub-categories</option></select></div>
 <div><label for="status">Problem status</label><select id="status"><option value="">Any status</option></select></div>
 <div><label for="handler">Solution handled by</label><select id="handler"><option value="">Anyone</option><option>Government</option><option>Private</option><option>Community</option><option value="__none">No solution yet</option></select></div></section>
 <section class="how">
@@ -19,6 +21,6 @@
 <div class="step"><b>3</b><h3>Send it in</h3><p>Copy the ready text, or send it as a GitHub issue with one click. A maintainer pins accepted solutions onto the notice, marked Proposed, In progress, or Proven.</p></div>
 </section>
 <p class="count" id="count"></p><main class="board" id="board"></main><p class="empty" id="empty">Nothing pinned matches. Try fewer filters — or pin this problem yourself.</p>
-<section class="notice"><h2>Pin a problem, or pin the fix</h2><p>This board is open source and runs on text alone. <strong>Problems:</strong> add one entry to <code>data/problems.json</code> — title, place, who it hurts, how often, honest evidence, what exists, and the gap. <strong>Solutions:</strong> use the form on any notice, or add a text entry to that problem's <code>solutions</code> list with its handler (Government / Private / Community) and status. No invented statistics. Open a pull request or a GitHub issue — or copy the whole board and start your own town's.</p></section>
+<section class="notice"><h2>Pin a problem, or pin the fix</h2><p>This board is open source and runs on text alone. <strong>Problems:</strong> add one entry to <code>data/problems.json</code> — title, country &gt; city &gt; area and category &gt; sub-category picked from <code>data/taxonomy.json</code> (do not invent spellings), who it hurts, how often, honest evidence, what exists, and the gap. <strong>Solutions:</strong> use the form on any notice, or add a text entry to that problem's <code>solutions</code> list with its handler (Government / Private / Community) and status. Copying a fix that works in another country? Link it: <code>related_problems</code> on the problem and <code>based_on: "p38#0"</code> on the solution — e.g. Jakarta traffic copies London, Singapore and Bogotá. No invented statistics. Open a pull request or a GitHub issue — or copy the whole board and start your own town's.</p></section>
 <footer><strong>Still Broken — Everyday Problems Atlas.</strong> A pilot. Entries are qualitative and honest about evidence; where no verified figure exists, none is claimed. Code and data under the MIT licence. Built to be copied by any town, school, or neighbourhood.</footer>
 </div><script src="assets/app.js"></script></body></html>

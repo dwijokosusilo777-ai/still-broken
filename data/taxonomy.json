@@ -1,0 +1,135 @@
+{
+ "version": 1,
+ "note": "Pick from these lists. Do not invent a new sub-category or city spelling in a problem entry — propose it first (see CONTRIBUTING.md).",
+ "locations": {
+  "rule": "Country > City > Area. City is the named city/town if known, else empty. Area is the neighbourhood, market, office, route or 'citywide'. Never guess a city.",
+  "countries": {
+   "Australia": {},
+   "Bangladesh": {},
+   "Brazil": {},
+   "Canada": {},
+   "Colombia": {
+    "Bogotá": [
+     "TransMilenio trunk corridors"
+    ]
+   },
+   "Egypt": {},
+   "Germany": {},
+   "India": {},
+   "Indonesia": {
+    "Jakarta & Bekasi": [
+     "Traditional markets",
+     "Flood-prone streets"
+    ],
+    "Jakarta": [
+     "Citywide, main corridors"
+    ]
+   },
+   "Japan": {},
+   "Kenya": {},
+   "Mexico": {},
+   "Morocco": {},
+   "Nigeria": {},
+   "Pakistan": {},
+   "Peru": {},
+   "Philippines": {},
+   "Singapore": {
+    "Singapore": [
+     "Expressways and central area gantries"
+    ]
+   },
+   "South Africa": {},
+   "Thailand": {},
+   "United Kingdom": {
+    "London": [
+     "Central London charging zone"
+    ]
+   },
+   "United States": {},
+   "Vietnam": {}
+  }
+ },
+ "categories": {
+  "Waste": [
+   "Which bin",
+   "Collection missed",
+   "Bin day & schedule",
+   "Recycling drop-off"
+  ],
+  "Food & Prices": [
+   "Market prices",
+   "Cooking fuel",
+   "Food access"
+  ],
+  "Transport": [
+   "Congestion",
+   "Public transport times",
+   "Stops & routes",
+   "Roadworks",
+   "Parking"
+  ],
+  "Water & Power": [
+   "Drinking water",
+   "Water supply",
+   "Power cuts",
+   "Brown water"
+  ],
+  "Housing": [
+   "Rent listings",
+   "Finding tradespeople",
+   "Repairs"
+  ],
+  "Documents": [
+   "Queues & appointments",
+   "Lost documents",
+   "Fees & forms"
+  ],
+  "Health": [
+   "Clinics & doctors",
+   "Medicine stock",
+   "Hospital queues",
+   "Elderly care",
+   "Mobility aids"
+  ],
+  "School": [
+   "School fees",
+   "Dates & closures",
+   "Childcare",
+   "Homework help"
+  ],
+  "Weather": [
+   "Flooding",
+   "Heat",
+   "Drains before rain"
+  ],
+  "Safety": [
+   "Street lighting",
+   "Scams",
+   "Road safety"
+  ],
+  "Money": [
+   "Mobile money",
+   "Funeral costs",
+   "Fees & charges"
+  ],
+  "Work": [
+   "Wages & hours",
+   "Market stalls",
+   "Permits & pitches"
+  ]
+ },
+ "handlers": [
+  "Government",
+  "Private",
+  "Community"
+ ],
+ "solution_status": [
+  "Proposed",
+  "In progress",
+  "Proven"
+ ],
+ "links": {
+  "related_problems": "ids of similar problems, ideally in another country, e.g. [\"p38\"]",
+  "based_on": "on a solution: \"p38#0\" = this solution copies/adapts solution 0 of problem p38. Say what must change locally."
+ }
+}
