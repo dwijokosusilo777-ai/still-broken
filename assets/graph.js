@@ -14,7 +14,7 @@ var canvas=document.getElementById('graph'); if(!canvas)return;
 var ctx=canvas.getContext('2d');
 var panel=document.getElementById('panel');
 var listEl=document.getElementById('problem-list');
-var COL={ink:'#1c1710',red:'#b5341c',paper:'#f3ead3',card:'#fffaf0',soft:'#6b5a3e'};
+var COL={ink:'#f2f4f7',red:'#f4c542',paper:'#070707',card:'#15171c',soft:'#c9ced6'};
 var HANDLER_WORD={Government:'Government',Private:'A business',Community:'Community'};
 function esc(s){return String(s||'').replace(/[&<>\"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function trunc(s,n){s=String(s||'');return s.length>n?s.slice(0,n-1)+'…':s}
@@ -99,7 +99,7 @@ function drawCard(c,t){
   var lift=hover?3:0, grow=hover?1.045:1;
   var w=c.w*grow,h=c.h*grow,x=c.x-w/2,y=c.y-h/2-lift;
   // paper shadow, like a notice pinned on the board
-  ctx.fillStyle='rgba(28,23,16,0.85)';
+  ctx.fillStyle='rgba(0,0,0,0.85)';
   roundRect(x+4,y+5,w,h,7);ctx.fill();
   var isCentre=c.kind==='centre';
   ctx.fillStyle=needs?COL.red:(isCentre?COL.ink:COL.card);
@@ -116,9 +116,9 @@ function drawCard(c,t){
   if(c.kind==='solution'){
     var s=c.solution;
     ctx.fillStyle=COL.ink;
-    ctx.font='700 10.5px "Space Mono",monospace';
+    ctx.font='700 10.5px Inter,system-ui,sans-serif';
     ctx.fillText((HANDLER_WORD[s.handler]||s.handler).toUpperCase()+' · '+s.status.toUpperCase(),c.x,y+8);
-    ctx.font='600 12.5px "Libre Franklin",sans-serif';
+    ctx.font='600 12.5px Inter,system-ui,sans-serif';
     wrap(s.text,26,2).forEach(function(line,i){ctx.fillText(line,c.x,y+25+i*15)});
     if(c.index===pickedSolution){
       ctx.strokeStyle=COL.ink;ctx.lineWidth=2;ctx.setLineDash([4,4]);
@@ -127,14 +127,14 @@ function drawCard(c,t){
     return;
   }
   // problem cards: centre and outer ring share one look
-  ctx.fillStyle=onDark?'#fffaf0':COL.ink;
-  ctx.font=(isCentre?'700 15px':'700 12.5px')+' "Libre Franklin",sans-serif';
+  ctx.fillStyle=onDark?'#171717':COL.ink;
+  ctx.font=(isCentre?'700 15px':'700 12.5px')+' Inter,system-ui,sans-serif';
   var titleLines=wrap(p.title,isCentre?24:25,isCentre?3:2);
   var ty=c.y-(titleLines.length*(isCentre?18:15))/2-(needs?9:0);
   titleLines.forEach(function(line,i){ctx.fillText(line,c.x,ty+i*(isCentre?18:15))});
-  ctx.font='700 10.5px "Space Mono",monospace';
+  ctx.font='700 10.5px Inter,system-ui,sans-serif';
   if(needs){
-    ctx.fillStyle='#ffd9cf';
+    ctx.fillStyle='#46350d';
     ctx.fillText('NO SOLUTION YET',c.x,ty+titleLines.length*(isCentre?18:15)+3);
   }else if(!isCentre){
     ctx.fillStyle=COL.soft;
@@ -147,7 +147,7 @@ function draw(t){
   ctx.clearRect(0,0,canvas._w,canvas._h);
   var centre=cards[0]; if(!centre)return;
   // ring guides, faint, so the two rings read at a glance
-  ctx.strokeStyle='rgba(107,90,62,0.35)';ctx.lineWidth=1.4;ctx.setLineDash([3,7]);
+  ctx.strokeStyle='rgba(201,206,214,0.35)';ctx.lineWidth=1.4;ctx.setLineDash([3,7]);
   cards.slice(1).forEach(function(c){
     ctx.beginPath();
     ctx.ellipse(centre.x,centre.y,Math.abs(c.x-centre.x)||1,Math.abs(c.y-centre.y)||1,0,0,7);
@@ -156,7 +156,7 @@ function draw(t){
   ctx.setLineDash([]);
   // spokes: centre -> each solution / related problem
   cards.slice(1).forEach(function(c){
-    ctx.strokeStyle=c.kind==='solution'?'rgba(28,23,16,0.75)':'rgba(107,90,62,0.55)';
+    ctx.strokeStyle=c.kind==='solution'?'rgba(242,244,247,0.75)':'rgba(201,206,214,0.55)';
     ctx.lineWidth=c.kind==='solution'?2.2:1.5;
     ctx.setLineDash(c.kind==='related'?[2,5]:[]);
     ctx.beginPath();ctx.moveTo(centre.x,centre.y);ctx.lineTo(c.x,c.y);ctx.stroke();
@@ -179,7 +179,7 @@ function draw(t){
   });
   // ring captions, in plain words, always on the paper
   var p=centre.problem;
-  ctx.font='700 11px "Space Mono",monospace';ctx.textAlign='center';ctx.textBaseline='top';
+  ctx.font='700 11px Inter,system-ui,sans-serif';ctx.textAlign='center';ctx.textBaseline='top';
   if(!solCount(p)){
     ctx.fillStyle=COL.red;
     ctx.fillText('No solution pinned yet — this space is waiting for one.',
