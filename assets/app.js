@@ -225,11 +225,34 @@ function render(){
   ${p.source?`<p><a href="${esc(p.source)}" target="_blank" rel="noopener">Source / working example</a></p>`:''}
   ${existingHtml(p)}${businessHtml(p)}${relatedHtml(p)}${solutionsHtml(p)}${formHtml(p)}</div></article>`).join('');
 }
+/* Floating, foldable board filters: folded by default (only the Filters
+   pill shows), panel floats above the board when opened. */
+function setupBoardFilters(){
+ const dock=$('#filter-dock'),toggle=$('#board-filter-toggle'),panel=$('#board-filters'),close=$('#board-filter-close'),badge=$('#filter-active');
+ if(!dock||!toggle||!panel)return;
+ const fields=['#q','#country','#category','#status','#handler','#sort','#verified'].map(s=>$(s)).filter(Boolean);
+ function updateBadge(){
+  const n=fields.filter(el=>el.value).length;
+  if(badge){badge.hidden=!n;badge.textContent=n?n+' active':''}
+ }
+ function setOpen(open,focusToggle){
+  panel.hidden=!open;
+  toggle.setAttribute('aria-expanded',String(open));
+  if(!open&&focusToggle)toggle.focus({preventScroll:true});
+ }
+ toggle.addEventListener('click',()=>setOpen(panel.hidden));
+ if(close)close.addEventListener('click',()=>setOpen(false,true));
+ document.addEventListener('click',e=>{if(!panel.hidden&&!dock.contains(e.target))setOpen(false)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden)setOpen(false,true)});
+ fields.forEach(el=>{el.addEventListener('input',updateBadge);el.addEventListener('change',updateBadge)});
+ updateBadge();
+}
 async function init(){
  if(!DATA){const r=await fetch('data/problems.json');DATA=(await r.json()).problems}
  if(!TAXONOMY){try{const tr=await fetch('data/taxonomy.json');TAXONOMY=await tr.json()}catch(e){}}
  fill('#country',DATA.map(p=>p.country));fill('#category',DATA.map(p=>p.category));fill('#status',DATA.map(p=>p.status));
  setupReportForm();
+ setupBoardFilters();
  ['#q','#country','#category','#status','#handler','#sort','#verified'].forEach(s=>{const el=$(s);if(el)el.addEventListener('input',render)});render();openFromHash();
 }
 init();
