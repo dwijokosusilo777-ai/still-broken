@@ -8,10 +8,11 @@
  "monthly_review_cap": 100,
  "rule": "AI screens, moderator decides once a month on the 1st, at most 100 reviewed per month; extras wait, nothing is lost.",
  "counts": {
-  "screened": 108
+  "screened": 209,
+  "rejected": 2
  },
- "total_received": 108,
+ "total_received": 211,
  "by_source": {
-  "daily-catalogue": 108
+  "daily-catalogue": 211
  }
 }
