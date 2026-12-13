@@ -27,7 +27,8 @@ function show(d,e,pin){
   preview.innerHTML='<button type="button" class="close" aria-label="Close preview">×</button><div class="num">N° '+String(d.n).padStart(2,'0')+' · '+esc(d.country.toUpperCase())+' · '+d.count+' PROBLEM'+(d.count>1?'S':'')+'</div>'+
    '<h2>'+esc(d.title)+'</h2><p>'+esc(d.who)+'</p>'+
    '<span class="badge '+(d.has?'has':'open')+'">'+(d.has?'✓ Already solving this'+(d.service?': '+esc(d.service):''):'● Open gap — nobody mapped yet')+'</span>'+voteLine(d)+
-   '<a class="open-board" href="#notice-'+esc(d.id)+'">Open on the board ↓</a>';
+   '<a class="open-board" href="#notice-'+esc(d.id)+'">Open on the board ↓</a>'+
+   (window.SEO_LINKS&&SEO_LINKS[d.id]?'<a class="open-board" href="'+SEO_LINKS[d.id]+'">Problem page →</a>':'');
   preview.classList.add('show');
   var r=home.getBoundingClientRect();
   if(r.width>760){

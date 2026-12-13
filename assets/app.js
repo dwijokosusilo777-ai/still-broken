@@ -213,7 +213,7 @@ function render(){
  $('#empty').style.display=list.length?'none':'block';
  $('#board').innerHTML=list.map(p=>`<article class="card" id="notice-${p.id}">
   <span class="cat">${esc(catPath(p))}</span><span class="status ${p.status==='Partially solved'?'part':''}">${esc(p.status)}</span>
-  <h2>${esc(p.title)}</h2><div class="place">${esc(locPath(p))}</div>${sourceLabel(p)}
+  <h2>${window.SEO_LINKS&&SEO_LINKS[p.id]?`<a href="${SEO_LINKS[p.id]}" style="color:inherit;text-decoration:none">${esc(p.title)}</a>`:esc(p.title)}</h2><div class="place">${esc(locPath(p))}</div>${sourceLabel(p)}
   <p class="meta"><strong>Who:</strong> ${esc(p.who)}<br><strong>How often:</strong> ${esc(p.frequency)}</p>
   <p class="gap"><strong>The gap:</strong> ${esc(p.gap)}</p>
   <p class="idea"><strong>A fix a local could build:</strong> ${esc(p.idea)}</p>
@@ -221,6 +221,7 @@ function render(){
   ${existingLine(p)}
   ${voteHtml(p)}
   <button class="toggle" onclick="this.nextElementSibling.classList.toggle('open')">Read the notice · solutions</button>
+  ${window.SEO_LINKS&&SEO_LINKS[p.id]?`<a class="toggle ghost" style="text-decoration:none;display:inline-block" href="${SEO_LINKS[p.id]}">Problem page →</a>`:''}
   <div class="detail">${sourceDetail(p)}<h3>Evidence</h3><p>${esc(p.evidence)}</p><h3>What exists now</h3><p>${esc(p.existing)}</p>
   ${p.source?`<p><a href="${esc(p.source)}" target="_blank" rel="noopener">Source / working example</a></p>`:''}
   ${existingHtml(p)}${businessHtml(p)}${relatedHtml(p)}${solutionsHtml(p)}${formHtml(p)}</div></article>`).join('');

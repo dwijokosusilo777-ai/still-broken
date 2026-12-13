@@ -1,0 +1,723 @@
+#!/usr/bin/env python3
+"""Generate StillProblem SEO pages from data/problems.json.
+
+One data file, four kinds of page (see the SEO plan):
+  /problem/<slug>/     one page per problem
+  /country/<slug>/     one page per country
+  /category/<slug>/    one page per category
+  /opportunities/      problems with no existing service mapped yet
+  /solutions/          services already solving a mapped problem
+plus hub pages (/problem/, /country/, /category/), an updated
+sitemap.xml, assets/seo-links.js for the board/globe, and a crawlable
+browse section on the homepage.
+
+Run after every moderation round, when data/problems.json changes:
+  python3 tools/generate_seo_pages.py
+
+Nothing here invents content: every sentence comes from the data file.
+Slugs are title + country and stay stable; a later duplicate gets its
+problem id appended instead of moving an existing page.
+"""
+import html
+import json
+import re
+import shutil
+import unicodedata
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+BASE = "https://stillproblem.my.id"
+OG_IMAGE = f"{BASE}/assets/stillproblem-share-globe.png"
+GENERATED_DIRS = ["problem", "country", "category", "opportunities", "solutions"]
+
+
+def esc(value):
+    return html.escape(str(value or ""), quote=True)
+
+
+def slugify(text):
+    text = unicodedata.normalize("NFKD", str(text)).encode("ascii", "ignore").decode()
+    text = text.lower().replace("&", " and ").replace("'", "")
+    return re.sub(r"[^a-z0-9]+", "-", text).strip("-") or "page"
+
+
+def clip(text, limit=158):
+    text = re.sub(r"\s+", " ", str(text or "")).strip()
+    if len(text) <= limit:
+        return text
+    return text[: limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
+
+
+def vote_numbers(p):
+    agree = p.get("votes_agree")
+    if not isinstance(agree, (int, float)):
+        agree = p.get("votes") or 0
+    disagree = p.get("votes_disagree")
+    if not isinstance(disagree, (int, float)):
+        disagree = 0
+    agree, disagree = max(0, int(agree)), max(0, int(disagree))
+    total = agree + disagree
+    agree_pct = round(agree / total * 100) if total else 0
+    return agree, disagree, total, agree_pct, (100 - agree_pct if total else 0)
+
+
+def place_of(p):
+    return ", ".join(x for x in [p.get("place"), p.get("country")] if x)
+
+
+def loc_path(p):
+    return " › ".join(x for x in [p.get("country"), p.get("city"), p.get("area")] if x)
+
+
+def cat_path(p):
+    return p["category"] + (" › " + p["subcategory"] if p.get("subcategory") else "")
+
+
+def handler_class(handler):
+    return {"Government": "gov", "Private": "priv"}.get(handler, "comm")
+
+
+class Site:
+    def __init__(self, data):
+        self.data = data
+        self.problems = data["problems"]
+        self.updated = str(data.get("updated") or "2026-12-13")[:10]
+        self.by_id = {p["id"]: p for p in self.problems}
+        self.problem_slug = {}
+        used = set()
+        for p in sorted(self.problems, key=lambda x: x["id"]):
+            slug = slugify(f"{p['title']} {p['country']}")
+            if slug in used:
+                slug = f"{slug}-{slugify(p['id'])}"
+            used.add(slug)
+            self.problem_slug[p["id"]] = slug
+        self.countries = sorted({p["country"] for p in self.problems})
+        self.categories = sorted({p["category"] for p in self.problems})
+        self.country_slug = {c: slugify(c) for c in self.countries}
+        self.category_slug = {c: slugify(c) for c in self.categories}
+        self.by_country = defaultdict(list)
+        self.by_category = defaultdict(list)
+        for p in self.problems:
+            self.by_country[p["country"]].append(p)
+            self.by_category[p["category"]].append(p)
+        self.mapped = [p for p in self.problems if p.get("existing_solutions")]
+        self.gaps = [p for p in self.problems if not p.get("existing_solutions")]
+        self.urls = []  # (path, priority) for the sitemap
+
+    def problem_url(self, p):
+        return f"/problem/{self.problem_slug[p['id']]}/"
+
+    def country_url(self, country):
+        return f"/country/{self.country_slug[country]}/"
+
+    def category_url(self, category):
+        return f"/category/{self.category_slug[category]}/"
+
+    # ---------- shared page furniture ----------
+    def head(self, title, description, path, jsonld=None):
+        url = BASE + path
+        ld = ""
+        if jsonld:
+            ld = ('<script type="application/ld+json">'
+                  + json.dumps(jsonld, ensure_ascii=False) + "</script>")
+        return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)}</title><meta name="description" content="{esc(description)}">
+<link rel="canonical" href="{esc(url)}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="StillProblem">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(description)}">
+<meta property="og:url" content="{esc(url)}">
+<meta property="og:image" content="{OG_IMAGE}">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="StillProblem globe atlas of everyday problems">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(description)}">
+<meta name="twitter:image" content="{OG_IMAGE}">
+<meta name="twitter:image:alt" content="StillProblem globe atlas of everyday problems">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">{ld}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css"></head><body>
+<div class="wrap seo-wrap">
+<nav class="graph-nav seo-nav" aria-label="StillProblem">
+<a href="/#globe-home">Globe</a><a href="/#noticeboard">Board</a><a href="/graf.html">Graph</a>
+<a href="/problem/">Problems</a><a href="/country/">Countries</a><a href="/category/">Categories</a>
+<a href="/opportunities/">Open gaps</a></nav>
+"""
+
+    def foot(self, extra_script=""):
+        return f"""
+<footer><strong>StillProblem — Everyday Problems Atlas.</strong>
+{len(self.problems)} everyday problems from {len(self.countries)} countries, each mapped to the
+services already solving it — or the open gap nobody has filled yet. Verified news only,
+with clear attribution. Open source, MIT licence.
+<a href="/about.html">About</a> · <a href="/privacy.html">Privacy policy</a> ·
+<a href="/contact.html">Contact</a></footer>
+</div>{extra_script}</body></html>
+"""
+
+    def write_page(self, path, title, description, body, priority, jsonld=None,
+                   extra_script=""):
+        """path like /problem/<slug>/ -> problem/<slug>/index.html"""
+        rel = path.strip("/")
+        target = ROOT / rel / "index.html" if rel else ROOT / "index.html"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(self.head(title, description, path, jsonld) + body
+                          + self.foot(extra_script), encoding="utf-8")
+        self.urls.append((path, priority))
+
+    def badges(self, p):
+        mapped = bool(p.get("existing_solutions"))
+        parts = [
+            f'<span class="seo-badge">{esc(p["status"])}</span>',
+            ('<span class="seo-badge green">Already solving this</span>' if mapped
+             else '<span class="seo-badge amber">Open gap — no service mapped yet</span>'),
+        ]
+        if p.get("news_verified") and p.get("source_media"):
+            m = p["source_media"]
+            parts.append(f'<span class="seo-badge green">Verified news · '
+                         f'{esc(m.get("outlet"))}, {esc(m.get("date"))}</span>')
+        else:
+            parts.append('<span class="seo-badge amber">Not yet news-verified</span>')
+        return '<div class="seo-badges">' + "".join(parts) + "</div>"
+
+    def vote_box(self, p):
+        agree, disagree, total, agree_pct, disagree_pct = vote_numbers(p)
+        meta = (f"{agree} agree · {disagree} disagree · {total} "
+                f"voter{'s' if total != 1 else ''} shown" if total
+                else "No votes yet · 0 voters shown")
+        return f"""
+<div class="vote-box" data-vote-problem="{esc(p['id'])}"
+ data-votes-agree="{agree}" data-votes-disagree="{disagree}"
+ data-problem-title="{esc(p['title'])}" data-problem-place="{esc(place_of(p))}"
+ data-problem-category="{esc(cat_path(p))}">
+ <div class="vote-question">Do you feel this problem too?</div>
+ <div class="vote-row" role="group" aria-label="Vote on this problem">
+  <button type="button" class="vote-btn agree" data-vote-choice="agree" aria-pressed="false">I feel this too</button>
+  <button type="button" class="vote-btn disagree" data-vote-choice="disagree" aria-pressed="false">I don't feel this</button>
+ </div>
+ <div class="vote-result">
+  <div class="vote-pcts"><span class="agree-pct">{agree_pct}% agree</span>
+  <span class="disagree-pct">{disagree_pct}% disagree</span></div>
+  <div class="vote-bar" aria-hidden="true"><span class="agree-bar" style="width:{agree_pct}%"></span><span class="disagree-bar" style="width:{disagree_pct}%"></span></div>
+  <div class="vote-meta">{esc(meta)} <span>(public recorded votes + your browser)</span></div>
+ </div>
+ <div class="vote-actions"><a class="vote-note" href="#" data-vote-record>Choose above, then record it on GitHub</a></div>
+</div>"""
+
+    def cta_row(self, p=None):
+        submit = f"/#notice-{p['id']}" if p else "/#report"
+        return f"""
+<div class="seo-cta">
+ <a href="{esc(submit)}">Submit a solution</a>
+ <a class="ghost" href="/#report">Submit your problem</a>
+ <a class="ghost" href="/#globe-home">See the globe</a>
+</div>
+<p class="seo-meta">It's my problem, then submit yours.</p>"""
+
+    def problem_item(self, p, show_country=True):
+        agree, disagree, total, agree_pct, _ = vote_numbers(p)
+        mapped = bool(p.get("existing_solutions"))
+        status = ("Already solving this" if mapped else "Open gap")
+        vote = f" · {agree_pct}% agree ({total} voters shown)" if total else " · no votes yet"
+        where = f"{place_of(p)} · " if show_country else ""
+        return f"""
+<article class="seo-item">
+ <div class="seo-meta">{esc(where + cat_path(p))} · {esc(status)}{esc(vote)}</div>
+ <h3><a href="{self.problem_url(p)}">{esc(p['title'])}</a></h3>
+ <p>{esc(p['gap'])}</p>
+</article>"""
+
+    def stats_row(self, problems):
+        mapped = sum(1 for p in problems if p.get("existing_solutions"))
+        gaps = len(problems) - mapped
+        verified = sum(1 for p in problems if p.get("news_verified"))
+        solutions = sum(len(p.get("solutions") or []) for p in problems)
+        cells = [(len(problems), "problems pinned"), (mapped, "with a service mapped"),
+                 (gaps, "open gaps"), (verified, "verified by news"),
+                 (solutions, "text solutions")]
+        return ('<div class="seo-stats">' + "".join(
+            f'<div class="seo-stat"><b>{n}</b><span>{esc(label)}</span></div>'
+            for n, label in cells) + "</div>")
+
+    # ---------- one page per problem ----------
+    def problem_page(self, p):
+        path = self.problem_url(p)
+        title = f"{p['title']} — {place_of(p)} | StillProblem"
+        mapped = bool(p.get("existing_solutions"))
+        description = clip(
+            f"{p['gap']} Who feels it: {p['who']}. "
+            + ("Services already solving it are mapped on this page."
+               if mapped else "No existing service is mapped yet — an open gap."))
+        related = [self.by_id[r] for r in p.get("related_problems") or []
+                   if r in self.by_id and r != p["id"]]
+        same_category = [q for q in self.by_category[p["category"]]
+                         if q["id"] != p["id"] and q not in related][:6]
+
+        existing = p.get("existing_solutions") or []
+        if existing:
+            existing_html = "".join(f"""
+  <div class="sol existing"><span class="handler {handler_class(x.get('handler'))}">{esc(x.get('handler'))}</span>
+  <span class="solstatus">{esc(x.get('status') or 'Proven')} · {esc(x.get('country'))}</span>
+  <p><a href="{esc(x.get('url'))}" target="_blank" rel="noopener"><strong>{esc(x.get('name'))}</strong></a>
+  — {esc(x.get('note'))}</p>
+  <p class="solby">Official link checked {esc(x.get('checked'))}</p></div>"""
+                                    for x in existing)
+            existing_section = f"<h2>Already solving this ({len(existing)})</h2>{existing_html}"
+        else:
+            existing_section = """<h2>Open gap — nobody mapped yet</h2>
+<p class="nosol">No SaaS, government website, or community service is mapped for this
+problem yet. That empty space is the supply gap: a business, a government desk, or a
+community group can be first. Know a service that already works? Submit its official
+link from the board — it joins the monthly moderation queue.</p>"""
+
+        solutions = p.get("solutions") or []
+        if solutions:
+            sol_html = ""
+            for s in solutions:
+                based = ""
+                if s.get("based_on"):
+                    src = self.by_id.get(str(s["based_on"]).split("#")[0])
+                    if src:
+                        based = (f'<p class="basedon">↪ Copies / adapts a fix from '
+                                 f'<a href="{self.problem_url(src)}">{esc(src["title"])}</a> '
+                                 f'({esc(loc_path(src))}) — check what must change locally.</p>')
+                sol_html += f"""
+  <div class="sol"><span class="handler {handler_class(s.get('handler'))}">{esc(s.get('handler'))}</span>
+  <span class="solstatus">{esc(s.get('status'))}</span>
+  <p>{esc(s.get('text'))}</p>{based}
+  {f'<p class="solby">— {esc(s["by"])}</p>' if s.get('by') else ''}</div>"""
+            solutions_section = f"<h2>Solutions pinned so far ({len(solutions)})</h2>{sol_html}"
+        else:
+            solutions_section = """<h2>Solutions pinned so far</h2>
+<p class="nosol">None yet. This notice is waiting for its first fix — yours could be
+it, in plain text.</p>"""
+
+        business = p.get("business_idea")
+        business_section = ""
+        if business:
+            business_section = f"""
+<section class="seo-panel biz"><h2>Business opportunity — the supply gap</h2>
+<p><strong>What is scarce / not built yet:</strong> {esc(business.get('gap'))}</p>
+<p><strong>Who would pay:</strong> {esc(business.get('customer'))}</p>
+<p><strong>How it makes money:</strong> {esc(business.get('monetisation'))}</p>
+<p class="seo-meta">No market size is claimed here; the gap, the customer, and the
+monetisation are stated plainly so a local builder can judge them.</p></section>"""
+
+        media = p.get("source_media")
+        if p.get("news_verified") and media and media.get("url"):
+            source_section = f"""<h2>News source</h2>
+<p>According to <strong>{esc(media.get('outlet'))}</strong>, {esc(media.get('date'))}:
+<a href="{esc(media.get('url'))}" target="_blank" rel="noopener">{esc(media.get('title'))}</a>
+(Tier {esc(media.get('tier') or 2)}). This board states only what that report said,
+with attribution; it adds no accusation of its own. Anyone mentioned may pin a reply
+or solution on this notice.</p>"""
+        else:
+            source_section = """<h2>News source</h2>
+<p><strong>Not yet news-verified</strong> — this pilot entry came from observation,
+not verified news. It is kept honestly and must not contain accusations against any
+named party. Found a verified news report about it? Submit it with the link so it
+can be verified.</p>"""
+        if p.get("source"):
+            source_section += (f'<p><a href="{esc(p["source"])}" target="_blank" '
+                               f'rel="noopener">Source / working example</a></p>')
+
+        related_section = ""
+        if related:
+            related_section = ("<h2>Same problem, other places</h2>"
+                               '<div class="seo-list">'
+                               + "".join(self.problem_item(q) for q in related) + "</div>")
+        category_section = ""
+        if same_category:
+            category_section = (f"<h2>More {esc(p['category'].lower())} problems</h2>"
+                                '<div class="seo-list">'
+                                + "".join(self.problem_item(q) for q in same_category)
+                                + "</div>")
+
+        jsonld = {
+            "@context": "https://schema.org", "@type": "WebPage",
+            "name": title, "description": description, "url": BASE + path,
+            "isPartOf": {"@type": "WebSite", "name": "StillProblem",
+                         "url": BASE + "/"},
+            "about": {"@type": "Thing", "name": p["title"]},
+            "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "StillProblem",
+                 "item": BASE + "/"},
+                {"@type": "ListItem", "position": 2, "name": p["country"],
+                 "item": BASE + self.country_url(p["country"])},
+                {"@type": "ListItem", "position": 3, "name": p["title"],
+                 "item": BASE + path}]},
+        }
+        body = f"""
+<p class="seo-crumb"><a href="/">StillProblem</a> ›
+<a href="{self.country_url(p['country'])}">{esc(p['country'])}</a> ›
+<a href="{self.category_url(p['category'])}">{esc(p['category'])}</a> › {esc(p['title'])}</p>
+<main>
+<section class="seo-hero">
+ <div class="kicker">{esc(loc_path(p))} · {esc(cat_path(p))}</div>
+ <h1>{esc(p['title'])}</h1>
+ {self.badges(p)}
+ <p class="seo-lede">{esc(p['gap'])}</p>
+ {self.vote_box(p)}
+ {self.cta_row(p)}
+</section>
+<div class="seo-grid">
+ <section class="seo-panel"><h2>Who feels it</h2>
+  <p>{esc(p['who'])}</p>
+  <h3>How often</h3><p>{esc(p['frequency'])}</p>
+  <h3>Where</h3><p>{esc(loc_path(p))}</p></section>
+ <section class="seo-panel"><h2>Evidence</h2><p>{esc(p['evidence'])}</p>
+  <h3>What exists now</h3><p>{esc(p['existing'])}</p></section>
+ <section class="seo-panel"><h2>The gap</h2><p>{esc(p['gap'])}</p>
+  <h3>A fix a local could build</h3><p>{esc(p['idea'])}</p></section>
+</div>
+<section class="seo-panel">{existing_section}</section>
+<section class="seo-panel">{solutions_section}</section>
+{business_section}
+<section class="seo-panel">{source_section}</section>
+<section class="seo-panel">{related_section}{category_section}
+ <div class="seo-links">
+  <a href="{self.country_url(p['country'])}">All problems in {esc(p['country'])}</a>
+  <a href="{self.category_url(p['category'])}">All {esc(p['category'].lower())} problems</a>
+  <a href="/opportunities/">Open gaps worldwide</a>
+  <a href="/#notice-{esc(p['id'])}">Open this notice on the board</a>
+ </div>
+ {self.cta_row(p)}
+</section>
+</main>"""
+        self.write_page(path, title, description, body, "0.8", jsonld,
+                        '<script src="/assets/problem-vote.js"></script>')
+
+    # ---------- country / category listing pages ----------
+    def listing_page(self, kind, name, problems, path):
+        mapped = [p for p in problems if p.get("existing_solutions")]
+        gaps = [p for p in problems if not p.get("existing_solutions")]
+        if kind == "country":
+            title = f"Everyday problems in {name} | StillProblem"
+            description = clip(
+                f"{len(problems)} everyday problems pinned in {name}: "
+                f"{len(mapped)} with a service already solving them, "
+                f"{len(gaps)} open gaps nobody has filled yet. Vote, submit "
+                f"a problem, or take a solution.")
+            lede = (f"Everyday problems people in {name} keep complaining about, "
+                    f"pinned with verified news where available. "
+                    f"{len(mapped)} already have a government, private, or community "
+                    f"service mapped; {len(gaps)} are open gaps — a customer need "
+                    f"nobody is serving yet.")
+            other_label, others = "Other countries", [
+                (c, self.country_url(c), len(self.by_country[c]))
+                for c in self.countries if c != name]
+            cross = sorted({p["category"] for p in problems})
+            cross_links = [(c, self.category_url(c)) for c in cross]
+            cross_label = f"Categories in {name}"
+        else:
+            title = f"{name} problems worldwide | StillProblem"
+            description = clip(
+                f"{len(problems)} {name.lower()} problems across "
+                f"{len({p['country'] for p in problems})} countries: "
+                f"{len(mapped)} with a service already solving them, "
+                f"{len(gaps)} open gaps. See what one country built that "
+                f"another can copy.")
+            lede = (f"{name} problems pinned across "
+                    f"{len({p['country'] for p in problems})} countries. "
+                    f"{len(mapped)} already have a service mapped — proof a fix "
+                    f"exists somewhere; {len(gaps)} are open gaps where a local "
+                    f"builder can be first.")
+            other_label, others = "Other categories", [
+                (c, self.category_url(c), len(self.by_category[c]))
+                for c in self.categories if c != name]
+            cross = sorted({p["country"] for p in problems})
+            cross_links = [(c, self.country_url(c)) for c in cross]
+            cross_label = "Countries on this page"
+
+        def block(heading, items):
+            if not items:
+                return ""
+            return (f"<section class=\"seo-panel\"><h2>{esc(heading)} "
+                    f"({len(items)})</h2><div class=\"seo-list\">"
+                    + "".join(self.problem_item(p) for p in items) + "</div></section>")
+
+        jsonld = {
+            "@context": "https://schema.org", "@type": "ItemList",
+            "name": title, "description": description, "url": BASE + path,
+            "numberOfItems": len(problems),
+            "itemListElement": [
+                {"@type": "ListItem", "position": i + 1, "name": p["title"],
+                 "url": BASE + self.problem_url(p)}
+                for i, p in enumerate(problems)],
+        }
+        body = f"""
+<p class="seo-crumb"><a href="/">StillProblem</a> ›
+<a href="/{kind}/">{esc(kind.title() + 's' if kind == 'country' else 'Categories')}</a>
+› {esc(name)}</p>
+<main>
+<section class="seo-hero">
+ <div class="kicker">{esc(kind.title())} · StillProblem atlas</div>
+ <h1>{esc(title.split(' | ')[0])}</h1>
+ <p class="seo-lede">{esc(lede)}</p>
+ {self.stats_row(problems)}
+ {self.cta_row()}
+</section>
+{block("Open gaps — nobody mapped yet", gaps)}
+{block("Already solving this", mapped)}
+<section class="seo-panel"><h2>{esc(cross_label)}</h2>
+ <div class="seo-links">{''.join(f'<a href="{u}">{esc(n)}</a>' for n, u in cross_links)}</div>
+ <h2>{esc(other_label)}</h2>
+ <div class="seo-links">{''.join(f'<a href="{u}">{esc(n)} ({count})</a>' for n, u, count in others)}</div>
+ {self.cta_row()}
+</section>
+</main>"""
+        self.write_page(path, title, description, body, "0.7", jsonld)
+
+    # ---------- hubs, opportunities, solutions ----------
+    def hub_page(self, kind):
+        if kind == "problem":
+            path, title = "/problem/", "All everyday problems | StillProblem"
+            description = clip(
+                f"All {len(self.problems)} everyday problems pinned on StillProblem "
+                f"across {len(self.countries)} countries, each mapped to the services "
+                f"already solving it — or the open gap nobody has filled yet.")
+            lede = ("Every problem on the board, one page each: who feels it, the "
+                    "verified news behind it, the services already solving it, and "
+                    "the gap a local builder can fill.")
+            items = "".join(self.problem_item(p) for p in self.problems)
+            listing = f'<div class="seo-list">{items}</div>'
+            problems = self.problems
+        elif kind == "country":
+            path, title = "/country/", "Everyday problems by country | StillProblem"
+            description = clip(
+                f"Everyday problems in {len(self.countries)} countries, from "
+                f"{', '.join(self.countries[:4])} to {self.countries[-1]} — what is "
+                f"already solved, and where the open gaps are.")
+            lede = ("Pick a country and see its pinned problems: which already have "
+                    "a government, private, or community service mapped, and which "
+                    "are open gaps waiting for a first builder.")
+            listing = '<div class="seo-list">' + "".join(
+                f"""<article class="seo-item"><div class="seo-meta">
+{len(self.by_country[c])} problems · {sum(1 for p in self.by_country[c] if p.get('existing_solutions'))} with a service mapped ·
+{sum(1 for p in self.by_country[c] if not p.get('existing_solutions'))} open gaps</div>
+<h3><a href="{self.country_url(c)}">Everyday problems in {esc(c)}</a></h3>
+<p>{esc('; '.join(p['title'] for p in self.by_country[c][:3]))}</p></article>"""
+                for c in self.countries) + "</div>"
+            problems = self.problems
+        else:
+            path, title = "/category/", "Everyday problems by category | StillProblem"
+            description = clip(
+                f"{len(self.categories)} categories of everyday problems — "
+                f"{', '.join(c.lower() for c in self.categories[:5])} and more — "
+                f"with the services already solving them and the open gaps.")
+            lede = ("Problems grouped by the part of daily life they break. A fix "
+                    "proven in one country is a template another country can copy.")
+            listing = '<div class="seo-list">' + "".join(
+                f"""<article class="seo-item"><div class="seo-meta">
+{len(self.by_category[c])} problems · {len({p['country'] for p in self.by_category[c]})} countries ·
+{sum(1 for p in self.by_category[c] if not p.get('existing_solutions'))} open gaps</div>
+<h3><a href="{self.category_url(c)}">{esc(c)} problems worldwide</a></h3>
+<p>{esc('; '.join(p['title'] for p in self.by_category[c][:3]))}</p></article>"""
+                for c in self.categories) + "</div>"
+            problems = self.problems
+        body = f"""
+<p class="seo-crumb"><a href="/">StillProblem</a> › {esc(title.split(' | ')[0])}</p>
+<main>
+<section class="seo-hero">
+ <div class="kicker">StillProblem atlas</div>
+ <h1>{esc(title.split(' | ')[0])}</h1>
+ <p class="seo-lede">{esc(lede)}</p>
+ {self.stats_row(problems)}
+ {self.cta_row()}
+</section>
+<section class="seo-panel">{listing}
+ <div class="seo-links">
+  <a href="/problem/">All problems</a><a href="/country/">By country</a>
+  <a href="/category/">By category</a><a href="/opportunities/">Open gaps</a>
+  <a href="/solutions/">Already solving this</a>
+ </div>
+</section>
+</main>"""
+        self.write_page(path, title, description, body, "0.7")
+
+    def opportunities_page(self):
+        path = "/opportunities/"
+        title = "Unsolved everyday problems — open gaps | StillProblem"
+        description = clip(
+            f"{len(self.gaps)} everyday problems with no existing service mapped "
+            f"yet, across {len({p['country'] for p in self.gaps})} countries: "
+            f"the supply gap, who feels it, and who would pay.")
+        cards = ""
+        for p in self.gaps:
+            business = p.get("business_idea") or {}
+            agree, disagree, total, agree_pct, _ = vote_numbers(p)
+            vote = (f"{agree_pct}% agree · {total} voters shown" if total
+                    else "no votes yet")
+            detail = ""
+            if business:
+                detail = (f"<p><strong>Who would pay:</strong> {esc(business.get('customer'))}</p>"
+                          f"<p><strong>How it makes money:</strong> "
+                          f"{esc(business.get('monetisation'))}</p>")
+            cards += f"""
+<article class="seo-item">
+ <div class="seo-meta">{esc(place_of(p))} · {esc(cat_path(p))} · open gap · {esc(vote)}</div>
+ <h3><a href="{self.problem_url(p)}">{esc(p['title'])}</a></h3>
+ <p><strong>The gap:</strong> {esc(business.get('gap') or p['gap'])}</p>
+ <p><strong>Who feels it:</strong> {esc(p['who'])} — {esc(p['frequency'].lower())}.</p>
+ <p><strong>A fix a local could build:</strong> {esc(p['idea'])}</p>
+ {detail}
+ <p><a href="{self.problem_url(p)}">Read the problem, vote, or submit a solution →</a></p>
+</article>"""
+        by_country = Counter(p["country"] for p in self.gaps)
+        body = f"""
+<p class="seo-crumb"><a href="/">StillProblem</a> › Open gaps</p>
+<main>
+<section class="seo-hero">
+ <div class="kicker">Business opportunities · verified problems</div>
+ <h1>Unsolved everyday problems</h1>
+ <p class="seo-lede">These {len(self.gaps)} problems have no SaaS, government
+ website, or community service mapped yet. That is the supply gap made visible:
+ a real, recurring need with nobody verified serving it. A business, a government
+ desk, or a community group can be first — or copy a fix that already works in
+ another country, from the <a href="/solutions/">already-solving map</a>.</p>
+ {self.stats_row(self.gaps)}
+ <div class="seo-links">{''.join(
+     f'<a href="{self.country_url(c)}">{esc(c)} ({n} open)</a>'
+     for c, n in sorted(by_country.items()))}</div>
+ {self.cta_row()}
+</section>
+<section class="seo-panel"><h2>Open gaps ({len(self.gaps)})</h2>
+ <div class="seo-list">{cards}</div>
+ {self.cta_row()}
+</section>
+</main>"""
+        self.write_page(path, title, description, body, "0.8")
+
+    def solutions_page(self):
+        path = "/solutions/"
+        title = "Already solving this — services to copy | StillProblem"
+        links = sum(len(p.get("existing_solutions") or []) for p in self.mapped)
+        description = clip(
+            f"{links} verified government, private, and community services already "
+            f"solving {len(self.mapped)} everyday problems — what each country "
+            f"built that another can copy.")
+        cards = ""
+        for p in self.mapped:
+            for x in p.get("existing_solutions") or []:
+                cards += f"""
+<article class="seo-item">
+ <div class="seo-meta">{esc(x.get('handler'))} · {esc(x.get('country'))} ·
+ {esc(x.get('status') or 'Proven')} · official link checked {esc(x.get('checked'))}</div>
+ <h3><a href="{esc(x.get('url'))}" target="_blank" rel="noopener">{esc(x.get('name'))}</a></h3>
+ <p>{esc(x.get('note'))}</p>
+ <p>Solving: <a href="{self.problem_url(p)}">{esc(p['title'])}</a>
+ ({esc(place_of(p))}). Partial coverage is stated honestly on the problem page —
+ a city service is never dressed up as a national one.</p>
+</article>"""
+        body = f"""
+<p class="seo-crumb"><a href="/">StillProblem</a> › Already solving this</p>
+<main>
+<section class="seo-hero">
+ <div class="kicker">Solutions that already exist · copy what works</div>
+ <h1>Already solving this</h1>
+ <p class="seo-lede">{links} verified services — government, private, and
+ community — already solving {len(self.mapped)} of the {len(self.problems)} pinned
+ problems. Each one is a template: if it works there, a local version can work
+ where the same problem is still an <a href="/opportunities/">open gap</a>.
+ Check what must change locally before copying.</p>
+ {self.stats_row(self.mapped)}
+ {self.cta_row()}
+</section>
+<section class="seo-panel"><h2>Mapped services ({links})</h2>
+ <div class="seo-list">{cards}</div>
+ {self.cta_row()}
+</section>
+</main>"""
+        self.write_page(path, title, description, body, "0.8")
+
+    # ---------- sitemap, board links, homepage browse section ----------
+    def sitemap(self):
+        existing = [("/", "1.0"), ("/graf.html", "0.8"), ("/about.html", "0.5"),
+                    ("/privacy.html", "0.5"), ("/contact.html", "0.5")]
+        rows = []
+        for path, priority in existing + self.urls:
+            rows.append(f"<url><loc>{BASE}{path}</loc>"
+                        f"<lastmod>{self.updated}</lastmod>"
+                        f"<changefreq>monthly</changefreq>"
+                        f"<priority>{priority}</priority></url>")
+        (ROOT / "sitemap.xml").write_text(
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            + "\n".join(rows) + "\n</urlset>\n", encoding="utf-8")
+        return len(rows)
+
+    def seo_links_js(self):
+        links = {p["id"]: self.problem_url(p) for p in self.problems}
+        (ROOT / "assets" / "seo-links.js").write_text(
+            "/* Generated by tools/generate_seo_pages.py — do not edit by hand. */\n"
+            "window.SEO_LINKS=" + json.dumps(links) + ";\n", encoding="utf-8")
+
+    def homepage_browse(self):
+        index = ROOT / "index.html"
+        text = index.read_text(encoding="utf-8")
+        if "assets/seo-links.js" not in text:
+            text = text.replace('<script src="assets/app.js"></script>',
+                                '<script src="assets/seo-links.js"></script>'
+                                '<script src="assets/app.js"></script>', 1)
+        countries = "".join(
+            f'<a href="{self.country_url(c)}">{esc(c)} ({len(self.by_country[c])})</a>'
+            for c in self.countries)
+        categories = "".join(
+            f'<a href="{self.category_url(c)}">{esc(c)} ({len(self.by_category[c])})</a>'
+            for c in self.categories)
+        section = f"""<!-- seo-browse:start -->
+<section class="notice browse-seo" id="browse">
+<h2>Browse the atlas</h2>
+<p>Every problem has its own page — who feels it, the verified news behind it, the
+services already solving it, or the open gap nobody has filled yet. Start from a
+<a href="/problem/">problem</a>, a <a href="/country/">country</a>, a
+<a href="/category/">category</a>, the <a href="/opportunities/">open gaps</a>, or
+the <a href="/solutions/">services already solving this</a>.</p>
+<h3>Problems by country</h3><div class="seo-links">{countries}</div>
+<h3>Problems by category</h3><div class="seo-links">{categories}</div>
+</section>
+<!-- seo-browse:end -->"""
+        if "<!-- seo-browse:start -->" in text:
+            text = re.sub(r"<!-- seo-browse:start -->.*?<!-- seo-browse:end -->",
+                          section, text, flags=re.S)
+        else:
+            text = text.replace("<footer>", section + "\n<footer>", 1)
+        index.write_text(text, encoding="utf-8")
+
+    def build(self):
+        for name in GENERATED_DIRS:
+            target = ROOT / name
+            if target.exists():
+                shutil.rmtree(target)
+        for p in self.problems:
+            self.problem_page(p)
+        for country in self.countries:
+            self.listing_page("country", country, self.by_country[country],
+                              self.country_url(country))
+        for category in self.categories:
+            self.listing_page("category", category, self.by_category[category],
+                              self.category_url(category))
+        for kind in ("problem", "country", "category"):
+            self.hub_page(kind)
+        self.opportunities_page()
+        self.solutions_page()
+        self.seo_links_js()
+        self.homepage_browse()
+        total_urls = self.sitemap()
+        print(f"problems={len(self.problems)} countries={len(self.countries)} "
+              f"categories={len(self.categories)} gaps={len(self.gaps)} "
+              f"mapped={len(self.mapped)} generated_pages={len(self.urls)} "
+              f"sitemap_urls={total_urls}")
+
+
+def main():
+    data = json.loads((ROOT / "data" / "problems.json").read_text(encoding="utf-8"))
+    Site(data).build()
+
+
+if __name__ == "__main__":
+    main()

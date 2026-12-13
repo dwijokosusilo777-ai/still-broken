@@ -87,7 +87,14 @@ push this folder to a repo, enable Pages on the main branch.
   countries sits on the outer ring. Red = no solution yet (open
   opportunity). Pure canvas, no library.
 - `robots.txt`, `sitemap.xml`, `favicon.svg` — search-engine basics pointing
-  at the live GitHub Pages address.
+  at https://stillproblem.my.id
+- `problem/`, `country/`, `category/`, `opportunities/`, `solutions/` —
+  generated SEO pages, one per problem / country / category, plus the
+  open-gap and already-solving indexes. Regenerate after every moderation
+  round, when `data/problems.json` changes:
+  `python3 tools/generate_seo_pages.py` — it also rewrites `sitemap.xml`,
+  `assets/seo-links.js`, and the homepage browse section. Do not edit the
+  generated pages by hand.
 - `assets/style.css`, `assets/app.js` — no framework, no build step
 - `data/problems.json` — all problems and their pinned solutions, open data
 - `data/taxonomy.json` — the ordered lists: countries, categories,
