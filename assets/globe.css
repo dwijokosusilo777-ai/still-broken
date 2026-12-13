@@ -21,7 +21,10 @@
 #globe-zoom{right:18px;bottom:20px;flex-direction:column;border-radius:22px}
 #globe-corner{left:18px;bottom:20px}
 #globe-hint{position:absolute;z-index:15;left:50%;bottom:82px;transform:translateX(-50%);font-size:12px;color:#ffffff99;white-space:nowrap;text-align:center}
-#globe-preview{position:absolute;z-index:30;width:min(340px,calc(100vw - 32px));background:#17191df2;border:1px solid #ffffff2b;border-radius:18px;padding:18px;box-shadow:0 24px 60px #000c;opacity:0;pointer-events:none;transform:translateY(8px);transition:.18s}
+.globe-card.selected{border-color:#f4c542;box-shadow:0 0 0 2px #f4c542,0 14px 34px #000c}
+#globe-preview{position:absolute;z-index:999;width:min(340px,calc(100vw - 32px));background:#17191df8;border:1px solid #ffffff2b;border-radius:18px;padding:18px;box-shadow:0 24px 60px #000c;opacity:0;pointer-events:none;transform:translateY(8px);transition:.18s}
+#globe-preview .close{position:absolute;top:8px;right:8px;width:34px;height:34px;border-radius:50%;border:1px solid #ffffff2b;background:#ffffff14;color:#fff;font-size:17px;line-height:1;cursor:pointer}
+#globe-preview .close:hover{background:#ffffff2b}
 #globe-preview.show{opacity:1;pointer-events:auto;transform:none}
 #globe-preview .num{font-size:12px;color:#f4c542;font-weight:800;letter-spacing:.12em}
 #globe-preview h2{margin:6px 0 4px;font-size:24px;line-height:1.08;letter-spacing:-.03em;color:#fff}
@@ -30,7 +33,7 @@
 #globe-preview .badge.has{background:#123d2c;color:#63e6ae}
 #globe-preview .badge.open{background:#46350d;color:#ffd968}
 #globe-preview .open-board{display:inline-block;margin-top:12px;color:#f7e7a1;font-weight:750;font-size:14px}
-#globe-searchbox{position:absolute;z-index:40;left:50%;top:76px;transform:translateX(-50%);width:min(520px,calc(100vw - 32px));display:none}
+#globe-searchbox{position:absolute;z-index:1000;left:50%;top:76px;transform:translateX(-50%);width:min(520px,calc(100vw - 32px));display:none}
 #globe-searchbox input{width:100%;padding:16px 20px;border-radius:999px;border:1px solid #ffffff33;background:#17191df5;color:#fff;font-size:16px;outline:none}
 #globe-fallback{position:absolute;inset:auto 18px 110px 18px;z-index:12;text-align:center;color:#d5d9e0;display:none}
 #globe-fallback a{color:#f7e7a1;font-weight:750}
@@ -41,5 +44,8 @@
  #globe-hint{bottom:86px;font-size:11px;white-space:normal;width:92vw}
  .globe-pill button{padding:8px 9px}
  #globe-dock button{font-size:12px}
+ #globe-preview{left:12px!important;right:12px;top:auto!important;bottom:104px;width:auto;max-height:46svh;overflow:auto;padding:16px 44px 16px 16px}
+ #globe-preview h2{font-size:20px}
+ #globe-preview .open-board{display:inline-block;padding:10px 4px}
 }
 @media(prefers-reduced-motion:reduce){#globe-preview{transition:none}}
