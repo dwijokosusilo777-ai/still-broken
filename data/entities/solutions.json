@@ -1,0 +1,361 @@
+[
+ {
+  "id": "sol-p01-00",
+  "problem": "prb-au-waste-which-bin-001",
+  "problem_alias": "p01",
+  "text": "BinCheck AU: one searchable page per item per council (88 councils, 3,245 answers), each citing the official council guide and checked date. Live and free.",
+  "handler": "community",
+  "status": "proven",
+  "by": "BinCheck AU pilot"
+ },
+ {
+  "id": "sol-p01-01",
+  "problem": "prb-au-waste-which-bin-001",
+  "problem_alias": "p01",
+  "text": "Councils publish their A–Z bin rules as open, machine-readable data so any app or neighbour can reuse them without re-typing.",
+  "handler": "government",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p01-02",
+  "problem": "prb-au-waste-which-bin-001",
+  "problem_alias": "p01",
+  "text": "Printed fridge card per suburb with the 20 most-confused items, sold at cost by local print shops.",
+  "handler": "private",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p02-00",
+  "problem": "prb-id-food-and-prices-market-prices-001",
+  "problem_alias": "p02",
+  "text": "Market office posts yesterday's closing prices on a board at each market gate, photographed daily to a free public page.",
+  "handler": "government",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p02-01",
+  "problem": "prb-id-food-and-prices-market-prices-001",
+  "problem_alias": "p02",
+  "text": "Trader WhatsApp group shares morning prices; one volunteer copies them into a simple daily table anyone can open.",
+  "handler": "community",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p02-02",
+  "problem": "prb-id-food-and-prices-market-prices-001",
+  "problem_alias": "p02",
+  "text": "Small price-check page funded by stall ads, showing today's range per market, not one fake exact price.",
+  "handler": "private",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p03-00",
+  "problem": "prb-id-transport-public-transport-times-001",
+  "problem_alias": "p03",
+  "text": "Drivers or conductors tap a free phone app at each terminal departure; riders see 'last bus left 12 min ago' per route.",
+  "handler": "community",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p03-01",
+  "problem": "prb-id-transport-public-transport-times-001",
+  "problem_alias": "p03",
+  "text": "City transport office publishes route timetables as open data and requires operators to report departures.",
+  "handler": "government",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p04-00",
+  "problem": "prb-ke-waste-collection-missed-001",
+  "problem_alias": "p04",
+  "text": "One free SMS/WhatsApp number per estate: residents report a missed collection, reports appear on a public list the contractor must clear.",
+  "handler": "government",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p04-01",
+  "problem": "prb-ke-waste-collection-missed-001",
+  "problem_alias": "p04",
+  "text": "Youth group runs a paid weekly backup collection for streets the truck skipped, priced per bag.",
+  "handler": "private",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p04-02",
+  "problem": "prb-ke-waste-collection-missed-001",
+  "problem_alias": "p04",
+  "text": "Copy the BinCheck pattern: one plain page per neighbourhood saying collection day, what is taken, and who to tell when it is missed — adapted to informal collectors, not councils.",
+  "handler": "community",
+  "status": "proposed",
+  "by": "",
+  "based_on": "sol-p01-00"
+ },
+ {
+  "id": "sol-p06-00",
+  "problem": "prb-za-water-and-power-power-cuts-001",
+  "problem_alias": "p06",
+  "text": "Load-shedding schedule apps already warn households before planned cuts; the gap is unplanned faults, which need the utility's live fault feed.",
+  "handler": "private",
+  "status": "proven",
+  "by": ""
+ },
+ {
+  "id": "sol-p06-01",
+  "problem": "prb-za-water-and-power-power-cuts-001",
+  "problem_alias": "p06",
+  "text": "Utility publishes a live fault map with estimated restore times, in plain language, per suburb.",
+  "handler": "government",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p07-00",
+  "problem": "prb-id-documents-queues-and-appointments-001",
+  "problem_alias": "p07",
+  "text": "Take a queue number from home by SMS/web, see how many people are ahead, arrive when your turn is near.",
+  "handler": "government",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p07-01",
+  "problem": "prb-id-documents-queues-and-appointments-001",
+  "problem_alias": "p07",
+  "text": "Neighbourhood help desk checks your documents the day before so nobody queues twice for a missing photocopy.",
+  "handler": "community",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p11-00",
+  "problem": "prb-id-weather-flooding-001",
+  "problem_alias": "p11",
+  "text": "Residents pin water depth per street during rain (ankle/knee/waist) on a free map that clears after 3 hours.",
+  "handler": "community",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p11-01",
+  "problem": "prb-id-weather-flooding-001",
+  "problem_alias": "p11",
+  "text": "City installs simple depth gauges at known flood points and publishes readings with road-closure status.",
+  "handler": "government",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p14-00",
+  "problem": "prb-mx-safety-street-lighting-001",
+  "problem_alias": "p14",
+  "text": "Every pole gets a painted ID number; one form (web/SMS) routes the report to the right office automatically and shows its status.",
+  "handler": "government",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p14-01",
+  "problem": "prb-mx-safety-street-lighting-001",
+  "problem_alias": "p14",
+  "text": "Local electricians' co-op takes small streetlight repairs under a fixed-price contract per pole.",
+  "handler": "private",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p16-00",
+  "problem": "prb-de-transport-public-transport-times-001",
+  "problem_alias": "p16",
+  "text": "National rail app already shows live delays; remaining gap is honest reasons and rebooking help in plain language.",
+  "handler": "government",
+  "status": "proven",
+  "by": ""
+ },
+ {
+  "id": "sol-p20-00",
+  "problem": "prb-bd-weather-drains-before-rain-001",
+  "problem_alias": "p20",
+  "text": "Adapt Jakarta's street-by-street flood reporting: residents pin blocked drains on a simple ward list before the rains, and the ward marks each one cleared or still blocked.",
+  "handler": "community",
+  "status": "proposed",
+  "by": "",
+  "based_on": "sol-p11-00"
+ },
+ {
+  "id": "sol-p21-00",
+  "problem": "prb-pe-transport-stops-and-routes-001",
+  "problem_alias": "p21",
+  "text": "Copy the Indonesian secondary-city bus idea — make departures visible before you travel — adapted as one weatherproof sign per stop with route, first/last bus and a phone number, photographed and pinned online.",
+  "handler": "community",
+  "status": "proposed",
+  "by": "",
+  "based_on": "sol-p03-00"
+ },
+ {
+  "id": "sol-p24-00",
+  "problem": "prb-au-weather-heat-001",
+  "problem_alias": "p24",
+  "text": "Councils publish one map of air-conditioned public rooms (libraries, halls) with opening hours, updated each heatwave.",
+  "handler": "government",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p24-01",
+  "problem": "prb-au-weather-heat-001",
+  "problem_alias": "p24",
+  "text": "Shops and cafes opt in as 'cool stops' with a window sticker; list kept by a local volunteer page.",
+  "handler": "community",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p27-00",
+  "problem": "prb-id-work-market-stalls-001",
+  "problem_alias": "p27",
+  "text": "Market management posts the official fee table at every gate and issues printed receipts with the fee code.",
+  "handler": "government",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p27-01",
+  "problem": "prb-id-work-market-stalls-001",
+  "problem_alias": "p27",
+  "text": "Traders' association keeps a shared notebook/page of what each stall actually paid this month.",
+  "handler": "community",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p28-00",
+  "problem": "prb-ph-documents-lost-documents-001",
+  "problem_alias": "p28",
+  "text": "Adapt the Indonesian document-queue fix: one ordered checklist per lost document — first office, papers to bring, fee, expected wait — so nobody queues at the wrong desk.",
+  "handler": "community",
+  "status": "proposed",
+  "by": "",
+  "based_on": "sol-p07-01"
+ },
+ {
+  "id": "sol-p31-00",
+  "problem": "prb-jp-health-elderly-care-001",
+  "problem_alias": "p31",
+  "text": "Daily check-in services (call or app tap) already exist; gap is price and language for families abroad.",
+  "handler": "private",
+  "status": "proven",
+  "by": ""
+ },
+ {
+  "id": "sol-p31-01",
+  "problem": "prb-jp-health-elderly-care-001",
+  "problem_alias": "p31",
+  "text": "Neighbour rota: three nearby households each take two mornings a week to knock and say hello.",
+  "handler": "community",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p32-00",
+  "problem": "prb-id-health-mobility-aids-001",
+  "problem_alias": "p32",
+  "text": "Rental and second-hand listings with seat width, condition photos, and distance — searchable by size first, price second.",
+  "handler": "private",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p32-01",
+  "problem": "prb-id-health-mobility-aids-001",
+  "problem_alias": "p32",
+  "text": "Community lending pool: donated chairs repaired by a local workshop and lent free with a deposit.",
+  "handler": "community",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p36-00",
+  "problem": "prb-au-waste-bin-day-and-schedule-001",
+  "problem_alias": "p36",
+  "text": "Council sends one SMS/email the week before a holiday change, only to affected streets.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "",
+  "based_on": "sol-p01-00"
+ },
+ {
+  "id": "sol-p36-01",
+  "problem": "prb-au-waste-bin-day-and-schedule-001",
+  "problem_alias": "p36",
+  "text": "Street captain posts the changed day in the street chat; one reminder, no app needed.",
+  "handler": "community",
+  "status": "proposed",
+  "by": ""
+ },
+ {
+  "id": "sol-p37-00",
+  "problem": "prb-id-transport-congestion-001",
+  "problem_alias": "p37",
+  "text": "Copy London's congestion charge, adapted: charge private cars entering the busiest centre at peak hours, publish the boundary and hours plainly, and ring-fence the money for buses. London has run this since 2003 — that it works there does not guarantee it fits Jakarta; exemptions, ojol and enforcement must be designed locally.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "",
+  "based_on": "sol-p38-00"
+ },
+ {
+  "id": "sol-p37-01",
+  "problem": "prb-id-transport-congestion-001",
+  "problem_alias": "p37",
+  "text": "Copy Bogotá's TransMilenio / Curitiba's busway pattern, adapted: dedicated bus lanes physically separated from car traffic on the worst corridors, level boarding, one flat fare. It already runs at scale there; Jakarta's TransJakarta is a start, the gap is lanes that cars cannot enter.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "",
+  "based_on": "sol-p39-00"
+ },
+ {
+  "id": "sol-p37-02",
+  "problem": "prb-id-transport-congestion-001",
+  "problem_alias": "p37",
+  "text": "Copy Singapore's electronic road pricing idea, adapted: prices that rise at the busiest hour and fall when roads are clear, shown on signs before drivers commit. Singapore has run road pricing for decades; the local work is fair pricing and a real bus alternative first.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "",
+  "based_on": "sol-p40-00"
+ },
+ {
+  "id": "sol-p38-00",
+  "problem": "prb-gb-transport-congestion-001",
+  "problem_alias": "p38",
+  "text": "Congestion charge: pay to drive in the central zone at busy times; revenue supports transport. Running in London since 2003.",
+  "handler": "government",
+  "status": "proven",
+  "by": "Transport for London"
+ },
+ {
+  "id": "sol-p39-00",
+  "problem": "prb-co-transport-congestion-001",
+  "problem_alias": "p39",
+  "text": "Bus rapid transit: buses run in lanes cars cannot enter, board level at enclosed stations, one fare with feeders. Running in Bogotá since 2000, modelled on Curitiba.",
+  "handler": "government",
+  "status": "proven",
+  "by": "TransMilenio"
+ },
+ {
+  "id": "sol-p40-00",
+  "problem": "prb-sg-transport-congestion-001",
+  "problem_alias": "p40",
+  "text": "Electronic road pricing: automatic per-entry charges that rise at the busiest times and fall when roads clear. Running in Singapore in electronic form since 1998.",
+  "handler": "government",
+  "status": "proven",
+  "by": "Land Transport Authority"
+ }
+]

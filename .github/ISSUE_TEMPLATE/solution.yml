@@ -1,0 +1,20 @@
+name: Submit a solution (text only)
+description: Propose a text-only fix for a board problem, or name a service that already solves it. Monthly moderation queue.
+title: "[Solution] "
+labels: ["inbox", "solution"]
+body:
+  - type: input
+    id: problem
+    attributes: {label: Which problem, description: "Board alias (e.g. p04) or the problem title and country."}
+    validations: {required: true}
+  - type: textarea
+    id: text
+    attributes: {label: The solution, in plain words}
+    validations: {required: true}
+  - type: dropdown
+    id: handler
+    attributes: {label: Who should handle it, options: [Government, Private, Community]}
+    validations: {required: true}
+  - type: textarea
+    id: service
+    attributes: {label: Existing service that already does this? (optional), description: "Name, official link, who runs it, country coverage."}

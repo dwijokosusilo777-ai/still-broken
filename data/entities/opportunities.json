@@ -1,0 +1,114 @@
+[
+ {
+  "id": "opp-p01",
+  "problem": "prb-au-waste-which-bin-001",
+  "problem_alias": "p01",
+  "gap": "Per-item, per-council bin answers were scattered across long official pages; councils rarely publish them as reusable open data, so every suburb re-answers the same questions.",
+  "customer": "Households at bin night; councils wanting fewer contamination fines and calls; print shops selling fridge cards.",
+  "monetisation": "Ads (AdSense) on answer pages, council contract for data publishing, printed fridge cards sold at cost-plus."
+ },
+ {
+  "id": "opp-p02",
+  "problem": "prb-id-food-and-prices-market-prices-001",
+  "problem_alias": "p02",
+  "gap": "Fair market prices for rice and chillies change daily and shoppers cannot check them before bargaining; price data exists but not in a form a shopper uses at the stall.",
+  "customer": "Shoppers and small food-stall owners buying daily; market managers and local government food desks.",
+  "monetisation": "Ads from staple brands, subscription price alerts for small food stalls, government contract for price publication."
+ },
+ {
+  "id": "opp-p05",
+  "problem": "prb-ph-water-and-power-drinking-water-001",
+  "problem_alias": "p05",
+  "gap": "No daily, street-level answer to 'is today's water safe?' — testing exists, publishing it where people drink does not.",
+  "customer": "Households deciding whether to boil/buy water; water sellers and filter brands; local government health desks.",
+  "monetisation": "Government/NGO contract for testing + publishing, ads/sponsorship from filter and bottled-water brands, SMS alert subscription."
+ },
+ {
+  "id": "opp-p08",
+  "problem": "prb-br-housing-rent-listings-001",
+  "problem_alias": "p08",
+  "gap": "Rent listings hide the real price until late; no local service verifies the true total (rent + fees + deposit) before a viewing trip.",
+  "customer": "Renters who waste trips and deposits; honest landlords who want serious applicants.",
+  "monetisation": "Per-verified-listing fee from landlords, commission on a signed lease, featured verified listings."
+ },
+ {
+  "id": "opp-p11",
+  "problem": "prb-id-weather-flooding-001",
+  "problem_alias": "p11",
+  "gap": "Flood passability is reported street by street by residents but not collected into one trusted, expiring map drivers and motorcycle-taxi (ojol) riders can check.",
+  "customer": "Commuters, motorcycle-taxi and delivery fleets; city disaster desks; insurers and logistics firms.",
+  "monetisation": "Fleet subscription for live passability alerts, government contract, ads from rain/vehicle services."
+ },
+ {
+  "id": "opp-p12",
+  "problem": "prb-eg-health-medicine-stock-001",
+  "problem_alias": "p12",
+  "gap": "Nobody nearby can say which pharmacy actually has the medicine in stock right now; people travel shop to shop.",
+  "customer": "Patients and families who need medicine today; pharmacies that want the sale instead of a competitor.",
+  "monetisation": "Per-order commission from pharmacies, small reservation fee, subscription for chronic-medicine reminders."
+ },
+ {
+  "id": "opp-p13",
+  "problem": "prb-pk-work-wages-and-hours-001",
+  "problem_alias": "p13",
+  "gap": "Informal workers have no proof of hours, so late/short wages cannot be disputed; no simple hours log both sides accept.",
+  "customer": "Workers who need proof; small employers who want fewer disputes; unions and NGOs.",
+  "monetisation": "Freemium worker app, per-employer subscription for payroll records, NGO/union contracts."
+ },
+ {
+  "id": "opp-p17",
+  "problem": "prb-vn-housing-finding-tradespeople-001",
+  "problem_alias": "p17",
+  "gap": "Trustworthy plumbers exist but are invisible; no neighbourhood service with real reviews, fixed call-out prices and a guarantee.",
+  "customer": "Households with a leak today; good tradespeople who want steady work without paying for ads.",
+  "monetisation": "Commission per completed job, call-out booking fee, subscription for landlords covering several units."
+ },
+ {
+  "id": "opp-p19",
+  "problem": "prb-ke-money-mobile-money-001",
+  "problem_alias": "p19",
+  "gap": "Mobile-money agents run out of cash float and customers only find out at the counter; no live map of which agent can pay out now.",
+  "customer": "Customers who need cash today; agents who lose business when float is empty.",
+  "monetisation": "Per-referral fee from agents, float-forecasting subscription for agent networks, ads from banks/telcos."
+ },
+ {
+  "id": "opp-p22",
+  "problem": "prb-th-health-hospital-queues-001",
+  "problem_alias": "p22",
+  "gap": "Hospital queue length is invisible until you arrive; no honest live wait-time board per department.",
+  "customer": "Patients choosing when/where to go; private hospitals competing on shorter waits.",
+  "monetisation": "Subscription sold to hospitals for queue display + booking, per-booking fee, insurer partnerships."
+ },
+ {
+  "id": "opp-p25",
+  "problem": "prb-us-school-childcare-001",
+  "problem_alias": "p25",
+  "gap": "Childcare openings near home are scattered across phone calls and waiting lists; no live vacancy board parents can trust.",
+  "customer": "Parents who must return to work; childcare centres with empty places losing revenue daily.",
+  "monetisation": "Per-filled-place fee from centres, parent subscription for alerts, employer benefit contracts."
+ },
+ {
+  "id": "opp-p26",
+  "problem": "prb-in-water-and-power-water-supply-001",
+  "problem_alias": "p26",
+  "gap": "Water tanker arrival is rumour, not schedule; no booking board matching streets that need water with tankers that have it.",
+  "customer": "Households and housing blocks buying water; tanker owners with empty return trips.",
+  "monetisation": "Commission per delivered load, priority booking fee in dry weeks, subscription for housing associations."
+ },
+ {
+  "id": "opp-p30",
+  "problem": "prb-za-money-funeral-costs-001",
+  "problem_alias": "p30",
+  "gap": "Funeral costs are quoted as one opaque number at the worst moment; no itemised price comparison families can check calmly.",
+  "customer": "Families arranging a funeral; honest undertakers who win on transparent pricing.",
+  "monetisation": "Per-referral commission, featured itemised listings, pre-paid plan partnerships (with clear consumer protection)."
+ },
+ {
+  "id": "opp-p37",
+  "problem": "prb-id-transport-congestion-001",
+  "problem_alias": "p37",
+  "gap": "No trusted, plain-language service tells Jakarta drivers and riders the real cost and time of each option before they leave, and no local business yet packages congestion-charge / busway know-how for other Indonesian cities.",
+  "customer": "Commuters and motorcycle-taxi/delivery fleets who lose paid hours in traffic; city governments that need the policy packaged and explained.",
+  "monetisation": "B2B subscription for fleets (route + cost alerts), government contract for policy communication, and ads from transport services. The charge itself is government revenue, not the business's."
+ }
+]

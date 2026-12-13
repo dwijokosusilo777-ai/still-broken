@@ -1,0 +1,94 @@
+[
+ {
+  "id": "AU",
+  "name": "Australia"
+ },
+ {
+  "id": "BD",
+  "name": "Bangladesh"
+ },
+ {
+  "id": "BR",
+  "name": "Brazil"
+ },
+ {
+  "id": "CA",
+  "name": "Canada"
+ },
+ {
+  "id": "CO",
+  "name": "Colombia"
+ },
+ {
+  "id": "EG",
+  "name": "Egypt"
+ },
+ {
+  "id": "DE",
+  "name": "Germany"
+ },
+ {
+  "id": "IN",
+  "name": "India"
+ },
+ {
+  "id": "ID",
+  "name": "Indonesia"
+ },
+ {
+  "id": "JP",
+  "name": "Japan"
+ },
+ {
+  "id": "KE",
+  "name": "Kenya"
+ },
+ {
+  "id": "MX",
+  "name": "Mexico"
+ },
+ {
+  "id": "MA",
+  "name": "Morocco"
+ },
+ {
+  "id": "NG",
+  "name": "Nigeria"
+ },
+ {
+  "id": "PK",
+  "name": "Pakistan"
+ },
+ {
+  "id": "PE",
+  "name": "Peru"
+ },
+ {
+  "id": "PH",
+  "name": "Philippines"
+ },
+ {
+  "id": "SG",
+  "name": "Singapore"
+ },
+ {
+  "id": "ZA",
+  "name": "South Africa"
+ },
+ {
+  "id": "TH",
+  "name": "Thailand"
+ },
+ {
+  "id": "GB",
+  "name": "United Kingdom"
+ },
+ {
+  "id": "US",
+  "name": "United States"
+ },
+ {
+  "id": "VN",
+  "name": "Vietnam"
+ }
+]

@@ -1,0 +1,40 @@
+name: Report a problem (verified news required)
+description: Pin a new everyday problem. It joins the monthly moderation queue (at most 100 reviewed per month).
+title: "[Problem] "
+labels: ["inbox", "problem"]
+body:
+  - type: input
+    id: title
+    attributes: {label: Problem title, description: "A citizen's complaint in plain words, e.g. 'Rubbish not collected, nobody to tell'"}
+    validations: {required: true}
+  - type: input
+    id: country
+    attributes: {label: Country, description: "One country. City/area detail goes in the description."}
+    validations: {required: true}
+  - type: input
+    id: category
+    attributes: {label: Category and subcategory, description: "Pick from data/taxonomy.json. Do not invent spellings."}
+    validations: {required: true}
+  - type: textarea
+    id: who
+    attributes: {label: Who feels it, and how often}
+    validations: {required: true}
+  - type: input
+    id: news_outlet
+    attributes: {label: Verified news outlet}
+    validations: {required: true}
+  - type: input
+    id: news_title
+    attributes: {label: Article title}
+    validations: {required: true}
+  - type: input
+    id: news_date
+    attributes: {label: Article date (YYYY-MM-DD)}
+    validations: {required: true}
+  - type: input
+    id: news_url
+    attributes: {label: Article link}
+    validations: {required: true}
+  - type: textarea
+    id: service
+    attributes: {label: Already solving this? (optional), description: "Service name, official link, and who runs it (Government / Private / Community)."}

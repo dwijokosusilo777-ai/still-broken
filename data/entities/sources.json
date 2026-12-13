@@ -1,0 +1,142 @@
+[
+ {
+  "id": "src-the-local-journal-2026-12-02-p01",
+  "problem": "prb-au-waste-which-bin-001",
+  "problem_alias": "p01",
+  "outlet": "The Local Journal",
+  "title": "Shire of Moora warns residents to keep nappies and food scraps out of recycling bins",
+  "date": "2026-12-02",
+  "url": "https://www.localjournal.com.au/stories/2026/12/02/shire-of-moora-warns-residents-to-keep-nappies-and-food-scraps-out-of-recycling-bins",
+  "tier": 2
+ },
+ {
+  "id": "src-viva-via-jawawa-id-2026-10-13-p02",
+  "problem": "prb-id-food-and-prices-market-prices-001",
+  "problem_alias": "p02",
+  "outlet": "VIVA via jawawa.id",
+  "title": "Red Bird’s Eye Chilli Hits Rp105,000, Far More Expensive Than Eggs and Rice",
+  "date": "2026-10-13",
+  "url": "https://jawawa.id/newsitem/red-birds-eye-chilli-hits-rp105-000-far-more-expensive-than-eggs-and-rice-1791867087",
+  "tier": 2
+ },
+ {
+  "id": "src-people-daily-digital-2026-12-10-p04",
+  "problem": "prb-ke-waste-collection-missed-001",
+  "problem_alias": "p04",
+  "outlet": "People Daily Digital",
+  "title": "Nairobi garbage crisis: Human Rights Activist Davies Okombo faults govt over waste management",
+  "date": "2026-12-10",
+  "url": "https://peopledaily.digital/inside-politics/nairobi-garbage-crisis-human-rights-activist-davies-okombo-faults-govt-over-waste-management",
+  "tier": 2
+ },
+ {
+  "id": "src-the-manila-times-2026-12-11-p05",
+  "problem": "prb-ph-water-and-power-drinking-water-001",
+  "problem_alias": "p05",
+  "outlet": "The Manila Times",
+  "title": "Food and waterborne illnesses under control, assures Magalong",
+  "date": "2026-12-11",
+  "url": "https://s14255.pcdn.co/2026/12/11/regions/food-and-waterborne-illnesses-under-control-assures-magalong/2487946",
+  "tier": 2
+ },
+ {
+  "id": "src-sa-gov-info-citing-eskom-statement-2026-11-06-p06",
+  "problem": "prb-za-water-and-power-power-cuts-001",
+  "problem_alias": "p06",
+  "outlet": "SA Gov Info (citing Eskom statement)",
+  "title": "Load Shedding Today: Status, Stages and Schedules in SA",
+  "date": "2026-11-06",
+  "url": "https://sagovinfo.co.za/load-shedding-today-south-africa/",
+  "tier": 2
+ },
+ {
+  "id": "src-antara-via-jawawa-id-2026-12-02-p11",
+  "problem": "prb-id-weather-flooding-001",
+  "problem_alias": "p11",
+  "outlet": "ANTARA via jawawa.id",
+  "title": "One Neighbourhood Unit in South Jakarta Still Flooded to a Depth of 30 Centimetres",
+  "date": "2026-12-02",
+  "url": "https://jawawa.id/newsitem/one-neighbourhood-unit-in-south-jakarta-still-flooded-to-a-depth-of-30-centimetres-1796176348",
+  "tier": 1
+ },
+ {
+  "id": "src-nrb-2026-09-20-p16",
+  "problem": "prb-de-transport-public-transport-times-001",
+  "problem_alias": "p16",
+  "outlet": "NRB",
+  "title": "Deutsche Bahn delays leave four in ten trains late",
+  "date": "2026-09-20",
+  "url": "https://nrb.bg/en/deutsche-bahn-delays-leave-four-in-ten-trains-late/",
+  "tier": 2
+ },
+ {
+  "id": "src-nottinghamshire-police-2026-11-p23",
+  "problem": "prb-gb-safety-scams-001",
+  "problem_alias": "p23",
+  "outlet": "Nottinghamshire Police",
+  "title": "WhatsApp scam sees victims lose hundreds of pounds",
+  "date": "2026-11",
+  "url": "https://www.nottinghamshire.police.uk/news/nottinghamshire/news/news/2026/november/whatsapp-scam-sees-victims-lose-hundreds-of-pounds/",
+  "tier": 2
+ },
+ {
+  "id": "src-weatherzone-2026-12-11-p24",
+  "problem": "prb-au-weather-heat-001",
+  "problem_alias": "p24",
+  "outlet": "Weatherzone",
+  "title": "Heatwave spreading across Australia – here’s how hot it will get this weekend",
+  "date": "2026-12-11",
+  "url": "https://www.weatherzone.com/au/news/heatwave-spreading-across-australia--heres-how-hot-it-will-get-this-weekend/1891700",
+  "tier": 2
+ },
+ {
+  "id": "src-the-19th-via-her-agenda-2026-12-07-p25",
+  "problem": "prb-us-school-childcare-001",
+  "problem_alias": "p25",
+  "outlet": "The 19th via Her Agenda",
+  "title": "Record High Waitlists For Childcare Assistance Have Shut Women Out Of Work And Promotions",
+  "date": "2026-12-07",
+  "url": "https://heragenda.com/p/record-high-waitlists-for-childcare-assistance-have-shut-women-out-of-work-and-promotions/",
+  "tier": 2
+ },
+ {
+  "id": "src-techspot-2026-12-11-p31",
+  "problem": "prb-jp-health-elderly-care-001",
+  "problem_alias": "p31",
+  "outlet": "TechSpot",
+  "title": "Japan’s government is funding AI robots to keep seniors company",
+  "date": "2026-12-11",
+  "url": "https://www.techspot.com/community/topics/japans-government-is-funding-ai-robots-to-keep-seniors-company.299812/",
+  "tier": 2
+ },
+ {
+  "id": "src-jawawa-id-2026-07-23-p37",
+  "problem": "prb-id-transport-congestion-001",
+  "problem_alias": "p37",
+  "outlet": "jawawa.id",
+  "title": "DKI Jakarta Government and Police Take Steps to Ease Cakung-Cilincing Container Congestion",
+  "date": "2026-07-23",
+  "url": "https://jawawa.id/newsitem/dki-jakarta-government-and-police-take-steps-to-ease-cakung-cilincing-container-congestion-1784908379",
+  "tier": 2
+ },
+ {
+  "id": "src-bahrain-telegraph-2026-12-10-p38",
+  "problem": "prb-gb-transport-congestion-001",
+  "problem_alias": "p38",
+  "outlet": "Bahrain Telegraph",
+  "title": "TfL Budget Deficit Widens as EV Congestion Charge Exemption Ends",
+  "date": "2026-12-10",
+  "url": "https://www.bahraintelegraph.bh/Economy/962617-tfl-budget-deficit-widens-as-ev-congestion-charge-exemption-ends.html",
+  "tier": 2
+ },
+ {
+  "id": "src-singapore-business-review-2026-12-07-p40",
+  "problem": "prb-sg-transport-congestion-001",
+  "problem_alias": "p40",
+  "outlet": "Singapore Business Review",
+  "title": "ERP 2 rollout enters mandatory phase in 2027",
+  "date": "2026-12-07",
+  "url": "https://sbr.com.sg/transport-logistics/news/erp-2-rollout-enters-mandatory-phase-in-2027",
+  "tier": 2
+ }
+]

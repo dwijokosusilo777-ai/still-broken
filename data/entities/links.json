@@ -1,0 +1,553 @@
+[
+ {
+  "type": "service-solves-problem",
+  "service": "svc-bincheck-au",
+  "problem": "prb-au-waste-which-bin-001",
+  "problem_alias": "p01",
+  "note": "Searchable per-item, per-council bin answers for 88 councils, each citing the official council guide."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-which-bin-sa-green-industries-sa",
+  "problem": "prb-au-waste-which-bin-001",
+  "problem_alias": "p01",
+  "note": "Official South Australian A–Z guide to which bin each confusing item goes in."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-pihps-nasional-bank-indonesia",
+  "problem": "prb-id-food-and-prices-market-prices-001",
+  "problem_alias": "p02",
+  "note": "Daily strategic food prices, including rice and chillies, collected across provinces."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-tj-transjakarta-app",
+  "problem": "prb-id-transport-public-transport-times-001",
+  "problem_alias": "p03",
+  "note": "Official Transjakarta app with real-time vehicle positions and arrival information for BRT, feeder and Mikrotrans."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-manila-water-service-advisories",
+  "problem": "prb-ph-water-and-power-drinking-water-001",
+  "problem_alias": "p05",
+  "note": "Scheduled and emergency water service advisories, with flushing instructions after supply returns. Partial: not a daily safe-to-drink verdict for the whole country."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-esp-eskomsepush",
+  "problem": "prb-za-water-and-power-power-cuts-001",
+  "problem_alias": "p06",
+  "note": "Live loadshedding and outage updates per area, distinguishing planned cuts from faults."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-m-paspor-ditjen-imigrasi",
+  "problem": "prb-id-documents-queues-and-appointments-001",
+  "problem_alias": "p07",
+  "note": "Online queue booking for passport applications at all immigration offices, with rescheduling. Partial: passports only, not every document."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-quintoandar",
+  "problem": "prb-br-housing-rent-listings-001",
+  "problem_alias": "p08",
+  "note": "Rental listings that show the rent and the total monthly cost side by side, so the real price is visible up front."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-esanjeevani-national-telemedicine-service",
+  "problem": "prb-in-health-clinics-and-doctors-001",
+  "problem_alias": "p09",
+  "note": "Free Ministry of Health telemedicine: video consultation with a doctor from home. Partial: it solves reaching a doctor, not whether a physical clinic roster is filled today."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-petabencana-id",
+  "problem": "prb-id-weather-flooding-001",
+  "problem_alias": "p11",
+  "note": "Real-time disaster map built from verified citizen reports, integrated with BNPB and BMKG data — flooded streets show on the map."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-vezeeta-doctors-and-pharmacy",
+  "problem": "prb-eg-health-medicine-stock-001",
+  "problem_alias": "p12",
+  "note": "Search for medicine, chat with a pharmacist, upload a prescription and find it at a nearby pharmacy."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-fixmystreet",
+  "problem": "prb-mx-safety-street-lighting-001",
+  "problem_alias": "p14",
+  "note": "Citizens pin a broken street light on a map; the report is sent to the right council and published. A model to copy."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-deutsche-bahn-bahn-de-db-navigator",
+  "problem": "prb-de-transport-public-transport-times-001",
+  "problem_alias": "p16",
+  "note": "Official journey planner and app with real-time train information and delay help per connection."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-calibee-plumbing",
+  "problem": "prb-vn-housing-finding-tradespeople-001",
+  "problem_alias": "p17",
+  "note": "Plumbing repair with a price quote before work starts and a labour warranty."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-fixmystreet",
+  "problem": "prb-bd-weather-drains-before-rain-001",
+  "problem_alias": "p20",
+  "note": "Blocked drains are reported on a map and sent to the responsible council, with public progress. A model to copy; no verified official online service was found in Bangladesh."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-atu-autoridad-de-transporte-urbano-lima-y-callao",
+  "problem": "prb-pe-transport-stops-and-routes-001",
+  "problem_alias": "p21",
+  "note": "The official transport authority that organises Lima and Callao's integrated transport system. Partial: no general tool yet to identify a route from an unsigned stop."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-mohprompt",
+  "problem": "prb-th-health-hospital-queues-001",
+  "problem_alias": "p22",
+  "note": "Ministry of Public Health app for appointments, telemedicine and digital health documents. Partial: real-time queue tracking is rolling out region by region, not yet every hospital."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-report-fraud-police",
+  "problem": "prb-gb-safety-scams-001",
+  "problem_alias": "p23",
+  "note": "Official guidance on callers pretending to be the bank or police, the 159 call-back number, and reporting scam numbers by text to 7726."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-blacktown-city-council-beat-the-heat-cool-spaces",
+  "problem": "prb-au-weather-heat-001",
+  "problem_alias": "p24",
+  "note": "Official council list of free air-conditioned cool spaces with addresses and opening hours. Partial: cool-room lists exist per council, not one national finder."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-child-care-aware-of-america-start-your-child-care-search",
+  "problem": "prb-us-school-childcare-001",
+  "problem_alias": "p25",
+  "note": "Connects parents to local Child Care Resource & Referral agencies that list providers nearby. Partial: not a live view of open slots."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-delhi-jal-board-schedule-of-water-tankers",
+  "problem": "prb-in-water-and-power-water-supply-001",
+  "problem_alias": "p26",
+  "note": "Official page on tanker supply to water-short areas from emergency centres and fixed points. Partial: no proven live arrival time per street."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-perumda-pasar-jaya",
+  "problem": "prb-id-work-market-stalls-001",
+  "problem_alias": "p27",
+  "note": "The Jakarta-owned company that manages traditional markets — the office that charges stall fees."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-egovph",
+  "problem": "prb-ph-documents-lost-documents-001",
+  "problem_alias": "p28",
+  "note": "One government platform for public services, including the Digital National ID. Partial: lost passports and licences are still replaced by their issuing agencies."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-road-information-provision-system-mlit",
+  "problem": "prb-jp-transport-roadworks-001",
+  "problem_alias": "p29",
+  "note": "Official map of closures and restrictions from roadworks, disasters and weather. Partial: national and some prefectural roads, not every city street."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-japan-post-mimamori-service",
+  "problem": "prb-jp-health-elderly-care-001",
+  "problem_alias": "p31",
+  "note": "Daily automated check-in phone call at a chosen time, results emailed to family, plus optional monthly post-office visits."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-drinking-water-inspectorate-discoloured-water",
+  "problem": "prb-gb-water-and-power-brown-water-001",
+  "problem_alias": "p33",
+  "note": "Official explanation of brown water after pipe work and what to do; the local water company gives the final all-clear."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-tvo-learn-mathify",
+  "problem": "prb-ca-school-homework-help-001",
+  "problem_alias": "p35",
+  "note": "Free, ad-free 1:1 maths tutoring with certified Ontario teachers for grades 4–12. Partial: maths only, Ontario only."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-khan-academy",
+  "problem": "prb-ca-school-homework-help-001",
+  "problem_alias": "p35",
+  "note": "Free nonprofit learning in 50+ languages. Partial: self-study, not a live tutor in your language."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-city-of-marion-bin-collection-days",
+  "problem": "prb-au-waste-bin-day-and-schedule-001",
+  "problem_alias": "p36",
+  "note": "Address search for your next collection day, with the holiday rule stated plainly. Bin schedules are per council."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-transjakarta-rute",
+  "problem": "prb-id-transport-congestion-001",
+  "problem_alias": "p37",
+  "note": "Official route directory for busway corridors, feeder, Mikrotrans and Transjabodetabek — the lanes that bypass the jam. Partial: a route directory, not live fastest-route advice."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-transport-for-london-congestion-charge",
+  "problem": "prb-gb-transport-congestion-001",
+  "problem_alias": "p38",
+  "note": "The official Congestion Charge page: zone, hours, daily charge and Auto Pay."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-transmilenio",
+  "problem": "prb-co-transport-congestion-001",
+  "problem_alias": "p39",
+  "note": "Official site of Bogotá's bus rapid transit system, with trunk corridors in exclusive lanes and the TransMi app."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-lta-onemotoring-electronic-road-pricing-erp",
+  "problem": "prb-sg-transport-congestion-001",
+  "problem_alias": "p40",
+  "note": "Official ERP page: gantries, operating hours, rates reviewed quarterly to keep traffic moving."
+ },
+ {
+  "type": "solution-based-on",
+  "solution": "sol-p04-02",
+  "based_on": "sol-p01-00"
+ },
+ {
+  "type": "solution-based-on",
+  "solution": "sol-p20-00",
+  "based_on": "sol-p11-00"
+ },
+ {
+  "type": "solution-based-on",
+  "solution": "sol-p21-00",
+  "based_on": "sol-p03-00"
+ },
+ {
+  "type": "solution-based-on",
+  "solution": "sol-p28-00",
+  "based_on": "sol-p07-01"
+ },
+ {
+  "type": "solution-based-on",
+  "solution": "sol-p36-00",
+  "based_on": "sol-p01-00"
+ },
+ {
+  "type": "solution-based-on",
+  "solution": "sol-p37-00",
+  "based_on": "sol-p38-00"
+ },
+ {
+  "type": "solution-based-on",
+  "solution": "sol-p37-01",
+  "based_on": "sol-p39-00"
+ },
+ {
+  "type": "solution-based-on",
+  "solution": "sol-p37-02",
+  "based_on": "sol-p40-00"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-au-waste-which-bin-001",
+  "source": "src-the-local-journal-2026-12-02-p01"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-au-waste-which-bin-001",
+  "related_problem": "prb-au-waste-bin-day-and-schedule-001",
+  "related_alias": "p36"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-au-waste-which-bin-001",
+  "related_problem": "prb-ke-waste-collection-missed-001",
+  "related_alias": "p04"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-id-food-and-prices-market-prices-001",
+  "source": "src-viva-via-jawawa-id-2026-10-13-p02"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-id-food-and-prices-market-prices-001",
+  "related_problem": "prb-bd-food-and-prices-cooking-fuel-001",
+  "related_alias": "p15"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-id-food-and-prices-market-prices-001",
+  "related_problem": "prb-id-work-market-stalls-001",
+  "related_alias": "p27"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-id-transport-public-transport-times-001",
+  "related_problem": "prb-de-transport-public-transport-times-001",
+  "related_alias": "p16"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-id-transport-public-transport-times-001",
+  "related_problem": "prb-pe-transport-stops-and-routes-001",
+  "related_alias": "p21"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-ke-waste-collection-missed-001",
+  "source": "src-people-daily-digital-2026-12-10-p04"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ke-waste-collection-missed-001",
+  "related_problem": "prb-au-waste-which-bin-001",
+  "related_alias": "p01"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ke-waste-collection-missed-001",
+  "related_problem": "prb-au-waste-bin-day-and-schedule-001",
+  "related_alias": "p36"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-ph-water-and-power-drinking-water-001",
+  "source": "src-the-manila-times-2026-12-11-p05"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-za-water-and-power-power-cuts-001",
+  "source": "src-sa-gov-info-citing-eskom-statement-2026-11-06-p06"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-za-water-and-power-power-cuts-001",
+  "related_problem": "prb-mx-safety-street-lighting-001",
+  "related_alias": "p14"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-id-documents-queues-and-appointments-001",
+  "related_problem": "prb-ph-documents-lost-documents-001",
+  "related_alias": "p28"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-id-weather-flooding-001",
+  "source": "src-antara-via-jawawa-id-2026-12-02-p11"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-id-weather-flooding-001",
+  "related_problem": "prb-bd-weather-drains-before-rain-001",
+  "related_alias": "p20"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-mx-safety-street-lighting-001",
+  "related_problem": "prb-za-water-and-power-power-cuts-001",
+  "related_alias": "p06"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-bd-food-and-prices-cooking-fuel-001",
+  "related_problem": "prb-id-food-and-prices-market-prices-001",
+  "related_alias": "p02"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-de-transport-public-transport-times-001",
+  "source": "src-nrb-2026-09-20-p16"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-de-transport-public-transport-times-001",
+  "related_problem": "prb-id-transport-public-transport-times-001",
+  "related_alias": "p03"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-de-transport-public-transport-times-001",
+  "related_problem": "prb-pe-transport-stops-and-routes-001",
+  "related_alias": "p21"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-bd-weather-drains-before-rain-001",
+  "related_problem": "prb-id-weather-flooding-001",
+  "related_alias": "p11"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-pe-transport-stops-and-routes-001",
+  "related_problem": "prb-id-transport-public-transport-times-001",
+  "related_alias": "p03"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-pe-transport-stops-and-routes-001",
+  "related_problem": "prb-de-transport-public-transport-times-001",
+  "related_alias": "p16"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-gb-safety-scams-001",
+  "source": "src-nottinghamshire-police-2026-11-p23"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-au-weather-heat-001",
+  "source": "src-weatherzone-2026-12-11-p24"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-us-school-childcare-001",
+  "source": "src-the-19th-via-her-agenda-2026-12-07-p25"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-id-work-market-stalls-001",
+  "related_problem": "prb-id-food-and-prices-market-prices-001",
+  "related_alias": "p02"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-id-work-market-stalls-001",
+  "related_problem": "prb-th-work-permits-and-pitches-001",
+  "related_alias": "p34"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ph-documents-lost-documents-001",
+  "related_problem": "prb-id-documents-queues-and-appointments-001",
+  "related_alias": "p07"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-jp-health-elderly-care-001",
+  "source": "src-techspot-2026-12-11-p31"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-jp-health-elderly-care-001",
+  "related_problem": "prb-id-health-mobility-aids-001",
+  "related_alias": "p32"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-id-health-mobility-aids-001",
+  "related_problem": "prb-jp-health-elderly-care-001",
+  "related_alias": "p31"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-th-work-permits-and-pitches-001",
+  "related_problem": "prb-id-work-market-stalls-001",
+  "related_alias": "p27"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-au-waste-bin-day-and-schedule-001",
+  "related_problem": "prb-au-waste-which-bin-001",
+  "related_alias": "p01"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-id-transport-congestion-001",
+  "source": "src-jawawa-id-2026-07-23-p37"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-id-transport-congestion-001",
+  "related_problem": "prb-gb-transport-congestion-001",
+  "related_alias": "p38"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-id-transport-congestion-001",
+  "related_problem": "prb-co-transport-congestion-001",
+  "related_alias": "p39"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-id-transport-congestion-001",
+  "related_problem": "prb-sg-transport-congestion-001",
+  "related_alias": "p40"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-id-transport-congestion-001",
+  "related_problem": "prb-id-transport-public-transport-times-001",
+  "related_alias": "p03"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-gb-transport-congestion-001",
+  "source": "src-bahrain-telegraph-2026-12-10-p38"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-gb-transport-congestion-001",
+  "related_problem": "prb-id-transport-congestion-001",
+  "related_alias": "p37"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-gb-transport-congestion-001",
+  "related_problem": "prb-sg-transport-congestion-001",
+  "related_alias": "p40"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-co-transport-congestion-001",
+  "related_problem": "prb-id-transport-congestion-001",
+  "related_alias": "p37"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-co-transport-congestion-001",
+  "related_problem": "prb-id-transport-public-transport-times-001",
+  "related_alias": "p03"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-sg-transport-congestion-001",
+  "source": "src-singapore-business-review-2026-12-07-p40"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-sg-transport-congestion-001",
+  "related_problem": "prb-id-transport-congestion-001",
+  "related_alias": "p37"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-sg-transport-congestion-001",
+  "related_problem": "prb-gb-transport-congestion-001",
+  "related_alias": "p38"
+ }
+]

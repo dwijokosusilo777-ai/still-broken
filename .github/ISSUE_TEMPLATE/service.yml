@@ -1,0 +1,25 @@
+name: Map an existing service
+description: A government, private or community service already solving an everyday problem somewhere. Monthly moderation queue.
+title: "[Service] "
+labels: ["inbox", "service"]
+body:
+  - type: input
+    id: name
+    attributes: {label: Service name}
+    validations: {required: true}
+  - type: input
+    id: url
+    attributes: {label: Official link}
+    validations: {required: true}
+  - type: dropdown
+    id: handler
+    attributes: {label: Run by, options: [Government, Private, Community]}
+    validations: {required: true}
+  - type: input
+    id: country
+    attributes: {label: Country of origin / coverage}
+    validations: {required: true}
+  - type: textarea
+    id: problem
+    attributes: {label: Problem it solves, and where else that problem is real, description: "Name the other countries only with a verified news source for the problem there."}
+    validations: {required: true}

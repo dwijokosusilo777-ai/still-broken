@@ -1,0 +1,246 @@
+[
+ {
+  "id": "waste",
+  "name": "Waste",
+  "subcategories": [
+   {
+    "id": "which-bin",
+    "name": "Which bin"
+   },
+   {
+    "id": "collection-missed",
+    "name": "Collection missed"
+   },
+   {
+    "id": "bin-day-and-schedule",
+    "name": "Bin day & schedule"
+   },
+   {
+    "id": "recycling-drop-off",
+    "name": "Recycling drop-off"
+   }
+  ]
+ },
+ {
+  "id": "food-and-prices",
+  "name": "Food & Prices",
+  "subcategories": [
+   {
+    "id": "market-prices",
+    "name": "Market prices"
+   },
+   {
+    "id": "cooking-fuel",
+    "name": "Cooking fuel"
+   },
+   {
+    "id": "food-access",
+    "name": "Food access"
+   }
+  ]
+ },
+ {
+  "id": "transport",
+  "name": "Transport",
+  "subcategories": [
+   {
+    "id": "congestion",
+    "name": "Congestion"
+   },
+   {
+    "id": "public-transport-times",
+    "name": "Public transport times"
+   },
+   {
+    "id": "stops-and-routes",
+    "name": "Stops & routes"
+   },
+   {
+    "id": "roadworks",
+    "name": "Roadworks"
+   },
+   {
+    "id": "parking",
+    "name": "Parking"
+   }
+  ]
+ },
+ {
+  "id": "water-and-power",
+  "name": "Water & Power",
+  "subcategories": [
+   {
+    "id": "drinking-water",
+    "name": "Drinking water"
+   },
+   {
+    "id": "water-supply",
+    "name": "Water supply"
+   },
+   {
+    "id": "power-cuts",
+    "name": "Power cuts"
+   },
+   {
+    "id": "brown-water",
+    "name": "Brown water"
+   }
+  ]
+ },
+ {
+  "id": "housing",
+  "name": "Housing",
+  "subcategories": [
+   {
+    "id": "rent-listings",
+    "name": "Rent listings"
+   },
+   {
+    "id": "finding-tradespeople",
+    "name": "Finding tradespeople"
+   },
+   {
+    "id": "repairs",
+    "name": "Repairs"
+   }
+  ]
+ },
+ {
+  "id": "documents",
+  "name": "Documents",
+  "subcategories": [
+   {
+    "id": "queues-and-appointments",
+    "name": "Queues & appointments"
+   },
+   {
+    "id": "lost-documents",
+    "name": "Lost documents"
+   },
+   {
+    "id": "fees-and-forms",
+    "name": "Fees & forms"
+   }
+  ]
+ },
+ {
+  "id": "health",
+  "name": "Health",
+  "subcategories": [
+   {
+    "id": "clinics-and-doctors",
+    "name": "Clinics & doctors"
+   },
+   {
+    "id": "medicine-stock",
+    "name": "Medicine stock"
+   },
+   {
+    "id": "hospital-queues",
+    "name": "Hospital queues"
+   },
+   {
+    "id": "elderly-care",
+    "name": "Elderly care"
+   },
+   {
+    "id": "mobility-aids",
+    "name": "Mobility aids"
+   }
+  ]
+ },
+ {
+  "id": "school",
+  "name": "School",
+  "subcategories": [
+   {
+    "id": "school-fees",
+    "name": "School fees"
+   },
+   {
+    "id": "dates-and-closures",
+    "name": "Dates & closures"
+   },
+   {
+    "id": "childcare",
+    "name": "Childcare"
+   },
+   {
+    "id": "homework-help",
+    "name": "Homework help"
+   }
+  ]
+ },
+ {
+  "id": "weather",
+  "name": "Weather",
+  "subcategories": [
+   {
+    "id": "flooding",
+    "name": "Flooding"
+   },
+   {
+    "id": "heat",
+    "name": "Heat"
+   },
+   {
+    "id": "drains-before-rain",
+    "name": "Drains before rain"
+   }
+  ]
+ },
+ {
+  "id": "safety",
+  "name": "Safety",
+  "subcategories": [
+   {
+    "id": "street-lighting",
+    "name": "Street lighting"
+   },
+   {
+    "id": "scams",
+    "name": "Scams"
+   },
+   {
+    "id": "road-safety",
+    "name": "Road safety"
+   }
+  ]
+ },
+ {
+  "id": "money",
+  "name": "Money",
+  "subcategories": [
+   {
+    "id": "mobile-money",
+    "name": "Mobile money"
+   },
+   {
+    "id": "funeral-costs",
+    "name": "Funeral costs"
+   },
+   {
+    "id": "fees-and-charges",
+    "name": "Fees & charges"
+   }
+  ]
+ },
+ {
+  "id": "work",
+  "name": "Work",
+  "subcategories": [
+   {
+    "id": "wages-and-hours",
+    "name": "Wages & hours"
+   },
+   {
+    "id": "market-stalls",
+    "name": "Market stalls"
+   },
+   {
+    "id": "permits-and-pitches",
+    "name": "Permits & pitches"
+   }
+  ]
+ }
+]
