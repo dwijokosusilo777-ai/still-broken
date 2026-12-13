@@ -2,8 +2,9 @@
  "version": 1,
  "note": "Pick from these lists. Do not invent a new sub-category or city spelling in a problem entry — propose it first (see CONTRIBUTING.md).",
  "locations": {
-  "rule": "Country > City > Area. City is the named city/town if known, else empty. Area is the neighbourhood, market, office, route or 'citywide'. Never guess a city.",
+  "rule": "Country > City > Area. City is the named city/town if known, else empty. Area is the neighbourhood, market, office, route or 'citywide'. Never guess a city. Hong Kong is filed as a territory. 'Global' is service coverage, not a country.",
   "countries": {
+   "Argentina": {},
    "Australia": {},
    "Bangladesh": {},
    "Brazil": {},
@@ -15,6 +16,8 @@
    },
    "Egypt": {},
    "Germany": {},
+   "Ghana": {},
+   "Hong Kong": {},
    "India": {},
    "Indonesia": {
     "Jakarta & Bekasi": [
@@ -25,21 +28,29 @@
      "Citywide, main corridors"
     ]
    },
+   "Israel": {},
    "Japan": {},
    "Kenya": {},
+   "Malaysia": {},
    "Mexico": {},
    "Morocco": {},
+   "Nepal": {},
+   "New Zealand": {},
    "Nigeria": {},
    "Pakistan": {},
    "Peru": {},
    "Philippines": {},
+   "Rwanda": {},
+   "Saudi Arabia": {},
    "Singapore": {
     "Singapore": [
      "Expressways and central area gantries"
     ]
    },
    "South Africa": {},
+   "South Korea": {},
    "Thailand": {},
+   "United Arab Emirates": {},
    "United Kingdom": {
     "London": [
      "Central London charging zone"
@@ -47,6 +58,9 @@
    },
    "United States": {},
    "Vietnam": {}
+  },
+  "coverage": {
+   "Global": "Service coverage across many countries; not a country. Services only — a problem is always filed under a country or territory."
   }
  },
  "categories": {

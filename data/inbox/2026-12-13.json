@@ -43,10 +43,8 @@
   "inbox_id": "inb-2026-12-13-8f2fe543",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Malaysia' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Waste",
@@ -79,7 +77,18 @@
    ],
    "catalogue_category": "Waste, recycling, missed collection, illegal dumping reporting",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Malaysia' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-571275e0",
@@ -365,10 +374,8 @@
   "inbox_id": "inb-2026-12-13-82cdcacb",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'United Arab Emirates' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Waste",
@@ -401,7 +408,18 @@
    ],
    "catalogue_category": "Waste, recycling, missed collection, illegal dumping reporting",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'United Arab Emirates' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-754a8026",
@@ -567,10 +585,8 @@
   "inbox_id": "inb-2026-12-13-dc82be05",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'United Arab Emirates' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Water & Power",
@@ -603,7 +619,18 @@
    ],
    "catalogue_category": "Water & power: outages, bills, leak reporting, drinking-water quality",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'United Arab Emirates' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-0395e293",
@@ -649,10 +676,8 @@
   "inbox_id": "inb-2026-12-13-faa06afb",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Malaysia' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Water & Power",
@@ -685,7 +710,18 @@
    ],
    "catalogue_category": "Water & power: outages, bills, leak reporting, drinking-water quality",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Malaysia' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-3a1c7231",
@@ -731,10 +767,8 @@
   "inbox_id": "inb-2026-12-13-1b92e228",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Malaysia' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Water & Power",
@@ -767,7 +801,18 @@
    ],
    "catalogue_category": "Water & power: outages, bills, leak reporting, drinking-water quality",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Malaysia' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-de6d426f",
@@ -1013,10 +1058,8 @@
   "inbox_id": "inb-2026-12-13-3e73f1c8",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'United Arab Emirates' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Transport",
@@ -1049,7 +1092,18 @@
    ],
    "catalogue_category": "Transport: realtime arrivals, tickets, roadworks, parking, potholes/streetlight reporting",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'United Arab Emirates' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-e9938da8",
@@ -1095,10 +1149,8 @@
   "inbox_id": "inb-2026-12-13-ad68c9d5",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'New Zealand' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Transport",
@@ -1131,7 +1183,18 @@
    ],
    "catalogue_category": "Transport: realtime arrivals, tickets, roadworks, parking, potholes/streetlight reporting",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'New Zealand' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-cc7cf633",
@@ -1177,10 +1240,8 @@
   "inbox_id": "inb-2026-12-13-73436587",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Israel' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Transport",
@@ -1213,7 +1274,18 @@
    ],
    "catalogue_category": "Transport: realtime arrivals, tickets, roadworks, parking, potholes/streetlight reporting",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Israel' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-37586692",
@@ -1339,10 +1411,8 @@
   "inbox_id": "inb-2026-12-13-a6eb9935",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Rwanda' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Documents",
@@ -1375,7 +1445,18 @@
    ],
    "catalogue_category": "Documents & permits: ID, passport queue, licences, lost documents, municipal permits",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Rwanda' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-b42ec232",
@@ -1421,10 +1502,8 @@
   "inbox_id": "inb-2026-12-13-4458cba6",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Argentina' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Documents",
@@ -1457,16 +1536,25 @@
    ],
    "catalogue_category": "Documents & permits: ID, passport queue, licences, lost documents, municipal permits",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Argentina' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-f5d18c61",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Malaysia' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Documents",
@@ -1499,7 +1587,18 @@
    ],
    "catalogue_category": "Documents & permits: ID, passport queue, licences, lost documents, municipal permits",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Malaysia' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-5a6c4c41",
@@ -1545,10 +1644,8 @@
   "inbox_id": "inb-2026-12-13-e5993e08",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Ghana' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Documents",
@@ -1581,17 +1678,28 @@
    ],
    "catalogue_category": "Documents & permits: ID, passport queue, licences, lost documents, municipal permits",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Ghana' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-c584f45b",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Global' not on official list"
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [
+   "Global coverage, not a country — moderator checks the stated coverage"
   ],
-  "screen_flags": [],
   "entry": {
    "category": "Documents",
    "checked_date": "2026-12-13",
@@ -1623,16 +1731,25 @@
    ],
    "catalogue_category": "Documents & permits: ID, passport queue, licences, lost documents, municipal permits",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Global' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-54494894",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Saudi Arabia' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Housing",
@@ -1665,7 +1782,18 @@
    ],
    "catalogue_category": "Housing: rent transparency, tenant help, repairs, homelessness services, trusted tradespeople",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Saudi Arabia' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-faf131cd",
@@ -1711,10 +1839,8 @@
   "inbox_id": "inb-2026-12-13-f47a890d",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'New Zealand' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Housing",
@@ -1747,7 +1873,18 @@
    ],
    "catalogue_category": "Housing: rent transparency, tenant help, repairs, homelessness services, trusted tradespeople",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'New Zealand' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-382ca4d8",
@@ -1793,10 +1930,8 @@
   "inbox_id": "inb-2026-12-13-72d3618f",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Malaysia' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Housing",
@@ -1829,7 +1964,18 @@
    ],
    "catalogue_category": "Housing: rent transparency, tenant help, repairs, homelessness services, trusted tradespeople",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Malaysia' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-94e41f05",
@@ -1995,10 +2141,8 @@
   "inbox_id": "inb-2026-12-13-19dee470",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'South Korea' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Housing",
@@ -2031,7 +2175,18 @@
    ],
    "catalogue_category": "Housing: rent transparency, tenant help, repairs, homelessness services, trusted tradespeople",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'South Korea' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-aab313a9",
@@ -2277,10 +2432,8 @@
   "inbox_id": "inb-2026-12-13-1656fe8e",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Malaysia' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Food & Prices",
@@ -2313,7 +2466,18 @@
    ],
    "catalogue_category": "Food: market/food prices, food waste rescue, food banks, cooking-gas availability",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Malaysia' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-452c06d2",
@@ -2479,10 +2643,8 @@
   "inbox_id": "inb-2026-12-13-c6dad70d",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'New Zealand' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "School",
@@ -2515,7 +2677,18 @@
    ],
    "catalogue_category": "School & childcare: childcare places, school fees, closures, free homework help",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'New Zealand' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-eb2771b5",
@@ -2561,10 +2734,8 @@
   "inbox_id": "inb-2026-12-13-bd72b28c",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Malaysia' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "School",
@@ -2597,7 +2768,18 @@
    ],
    "catalogue_category": "School & childcare: childcare places, school fees, closures, free homework help",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Malaysia' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-4ed258d4",
@@ -2923,10 +3105,8 @@
   "inbox_id": "inb-2026-12-13-94c55117",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Malaysia' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Money",
@@ -2959,7 +3139,18 @@
    ],
    "catalogue_category": "Money: benefits eligibility, debt help, scam/fraud reporting, remittance/mobile-money agents",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Malaysia' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-76f9e452",
@@ -3165,10 +3356,8 @@
   "inbox_id": "inb-2026-12-13-1042e6f0",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'New Zealand' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Money",
@@ -3201,7 +3390,18 @@
    ],
    "catalogue_category": "Money: benefits eligibility, debt help, scam/fraud reporting, remittance/mobile-money agents",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'New Zealand' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-59c9367b",
@@ -3287,10 +3487,8 @@
   "inbox_id": "inb-2026-12-13-928a5d18",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Malaysia' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Safety",
@@ -3323,7 +3521,18 @@
    ],
    "catalogue_category": "Safety & disaster: flood/fire/heat alerts, emergency info, cool rooms, missing persons",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Malaysia' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-6dbb6bd4",
@@ -3449,10 +3658,8 @@
   "inbox_id": "inb-2026-12-13-0176838e",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Nepal' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Safety",
@@ -3485,7 +3692,18 @@
    ],
    "catalogue_category": "Safety & disaster: flood/fire/heat alerts, emergency info, cool rooms, missing persons",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Nepal' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-ed1d99fb",
@@ -3531,10 +3749,8 @@
   "inbox_id": "inb-2026-12-13-42752b78",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'New Zealand' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Safety",
@@ -3567,7 +3783,18 @@
    ],
    "catalogue_category": "Safety & disaster: flood/fire/heat alerts, emergency info, cool rooms, missing persons",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'New Zealand' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-25ed76a3",
@@ -3733,10 +3960,8 @@
   "inbox_id": "inb-2026-12-13-62b78a50",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'United Arab Emirates' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Work",
@@ -3769,7 +3994,18 @@
    ],
    "catalogue_category": "Work: job matching for informal workers, wage payment proof, market-stall/vendor permits & fees",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'United Arab Emirates' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-10521253",
@@ -3815,10 +4051,8 @@
   "inbox_id": "inb-2026-12-13-837604aa",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Malaysia' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Work",
@@ -3851,7 +4085,18 @@
    ],
    "catalogue_category": "Work: job matching for informal workers, wage payment proof, market-stall/vendor permits & fees",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Malaysia' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-30b67dc7",
@@ -4017,10 +4262,8 @@
   "inbox_id": "inb-2026-12-13-523eb2a8",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Israel' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Health",
@@ -4053,16 +4296,25 @@
    ],
    "catalogue_category": "Elderly, disability & accessibility: daily check-in, wheelchair/assistive-device lending or second-hand, accessible transport/places",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Israel' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-f24deefe",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'Hong Kong' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Health",
@@ -4095,7 +4347,18 @@
    ],
    "catalogue_category": "Elderly, disability & accessibility: daily check-in, wheelchair/assistive-device lending or second-hand, accessible transport/places",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'Hong Kong' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-919b01be",
@@ -4301,10 +4564,8 @@
   "inbox_id": "inb-2026-12-13-82bc1dc8",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "rejected",
-  "screen_reasons": [
-   "country 'New Zealand' not on official list"
-  ],
+  "status": "screened",
+  "screen_reasons": [],
   "screen_flags": [],
   "entry": {
    "category": "Health",
@@ -4337,7 +4598,18 @@
    ],
    "catalogue_category": "Elderly, disability & accessibility: daily check-in, wheelchair/assistive-device lending or second-hand, accessible transport/places",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "screened",
+    "previous_reasons": [
+     "country 'New Zealand' not on official list"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-31403d1d",

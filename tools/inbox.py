@@ -21,6 +21,8 @@ Usage:
   python3 tools/inbox.py add batch.json --source public-submit
   python3 tools/inbox.py list [--status screened]
   python3 tools/inbox.py stats
+  python3 tools/inbox.py rescreen [--day YYYY-MM-DD]
+      # re-screen rejected entries in place after the official lists grow
   python3 tools/inbox.py decide <inbox-id> published|rejected [--note "..."]
 
 Batch format: a JSON list, or {"entries": [...] }. Each entry:
@@ -31,8 +33,11 @@ Batch format: a JSON list, or {"entries": [...] }. Each entry:
   {"kind": "problem", "title": ..., "country": ..., "category": ...,
    "subcategory": ..., "who": ..., "source_media": {...}}
   {"kind": "solution", "problem_alias": "p04", "text": ..., "handler": ...}
-Country/category/subcategory must match the official lists (name or ISO code
-for country); new spellings are rejected with the reason, never invented.
+Country/category/subcategory must match the official lists in
+data/taxonomy.json (name or ISO code for country); new spellings are
+rejected with the reason, never invented. Hong Kong is filed as a
+territory (ISO HK). "Global" is service coverage across many countries,
+not a country: services may use it, problems may not.
 """
 import argparse
 import difflib
@@ -42,8 +47,9 @@ import re
 import sys
 import unicodedata
 from collections import Counter, defaultdict
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 from urllib.parse import urlparse, parse_qsl, urlencode
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -54,14 +60,20 @@ STATUSES = ["waiting", "screened", "rejected", "published"]
 MONTHLY_REVIEW_CAP = 100
 
 ISO = {
-    "Australia": "AU", "Bangladesh": "BD", "Brazil": "BR", "Canada": "CA",
-    "Colombia": "CO", "Egypt": "EG", "Germany": "DE", "India": "IN",
-    "Indonesia": "ID", "Japan": "JP", "Kenya": "KE", "Mexico": "MX",
-    "Morocco": "MA", "Nigeria": "NG", "Pakistan": "PK", "Peru": "PE",
-    "Philippines": "PH", "Singapore": "SG", "South Africa": "ZA",
-    "Thailand": "TH", "United Kingdom": "GB", "United States": "US",
-    "Vietnam": "VN",
+    "Argentina": "AR", "Australia": "AU", "Bangladesh": "BD",
+    "Brazil": "BR", "Canada": "CA", "Colombia": "CO", "Egypt": "EG",
+    "Germany": "DE", "Ghana": "GH", "Hong Kong": "HK", "India": "IN",
+    "Indonesia": "ID", "Israel": "IL", "Japan": "JP", "Kenya": "KE",
+    "Malaysia": "MY", "Mexico": "MX", "Morocco": "MA", "Nepal": "NP",
+    "New Zealand": "NZ", "Nigeria": "NG", "Pakistan": "PK", "Peru": "PE",
+    "Philippines": "PH", "Rwanda": "RW", "Saudi Arabia": "SA",
+    "Singapore": "SG", "South Africa": "ZA", "South Korea": "KR",
+    "Thailand": "TH", "United Arab Emirates": "AE",
+    "United Kingdom": "GB", "United States": "US", "Vietnam": "VN",
 }
+# Coverage labels, not countries. A service may honestly cover many
+# countries at once; a problem is always filed under one country/territory.
+COVERAGE = {"Global": "GLOBAL"}
 HANDLERS = {"government": "Government", "private": "Private", "community": "Community"}
 
 
@@ -219,15 +231,29 @@ def migrate():
 
 # ---------------------------------------------------------------- screening
 def official_lists():
-    ent_countries = load(ENT / "countries.json", [])
-    ent_categories = load(ENT / "categories.json", [])
+    # The official country list lives in data/taxonomy.json and is wider
+    # than the board: entities/countries.json only holds the countries
+    # with published problems. Screening accepts the full official list.
+    taxonomy = load(DATA / "taxonomy.json", {})
+    locations = taxonomy.get("locations", {})
     countries = {}
-    for c in ent_countries:
-        countries[c["name"].lower()] = c
-        countries[c["id"].lower()] = c
+    for name in locations.get("countries", {}):
+        row = {"id": ISO.get(name), "name": name}
+        countries[name.lower()] = row
+        if row["id"]:
+            countries[row["id"].lower()] = row
+    for c in load(ENT / "countries.json", []):
+        countries.setdefault(c["name"].lower(), c)
+        countries.setdefault(c["id"].lower(), c)
+    coverages = {}
+    for name in locations.get("coverage", {}):
+        row = {"id": COVERAGE.get(name, slug(name).upper()), "name": name}
+        coverages[name.lower()] = row
+        coverages[row["id"].lower()] = row
+    ent_categories = load(ENT / "categories.json", [])
     categories = {c["name"].lower(): c for c in ent_categories}
     categories.update({c["id"]: c for c in ent_categories})
-    return countries, categories
+    return countries, categories, coverages
 
 
 def published_index():
@@ -253,7 +279,7 @@ def similar(a, b):
     return difflib.SequenceMatcher(None, a, b).ratio()
 
 
-def screen(entry, idx, countries, categories, queued):
+def screen(entry, idx, countries, categories, queued, coverages=None):
     """Return (status, reasons, flags). AI pre-screen only; never publishes."""
     reasons, flags = [], []
     kind = entry.get("kind")
@@ -261,8 +287,17 @@ def screen(entry, idx, countries, categories, queued):
         return "rejected", [f"unknown kind {kind!r}"], flags
 
     country = countries.get(str(entry.get("country", "")).strip().lower())
+    coverage = (coverages or {}).get(
+        str(entry.get("country", "")).strip().lower())
     if kind in ("service", "problem"):
-        if not country:
+        if not country and coverage and kind == "service":
+            flags.append(f"{coverage['name']} coverage, not a country — "
+                         "moderator checks the stated coverage")
+        elif not country and coverage:
+            reasons.append(f"{entry.get('country')!r} is coverage, not a "
+                           "country; file the problem under a "
+                           "country or territory")
+        elif not country:
             reasons.append(f"country {entry.get('country')!r} not on official list")
         cat = categories.get(str(entry.get("category", "")).strip().lower())
         if not cat:
@@ -284,7 +319,8 @@ def screen(entry, idx, countries, categories, queued):
             dup = idx["service_urls"][key]
             return "rejected", [f"duplicate: same URL as published {dup['id']} "
                                 f"({dup['name']}) — merge, do not re-add"], flags
-        elif any(norm_url(q.get("url", "")) == key for q in queued
+        elif any(norm_url(q.get("entry", q).get("url", "")) == key
+                 for q in queued
                  if q.get("status") in ("waiting", "screened")):
             return "rejected", ["duplicate: same URL already in the inbox queue"], flags
         if str(entry.get("handler", "")).strip().lower() not in HANDLERS:
@@ -337,7 +373,7 @@ def add(batch_path, source, day=None):
     if not (ENT / "manifest.json").exists():
         migrate()
     idx = published_index()
-    countries, categories = official_lists()
+    countries, categories, coverages = official_lists()
     queued = inbox_entries()
     day = day or date.today().isoformat()
     file = INBOX / f"{day}.json"
@@ -345,7 +381,7 @@ def add(batch_path, source, day=None):
     results = []
     for entry in batch:
         status, reasons, flags = screen(entry, idx, countries, categories,
-                                        queued + todays)
+                                        queued + todays, coverages)
         digest = hashlib.sha1(json.dumps(entry, sort_keys=True,
                                          ensure_ascii=False).encode()).hexdigest()[:8]
         row = {"inbox_id": f"inb-{day}-{digest}", "received": day,
@@ -362,6 +398,51 @@ def add(batch_path, source, day=None):
     print(json.dumps(Counter(r["status"] for r in results), indent=1))
     for r in results:
         label = r["entry"].get("name") or r["entry"].get("title") or r["entry"].get("kind")
+        print(f"{r['status']:9s} {r['inbox_id']} {label}"
+              + (f" — {'; '.join(r['screen_reasons'] + r['screen_flags'])}"
+                 if r["screen_reasons"] or r["screen_flags"] else ""))
+    return results
+
+
+def rescreen(day=None):
+    """Re-screen rejected entries in place after the official lists grow.
+
+    Inbox ids, received dates and entries never change; the old result is
+    kept in screen_history so nothing disappears silently.
+    """
+    idx = published_index()
+    countries, categories, coverages = official_lists()
+    files = [(f, load(f, [])) for f in sorted(INBOX.glob("????-??-??.json"))
+             if day is None or f.stem == day]
+    all_rows = [row for _, rows in files for row in rows]
+    # Duplicate checks must also see entries from days not being rescreened.
+    other_rows = [e for e in inbox_entries()
+                  if day is not None and e.get("received") != day]
+    # The moderator's day, not the server's UTC day.
+    today = datetime.now(ZoneInfo("Asia/Jakarta")).date().isoformat()
+    results = []
+    for row in all_rows:
+        if row.get("status") != "rejected":
+            continue
+        queued = [q for q in other_rows + all_rows if q is not row]
+        status, reasons, flags = screen(row["entry"], idx, countries,
+                                        categories, queued, coverages)
+        history = row.setdefault("screen_history", [])
+        history.append({"date": today,
+                        "from_status": row["status"], "to_status": status,
+                        "previous_reasons": row.get("screen_reasons", [])})
+        row["status"] = status
+        row["screen_reasons"] = reasons
+        row["screen_flags"] = flags
+        row["rescreened"] = today
+        results.append(row)
+    for f, rows in files:
+        save(f, rows)
+    write_index()
+    print(json.dumps(Counter(r["status"] for r in results), indent=1))
+    for r in results:
+        label = r["entry"].get("name") or r["entry"].get("title") \
+            or r["entry"].get("kind")
         print(f"{r['status']:9s} {r['inbox_id']} {label}"
               + (f" — {'; '.join(r['screen_reasons'] + r['screen_flags'])}"
                  if r["screen_reasons"] or r["screen_flags"] else ""))
@@ -423,6 +504,8 @@ def main():
     l = sub.add_parser("list")
     l.add_argument("--status", choices=STATUSES)
     sub.add_parser("stats")
+    r = sub.add_parser("rescreen")
+    r.add_argument("--day", help="YYYY-MM-DD, defaults to every day")
     d = sub.add_parser("decide")
     d.add_argument("inbox_id")
     d.add_argument("status", choices=["published", "rejected"])
@@ -442,6 +525,8 @@ def main():
             print(f"{e['status']:9s} {e['inbox_id']} [{e['source']}] {label}")
     elif args.cmd == "stats":
         print(json.dumps(write_index(), indent=1))
+    elif args.cmd == "rescreen":
+        rescreen(args.day)
     elif args.cmd == "decide":
         decide(args.inbox_id, args.status, args.note)
 
