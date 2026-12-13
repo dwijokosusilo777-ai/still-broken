@@ -1,18 +1,18 @@
 /* StillProblem globe atlas — opening interface. Scoped under #globe-home. */
-#globe-home{position:relative;height:100svh;min-height:600px;overflow:hidden;background:#050505;color:#fff;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#globe-home{position:relative;height:100svh;min-height:600px;overflow:hidden;background:#050505;color:#fff;font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 #globe-stage{position:absolute;inset:0;cursor:grab;touch-action:none}
 #globe-stage:active{cursor:grabbing}
-.globe-card{position:absolute;left:0;top:0;width:118px;height:74px;border-radius:10px;padding:9px 10px;overflow:hidden;background:linear-gradient(145deg,#20242a,#111318);border:1px solid #ffffff22;box-shadow:0 10px 28px #0009;will-change:transform,opacity;color:#fff;text-align:left}
-.globe-card b{display:block;font-size:13px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.globe-card span{display:block;margin-top:4px;font-size:10px;color:#c9ced6;line-height:1.25}
+.globe-card{position:absolute;left:0;top:0;width:134px;height:82px;border-radius:10px;padding:9px 10px;overflow:hidden;background:linear-gradient(145deg,#20242a,#111318);border:1px solid #ffffff22;box-shadow:0 10px 28px #0009;will-change:transform,opacity;color:#fff;text-align:left}
+.globe-card b{display:block;font-size:12px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.globe-card span{display:block;margin-top:4px;font-size:9.5px;color:#c9ced6;line-height:1.4}
 .globe-card i{position:absolute;right:8px;bottom:7px;width:8px;height:8px;border-radius:50%;background:#f4c542}
 .globe-card.has i{background:#35d99a}
 .globe-card.dim{filter:grayscale(1) brightness(.45)}
 .globe-pill{position:absolute;z-index:20;display:flex;align-items:center;gap:6px;background:#17191de8;border:1px solid #ffffff24;border-radius:999px;padding:6px;backdrop-filter:blur(14px);box-shadow:0 12px 34px #000a}
-.globe-pill button{font:inherit;color:#fff;background:transparent;border:0;border-radius:999px;padding:8px 13px;cursor:pointer;font-size:13px}
+.globe-pill button{font:inherit;color:#fff;background:transparent;border:0;border-radius:999px;padding:8px 11px;cursor:pointer;font-size:12px;line-height:1.35}
 .globe-pill button:hover{background:#ffffff1c}
 .globe-pill button.on{background:#fff;color:#111;font-weight:650}
-#globe-logo{left:18px;top:16px;padding:9px 15px;font-weight:800;letter-spacing:-.02em}
+#globe-logo{left:18px;top:16px;padding:9px 14px;font-weight:700;letter-spacing:-.04em;font-size:14px;line-height:1.35}
 #globe-logo em{color:#f4c542;font-style:normal}
 #globe-toggle{left:50%;top:16px;transform:translateX(-50%)}
 #globe-tools{right:18px;top:16px}
@@ -20,32 +20,35 @@
 #globe-shuffle{background:#f7e7a1;color:#171717;font-weight:750}
 #globe-zoom{right:18px;bottom:20px;flex-direction:column;border-radius:22px}
 #globe-corner{left:18px;bottom:20px}
-#globe-hint{position:absolute;z-index:15;left:50%;bottom:82px;transform:translateX(-50%);font-size:12px;color:#ffffff99;white-space:nowrap;text-align:center}
+#globe-hint{position:absolute;z-index:15;left:50%;bottom:82px;transform:translateX(-50%);font-size:11px;line-height:1.5;color:#ffffff99;white-space:nowrap;text-align:center}
 .globe-card.selected{border-color:#f4c542;box-shadow:0 0 0 2px #f4c542,0 14px 34px #000c}
 #globe-preview{position:absolute;z-index:999;width:min(340px,calc(100vw - 32px));background:#17191df8;border:1px solid #ffffff2b;border-radius:18px;padding:18px;box-shadow:0 24px 60px #000c;opacity:0;pointer-events:none;transform:translateY(8px);transition:.18s}
 #globe-preview .close{position:absolute;top:8px;right:8px;width:34px;height:34px;border-radius:50%;border:1px solid #ffffff2b;background:#ffffff14;color:#fff;font-size:17px;line-height:1;cursor:pointer}
 #globe-preview .close:hover{background:#ffffff2b}
 #globe-preview.show{opacity:1;pointer-events:auto;transform:none}
 #globe-preview .num{font-size:12px;color:#f4c542;font-weight:800;letter-spacing:.12em}
-#globe-preview h2{margin:6px 0 4px;font-size:24px;line-height:1.08;letter-spacing:-.03em;color:#fff}
-#globe-preview p{margin:7px 0;color:#d5d9e0;font-size:14px;line-height:1.45}
+#globe-preview h2{margin:6px 0 4px;font-size:20px;line-height:1.3;letter-spacing:-.03em;color:#fff}
+#globe-preview p{margin:7px 0;color:#d5d9e0;font-size:13px;line-height:1.65}
 #globe-preview .badge{display:inline-block;margin-top:8px;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:700}
 #globe-preview .badge.has{background:#123d2c;color:#63e6ae}
 #globe-preview .badge.open{background:#46350d;color:#ffd968}
 #globe-preview .open-board{display:inline-block;margin-top:12px;color:#f7e7a1;font-weight:750;font-size:14px}
 #globe-searchbox{position:absolute;z-index:1000;left:50%;top:76px;transform:translateX(-50%);width:min(520px,calc(100vw - 32px));display:none}
-#globe-searchbox input{width:100%;padding:16px 20px;border-radius:999px;border:1px solid #ffffff33;background:#17191df5;color:#fff;font-size:16px;outline:none}
+#globe-searchbox input{width:100%;padding:15px 18px;font-family:inherit;border-radius:999px;border:1px solid #ffffff33;background:#17191df5;color:#fff;font-size:15px;line-height:1.5;outline:none}
 #globe-fallback{position:absolute;inset:auto 18px 110px 18px;z-index:12;text-align:center;color:#d5d9e0;display:none}
 #globe-fallback a{color:#f7e7a1;font-weight:750}
 @media(max-width:760px){
- .globe-card{width:92px;height:62px}
- .globe-card b{font-size:11px}
+ .globe-card{width:106px;height:70px;padding:8px}
+ .globe-card b{font-size:10.5px}
+ .globe-card span{font-size:8.5px}
  #globe-toggle{display:none}
  #globe-hint{bottom:86px;font-size:11px;white-space:normal;width:92vw}
- .globe-pill button{padding:8px 9px}
- #globe-dock button{font-size:12px}
+ .globe-pill button{padding:8px 8px}
+ #globe-dock button{font-size:11px}
+ #globe-logo{left:10px;top:10px;font-size:12px;padding:8px 11px}
+ #globe-tools{right:10px;top:10px}
  #globe-preview{left:12px!important;right:12px;top:auto!important;bottom:104px;width:auto;max-height:46svh;overflow:auto;padding:16px 44px 16px 16px}
- #globe-preview h2{font-size:20px}
+ #globe-preview h2{font-size:18px}
  #globe-preview .open-board{display:inline-block;padding:10px 4px}
 }
 @media(prefers-reduced-motion:reduce){#globe-preview{transition:none}}

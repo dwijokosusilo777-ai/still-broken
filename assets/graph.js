@@ -116,9 +116,9 @@ function drawCard(c,t){
   if(c.kind==='solution'){
     var s=c.solution;
     ctx.fillStyle=COL.ink;
-    ctx.font='700 10.5px Inter,system-ui,sans-serif';
+    ctx.font='700 9.5px "IBM Plex Mono",ui-monospace,monospace';
     ctx.fillText((HANDLER_WORD[s.handler]||s.handler).toUpperCase()+' · '+s.status.toUpperCase(),c.x,y+8);
-    ctx.font='600 12.5px Inter,system-ui,sans-serif';
+    ctx.font='600 11px "IBM Plex Mono",ui-monospace,monospace';
     wrap(s.text,26,2).forEach(function(line,i){ctx.fillText(line,c.x,y+25+i*15)});
     if(c.index===pickedSolution){
       ctx.strokeStyle=COL.ink;ctx.lineWidth=2;ctx.setLineDash([4,4]);
@@ -128,11 +128,11 @@ function drawCard(c,t){
   }
   // problem cards: centre and outer ring share one look
   ctx.fillStyle=onDark?'#171717':COL.ink;
-  ctx.font=(isCentre?'700 15px':'700 12.5px')+' Inter,system-ui,sans-serif';
+  ctx.font=(isCentre?'700 13.5px':'700 10px')+' "IBM Plex Mono",ui-monospace,monospace';
   var titleLines=wrap(p.title,isCentre?24:25,isCentre?3:2);
   var ty=c.y-(titleLines.length*(isCentre?18:15))/2-(needs?9:0);
   titleLines.forEach(function(line,i){ctx.fillText(line,c.x,ty+i*(isCentre?18:15))});
-  ctx.font='700 10.5px Inter,system-ui,sans-serif';
+  ctx.font='700 9.5px "IBM Plex Mono",ui-monospace,monospace';
   if(needs){
     ctx.fillStyle='#46350d';
     ctx.fillText('NO SOLUTION YET',c.x,ty+titleLines.length*(isCentre?18:15)+3);
@@ -179,7 +179,7 @@ function draw(t){
   });
   // ring captions, in plain words, always on the paper
   var p=centre.problem;
-  ctx.font='700 11px Inter,system-ui,sans-serif';ctx.textAlign='center';ctx.textBaseline='top';
+  ctx.font='700 10px "IBM Plex Mono",ui-monospace,monospace';ctx.textAlign='center';ctx.textBaseline='top';
   if(!solCount(p)){
     ctx.fillStyle=COL.red;
     ctx.fillText('No solution pinned yet — this space is waiting for one.',
