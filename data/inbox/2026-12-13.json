@@ -4650,5 +4650,2450 @@
    "catalogue_category": "Elderly, disability & accessibility: daily check-in, wheelchair/assistive-device lending or second-hand, accessible transport/places",
    "catalogue_date": "2026-12-13"
   }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-2aa6276f",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Earth911",
+   "url": "https://earth911.com/",
+   "handler": "Private",
+   "country": "United States",
+   "category": "Waste",
+   "subcategory": "Recycling drop-off",
+   "problem_title": "Where can I recycle this item near me?",
+   "gap_countries": [
+    "Canada",
+    "Australia"
+   ],
+   "note": "Searchable recycling drop-off locator by material and postcode. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-da504fcb",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Citymapper",
+   "url": "https://citymapper.com/",
+   "handler": "Private",
+   "country": "United Kingdom",
+   "category": "Transport",
+   "subcategory": "Public transport times",
+   "problem_title": "Which bus or train gets me there, and when exactly?",
+   "gap_countries": [
+    "Indonesia",
+    "Kenya"
+   ],
+   "note": "Live multi-modal journey planner across bus, rail and walking. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present.",
+   "source_media": {
+    "outlet": "Jawawa (ANTARA)",
+    "title": "Transjakarta Introduces Blok M-Tosari Operating Pattern Amid Heavy Traffic",
+    "date": "2026-12-08",
+    "url": "https://jawawa.id/newsitem/transjakarta-introduces-blok-m-tosari-operating-pattern-amid-heavy-traffic-1796730820"
+   }
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-6e51e432",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Planet Ark RecyclingNearYou",
+   "url": "https://recyclingnearyou.com.au/",
+   "handler": "Community",
+   "country": "Australia",
+   "category": "Waste",
+   "subcategory": "Recycling drop-off",
+   "problem_title": "Where is the nearest recycling drop-off?",
+   "gap_countries": [
+    "United Kingdom",
+    "Canada"
+   ],
+   "note": "Australian directory of recycling and reuse drop-off points by item. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-83a57ba4",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Gojek",
+   "url": "https://www.gojek.com/",
+   "handler": "Private",
+   "country": "Indonesia",
+   "category": "Transport",
+   "subcategory": "Congestion",
+   "problem_title": "Getting across a congested city without owning a car",
+   "gap_countries": [
+    "Vietnam",
+    "Thailand"
+   ],
+   "note": "Ride-hailing and on-demand services super-app. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-60ed11a6",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Eskom",
+   "url": "https://www.eskom.co.za/",
+   "handler": "Government",
+   "country": "South Africa",
+   "category": "Water & Power",
+   "subcategory": "Power cuts",
+   "problem_title": "Load reduction or outage in my area tonight — which hours?",
+   "gap_countries": [
+    "Pakistan",
+    "Nigeria"
+   ],
+   "note": "National electricity utility; per Eskom 11 Dec 2026 national load-shedding has been suspended since 16 May 2025, but localised load reduction still affects some customers, so area status/schedules still matter. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-94301467",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Grab",
+   "url": "https://www.grab.com/",
+   "handler": "Private",
+   "country": "Singapore",
+   "category": "Transport",
+   "subcategory": "Congestion",
+   "problem_title": "Getting a safe ride across a congested city",
+   "gap_countries": [
+    "Indonesia",
+    "Vietnam"
+   ],
+   "note": "Ride-hailing, food and payments super-app in Southeast Asia. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present.",
+   "source_media": {
+    "outlet": "Jawawa (ANTARA)",
+    "title": "Transjakarta Introduces Blok M-Tosari Operating Pattern Amid Heavy Traffic",
+    "date": "2026-12-08",
+    "url": "https://jawawa.id/newsitem/transjakarta-introduces-blok-m-tosari-operating-pattern-amid-heavy-traffic-1796730820"
+   }
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-8e04f588",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "SafeBoda",
+   "url": "https://www.safeboda.com/",
+   "handler": "Private",
+   "country": "Kenya",
+   "category": "Safety",
+   "subcategory": "Road safety",
+   "problem_title": "Motorcycle taxi rides with no helmet or known driver",
+   "gap_countries": [
+    "Nigeria",
+    "Indonesia"
+   ],
+   "note": "Motorcycle taxi app with trained riders and helmets. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-4cf6d8a4",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "CAC Nigeria",
+   "url": "https://www.cac.gov.ng/",
+   "handler": "Government",
+   "country": "Nigeria",
+   "category": "Work",
+   "subcategory": "Permits & pitches",
+   "problem_title": "Registering a small business legally",
+   "gap_countries": [
+    "Kenya",
+    "South Africa"
+   ],
+   "note": "Corporate Affairs Commission business registration. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-b946ad1a",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "FlixBus",
+   "url": "https://www.flixbus.com/",
+   "handler": "Private",
+   "country": "Germany",
+   "category": "Transport",
+   "subcategory": "Stops & routes",
+   "problem_title": "Affordable intercity bus travel with clear stops and times",
+   "gap_countries": [
+    "United States",
+    "Brazil"
+   ],
+   "note": "Intercity coach network with app booking and live tracking. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-198001f2",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "SWVL",
+   "url": "https://swvl.com/",
+   "handler": "Private",
+   "country": "Egypt",
+   "category": "Transport",
+   "subcategory": "Stops & routes",
+   "problem_title": "Commuting by informal minibus with no fixed stops or times",
+   "gap_countries": [
+    "Kenya",
+    "Pakistan"
+   ],
+   "note": "App-booked shared bus commuting on fixed routes. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-7197a107",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Meralco",
+   "url": "https://company.meralco.com.ph/",
+   "handler": "Private",
+   "country": "Philippines",
+   "category": "Water & Power",
+   "subcategory": "Power cuts",
+   "problem_title": "Scheduled power interruption in my barangay?",
+   "gap_countries": [
+    "Indonesia",
+    "Vietnam"
+   ],
+   "note": "Manila electricity distributor with maintenance schedules. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-73764adb",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Kinedu",
+   "url": "https://kinedu.com/",
+   "handler": "Private",
+   "country": "Mexico",
+   "category": "School",
+   "subcategory": "Childcare",
+   "problem_title": "Daily play activities for a baby or toddler",
+   "gap_countries": [
+    "Brazil",
+    "Colombia"
+   ],
+   "note": "Early-childhood development activities app. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-6a09c31e",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "RENIEC",
+   "url": "https://www.reniec.gob.pe/",
+   "handler": "Government",
+   "country": "Peru",
+   "category": "Documents",
+   "subcategory": "Lost documents",
+   "problem_title": "Replacing a lost identity document",
+   "gap_countries": [
+    "Colombia",
+    "Mexico"
+   ],
+   "note": "National identity registry services. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-cc4b95fe",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "e-Gov Japan",
+   "url": "https://www.e-gov.go.jp/",
+   "handler": "Government",
+   "country": "Japan",
+   "category": "Documents",
+   "subcategory": "Fees & forms",
+   "problem_title": "Government procedures and forms in one place",
+   "gap_countries": [
+    "Singapore",
+    "Australia"
+   ],
+   "note": "Japanese e-government portal. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-9f332603",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "K-Electric",
+   "url": "https://www.ke.com.pk/",
+   "handler": "Private",
+   "country": "Pakistan",
+   "category": "Water & Power",
+   "subcategory": "Power cuts",
+   "problem_title": "Power cuts in Karachi — schedule and fault reporting",
+   "gap_countries": [
+    "India",
+    "Bangladesh"
+   ],
+   "note": "Karachi electricity utility with load-shed schedule and fault channels. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-9be66aa2",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Gov.co",
+   "url": "https://www.gov.co/",
+   "handler": "Government",
+   "country": "Colombia",
+   "category": "Documents",
+   "subcategory": "Fees & forms",
+   "problem_title": "Government procedures in one portal",
+   "gap_countries": [
+    "Peru",
+    "Mexico"
+   ],
+   "note": "Colombian state digital portal. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-c80f987a",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Nubank Brazil",
+   "url": "https://nubank.com.br/",
+   "handler": "Private",
+   "country": "Brazil",
+   "category": "Money",
+   "subcategory": "Fees & charges",
+   "problem_title": "Credit card and account with no annual fee",
+   "gap_countries": [
+    "Mexico",
+    "Colombia"
+   ],
+   "note": "Digital bank. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-eb1b1c85",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Feeding America",
+   "url": "https://www.feedingamerica.org/",
+   "handler": "Community",
+   "country": "United States",
+   "category": "Food & Prices",
+   "subcategory": "Food access",
+   "problem_title": "Where is the nearest food bank?",
+   "gap_countries": [
+    "Canada",
+    "Australia"
+   ],
+   "note": "Nationwide food-bank network with a find-food locator. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-69d91068",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Trainline",
+   "url": "https://www.thetrainline.com/",
+   "handler": "Private",
+   "country": "United Kingdom",
+   "category": "Transport",
+   "subcategory": "Stops & routes",
+   "problem_title": "Comparing train times and fares across operators",
+   "gap_countries": [
+    "Germany",
+    "Australia"
+   ],
+   "note": "Train and coach journey planner and ticket seller. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-f7eb8760",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Where is my Train",
+   "url": "https://whereismytrain.in/",
+   "handler": "Private",
+   "country": "India",
+   "category": "Transport",
+   "subcategory": "Public transport times",
+   "problem_title": "Train delayed by how much, really?",
+   "gap_countries": [
+    "Germany",
+    "Indonesia"
+   ],
+   "note": "Live train running status that works with patchy connectivity. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present.",
+   "source_media": {
+    "outlet": "Jawawa (ANTARA)",
+    "title": "Transjakarta Introduces Blok M-Tosari Operating Pattern Amid Heavy Traffic",
+    "date": "2026-12-08",
+    "url": "https://jawawa.id/newsitem/transjakarta-introduces-blok-m-tosari-operating-pattern-amid-heavy-traffic-1796730820"
+   }
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-ef968991",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Live Traffic NSW",
+   "url": "https://www.livetraffic.com/",
+   "handler": "Government",
+   "country": "Australia",
+   "category": "Transport",
+   "subcategory": "Roadworks",
+   "problem_title": "Roadworks and incidents on my route today",
+   "gap_countries": [
+    "United Kingdom",
+    "Canada"
+   ],
+   "note": "Official live traffic, roadworks and incident map for New South Wales. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-d77a2012",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "LAPOR!",
+   "url": "https://www.lapor.go.id/",
+   "handler": "Government",
+   "country": "Indonesia",
+   "category": "Housing",
+   "subcategory": "Repairs",
+   "problem_title": "Public service problem — where do I complain so it is tracked?",
+   "gap_countries": [
+    "Philippines",
+    "Kenya"
+   ],
+   "note": "National public-service complaint channel with tracking. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-fae56e8a",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Property24",
+   "url": "https://www.property24.com/",
+   "handler": "Private",
+   "country": "South Africa",
+   "category": "Housing",
+   "subcategory": "Rent listings",
+   "problem_title": "Finding a rental with verified listings",
+   "gap_countries": [
+    "Kenya",
+    "Nigeria"
+   ],
+   "note": "Property portal across South Africa and neighbours. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-df4310a1",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Kenya Power",
+   "url": "https://kplc.co.ke/",
+   "handler": "Government",
+   "country": "Kenya",
+   "category": "Water & Power",
+   "subcategory": "Power cuts",
+   "problem_title": "Planned power interruption in my area this week?",
+   "gap_countries": [
+    "Nigeria",
+    "South Africa"
+   ],
+   "note": "Electricity distributor with planned-outage notices. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present.",
+   "source_media": {
+    "outlet": "Eskom",
+    "title": "Eskom's sustained generation recovery strengthens South Africa's energy security",
+    "date": "2026-12-11",
+    "url": "https://www.eskom.co.za/eskoms-sustained-generation-recovery-strengthens-south-africas-energy-security-eaf-at-a-six-year-high-of-67-87-7-879mw-surplus-capacity-94-reduction-in-load-reduction-and-improved/"
+   }
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-e53617df",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Food Banks Canada",
+   "url": "https://foodbankscanada.ca/",
+   "handler": "Community",
+   "country": "Canada",
+   "category": "Food & Prices",
+   "subcategory": "Food access",
+   "problem_title": "Where is the nearest food bank?",
+   "gap_countries": [
+    "United States",
+    "United Kingdom"
+   ],
+   "note": "National food-bank network and locator. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-763a8952",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Medplus Nigeria",
+   "url": "https://medplusnig.com/",
+   "handler": "Private",
+   "country": "Nigeria",
+   "category": "Health",
+   "subcategory": "Medicine stock",
+   "problem_title": "Finding genuine medicine at a known price",
+   "gap_countries": [
+    "Kenya",
+    "South Africa"
+   ],
+   "note": "Pharmacy chain with online ordering. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-f57f8294",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Service Bund DE",
+   "url": "https://service.bund.de/",
+   "handler": "Government",
+   "country": "Germany",
+   "category": "Documents",
+   "subcategory": "Fees & forms",
+   "problem_title": "Which office and form for this procedure?",
+   "gap_countries": [
+    "United Kingdom",
+    "Canada"
+   ],
+   "note": "Federal administration service portal. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-4cc351b1",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Digital Egypt",
+   "url": "https://digital.gov.eg/",
+   "handler": "Government",
+   "country": "Egypt",
+   "category": "Documents",
+   "subcategory": "Fees & forms",
+   "problem_title": "Government services online instead of office queues",
+   "gap_countries": [
+    "Morocco",
+    "Kenya"
+   ],
+   "note": "National digital government services portal. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-45083490",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "DTI Philippines",
+   "url": "https://www.dti.gov.ph/",
+   "handler": "Government",
+   "country": "Philippines",
+   "category": "Work",
+   "subcategory": "Permits & pitches",
+   "problem_title": "Registering a small business name",
+   "gap_countries": [
+    "Indonesia",
+    "Vietnam"
+   ],
+   "note": "Trade department business-name registration and MSME support. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-71a5826e",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Clip Mexico",
+   "url": "https://www.clip.mx/",
+   "handler": "Private",
+   "country": "Mexico",
+   "category": "Work",
+   "subcategory": "Market stalls",
+   "problem_title": "Market stall taking card payments with a small reader",
+   "gap_countries": [
+    "Brazil",
+    "Colombia"
+   ],
+   "note": "Card-payment terminals for small businesses. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-cef80d71",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Gob.pe",
+   "url": "https://www.gob.pe/",
+   "handler": "Government",
+   "country": "Peru",
+   "category": "Documents",
+   "subcategory": "Fees & forms",
+   "problem_title": "Government procedures explained step by step",
+   "gap_countries": [
+    "Colombia",
+    "Mexico"
+   ],
+   "note": "Peruvian state digital platform. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-84ab7ac0",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Quipper",
+   "url": "https://www.quipper.com/",
+   "handler": "Private",
+   "country": "Japan",
+   "category": "School",
+   "subcategory": "Homework help",
+   "problem_title": "Online lessons and homework for school students",
+   "gap_countries": [
+    "Indonesia",
+    "Philippines"
+   ],
+   "note": "E-learning platform for schools and students. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-9016a30f",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Meals on Wheels America",
+   "url": "https://www.mealsonwheelsamerica.org/",
+   "handler": "Community",
+   "country": "United States",
+   "category": "Health",
+   "subcategory": "Elderly care",
+   "problem_title": "Elderly person living alone needs daily meals and a check-in",
+   "gap_countries": [
+    "Australia",
+    "United Kingdom"
+   ],
+   "note": "Home-delivered meals plus wellbeing check for older adults. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-cf9ec048",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Parkopedia",
+   "url": "https://www.parkopedia.com/",
+   "handler": "Private",
+   "country": "United Kingdom",
+   "category": "Transport",
+   "subcategory": "Parking",
+   "problem_title": "Where can I park near here, and what does it cost?",
+   "gap_countries": [
+    "Australia",
+    "United States"
+   ],
+   "note": "Parking locator with prices and opening hours. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-be002c63",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Rapido",
+   "url": "https://rapido.bike/",
+   "handler": "Private",
+   "country": "India",
+   "category": "Transport",
+   "subcategory": "Congestion",
+   "problem_title": "Short trips stuck in traffic — a bike taxi is faster",
+   "gap_countries": [
+    "Indonesia",
+    "Bangladesh"
+   ],
+   "note": "Bike-taxi and auto-rickshaw booking. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present.",
+   "source_media": {
+    "outlet": "Jawawa (ANTARA)",
+    "title": "Transjakarta Introduces Blok M-Tosari Operating Pattern Amid Heavy Traffic",
+    "date": "2026-12-08",
+    "url": "https://jawawa.id/newsitem/transjakarta-introduces-blok-m-tosari-operating-pattern-amid-heavy-traffic-1796730820"
+   }
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-c1f48e21",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Qlue",
+   "url": "https://qlue.co.id/",
+   "handler": "Private",
+   "country": "Indonesia",
+   "category": "Safety",
+   "subcategory": "Street lighting",
+   "problem_title": "Reporting city problems with a photo and location",
+   "gap_countries": [
+    "Philippines",
+    "Vietnam"
+   ],
+   "note": "Citizen reporting platform used by Indonesian cities. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-a760a0c8",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "SweepSouth",
+   "url": "https://www.sweepsouth.com/",
+   "handler": "Private",
+   "country": "South Africa",
+   "category": "Housing",
+   "subcategory": "Finding tradespeople",
+   "problem_title": "Booking a trusted home cleaner",
+   "gap_countries": [
+    "Kenya",
+    "Nigeria"
+   ],
+   "note": "Home-cleaning booking platform. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-7cf193b8",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "PUB Singapore",
+   "url": "https://www.pub.gov.sg/",
+   "handler": "Government",
+   "country": "Singapore",
+   "category": "Water & Power",
+   "subcategory": "Drinking water",
+   "problem_title": "Is the tap water safe to drink today?",
+   "gap_countries": [
+    "Philippines",
+    "Indonesia"
+   ],
+   "note": "National water agency publishing water-quality and supply information. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present.",
+   "source_media": {
+    "outlet": "The Manila Times",
+    "title": "Parts of Metro Manila and Rizal to have water interruptions this week",
+    "date": "2026-12-13",
+    "url": "https://s14255.pcdn.co/2026/12/13/news/parts-of-metro-manila-and-rizal-to-have-water-interruptions-this-week/2489078"
+   }
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-a30b7973",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Lynk",
+   "url": "https://lynk.co.ke/",
+   "handler": "Private",
+   "country": "Kenya",
+   "category": "Housing",
+   "subcategory": "Finding tradespeople",
+   "problem_title": "Finding a reliable fundi (tradesperson) nearby",
+   "gap_countries": [
+    "Nigeria",
+    "South Africa"
+   ],
+   "note": "Connects households with vetted informal-sector workers. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-672d4ef0",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Transit",
+   "url": "https://transitapp.com/",
+   "handler": "Private",
+   "country": "Canada",
+   "category": "Transport",
+   "subcategory": "Public transport times",
+   "problem_title": "When does my bus actually come?",
+   "gap_countries": [
+    "United States",
+    "Australia"
+   ],
+   "note": "Real-time public transport arrivals and trip planning. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-dd673ec1",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Wise",
+   "url": "https://wise.com/",
+   "handler": "Private",
+   "country": "United Kingdom",
+   "category": "Money",
+   "subcategory": "Fees & charges",
+   "problem_title": "Sending money abroad — what fee and exchange rate really?",
+   "gap_countries": [
+    "Indonesia",
+    "Philippines"
+   ],
+   "note": "International money transfer with upfront pricing. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-18c7651d",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Ada Health",
+   "url": "https://ada.com/",
+   "handler": "Private",
+   "country": "Germany",
+   "category": "Health",
+   "subcategory": "Clinics & doctors",
+   "problem_title": "Checking symptoms before deciding to see a doctor",
+   "gap_countries": [
+    "United Kingdom",
+    "United States"
+   ],
+   "note": "Symptom-assessment app. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-583d8c9c",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Chefaa",
+   "url": "https://chefaa.com/",
+   "handler": "Private",
+   "country": "Egypt",
+   "category": "Health",
+   "subcategory": "Medicine stock",
+   "problem_title": "Medicine in stock at the nearest pharmacy?",
+   "gap_countries": [
+    "Kenya",
+    "Nigeria"
+   ],
+   "note": "Pharmacy marketplace and medicine delivery. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present.",
+   "source_media": {
+    "outlet": "The Gazette Nigeria",
+    "title": "Pharmacy Council Seals 349 Drug Outlets in Abuja",
+    "date": "2026-12-12",
+    "url": "https://thegazette.ng/pharmacy-council-seals-349-drug-outlets-abuja/"
+   }
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-614e423a",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "GCash",
+   "url": "https://www.gcash.com/",
+   "handler": "Private",
+   "country": "Philippines",
+   "category": "Money",
+   "subcategory": "Mobile money",
+   "problem_title": "Paying bills and sending money from a phone",
+   "gap_countries": [
+    "Indonesia",
+    "Vietnam"
+   ],
+   "note": "Mobile wallet and payments. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-ba65ed06",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Sistema.bio",
+   "url": "https://sistema.bio/",
+   "handler": "Private",
+   "country": "Mexico",
+   "category": "Food & Prices",
+   "subcategory": "Cooking fuel",
+   "problem_title": "Biogas from farm waste for cooking",
+   "gap_countries": [
+    "India",
+    "Kenya"
+   ],
+   "note": "Biogas systems for small farms. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-93a87f70",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "OneBusAway",
+   "url": "https://onebusaway.org/",
+   "handler": "Community",
+   "country": "United States",
+   "category": "Transport",
+   "subcategory": "Public transport times",
+   "problem_title": "When does my bus actually come?",
+   "gap_countries": [
+    "Kenya",
+    "Indonesia"
+   ],
+   "note": "Open-source real-time bus arrival information. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present.",
+   "source_media": {
+    "outlet": "Jawawa (ANTARA)",
+    "title": "Transjakarta Introduces Blok M-Tosari Operating Pattern Amid Heavy Traffic",
+    "date": "2026-12-08",
+    "url": "https://jawawa.id/newsitem/transjakarta-introduces-blok-m-tosari-operating-pattern-amid-heavy-traffic-1796730820"
+   }
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-90f4904e",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Traffic England",
+   "url": "https://www.trafficengland.com/",
+   "handler": "Government",
+   "country": "United Kingdom",
+   "category": "Transport",
+   "subcategory": "Roadworks",
+   "problem_title": "Roadworks on my route this week",
+   "gap_countries": [
+    "Australia",
+    "Germany"
+   ],
+   "note": "Official live traffic and roadworks information for England's major roads. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-c78ac51e",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Namma Yatri",
+   "url": "https://nammayatri.in/",
+   "handler": "Community",
+   "country": "India",
+   "category": "Transport",
+   "subcategory": "Congestion",
+   "problem_title": "Auto-rickshaw fares negotiated every trip, no meter",
+   "gap_countries": [
+    "Bangladesh",
+    "Pakistan"
+   ],
+   "note": "Open, zero-commission auto-rickshaw booking built on open network. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-feb44b1f",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Sydney Water",
+   "url": "https://www.sydneywater.com.au/",
+   "handler": "Government",
+   "country": "Australia",
+   "category": "Water & Power",
+   "subcategory": "Brown water",
+   "problem_title": "Tap water brown after pipe work — is it safe?",
+   "gap_countries": [
+    "United Kingdom",
+    "Canada"
+   ],
+   "note": "Water utility with water-quality and outage information. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-d77a9f71",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Rumah123",
+   "url": "https://www.rumah123.com/",
+   "handler": "Private",
+   "country": "Indonesia",
+   "category": "Housing",
+   "subcategory": "Rent listings",
+   "problem_title": "Finding a house to rent with a clear price",
+   "gap_countries": [
+    "Philippines",
+    "Vietnam"
+   ],
+   "note": "Indonesian property portal for rent and sale. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-403f3245",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Home Affairs South Africa",
+   "url": "https://www.dha.gov.za/",
+   "handler": "Government",
+   "country": "South Africa",
+   "category": "Documents",
+   "subcategory": "Queues & appointments",
+   "problem_title": "ID and passport queues at Home Affairs",
+   "gap_countries": [
+    "Kenya",
+    "Nigeria"
+   ],
+   "note": "Identity, passport and civic services. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-9861c587",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Singpass",
+   "url": "https://www.singpass.gov.sg/",
+   "handler": "Government",
+   "country": "Singapore",
+   "category": "Documents",
+   "subcategory": "Queues & appointments",
+   "problem_title": "Proving identity for government services online",
+   "gap_countries": [
+    "Indonesia",
+    "Philippines"
+   ],
+   "note": "National digital identity for government and private services. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-673f954c",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "MyDawa",
+   "url": "https://mydawa.com/",
+   "handler": "Private",
+   "country": "Kenya",
+   "category": "Health",
+   "subcategory": "Medicine stock",
+   "problem_title": "Genuine medicine delivered, price shown upfront",
+   "gap_countries": [
+    "Nigeria",
+    "South Africa"
+   ],
+   "note": "Online pharmacy. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present.",
+   "source_media": {
+    "outlet": "The Gazette Nigeria",
+    "title": "Pharmacy Council Seals 349 Drug Outlets in Abuja",
+    "date": "2026-12-12",
+    "url": "https://thegazette.ng/pharmacy-council-seals-349-drug-outlets-abuja/"
+   }
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-946da556",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Maple",
+   "url": "https://www.getmaple.ca/",
+   "handler": "Private",
+   "country": "Canada",
+   "category": "Health",
+   "subcategory": "Clinics & doctors",
+   "problem_title": "Seeing a doctor online without a waiting room",
+   "gap_countries": [
+    "Australia",
+    "United Kingdom"
+   ],
+   "note": "Virtual doctor visits. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-6185b868",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Duolingo",
+   "url": "https://www.duolingo.com/",
+   "handler": "Private",
+   "country": "United States",
+   "category": "School",
+   "subcategory": "Homework help",
+   "problem_title": "Learning a language in short daily lessons",
+   "gap_countries": [
+    "Indonesia",
+    "Brazil"
+   ],
+   "note": "Free language-learning app. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-8caf55ee",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "SpotHero",
+   "url": "https://spothero.com/",
+   "handler": "Private",
+   "country": "United States",
+   "category": "Transport",
+   "subcategory": "Parking",
+   "problem_title": "Finding and reserving a parking spot before driving in",
+   "gap_countries": [
+    "Canada",
+    "Australia"
+   ],
+   "note": "Reserve and prepay parking spaces. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-db8d094c",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Thames Water",
+   "url": "https://www.thameswater.co.uk/",
+   "handler": "Private",
+   "country": "United Kingdom",
+   "category": "Water & Power",
+   "subcategory": "Brown water",
+   "problem_title": "Discoloured tap water — what to do and who to tell",
+   "gap_countries": [
+    "Australia",
+    "Canada"
+   ],
+   "note": "Water utility help pages for discoloured water and leaks. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-0cbde737",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "rejected",
+  "screen_reasons": [
+   "duplicate: same URL already in the inbox queue"
+  ],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "NoBroker",
+   "url": "https://www.nobroker.in/",
+   "handler": "Private",
+   "country": "India",
+   "category": "Housing",
+   "subcategory": "Rent listings",
+   "problem_title": "Renting without paying a broker fee",
+   "gap_countries": [
+    "Indonesia",
+    "Philippines"
+   ],
+   "note": "Owner-to-tenant rentals without brokerage. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-0bb3efab",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Bureau of Meteorology Australia",
+   "url": "https://www.bom.gov.au/",
+   "handler": "Government",
+   "country": "Australia",
+   "category": "Weather",
+   "subcategory": "Heat",
+   "problem_title": "Heatwave and storm warnings for my town",
+   "gap_countries": [
+    "Canada",
+    "South Africa"
+   ],
+   "note": "National weather, flood and heatwave warnings. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-646e7c18",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "OSS Indonesia",
+   "url": "https://oss.go.id/",
+   "handler": "Government",
+   "country": "Indonesia",
+   "category": "Work",
+   "subcategory": "Permits & pitches",
+   "problem_title": "Business permits in one online system",
+   "gap_countries": [
+    "Philippines",
+    "Vietnam"
+   ],
+   "note": "Online single submission for business licensing. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-a358b260",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "CIPC South Africa",
+   "url": "https://www.cipc.co.za/",
+   "handler": "Government",
+   "country": "South Africa",
+   "category": "Work",
+   "subcategory": "Permits & pitches",
+   "problem_title": "Registering a company online",
+   "gap_countries": [
+    "Kenya",
+    "Nigeria"
+   ],
+   "note": "Companies and intellectual property registration. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-9058c2d0",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Anti-Scam Centre Singapore",
+   "url": "https://www.scamshield.gov.sg/",
+   "handler": "Government",
+   "country": "Singapore",
+   "category": "Safety",
+   "subcategory": "Scams",
+   "problem_title": "Checking if a call or message is a scam",
+   "gap_countries": [
+    "Indonesia",
+    "Philippines"
+   ],
+   "note": "ScamShield app and anti-scam guidance. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-593371bb",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "BrighterMonday Kenya",
+   "url": "https://www.brightermonday.co.ke/",
+   "handler": "Private",
+   "country": "Kenya",
+   "category": "Work",
+   "subcategory": "Wages & hours",
+   "problem_title": "Finding work with stated salary",
+   "gap_countries": [
+    "Nigeria",
+    "South Africa"
+   ],
+   "note": "Job board. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-8b84c503",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "FTC ReportFraud",
+   "url": "https://reportfraud.ftc.gov/",
+   "handler": "Government",
+   "country": "United States",
+   "category": "Safety",
+   "subcategory": "Scams",
+   "problem_title": "Reporting a scam so others are warned",
+   "gap_countries": [
+    "Canada",
+    "Australia"
+   ],
+   "note": "Federal Trade Commission fraud reporting. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-02202617",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Octopus Energy",
+   "url": "https://octopus.energy/",
+   "handler": "Private",
+   "country": "United Kingdom",
+   "category": "Money",
+   "subcategory": "Fees & charges",
+   "problem_title": "Energy bill too high and hard to understand",
+   "gap_countries": [
+    "Australia",
+    "Germany"
+   ],
+   "note": "Energy supplier with transparent tariffs and smart-meter tools. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-b4b0ed2c",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Urban Company",
+   "url": "https://www.urbancompany.com/",
+   "handler": "Private",
+   "country": "India",
+   "category": "Housing",
+   "subcategory": "Finding tradespeople",
+   "problem_title": "Finding a trustworthy plumber or electrician nearby",
+   "gap_countries": [
+    "Indonesia",
+    "Philippines"
+   ],
+   "note": "Booked home services with fixed pricing. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-645ad406",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "hipages",
+   "url": "https://hipages.com.au/",
+   "handler": "Private",
+   "country": "Australia",
+   "category": "Housing",
+   "subcategory": "Finding tradespeople",
+   "problem_title": "Getting three quotes from local tradies",
+   "gap_countries": [
+    "United Kingdom",
+    "United States"
+   ],
+   "note": "Tradesperson matching and quoting platform. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-5d8afeb9",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Halodoc",
+   "url": "https://www.halodoc.com/",
+   "handler": "Private",
+   "country": "Indonesia",
+   "category": "Health",
+   "subcategory": "Clinics & doctors",
+   "problem_title": "Talking to a doctor and getting medicine delivered",
+   "gap_countries": [
+    "Philippines",
+    "Vietnam"
+   ],
+   "note": "Telemedicine, pharmacy and lab services. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-2d4c10b8",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "TymeBank South Africa",
+   "url": "https://www.tymebank.co.za/",
+   "handler": "Private",
+   "country": "South Africa",
+   "category": "Money",
+   "subcategory": "Fees & charges",
+   "problem_title": "Low-fee bank account opened in minutes",
+   "gap_countries": [
+    "Kenya",
+    "Nigeria"
+   ],
+   "note": "Digital bank. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-aa0ff5f5",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Shopee Singapore",
+   "url": "https://shopee.sg/",
+   "handler": "Private",
+   "country": "Singapore",
+   "category": "Work",
+   "subcategory": "Market stalls",
+   "problem_title": "Small seller selling online across the region",
+   "gap_countries": [
+    "Indonesia",
+    "Thailand"
+   ],
+   "note": "E-commerce marketplace. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-e78acad2",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "M-KOPA",
+   "url": "https://m-kopa.com/",
+   "handler": "Private",
+   "country": "Kenya",
+   "category": "Water & Power",
+   "subcategory": "Power cuts",
+   "problem_title": "Solar power and phone paid in small daily amounts",
+   "gap_countries": [
+    "Nigeria",
+    "South Africa"
+   ],
+   "note": "Pay-as-you-go solar and smartphones. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present.",
+   "source_media": {
+    "outlet": "Eskom",
+    "title": "Eskom's sustained generation recovery strengthens South Africa's energy security",
+    "date": "2026-12-11",
+    "url": "https://www.eskom.co.za/eskoms-sustained-generation-recovery-strengthens-south-africas-energy-security-eaf-at-a-six-year-high-of-67-87-7-879mw-surplus-capacity-94-reduction-in-load-reduction-and-improved/"
+   }
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-0f263844",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "SeeClickFix",
+   "url": "https://seeclickfix.com/",
+   "handler": "Private",
+   "country": "United States",
+   "category": "Safety",
+   "subcategory": "Street lighting",
+   "problem_title": "Broken streetlight — which office fixes it?",
+   "gap_countries": [
+    "Mexico",
+    "Indonesia"
+   ],
+   "note": "Report non-emergency local issues to the responsible authority. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-bfa95f93",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Rightmove",
+   "url": "https://www.rightmove.co.uk/",
+   "handler": "Private",
+   "country": "United Kingdom",
+   "category": "Housing",
+   "subcategory": "Rent listings",
+   "problem_title": "Rent listings with no real price or photos",
+   "gap_countries": [
+    "Brazil",
+    "Indonesia"
+   ],
+   "note": "Property portal with searchable rental listings. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-1c711887",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "myGov",
+   "url": "https://my.gov.au/",
+   "handler": "Government",
+   "country": "Australia",
+   "category": "Documents",
+   "subcategory": "Queues & appointments",
+   "problem_title": "Government services without queueing at offices",
+   "gap_countries": [
+    "Canada",
+    "United Kingdom"
+   ],
+   "note": "Single sign-on portal for Australian government services. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-c5f28080",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Alodokter",
+   "url": "https://www.alodokter.com/",
+   "handler": "Private",
+   "country": "Indonesia",
+   "category": "Health",
+   "subcategory": "Clinics & doctors",
+   "problem_title": "Asking a doctor online before going to a clinic",
+   "gap_countries": [
+    "Philippines",
+    "Vietnam"
+   ],
+   "note": "Doctor chat, appointments and health information. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-fd693854",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Yoco South Africa",
+   "url": "https://www.yoco.com/",
+   "handler": "Private",
+   "country": "South Africa",
+   "category": "Work",
+   "subcategory": "Market stalls",
+   "problem_title": "Small shop taking card payments",
+   "gap_countries": [
+    "Kenya",
+    "Nigeria"
+   ],
+   "note": "Card machines and payments for small businesses. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-6a715a6a",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "charity: water",
+   "url": "https://www.charitywater.org/",
+   "handler": "Community",
+   "country": "United States",
+   "category": "Water & Power",
+   "subcategory": "Drinking water",
+   "problem_title": "Village without a clean water point",
+   "gap_countries": [
+    "Kenya",
+    "Bangladesh"
+   ],
+   "note": "Funds clean-water projects with GPS proof of completion. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-c214ef05",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "NHS",
+   "url": "https://www.nhs.uk/",
+   "handler": "Government",
+   "country": "United Kingdom",
+   "category": "Health",
+   "subcategory": "Clinics & doctors",
+   "problem_title": "Is the clinic open and is the doctor in?",
+   "gap_countries": [
+    "Australia",
+    "Canada"
+   ],
+   "note": "National health service guidance and service finder. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-3f26430b",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "UIDAI Aadhaar",
+   "url": "https://uidai.gov.in/",
+   "handler": "Government",
+   "country": "India",
+   "category": "Documents",
+   "subcategory": "Queues & appointments",
+   "problem_title": "Updating identity details and booking an enrolment slot",
+   "gap_countries": [
+    "Pakistan",
+    "Bangladesh"
+   ],
+   "note": "National identity authority services. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-b83f9cbb",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "healthdirect Australia",
+   "url": "https://www.healthdirect.gov.au/",
+   "handler": "Government",
+   "country": "Australia",
+   "category": "Health",
+   "subcategory": "Clinics & doctors",
+   "problem_title": "Finding a doctor or pharmacy open now",
+   "gap_countries": [
+    "Canada",
+    "United Kingdom"
+   ],
+   "note": "Government health advice and service finder. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-ed11da3e",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "K24Klik",
+   "url": "https://www.k24klik.com/",
+   "handler": "Private",
+   "country": "Indonesia",
+   "category": "Health",
+   "subcategory": "Medicine stock",
+   "problem_title": "Medicine in stock nearby, delivered",
+   "gap_countries": [
+    "Philippines",
+    "Vietnam"
+   ],
+   "note": "Online pharmacy of the K-24 chain. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-1c1ecef6",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Zipline",
+   "url": "https://www.zipline.com/",
+   "handler": "Private",
+   "country": "United States",
+   "category": "Health",
+   "subcategory": "Medicine stock",
+   "problem_title": "Blood and medicine reaching rural clinics fast",
+   "gap_countries": [
+    "Kenya",
+    "Nigeria"
+   ],
+   "note": "Drone delivery of medical supplies. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present.",
+   "source_media": {
+    "outlet": "The Gazette Nigeria",
+    "title": "Pharmacy Council Seals 349 Drug Outlets in Abuja",
+    "date": "2026-12-12",
+    "url": "https://thegazette.ng/pharmacy-council-seals-349-drug-outlets-abuja/"
+   }
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-4789fe56",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Age UK",
+   "url": "https://www.ageuk.org.uk/",
+   "handler": "Community",
+   "country": "United Kingdom",
+   "category": "Health",
+   "subcategory": "Elderly care",
+   "problem_title": "Elderly parent alone — advice, befriending and help at home",
+   "gap_countries": [
+    "Australia",
+    "Canada"
+   ],
+   "note": "Charity supporting older people. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-2a7c89e9",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Passport Seva",
+   "url": "https://www.passportindia.gov.in/",
+   "handler": "Government",
+   "country": "India",
+   "category": "Documents",
+   "subcategory": "Queues & appointments",
+   "problem_title": "Passport appointment without an agent",
+   "gap_countries": [
+    "Pakistan",
+    "Bangladesh"
+   ],
+   "note": "Official passport application and appointment system. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-ce6cf9dc",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "rejected",
+  "screen_reasons": [
+   "duplicate: same URL already in the inbox queue"
+  ],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "StartingBlocks Australia",
+   "url": "https://www.startingblocks.gov.au/",
+   "handler": "Government",
+   "country": "Australia",
+   "category": "School",
+   "subcategory": "Childcare",
+   "problem_title": "Comparing childcare services and fees",
+   "gap_countries": [
+    "Canada",
+    "United Kingdom"
+   ],
+   "note": "Government childcare information and ratings. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-a0adb1aa",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Ruangguru",
+   "url": "https://www.ruangguru.com/",
+   "handler": "Private",
+   "country": "Indonesia",
+   "category": "School",
+   "subcategory": "Homework help",
+   "problem_title": "Homework help and tutoring in our language",
+   "gap_countries": [
+    "Philippines",
+    "Vietnam"
+   ],
+   "note": "Online tutoring and learning platform. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-e206a54c",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Windy",
+   "url": "https://www.windy.com/",
+   "handler": "Private",
+   "country": "United States",
+   "category": "Weather",
+   "subcategory": "Flooding",
+   "problem_title": "Storm and flood forecast for my street this week",
+   "gap_countries": [
+    "Indonesia",
+    "Philippines"
+   ],
+   "note": "Weather visualisation and forecasts. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present.",
+   "source_media": {
+    "outlet": "Jawawa",
+    "title": "Rain Eases, but 28 Neighbourhood Units in South Jakarta Remain Flooded Tonight",
+    "date": "2026-12-13",
+    "url": "https://jawawa.id/newsitem/rain-eases-but-28-neighbourhood-units-in-south-jakarta-remain-flooded-tonight-1797173433"
+   }
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-8ff50275",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "GOV.UK",
+   "url": "https://www.gov.uk/",
+   "handler": "Government",
+   "country": "United Kingdom",
+   "category": "Documents",
+   "subcategory": "Fees & forms",
+   "problem_title": "Which form, what fee, and where do I apply?",
+   "gap_countries": [
+    "Australia",
+    "Canada"
+   ],
+   "note": "Single official portal for UK government services. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-ebd4a519",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Practo",
+   "url": "https://www.practo.com/",
+   "handler": "Private",
+   "country": "India",
+   "category": "Health",
+   "subcategory": "Clinics & doctors",
+   "problem_title": "Booking a doctor appointment without queueing",
+   "gap_countries": [
+    "Indonesia",
+    "Philippines"
+   ],
+   "note": "Doctor discovery and appointment booking. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-9e7c2b07",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Edstart",
+   "url": "https://edstart.com.au/",
+   "handler": "Private",
+   "country": "Australia",
+   "category": "School",
+   "subcategory": "School fees",
+   "problem_title": "School fees due — spreading the cost over the year",
+   "gap_countries": [
+    "South Africa",
+    "Kenya"
+   ],
+   "note": "School-fee payment plans. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-643f31ed",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Zenius",
+   "url": "https://www.zenius.net/",
+   "handler": "Private",
+   "country": "Indonesia",
+   "category": "School",
+   "subcategory": "Homework help",
+   "problem_title": "Understanding school lessons with video explanations",
+   "gap_countries": [
+    "Philippines",
+    "Vietnam"
+   ],
+   "note": "Video-based learning platform. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-2a83e8a5",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "USA.gov",
+   "url": "https://www.usa.gov/",
+   "handler": "Government",
+   "country": "United States",
+   "category": "Documents",
+   "subcategory": "Fees & forms",
+   "problem_title": "Which agency handles this document?",
+   "gap_countries": [
+    "Canada",
+    "Australia"
+   ],
+   "note": "Official guide to US government services. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-c970c121",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Companies House",
+   "url": "https://www.gov.uk/government/organisations/companies-house",
+   "handler": "Government",
+   "country": "United Kingdom",
+   "category": "Work",
+   "subcategory": "Permits & pitches",
+   "problem_title": "Registering a company and filing without an agent",
+   "gap_countries": [
+    "Australia",
+    "Canada"
+   ],
+   "note": "Official company registration and records. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-7d60d9a4",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "IMD India weather",
+   "url": "https://mausam.imd.gov.in/",
+   "handler": "Government",
+   "country": "India",
+   "category": "Weather",
+   "subcategory": "Heat",
+   "problem_title": "Heatwave warning for my district",
+   "gap_countries": [
+    "Pakistan",
+    "Bangladesh"
+   ],
+   "note": "India Meteorological Department forecasts and warnings. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-09f10007",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Care.com",
+   "url": "https://www.care.com/",
+   "handler": "Private",
+   "country": "United States",
+   "category": "School",
+   "subcategory": "Childcare",
+   "problem_title": "Finding childcare or a babysitter nearby",
+   "gap_countries": [
+    "Canada",
+    "Australia"
+   ],
+   "note": "Caregiver marketplace. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-8a3744c1",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "ClassDojo",
+   "url": "https://www.classdojo.com/",
+   "handler": "Private",
+   "country": "United States",
+   "category": "School",
+   "subcategory": "Dates & closures",
+   "problem_title": "School messages, dates and closures reaching parents",
+   "gap_countries": [
+    "Australia",
+    "Canada"
+   ],
+   "note": "Classroom communication for teachers and parents. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-8861868c",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Papa",
+   "url": "https://www.papa.com/",
+   "handler": "Private",
+   "country": "United States",
+   "category": "Health",
+   "subcategory": "Elderly care",
+   "problem_title": "Elderly parent needs company and help with errands",
+   "gap_countries": [
+    "Canada",
+    "Australia"
+   ],
+   "note": "Companion visits for older adults. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-0bab5f46",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Scope UK",
+   "url": "https://www.scope.org.uk/",
+   "handler": "Community",
+   "country": "United Kingdom",
+   "category": "Health",
+   "subcategory": "Mobility aids",
+   "problem_title": "Advice and support for disabled people and families",
+   "gap_countries": [
+    "Australia",
+    "Canada"
+   ],
+   "note": "Disability equality charity. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-3fc00424",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "d.light",
+   "url": "https://www.dlight.com/",
+   "handler": "Private",
+   "country": "United States",
+   "category": "Water & Power",
+   "subcategory": "Power cuts",
+   "problem_title": "Solar lamp and home power off the grid",
+   "gap_countries": [
+    "Kenya",
+    "India"
+   ],
+   "note": "Solar products for off-grid households. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-8a3155c4",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Remitly",
+   "url": "https://www.remitly.com/",
+   "handler": "Private",
+   "country": "United States",
+   "category": "Money",
+   "subcategory": "Fees & charges",
+   "problem_title": "Sending money home to family abroad",
+   "gap_countries": [
+    "Philippines",
+    "Mexico"
+   ],
+   "note": "International remittance service. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-5f925250",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Euans Guide",
+   "url": "https://www.euansguide.com/",
+   "handler": "Community",
+   "country": "United Kingdom",
+   "category": "Health",
+   "subcategory": "Mobility aids",
+   "problem_title": "Disabled access reviews by disabled people",
+   "gap_countries": [
+    "Australia",
+    "United States"
+   ],
+   "note": "Disabled access review charity. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-691cc766",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "The Silver Line",
+   "url": "https://www.thesilverline.org.uk/",
+   "handler": "Community",
+   "country": "United Kingdom",
+   "category": "Health",
+   "subcategory": "Elderly care",
+   "problem_title": "Lonely older person needs someone to talk to, day or night",
+   "gap_countries": [
+    "Australia",
+    "United States"
+   ],
+   "note": "24-hour helpline for older people. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-13-a6e2b513",
+  "received": "2026-12-13",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "ChildCare.gov",
+   "url": "https://childcare.gov/",
+   "handler": "Government",
+   "country": "United States",
+   "category": "School",
+   "subcategory": "Childcare",
+   "problem_title": "Childcare place — any opening near home?",
+   "gap_countries": [
+    "Canada",
+    "Australia"
+   ],
+   "note": "Official childcare finder and guidance. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
+  }
  }
 ]
