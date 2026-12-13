@@ -1,7 +1,7 @@
 {
  "name": "Still Broken — Everyday Problems Atlas",
  "license": "MIT",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "problems": [
   {
    "id": "p01",
@@ -53,6 +53,8 @@
     "monetisation": "Ads (AdSense) on answer pages, council contract for data publishing, printed fridge cards sold at cost-plus."
    },
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": {
     "outlet": "The Local Journal",
     "title": "Shire of Moora warns residents to keep nappies and food scraps out of recycling bins",
@@ -132,6 +134,8 @@
     "monetisation": "Ads from staple brands, subscription price alerts for small food stalls, government contract for price publication."
    },
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": {
     "outlet": "VIVA via jawawa.id",
     "title": "Red Bird’s Eye Chilli Hits Rp105,000, Far More Expensive Than Eggs and Rice",
@@ -191,6 +195,8 @@
    ],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": [
@@ -251,6 +257,8 @@
    ],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": {
     "outlet": "People Daily Digital",
     "title": "Nairobi garbage crisis: Human Rights Activist Davies Okombo faults govt over waste management",
@@ -286,6 +294,8 @@
     "monetisation": "Government/NGO contract for testing + publishing, ads/sponsorship from filter and bottled-water brands, SMS alert subscription."
    },
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": {
     "outlet": "The Manila Times",
     "title": "Food and waterborne illnesses under control, assures Magalong",
@@ -344,6 +354,8 @@
    ],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": {
     "outlet": "SA Gov Info (citing Eskom statement)",
     "title": "Load Shedding Today: Status, Stages and Schedules in SA",
@@ -402,6 +414,8 @@
    ],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": [
@@ -441,6 +455,8 @@
     "monetisation": "Per-verified-listing fee from landlords, commission on a signed lease, featured verified listings."
    },
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": [
@@ -476,6 +492,8 @@
    "related_problems": [],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": [
@@ -511,6 +529,8 @@
    "related_problems": [],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": []
@@ -557,6 +577,8 @@
     "monetisation": "Fleet subscription for live passability alerts, government contract, ads from rain/vehicle services."
    },
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": {
     "outlet": "ANTARA via jawawa.id",
     "title": "One Neighbourhood Unit in South Jakarta Still Flooded to a Depth of 30 Centimetres",
@@ -602,6 +624,8 @@
     "monetisation": "Per-order commission from pharmacies, small reservation fee, subscription for chronic-medicine reminders."
    },
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": [
@@ -641,6 +665,8 @@
     "monetisation": "Freemium worker app, per-employer subscription for payroll records, NGO/union contracts."
    },
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": []
@@ -683,6 +709,8 @@
    ],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": [
@@ -720,6 +748,8 @@
    ],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": []
@@ -756,6 +786,8 @@
    ],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": {
     "outlet": "NRB",
     "title": "Deutsche Bahn delays leave four in ten trains late",
@@ -801,6 +833,8 @@
     "monetisation": "Commission per completed job, call-out booking fee, subscription for landlords covering several units."
    },
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": [
@@ -836,6 +870,8 @@
    "related_problems": [],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": []
@@ -865,6 +901,8 @@
     "monetisation": "Per-referral fee from agents, float-forecasting subscription for agent networks, ads from banks/telcos."
    },
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": []
@@ -900,6 +938,8 @@
    ],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": [
@@ -946,6 +986,8 @@
    ],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": [
@@ -985,6 +1027,8 @@
     "monetisation": "Subscription sold to hospitals for queue display + booking, per-booking fee, insurer partnerships."
    },
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": [
@@ -1020,6 +1064,8 @@
    "related_problems": [],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": {
     "outlet": "Nottinghamshire Police",
     "title": "WhatsApp scam sees victims lose hundreds of pounds",
@@ -1076,6 +1122,8 @@
    "related_problems": [],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": {
     "outlet": "Weatherzone",
     "title": "Heatwave spreading across Australia – here’s how hot it will get this weekend",
@@ -1121,6 +1169,8 @@
     "monetisation": "Per-filled-place fee from centres, parent subscription for alerts, employer benefit contracts."
    },
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": {
     "outlet": "The 19th via Her Agenda",
     "title": "Record High Waitlists For Childcare Assistance Have Shut Women Out Of Work And Promotions",
@@ -1166,6 +1216,8 @@
     "monetisation": "Commission per delivered load, priority booking fee in dry weeks, subscription for housing associations."
    },
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": [
@@ -1219,6 +1271,8 @@
    ],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": [
@@ -1264,6 +1318,8 @@
    ],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": [
@@ -1299,6 +1355,8 @@
    "related_problems": [],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": [
@@ -1338,6 +1396,8 @@
     "monetisation": "Per-referral commission, featured itemised listings, pre-paid plan partnerships (with clear consumer protection)."
    },
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": []
@@ -1380,6 +1440,8 @@
    ],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": {
     "outlet": "TechSpot",
     "title": "Japan’s government is funding AI robots to keep seniors company",
@@ -1438,6 +1500,8 @@
    ],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": []
@@ -1463,6 +1527,8 @@
    "related_problems": [],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": [
@@ -1500,6 +1566,8 @@
    ],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": []
@@ -1525,6 +1593,8 @@
    "related_problems": [],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": [
@@ -1586,6 +1656,8 @@
    ],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": [
@@ -1652,6 +1724,8 @@
     "monetisation": "B2B subscription for fleets (route + cost alerts), government contract for policy communication, and ads from transport services. The charge itself is government revenue, not the business's."
    },
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": {
     "outlet": "jawawa.id",
     "title": "DKI Jakarta Government and Police Take Steps to Ease Cakung-Cilincing Container Congestion",
@@ -1704,6 +1778,8 @@
    ],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": {
     "outlet": "Bahrain Telegraph",
     "title": "TfL Budget Deficit Widens as EV Congestion Charge Exemption Ends",
@@ -1756,6 +1832,8 @@
    ],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
    "existing_solutions": [
@@ -1802,6 +1880,8 @@
    ],
    "business_idea": null,
    "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
    "source_media": {
     "outlet": "Singapore Business Review",
     "title": "ERP 2 rollout enters mandatory phase in 2027",
@@ -1823,7 +1903,7 @@
    ]
   }
  ],
- "votes_note": "votes = public votes counted by maintainers from GitHub vote issues; starts at 0, never invented. The website adds your own browser vote on top locally until a shared backend exists (see docs/backend-plan.md).",
+ "votes_note": "votes_agree = public recorded 'I feel this too' votes and votes_disagree = public recorded 'I do not feel this' votes, counted by maintainers from GitHub vote issues; both start at 0 and are never invented. Legacy votes mirrors votes_agree for older readers. The website shows percentages from the public recorded counts plus your own browser choice until shared storage/backend exists, so the displayed percentage is not yet a live total from all visitors (see docs/backend-plan.md).",
  "source_rule": "Problems are pinned only with verified news media (outlet, title, date, url). Older pilot entries without one are marked news_verified:false / “Not yet news-verified”, kept honestly, and must not contain accusations against a named party. Attribution rule: the board states only what verified media reported, with attribution (according to [outlet], [date]); it adds no accusation of its own.",
  "media_verification_checklist": {
   "pass": [

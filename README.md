@@ -167,14 +167,20 @@ MIT. Copy it for your town, school, or neighbourhood.
 
 ## Vote + submit (social stage, honest limits)
 
-Citizens can tap **"I feel this too"** on any problem and sort the
-board by **Most felt (votes)**; they can **submit a solution** on a
-notice and **report a problem** from the form on the board — all text
-only, no account needed to copy the ready text, GitHub issue to file
-it publicly. The site is still static with no server: your vote lives
-in your browser on top of the public `votes` count in
-`data/problems.json` (starts at 0, counted by maintainers from public
-GitHub vote issues, never invented). The staged plan to a real shared
+Citizens can tap **"I feel this too"** (agree) or **"I don't feel
+this"** (disagree) on any problem. Each notice shows the agree/disagree
+percentage as a two-colour bar, plus the voter count underneath so a
+small sample is not dressed up as a big one. **Most felt** sorts by
+percentage agree, then number of voters. Citizens can also **submit a
+solution** on a notice and **report a problem** from the form on the
+board — all text only, no account needed to copy the ready text, GitHub
+issue to file it publicly. The site is still static with no server:
+your one choice per problem lives in your browser (you can change or
+remove it) and is shown on top of the public recorded `votes_agree` /
+`votes_disagree` counts in `data/problems.json` (legacy `votes` mirrors
+`votes_agree`; both start at 0, counted by maintainers from public
+GitHub vote issues, never invented). The displayed percentage is
+therefore not yet a live total from all visitors. The staged plan to a real shared
 counter and accounts — GitHub Issues first, then Supabase, Decidim/
 Consul only at city scale — is in `docs/backend-plan.md`.
 

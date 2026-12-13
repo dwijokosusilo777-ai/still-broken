@@ -9,12 +9,24 @@ function hidePreview(){preview.classList.remove('show');selectedId=null;cards.fo
 var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var paused=reduced;
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function voteLine(d){
+ var mine=null;
+ try{var v=JSON.parse(localStorage.getItem('sb-votes-v2')||'null');
+  if(v&&typeof v==='object')mine=v[d.id];
+  else{var old=JSON.parse(localStorage.getItem('sb-votes-v1')||'{}');if(old[d.id])mine='agree'}
+ }catch(e){}
+ var agree=d.votesAgree+(mine==='agree'?1:0),disagree=d.votesDisagree+(mine==='disagree'?1:0),total=agree+disagree;
+ var pct=total?Math.round(agree/total*100):0;
+ return '<div class="vote-mini"><span class="va">'+pct+'% agree</span><span class="vd">'+(total?100-pct:0)+'% disagree</span></div>'+
+  '<div class="vote-mini-bar" aria-hidden="true"><span style="width:'+pct+'%"></span><i style="width:'+(total?100-pct:0)+'%"></i></div>'+
+  '<div class="vote-mini-meta">'+(total?agree+' agree · '+disagree+' disagree · '+total+' voter'+(total===1?'':'s')+' shown':'No votes yet · 0 voters shown')+' (public recorded + your browser)</div>';
+}
 function show(d,e,pin){
   selectedId=d.id;
   cards.forEach(function(c){c.el.classList.toggle('selected',c.d.id===d.id)});
   preview.innerHTML='<button type="button" class="close" aria-label="Close preview">×</button><div class="num">N° '+String(d.n).padStart(2,'0')+' · '+esc(d.country.toUpperCase())+' · '+d.count+' PROBLEM'+(d.count>1?'S':'')+'</div>'+
    '<h2>'+esc(d.title)+'</h2><p>'+esc(d.who)+'</p>'+
-   '<span class="badge '+(d.has?'has':'open')+'">'+(d.has?'✓ Already solving this'+(d.service?': '+esc(d.service):''):'● Open gap — nobody mapped yet')+'</span><br>'+
+   '<span class="badge '+(d.has?'has':'open')+'">'+(d.has?'✓ Already solving this'+(d.service?': '+esc(d.service):''):'● Open gap — nobody mapped yet')+'</span>'+voteLine(d)+
    '<a class="open-board" href="#notice-'+esc(d.id)+'">Open on the board ↓</a>';
   preview.classList.add('show');
   var r=home.getBoundingClientRect();
@@ -47,7 +59,7 @@ function build(problems){
   var counts={};problems.forEach(function(p){counts[p.country]=(counts[p.country]||0)+1});
   DATA=problems.map(function(p,i){
     var svc=(p.existing_solutions&&p.existing_solutions[0])?p.existing_solutions[0].name:'';
-    return{n:i+1,id:p.id,title:p.title,country:p.country,count:counts[p.country],category:p.category,who:p.who,has:!!svc,service:svc};
+    return{n:i+1,id:p.id,title:p.title,country:p.country,count:counts[p.country],category:p.category,who:p.who,has:!!svc,service:svc,votesAgree:Math.max(0,typeof p.votes_agree==='number'?p.votes_agree:(p.votes||0)),votesDisagree:Math.max(0,typeof p.votes_disagree==='number'?p.votes_disagree:0)};
   });
   cards=DATA.map(function(d,i){
     var el=document.createElement('button');el.type='button';el.className='globe-card'+(d.has?' has':'');

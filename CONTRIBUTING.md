@@ -110,11 +110,18 @@ billion-dollar abstractions. Daily problems, daily fixes.
 
 ## Vote, report, submit (no GitHub needed to copy)
 
-- **Vote:** tap "I feel this too" on a notice. It is saved in your
-  browser; "Record vote on GitHub" files it publicly so maintainers
-  can add it to the shared `votes` count (one per person per problem,
-  duplicates removed). Every problem starts at 0 — counts are never
-  invented or bought.
+- **Vote:** tap "I feel this too" (agree) or "I don't feel this"
+  (disagree) on a notice. The notice shows the agree/disagree
+  percentage, a two-colour bar, and the voter count. One choice per
+  problem is saved in your browser and can be changed or removed;
+  "Record my vote on GitHub" files it publicly so maintainers can add
+  it to the public recorded `votes_agree` / `votes_disagree` count
+  (legacy `votes` mirrors `votes_agree`; one per person per problem,
+  duplicates and changed votes checked). Until shared storage/backend
+  exists, the displayed percentage is the public recorded count plus
+  your browser choice — not a live total from all visitors. Every
+  problem starts at 0% / 0% / 0 voters — counts are never invented or
+  bought.
 - **Report a problem:** use the form on the board (problem, country, city/
   area detail for the description, category, who feels it, verified news
   link). Copy the ready text or send the prefilled GitHub issue. It joins

@@ -9,21 +9,72 @@ function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
 function fill(id,vals){const el=$(id);[...new Set(vals)].sort().forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;el.appendChild(o)})}
 function solCount(p){return (p.solutions||[]).length}
 let TAXONOMY=window.TAXONOMY||null;
-function myVotes(){try{return JSON.parse(localStorage.getItem('sb-votes-v1')||'{}')}catch(e){return{}}}
-function voteCount(p){return (p.votes||0)+(myVotes()[p.id]?1:0)}
-function voteHtml(p){const mine=!!myVotes()[p.id];
- return `<div class="vote-row"><button type="button" class="vote-btn${mine?' voted':''}" id="vote-${p.id}" onclick="toggleVote('${p.id}')">${mine?'✓ You feel this too':'✋ I feel this too'} · ${voteCount(p)}</button><a class="vote-note" href="#" onclick="return openVoteIssue('${p.id}')">Record vote on GitHub</a></div>`}
-function toggleVote(id){const v=myVotes();if(v[id])delete v[id];else v[id]=1;
- try{localStorage.setItem('sb-votes-v1',JSON.stringify(v))}catch(e){}
+function myVotes(){
+ try{
+  const saved=localStorage.getItem('sb-votes-v2');
+  if(saved!==null){const v=JSON.parse(saved);return v&&typeof v==='object'?v:{}}
+  const old=JSON.parse(localStorage.getItem('sb-votes-v1')||'{}'),v={};
+  Object.keys(old||{}).forEach(id=>{if(old[id])v[id]='agree'});
+  localStorage.setItem('sb-votes-v2',JSON.stringify(v));return v;
+ }catch(e){return{}}
+}
+function publicVotes(p){
+ const agree=Number.isFinite(p.votes_agree)?p.votes_agree:(p.votes||0);
+ const disagree=Number.isFinite(p.votes_disagree)?p.votes_disagree:0;
+ return{agree:Math.max(0,agree),disagree:Math.max(0,disagree)};
+}
+function voteStats(p){
+ const pub=publicVotes(p),mine=myVotes()[p.id];
+ const agree=pub.agree+(mine==='agree'?1:0),disagree=pub.disagree+(mine==='disagree'?1:0);
+ const total=agree+disagree;
+ const agreePct=total?Math.round(agree/total*100):0;
+ return{agree,disagree,total,agreePct,disagreePct:total?100-agreePct:0,mine};
+}
+function voteCount(p){return voteStats(p).agree}
+function voteHtml(p){const s=voteStats(p);
+ const voterLabel=s.total===1?'1 voter shown':s.total+' voters shown';
+ return `<div class="vote-box" id="votebox-${p.id}">
+  <div class="vote-question">Do you feel this problem too?</div>
+  <div class="vote-row" role="group" aria-label="Vote on this problem">
+   <button type="button" class="vote-btn agree${s.mine==='agree'?' voted':''}" id="vote-agree-${p.id}" aria-pressed="${s.mine==='agree'}" onclick="setVote('${p.id}','agree')">${s.mine==='agree'?'✓ ':''}I feel this too</button>
+   <button type="button" class="vote-btn disagree${s.mine==='disagree'?' voted':''}" id="vote-disagree-${p.id}" aria-pressed="${s.mine==='disagree'}" onclick="setVote('${p.id}','disagree')">${s.mine==='disagree'?'✓ ':''}I don't feel this</button>
+  </div>
+  <div class="vote-result" aria-label="${s.total?s.agreePct+' percent agree, '+s.disagreePct+' percent disagree, '+s.total+' voters shown':'No votes shown yet'}">
+   <div class="vote-pcts"><span class="agree-pct">${s.agreePct}% agree</span><span class="disagree-pct">${s.disagreePct}% disagree</span></div>
+   <div class="vote-bar" aria-hidden="true"><span class="agree-bar" style="width:${s.agreePct}%"></span><span class="disagree-bar" style="width:${s.disagreePct}%"></span></div>
+   <div class="vote-meta">${s.total?`${s.agree} agree · ${s.disagree} disagree · ${voterLabel}`:'No votes yet · 0 voters shown'} <span>(public recorded votes + your browser)</span></div>
+  </div>
+  <div class="vote-actions"><a class="vote-note" href="#" onclick="return openVoteIssue('${p.id}')">${s.mine?'Record my vote on GitHub':'Choose above, then record it on GitHub'}</a>${s.mine?'<span class="vote-change">Tap your choice again to remove it, or tap the other side to change it.</span>':''}</div>
+ </div>`}
+function setVote(id,choice){
+ const v=myVotes();
+ if(v[id]===choice)delete v[id];else v[id]=choice;
+ try{localStorage.setItem('sb-votes-v2',JSON.stringify(v))}catch(e){}
  const sortEl=$('#sort');
- if(sortEl&&sortEl.value==='votes'){const open=[...document.querySelectorAll('.card .detail.open')].map(d=>d.closest('.card').id);render();
-  open.forEach(cid=>{const c=document.getElementById(cid);if(c)c.querySelector('.detail').classList.add('open')});}
- else{const btn=$('#vote-'+id),prob=byId(id);if(btn&&prob){const mine=!!v[id];
-  btn.className='vote-btn'+(mine?' voted':'');
-  btn.textContent=(mine?'✓ You feel this too':'✋ I feel this too')+' · '+voteCount(prob);}}}
-function openVoteIssue(id){const prob=byId(id);
- const body=`Vote: I feel this problem too.\n\nProblem: ${prob.title} (${locPath(prob)}) [${prob.id}]\nCategory: ${catPath(prob)}\n\nMaintainer: add +1 to "votes" for ${prob.id} in data/problems.json when counting public votes. One vote per person per problem — please check for duplicates.`;
- window.open(REPO+'/issues/new?title='+encodeURIComponent('Vote: '+prob.title)+'&body='+encodeURIComponent(body),'_blank','noopener');return false}
+ if(sortEl&&(sortEl.value==='votes'||sortEl.value==='open')){
+  const open=[...document.querySelectorAll('.card .detail.open')].map(d=>d.closest('.card').id);render();
+  open.forEach(cid=>{const c=document.getElementById(cid);if(c)c.querySelector('.detail').classList.add('open')});
+ }else{
+  const box=document.getElementById('votebox-'+id),prob=byId(id);
+  if(box&&prob)box.outerHTML=voteHtml(prob);
+  updateVoteSummary();
+ }
+ const btn=document.getElementById('vote-'+choice+'-'+id);if(btn)btn.focus({preventScroll:true});
+}
+function updateVoteSummary(){
+ const el=$('#count');if(!el||!DATA)return;
+ const totals=DATA.reduce((a,p)=>{const s=voteStats(p);a.agree+=s.agree;a.disagree+=s.disagree;a.total+=s.total;return a},{agree:0,disagree:0,total:0});
+ el.dataset.voteSummary=totals.total+' voters shown across the board ('+totals.agree+' agree · '+totals.disagree+' disagree; public recorded votes + your browser)';
+ const base=el.textContent.split(' · ')[0];
+ /* render() writes the full summary; this only refreshes it after an in-place vote. */
+ if(el.dataset.baseSummary)el.textContent=el.dataset.baseSummary+' · '+el.dataset.voteSummary;
+ else if(base)el.textContent=el.textContent.replace(/\d+ voters shown across the board.*$/,el.dataset.voteSummary);
+}
+function openVoteIssue(id){const prob=byId(id),choice=myVotes()[id];
+ if(!choice){const btn=document.getElementById('vote-agree-'+id);if(btn)btn.focus();return false}
+ const agree=choice==='agree';
+ const body=`Vote: ${agree?'I feel this problem too (agree).':'I do not feel this problem (disagree).'}\n\nProblem: ${prob.title} (${locPath(prob)}) [${prob.id}]\nCategory: ${catPath(prob)}\nChoice: ${choice}\n\nMaintainer: add +1 to "${agree?'votes_agree':'votes_disagree'}" for ${prob.id} in data/problems.json when counting public votes${agree?' (keep legacy "votes" equal to votes_agree)':''}. One vote per person per problem — please check for duplicates and changed votes.`;
+ window.open(REPO+'/issues/new?title='+encodeURIComponent('Vote ('+choice+'): '+prob.title)+'&body='+encodeURIComponent(body),'_blank','noopener');return false}
 function sourceLabel(p){const m=p.source_media;
  if(m&&m.url)return `<span class="src-label">✓ Verified news (Tier ${esc(m.tier||2)}) · according to ${esc(m.outlet)}, ${esc(m.date)}</span>`;
  return `<span class="src-label unverified">Not yet news-verified</span>`}
@@ -117,7 +168,7 @@ function reportText(){
  const title=v('#rp-title'),country=v('#rp-country'),place=v('#rp-place'),
   category=v('#rp-category'),who=v('#rp-who'),newsUrl=v('#rp-news-url'),newsOutlet=v('#rp-news-outlet'),newsTitle=v('#rp-news-title'),newsDate=v('#rp-news-date'),
   frequency=v('#rp-frequency'),by=v('#rp-by'),gap=v('#rp-gap'),svcName=v('#rp-svc-name'),svcUrl=v('#rp-svc-url'),svcHan=v('#rp-svc-han');
- const body=`New problem report (verified news required)\n\nNews outlet: ${newsOutlet}\nArticle title: ${newsTitle}\nArticle date: ${newsDate}\nNews link: ${newsUrl}\n\nTitle: ${title}\nCountry: ${country}\nCity / area (detail for the description): ${place}\nCategory: ${category}\nWho feels it: ${who}\nHow often: ${frequency}\nReported by: ${by||'Anonymous'}\nAlready solving this (existing service, optional): ${svcName||'-'}\nOfficial link: ${svcUrl||'-'}\nRun by: ${svcHan||'-'}\n\nWhat is missing / tried so far:\n${gap}\n\nMaintainer: monthly queue — at most 100 submissions reviewed per month, moderation on the 1st, extras queue for next month. Check the news link first (verified-news rule: state only what the outlet reported, with attribution; no campaigning, no candidate/party names, right of reply). Country is the main filter; city/area detail goes in the description. Votes starts at 0.`;
+ const body=`New problem report (verified news required)\n\nNews outlet: ${newsOutlet}\nArticle title: ${newsTitle}\nArticle date: ${newsDate}\nNews link: ${newsUrl}\n\nTitle: ${title}\nCountry: ${country}\nCity / area (detail for the description): ${place}\nCategory: ${category}\nWho feels it: ${who}\nHow often: ${frequency}\nReported by: ${by||'Anonymous'}\nAlready solving this (existing service, optional): ${svcName||'-'}\nOfficial link: ${svcUrl||'-'}\nRun by: ${svcHan||'-'}\n\nWhat is missing / tried so far:\n${gap}\n\nMaintainer: monthly queue — at most 100 submissions reviewed per month, moderation on the 1st, extras queue for next month. Check the news link first (verified-news rule: state only what the outlet reported, with attribution; no campaigning, no candidate/party names, right of reply). Country is the main filter; city/area detail goes in the description. votes_agree and votes_disagree start at 0.`;
  return {title,country,who,newsUrl,newsOutlet,newsTitle,newsDate,body};
 }
 function copyReport(){const r=reportText(),ok=$('#rp-ok');
@@ -147,14 +198,18 @@ function render(){
   &&(ver===''||String(p.news_verified?1:0)===ver)
   &&(!q||JSON.stringify(p).toLowerCase().includes(q)));
  const sortMode=$('#sort')?$('#sort').value:'';
- if(sortMode==='votes')list=[...list].sort((a,b)=>voteCount(b)-voteCount(a)||solCount(a)-solCount(b));
+ const byMostFelt=(a,b)=>{const x=voteStats(a),y=voteStats(b);return y.agreePct-x.agreePct||y.total-x.total||y.agree-x.agree};
+ if(sortMode==='votes')list=[...list].sort(byMostFelt);
  else if(sortMode==='solutions')list=[...list].sort((a,b)=>solCount(b)-solCount(a));
- else if(sortMode==='open')list=[...list].sort((a,b)=>(solCount(a)?1:0)-(solCount(b)?1:0)||voteCount(b)-voteCount(a));
+ else if(sortMode==='open')list=[...list].sort((a,b)=>(solCount(a)?1:0)-(solCount(b)?1:0)||byMostFelt(a,b));
  const totalSol=DATA.reduce((n,p)=>n+solCount(p),0);
- const totalVotes=DATA.reduce((n,prob)=>n+voteCount(prob),0);
+ const voteTotals=DATA.reduce((a,p)=>{const s=voteStats(p);a.agree+=s.agree;a.disagree+=s.disagree;a.total+=s.total;return a},{agree:0,disagree:0,total:0});
  const verCount=DATA.filter(p=>p.news_verified).length;
  const mappedCount=DATA.filter(p=>existingList(p).length).length;
- $('#count').textContent=list.length+' of '+DATA.length+' problems pinned · '+verCount+' verified by news · '+mappedCount+' with an existing service mapped · '+totalSol+' text solutions · '+totalVotes+' “I feel this too” votes (public count + your browser)';
+ const countEl=$('#count');
+ countEl.dataset.baseSummary=list.length+' of '+DATA.length+' problems pinned · '+verCount+' verified by news · '+mappedCount+' with an existing service mapped · '+totalSol+' text solutions';
+ countEl.dataset.voteSummary=voteTotals.total+' voters shown across the board ('+voteTotals.agree+' agree · '+voteTotals.disagree+' disagree; public recorded votes + your browser)';
+ countEl.textContent=countEl.dataset.baseSummary+' · '+countEl.dataset.voteSummary;
  $('#empty').style.display=list.length?'none':'block';
  $('#board').innerHTML=list.map(p=>`<article class="card" id="notice-${p.id}">
   <span class="cat">${esc(catPath(p))}</span><span class="status ${p.status==='Partially solved'?'part':''}">${esc(p.status)}</span>
