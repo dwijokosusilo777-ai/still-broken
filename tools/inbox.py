@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""StillProblem idea inbox: entities, duplicate screening, monthly queue.
+"""StillProblem idea inbox: entities, duplicate screening, AI publishing.
 
 The live board still reads data/problems.json (the published view, untouched
 by this tool). This tool maintains, alongside it:
@@ -8,12 +8,20 @@ by this tool). This tool maintains, alongside it:
                          stable ids (countries, categories, problems,
                          services, solutions, sources, opportunities, links)
   data/inbox/YYYY-MM-DD.json
-                         new ideas waiting for monthly moderation, from the
-                         daily catalogue and from public submissions
+                         new ideas from the daily catalogue and from
+                         public submissions
 
 Statuses: waiting -> screened -> published | rejected.
-AI screens (this tool); the moderator decides once a month, at most 100
-reviewed per month. Nothing here publishes to the board by itself.
+Since 2026-12-14 the AI publishes what passes screening, with no monthly
+moderation queue (the moderator approved this and can stop it any time).
+Publishing stays strict and gradual: a screened service is published only
+when it attaches precisely to a problem already on the board (same
+category and subcategory, and the problem country is the service country
+or one of its stated gap countries). A new problem is never created from
+a service entry alone; problems still need a verified news source. Entries
+that pass screening but do not attach precisely yet stay screened for a
+later stage, with nothing lost. Rejected entries keep their written
+reason.
 
 Usage:
   python3 tools/inbox.py migrate            # rebuild entities from problems.json
@@ -23,6 +31,9 @@ Usage:
   python3 tools/inbox.py stats
   python3 tools/inbox.py rescreen [--day YYYY-MM-DD]
       # re-screen rejected entries in place after the official lists grow
+  python3 tools/inbox.py publish [--limit N] [--dry-run]
+      # AI-publish screened services that attach precisely to board
+      # problems, as existing_solutions; then re-run migrate + SEO
   python3 tools/inbox.py decide <inbox-id> published|rejected [--note "..."]
 
 Batch format: a JSON list, or {"entries": [...] }. Each entry:
@@ -57,7 +68,6 @@ DATA = ROOT / "data"
 ENT = DATA / "entities"
 INBOX = DATA / "inbox"
 STATUSES = ["waiting", "screened", "rejected", "published"]
-MONTHLY_REVIEW_CAP = 100
 
 
 def _load_json(path, default):
@@ -460,9 +470,10 @@ def write_index():
     entries = inbox_entries()
     index = {
         "statuses": STATUSES,
-        "monthly_review_cap": MONTHLY_REVIEW_CAP,
-        "rule": "AI screens, moderator decides once a month on the 1st, "
-                "at most 100 reviewed per month; extras wait, nothing is lost.",
+        "rule": "AI publishes what passes screening, gradually and "
+                "strictly; no monthly moderation queue. Problems still "
+                "need a verified news source; rejected entries keep "
+                "their written reason; nothing is lost.",
         "counts": dict(Counter(e["status"] for e in entries)),
         "total_received": len(entries),
         "by_source": dict(Counter(e["source"] for e in entries)),
@@ -473,13 +484,8 @@ def write_index():
 
 def decide(inbox_id, status, note=""):
     if status not in ("published", "rejected"):
-        sys.exit("decide only sets published or rejected (monthly moderation)")
+        sys.exit("decide only sets published or rejected")
     month = date.today().strftime("%Y-%m")
-    reviewed = sum(1 for e in inbox_entries()
-                   if e.get("reviewed_month") == month)
-    if reviewed >= MONTHLY_REVIEW_CAP:
-        sys.exit(f"monthly cap reached: {reviewed}/{MONTHLY_REVIEW_CAP} "
-                 "reviewed this month; the rest waits for next month")
     for f in sorted(INBOX.glob("????-??-??.json")):
         rows = load(f, [])
         for row in rows:
@@ -490,13 +496,90 @@ def decide(inbox_id, status, note=""):
                     row["moderator_note"] = note
                 save(f, rows)
                 write_index()
-                print(f"{inbox_id} -> {status} "
-                      f"({reviewed + 1}/{MONTHLY_REVIEW_CAP} reviewed in {month})")
+                print(f"{inbox_id} -> {status}")
                 print("Note: publishing to the board still means adding the "
                       "accepted entry to data/problems.json and re-running "
                       "migrate + the SEO generator.")
                 return
     sys.exit(f"inbox id {inbox_id} not found")
+
+
+
+def _clean_note(note):
+    note = re.sub(r"\s*Gap countries are supply-gap candidates[^.]*\.", "", note or "")
+    note = re.sub(r"\s*Official URL verified live [^.]*\.", "", note)
+    return note.strip()
+
+
+def publish(limit=None, dry_run=False):
+    """AI-publish screened services that attach precisely to board problems.
+
+    Precise means: same category, same subcategory, and the problem's
+    country is the service's country or one of its gap countries. The
+    service is added to that problem's existing_solutions (Proven, with
+    its official URL and checked date). No new problem is created here:
+    problems still need a verified news source. Screened entries that do
+    not attach precisely stay screened for a later stage.
+    """
+    today = datetime.now(ZoneInfo("Asia/Jakarta")).date().isoformat()
+    board = load(DATA / "problems.json", {})
+    problems = board.get("problems", [])
+    existing_urls = set()
+    for prob in problems:
+        for svc in prob.get("existing_solutions") or []:
+            existing_urls.add(norm_url(svc.get("url", "")))
+    published, links = [], 0
+    for f in sorted(INBOX.glob("????-??-??.json")):
+        rows = load(f, [])
+        changed = False
+        for row in rows:
+            if limit is not None and len(published) >= limit:
+                break
+            if row.get("status") != "screened" or row.get("publish_hold"):
+                continue
+            en = row.get("entry") or {}
+            if en.get("kind") != "service" or not en.get("subcategory"):
+                continue
+            if norm_url(en.get("url", "")) in existing_urls:
+                continue
+            targets = [prob for prob in problems
+                       if en.get("category") == prob.get("category")
+                       and en.get("subcategory") == prob.get("subcategory")
+                       and (en.get("country") == prob.get("country")
+                            or prob.get("country") in (en.get("gap_countries") or []))]
+            if not targets:
+                continue
+            for prob in targets:
+                prob.setdefault("existing_solutions", []).append({
+                    "name": en["name"], "url": en["url"],
+                    "handler": en["handler"], "country": en["country"],
+                    "note": _clean_note(en.get("note")) or en.get("problem_title", ""),
+                    "status": "Proven",
+                    "checked": en.get("checked_date") or row.get("received") or today,
+                })
+                links += 1
+            existing_urls.add(norm_url(en["url"]))
+            row["status"] = "published"
+            row["published_date"] = today
+            row["published_to"] = [prob["id"] for prob in targets]
+            row["publish_rule"] = ("AI publishing (approved 2026-12-14): screened "
+                                   "service attached precisely to existing board "
+                                   "problem(s), same category+subcategory and "
+                                   "country/gap country.")
+            published.append((row["inbox_id"], en["name"], row["published_to"]))
+            changed = True
+        if changed and not dry_run:
+            save(f, rows)
+    if published and not dry_run:
+        board["updated"] = today
+        save(DATA / "problems.json", board)
+        write_index()
+    print(json.dumps({"published_services": len(published),
+                      "problem_links_added": links,
+                      "dry_run": dry_run,
+                      "services": [{"inbox_id": i, "name": n, "to": t}
+                                   for i, n, t in published]}, indent=1))
+    return published
 
 
 def main():
@@ -513,6 +596,9 @@ def main():
     sub.add_parser("stats")
     r = sub.add_parser("rescreen")
     r.add_argument("--day", help="YYYY-MM-DD, defaults to every day")
+    pub = sub.add_parser("publish")
+    pub.add_argument("--limit", type=int)
+    pub.add_argument("--dry-run", action="store_true")
     d = sub.add_parser("decide")
     d.add_argument("inbox_id")
     d.add_argument("status", choices=["published", "rejected"])
@@ -534,6 +620,8 @@ def main():
         print(json.dumps(write_index(), indent=1))
     elif args.cmd == "rescreen":
         rescreen(args.day)
+    elif args.cmd == "publish":
+        publish(args.limit, args.dry_run)
     elif args.cmd == "decide":
         decide(args.inbox_id, args.status, args.note)
 
