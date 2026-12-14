@@ -39,7 +39,7 @@
     var actions=box.querySelector('[data-vote-actions]');
     if(actions)actions.innerHTML=mine?
       '<a class="vote-note" href="#" data-vote-record>Make my vote count →</a>'+
-      '<span class="vote-change">Adds it to the public count everyone sees. Tap again to undo.</span>':
+      '<span class="vote-change">One short GitHub form — counted automatically, no waiting. Tap again to undo.</span>':
       '<span class="vote-change">Tap one — that\'s your vote.</span>';
   }
   box.addEventListener('click',function(e){
@@ -55,12 +55,8 @@
       var mine=myVotes()[id];
       if(!mine){box.querySelector('[data-vote-choice="agree"]').focus();return}
       var agree=mine==='agree';
-      var body='Vote: '+(agree?'I feel this problem too (agree).':'I do not feel this problem (disagree).')+
-        '\n\nProblem: '+box.getAttribute('data-problem-title')+' ('+box.getAttribute('data-problem-place')+') ['+id+']'+
-        '\nCategory: '+box.getAttribute('data-problem-category')+'\nChoice: '+mine+
-        '\n\nMaintainer: add +1 to "'+(agree?'votes_agree':'votes_disagree')+'" for '+id+
-        ' in data/problems.json when counting public votes'+(agree?' (keep legacy "votes" equal to votes_agree)':'')+
-        '. One vote per person per problem — please check for duplicates and changed votes.';
+      var body=(agree?'I feel this problem too.':'I do not feel this problem.')+
+        '\n\nstillproblem-vote: '+id+' '+mine;
       window.open('https://github.com/dwijokosusilo777-ai/still-broken/issues/new?title='+
         encodeURIComponent('Vote ('+mine+'): '+box.getAttribute('data-problem-title'))+
         '&body='+encodeURIComponent(body),'_blank','noopener');

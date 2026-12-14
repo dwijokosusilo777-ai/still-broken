@@ -44,7 +44,7 @@ function voteHtml(p){const s=voteStats(p);
    <div class="vote-bar" aria-hidden="true"><span class="agree-bar" style="width:${s.agreePct}%"></span><span class="disagree-bar" style="width:${s.disagreePct}%"></span></div>
    <div class="vote-meta">${s.total?`${s.agree} agree · ${s.disagree} disagree · ${voterLabel}`:'No votes yet'}</div>
   </div>
-  <div class="vote-actions">${s.mine?`<a class="vote-note" href="#" onclick="return openVoteIssue('${p.id}')">Make my vote count →</a><span class="vote-change">Adds it to the public count everyone sees. Tap again to undo.</span>`:'<span class="vote-change">Tap one — that\'s your vote.</span>'}</div>
+  <div class="vote-actions">${s.mine?`<a class="vote-note" href="#" onclick="return openVoteIssue('${p.id}')">Make my vote count →</a><span class="vote-change">One short GitHub form — counted automatically, no waiting. Tap again to undo.</span>`:'<span class="vote-change">Tap one — that\'s your vote.</span>'}</div>
  </div>`}
 function setVote(id,choice){
  const v=myVotes();
@@ -73,7 +73,7 @@ function updateVoteSummary(){
 function openVoteIssue(id){const prob=byId(id),choice=myVotes()[id];
  if(!choice){const btn=document.getElementById('vote-agree-'+id);if(btn)btn.focus();return false}
  const agree=choice==='agree';
- const body=`Vote: ${agree?'I feel this problem too (agree).':'I do not feel this problem (disagree).'}\n\nProblem: ${prob.title} (${locPath(prob)}) [${prob.id}]\nCategory: ${catPath(prob)}\nChoice: ${choice}\n\nMaintainer: add +1 to "${agree?'votes_agree':'votes_disagree'}" for ${prob.id} in data/problems.json when counting public votes${agree?' (keep legacy "votes" equal to votes_agree)':''}. One vote per person per problem — please check for duplicates and changed votes.`;
+ const body=`${agree?'I feel this problem too.':'I do not feel this problem.'}\n\nstillproblem-vote: ${prob.id} ${choice}`;
  window.open(REPO+'/issues/new?title='+encodeURIComponent('Vote ('+choice+'): '+prob.title)+'&body='+encodeURIComponent(body),'_blank','noopener');return false}
 function sourceLabel(p){const m=p.source_media;
  if(m&&m.url)return `<a class="src-label news-link" href="${esc(m.url)}" target="_blank" rel="noopener" title="${esc(m.title)}" aria-label="Read the verified news: ${esc(m.title)}">✓ Verified news (Tier ${esc(m.tier||2)}) · ${esc(m.outlet)}, ${esc(m.date)} · <strong>Read the news ↗</strong></a>`;

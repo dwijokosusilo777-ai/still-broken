@@ -191,8 +191,11 @@ issue to file it publicly. The site is still static with no server:
 your one choice per problem lives in your browser (you can change or
 remove it) and is shown on top of the public recorded `votes_agree` /
 `votes_disagree` counts in `data/problems.json` (legacy `votes` mirrors
-`votes_agree`; both start at 0, counted by maintainers from public
-GitHub vote issues, never invented). The displayed percentage is
+`votes_agree`; both start at 0, never invented). "Make my vote count"
+files a short public GitHub issue and a GitHub Action counts it into
+the public total automatically — no manual moderation; `data/votes.json`
+remembers each account's choice so duplicates do not double-count and
+changed votes move. The displayed percentage is
 therefore not yet a live total from all visitors. The staged plan to a real shared
 counter and accounts — GitHub Issues first, then Supabase, Decidim/
 Consul only at city scale — is in `docs/backend-plan.md`.

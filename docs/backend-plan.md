@@ -9,19 +9,21 @@ registered or paid for yet.
 
 - Vote button on every notice. Your vote is saved in your own browser
   (`localStorage`) and shown on top of the public count.
-- "Make my vote count" opens a prefilled GitHub Issue. Maintainers
-  count those public vote issues and add them to `votes` in
-  `data/problems.json` (starts at 0 for every problem — never invented,
-  one vote per person per problem, duplicates checked by hand).
+- "Make my vote count" opens a short prefilled GitHub Issue and a
+  GitHub Action (`.github/workflows/count-vote.yml` +
+  `tools/count_vote.py`) counts it into `data/problems.json`
+  automatically — no manual moderation. `data/votes.json` remembers
+  each account's choice per problem: duplicates do not double-count,
+  changed votes move. Counts start at 0 — never invented.
 - Submit a solution and report a problem are text forms that produce
   ready-to-paste text or a prefilled GitHub Issue. No account needed
   to copy the text; a GitHub account is needed only to file the issue.
 - Sorting by "Most felt (votes)" already works on the public count
   plus your own browser vote.
 
-Limit, stated plainly on the site: there is no shared live counter yet.
-Two visitors do not see each other's browser votes until a maintainer
-counts the GitHub vote issues into the data file.
+Limit, stated plainly on the site: a browser-only vote is visible only
+to its owner until it is sent through GitHub; once sent, it is counted
+automatically and everyone sees it after the site rebuilds (minutes).
 
 ## Stage 1 — GitHub Issues as the backend (no new accounts)
 

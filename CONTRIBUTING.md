@@ -120,10 +120,11 @@ billion-dollar abstractions. Daily problems, daily fixes.
   (disagree) on a notice. The notice shows the agree/disagree
   percentage, a two-colour bar, and the voter count. One choice per
   problem is saved in your browser and can be changed or removed;
-  "Make my vote count" files it publicly so maintainers can add
-  it to the public recorded `votes_agree` / `votes_disagree` count
-  (legacy `votes` mirrors `votes_agree`; one per person per problem,
-  duplicates and changed votes checked). Until shared storage/backend
+  "Make my vote count" files a short public GitHub issue and it is
+  counted into the public `votes_agree` / `votes_disagree` total
+  automatically by a GitHub Action — no waiting, no manual moderation
+  (legacy `votes` mirrors `votes_agree`; one vote per GitHub account
+  per problem, duplicates do not double-count, changed votes move). Until shared storage/backend
   exists, the displayed percentage is the public recorded count plus
   your browser choice — not a live total from all visitors. Every
   problem starts at 0% / 0% / 0 voters — counts are never invented or
