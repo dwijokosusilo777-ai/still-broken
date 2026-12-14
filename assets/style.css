@@ -308,3 +308,14 @@ a.seo-badge.news-badge:hover,a.seo-badge.news-badge:focus-visible{background:rgb
  .vote-btn{min-height:44px;padding:11px 16px;font-size:13.5px}
  .graph-nav a{display:inline-flex;align-items:center;min-height:44px;padding:10px 13px;font-size:12.5px}
 }
+
+/* Overlap audit 2026-12-15: one-row nav on phones (the sticky two-row nav
+   covered a tall slice of every page while scrolling), and long URLs wrap
+   instead of widening the page (privacy page stretched past phone width). */
+a,code{overflow-wrap:anywhere}
+.notice p,.seo-panel p,.seo-item p,.card p,footer p{overflow-wrap:anywhere}
+@media(max-width:760px){
+ .graph-nav{flex-wrap:nowrap;overflow-x:auto;max-width:100%;scrollbar-width:none}
+ .graph-nav::-webkit-scrollbar{display:none}
+ .graph-nav a{flex:none;padding:10px 9px;font-size:12px;white-space:nowrap}
+}

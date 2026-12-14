@@ -252,12 +252,12 @@ function show(country) {
           partial + ' partially solved · ' + gap + ' open gap' +
           (v.total ? ' · ' + v.pct + '% agree · ' + (100 - v.pct) +
             '% disagree (' + v.total + ' voters)' : ' · No votes yet') }) : '');
-  preview.classList.add('show');
+  preview.classList.add('show'); home.classList.add('preview-open');
   if (W > 760) {
     preview.style.left = 'auto'; preview.style.right = '18px'; preview.style.top = '112px';
   }
 }
-function hide() { selected = null; preview.classList.remove('show'); }
+function hide() { selected = null; preview.classList.remove('show'); home.classList.remove('preview-open'); }
 preview.addEventListener('click', function (e) {
   if (e.target.closest('.close') || e.target.closest('.open-board') ||
       e.target.closest('.globe-problem a')) hide();
@@ -376,6 +376,7 @@ document.getElementById('globe-zout').addEventListener('click', function () {
 var sb = document.getElementById('globe-searchbox'), q = document.getElementById('globe-q');
 document.getElementById('globe-search-btn').addEventListener('click', function () {
   sb.style.display = sb.style.display === 'block' ? 'none' : 'block';
+  home.classList.toggle('search-open', sb.style.display === 'block');
   if (sb.style.display === 'block') q.focus();
 });
 document.getElementById('globe-filter-btn').addEventListener('click', function () {

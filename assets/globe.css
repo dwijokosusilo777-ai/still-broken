@@ -116,3 +116,37 @@
  #globe-intro.open .intro-more{display:inline}
  #globe-intro .globe-cta{margin-top:2px}
 }
+
+/* Overlap audit 2026-12-15 (Joko screenshot: fullscreen cut off by the dock).
+   Phones: pause/fullscreen move to a left column above the legend, so the
+   bottom row is only dock (centre) + zoom (right) and nothing overlaps.
+   The intro card drops below the Search/Filters pill. While the country
+   preview or the search box is open, the controls they would cover hide. */
+#globe-dock button{white-space:nowrap}
+#globe-home.preview-open #globe-toggle,
+#globe-home.preview-open #globe-legend,
+#globe-home.preview-open #globe-hint,
+#globe-home.preview-open #globe-corner,
+#globe-home.preview-open #globe-zoom{display:none}
+#globe-home.search-open #globe-intro{display:none}
+@media(min-width:761px){
+ #globe-preview{max-height:calc(100svh - 220px)}
+}
+@media(max-width:760px){
+ #globe-intro{top:76px}
+ #globe-corner{left:10px;bottom:254px}
+}
+@media(max-width:480px){
+ #globe-toggle button{font-size:11px;padding:10px 8px}
+ #globe-dock button{padding:10px 9px}
+ #globe-hint{left:calc(50% - 24px)}
+}
+@media(max-width:380px){
+ #globe-toggle button{font-size:10.5px;padding:10px 6px}
+ #globe-legend{font-size:9.5px;padding:7px 9px}
+ #globe-hint{font-size:10.5px;left:calc(50% - 20px)}
+ .globe-cta a{padding:6px 10px;font-size:11.5px}
+}
+@media(max-width:340px){
+ #globe-dock{left:10px;transform:none}
+}
