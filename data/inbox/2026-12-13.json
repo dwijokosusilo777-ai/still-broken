@@ -4678,7 +4678,7 @@
   "inbox_id": "inb-2026-12-13-da504fcb",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -4701,7 +4701,12 @@
     "date": "2026-12-08",
     "url": "https://jawawa.id/newsitem/transjakarta-introduces-blok-m-tosari-operating-pattern-amid-heavy-traffic-1796730820"
    }
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p03"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-6e51e432",
@@ -4730,7 +4735,7 @@
   "inbox_id": "inb-2026-12-13-83a57ba4",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -4747,13 +4752,18 @@
     "Thailand"
    ],
    "note": "Ride-hailing and on-demand services super-app. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p37"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-60ed11a6",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -4770,13 +4780,18 @@
     "Nigeria"
    ],
    "note": "National electricity utility; per Eskom 11 Dec 2026 national load-shedding has been suspended since 16 May 2025, but localised load reduction still affects some customers, so area status/schedules still matter. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p06"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-94301467",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -4799,7 +4814,13 @@
     "date": "2026-12-08",
     "url": "https://jawawa.id/newsitem/transjakarta-introduces-blok-m-tosari-operating-pattern-amid-heavy-traffic-1796730820"
    }
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p37",
+   "p40"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-8e04f588",
@@ -5104,7 +5125,7 @@
   "inbox_id": "inb-2026-12-13-f7eb8760",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -5127,7 +5148,13 @@
     "date": "2026-12-08",
     "url": "https://jawawa.id/newsitem/transjakarta-introduces-blok-m-tosari-operating-pattern-amid-heavy-traffic-1796730820"
    }
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p03",
+   "p16"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-ef968991",
@@ -5202,7 +5229,7 @@
   "inbox_id": "inb-2026-12-13-df4310a1",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -5225,7 +5252,12 @@
     "date": "2026-12-11",
     "url": "https://www.eskom.co.za/eskoms-sustained-generation-recovery-strengthens-south-africas-energy-security-eaf-at-a-six-year-high-of-67-87-7-879mw-surplus-capacity-94-reduction-in-load-reduction-and-improved/"
    }
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p06"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-e53617df",
@@ -5461,7 +5493,7 @@
   "inbox_id": "inb-2026-12-13-be002c63",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -5484,7 +5516,12 @@
     "date": "2026-12-08",
     "url": "https://jawawa.id/newsitem/transjakarta-introduces-blok-m-tosari-operating-pattern-amid-heavy-traffic-1796730820"
    }
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p37"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-c1f48e21",
@@ -5536,7 +5573,7 @@
   "inbox_id": "inb-2026-12-13-7cf193b8",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -5559,7 +5596,12 @@
     "date": "2026-12-13",
     "url": "https://s14255.pcdn.co/2026/12/13/news/parts-of-metro-manila-and-rizal-to-have-water-interruptions-this-week/2489078"
    }
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p05"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-a30b7973",
@@ -5657,7 +5699,7 @@
   "inbox_id": "inb-2026-12-13-583d8c9c",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -5680,7 +5722,12 @@
     "date": "2026-12-12",
     "url": "https://thegazette.ng/pharmacy-council-seals-349-drug-outlets-abuja/"
    }
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p12"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-614e423a",
@@ -5732,7 +5779,7 @@
   "inbox_id": "inb-2026-12-13-93a87f70",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -5755,7 +5802,12 @@
     "date": "2026-12-08",
     "url": "https://jawawa.id/newsitem/transjakarta-introduces-blok-m-tosari-operating-pattern-amid-heavy-traffic-1796730820"
    }
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p03"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-90f4904e",
@@ -5807,7 +5859,7 @@
   "inbox_id": "inb-2026-12-13-feb44b1f",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -5824,7 +5876,12 @@
     "Canada"
    ],
    "note": "Water utility with water-quality and outage information. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p33"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-d77a9f71",
@@ -5876,7 +5933,7 @@
   "inbox_id": "inb-2026-12-13-9861c587",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -5893,7 +5950,12 @@
     "Philippines"
    ],
    "note": "National digital identity for government and private services. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p07"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-673f954c",
@@ -5997,7 +6059,7 @@
   "inbox_id": "inb-2026-12-13-db8d094c",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6014,7 +6076,12 @@
     "Canada"
    ],
    "note": "Water utility help pages for discoloured water and leaks. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p33"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-0cbde737",
@@ -6056,7 +6123,7 @@
   "inbox_id": "inb-2026-12-13-0bb3efab",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6073,7 +6140,12 @@
     "South Africa"
    ],
    "note": "National weather, flood and heatwave warnings. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p24"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-646e7c18",
@@ -6326,13 +6398,14 @@
     "Thailand"
    ],
    "note": "E-commerce marketplace. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "publish_hold": "Stage-1 relevance check 2026-12-14: online selling platform does not precisely answer p27 market-stall fees; stays screened for a later, better-matching problem."
  },
  {
   "inbox_id": "inb-2026-12-13-e78acad2",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6355,13 +6428,18 @@
     "date": "2026-12-11",
     "url": "https://www.eskom.co.za/eskoms-sustained-generation-recovery-strengthens-south-africas-energy-security-eaf-at-a-six-year-high-of-67-87-7-879mw-surplus-capacity-94-reduction-in-load-reduction-and-improved/"
    }
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p06"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-0f263844",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6378,13 +6456,18 @@
     "Indonesia"
    ],
    "note": "Report non-emergency local issues to the responsible authority. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p14"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-bfa95f93",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6401,7 +6484,12 @@
     "Indonesia"
    ],
    "note": "Property portal with searchable rental listings. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p08"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-1c711887",
@@ -6725,7 +6813,7 @@
   "inbox_id": "inb-2026-12-13-e206a54c",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6748,7 +6836,12 @@
     "date": "2026-12-13",
     "url": "https://jawawa.id/newsitem/rain-eases-but-28-neighbourhood-units-in-south-jakarta-remain-flooded-tonight-1797173433"
    }
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p11"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-8ff50275",
@@ -6777,7 +6870,7 @@
   "inbox_id": "inb-2026-12-13-ebd4a519",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6794,7 +6887,12 @@
     "Philippines"
    ],
    "note": "Doctor discovery and appointment booking. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p09"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-9e7c2b07",
@@ -6915,7 +7013,7 @@
   "inbox_id": "inb-2026-12-13-09f10007",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6932,7 +7030,12 @@
     "Australia"
    ],
    "note": "Caregiver marketplace. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p25"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-8a3744c1",
@@ -7099,7 +7202,7 @@
   "inbox_id": "inb-2026-12-13-a6e2b513",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -7116,6 +7219,11 @@
     "Australia"
    ],
    "note": "Official childcare finder and guidance. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-14",
+  "published_to": [
+   "p25"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  }
 ]
