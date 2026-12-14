@@ -29,10 +29,38 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-citymapper",
+  "problem": "prb-id-transport-public-transport-times-001",
+  "problem_alias": "p03",
+  "note": "Live multi-modal journey planner across bus, rail and walking."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-where-is-my-train",
+  "problem": "prb-id-transport-public-transport-times-001",
+  "problem_alias": "p03",
+  "note": "Live train running status that works with patchy connectivity."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-onebusaway",
+  "problem": "prb-id-transport-public-transport-times-001",
+  "problem_alias": "p03",
+  "note": "Open-source real-time bus arrival information."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-manila-water-service-advisories",
   "problem": "prb-ph-water-and-power-drinking-water-001",
   "problem_alias": "p05",
   "note": "Scheduled and emergency water service advisories, with flushing instructions after supply returns. Partial: not a daily safe-to-drink verdict for the whole country."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-pub-singapore",
+  "problem": "prb-ph-water-and-power-drinking-water-001",
+  "problem_alias": "p05",
+  "note": "National water agency publishing water-quality and supply information."
  },
  {
   "type": "service-solves-problem",
@@ -43,10 +71,38 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-eskom",
+  "problem": "prb-za-water-and-power-power-cuts-001",
+  "problem_alias": "p06",
+  "note": "National electricity utility; per Eskom 11 Dec 2026 national load-shedding has been suspended since 16 May 2025, but localised load reduction still affects some customers, so area status/schedules still matter."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-kenya-power",
+  "problem": "prb-za-water-and-power-power-cuts-001",
+  "problem_alias": "p06",
+  "note": "Electricity distributor with planned-outage notices."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-m-kopa",
+  "problem": "prb-za-water-and-power-power-cuts-001",
+  "problem_alias": "p06",
+  "note": "Pay-as-you-go solar and smartphones."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-m-paspor-ditjen-imigrasi",
   "problem": "prb-id-documents-queues-and-appointments-001",
   "problem_alias": "p07",
   "note": "Online queue booking for passport applications at all immigration offices, with rescheduling. Partial: passports only, not every document."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-singpass",
+  "problem": "prb-id-documents-queues-and-appointments-001",
+  "problem_alias": "p07",
+  "note": "National digital identity for government and private services."
  },
  {
   "type": "service-solves-problem",
@@ -57,10 +113,24 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-rightmove",
+  "problem": "prb-br-housing-rent-listings-001",
+  "problem_alias": "p08",
+  "note": "Property portal with searchable rental listings."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-esanjeevani-national-telemedicine-service",
   "problem": "prb-in-health-clinics-and-doctors-001",
   "problem_alias": "p09",
   "note": "Free Ministry of Health telemedicine: video consultation with a doctor from home. Partial: it solves reaching a doctor, not whether a physical clinic roster is filled today."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-practo",
+  "problem": "prb-in-health-clinics-and-doctors-001",
+  "problem_alias": "p09",
+  "note": "Doctor discovery and appointment booking."
  },
  {
   "type": "service-solves-problem",
@@ -71,10 +141,24 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-windy",
+  "problem": "prb-id-weather-flooding-001",
+  "problem_alias": "p11",
+  "note": "Weather visualisation and forecasts."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-vezeeta-doctors-and-pharmacy",
   "problem": "prb-eg-health-medicine-stock-001",
   "problem_alias": "p12",
   "note": "Search for medicine, chat with a pharmacist, upload a prescription and find it at a nearby pharmacy."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-chefaa",
+  "problem": "prb-eg-health-medicine-stock-001",
+  "problem_alias": "p12",
+  "note": "Pharmacy marketplace and medicine delivery."
  },
  {
   "type": "service-solves-problem",
@@ -85,10 +169,24 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-seeclickfix",
+  "problem": "prb-mx-safety-street-lighting-001",
+  "problem_alias": "p14",
+  "note": "Report non-emergency local issues to the responsible authority."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-deutsche-bahn-bahn-de-db-navigator",
   "problem": "prb-de-transport-public-transport-times-001",
   "problem_alias": "p16",
   "note": "Official journey planner and app with real-time train information and delay help per connection."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-where-is-my-train",
+  "problem": "prb-de-transport-public-transport-times-001",
+  "problem_alias": "p16",
+  "note": "Live train running status that works with patchy connectivity."
  },
  {
   "type": "service-solves-problem",
@@ -134,10 +232,31 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-bureau-of-meteorology-australia",
+  "problem": "prb-au-weather-heat-001",
+  "problem_alias": "p24",
+  "note": "National weather, flood and heatwave warnings."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-child-care-aware-of-america-start-your-child-care-search",
   "problem": "prb-us-school-childcare-001",
   "problem_alias": "p25",
   "note": "Connects parents to local Child Care Resource & Referral agencies that list providers nearby. Partial: not a live view of open slots."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-care-com",
+  "problem": "prb-us-school-childcare-001",
+  "problem_alias": "p25",
+  "note": "Caregiver marketplace."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-childcare-gov",
+  "problem": "prb-us-school-childcare-001",
+  "problem_alias": "p25",
+  "note": "Official childcare finder and guidance."
  },
  {
   "type": "service-solves-problem",
@@ -183,6 +302,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-sydney-water",
+  "problem": "prb-gb-water-and-power-brown-water-001",
+  "problem_alias": "p33",
+  "note": "Water utility with water-quality and outage information."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-thames-water",
+  "problem": "prb-gb-water-and-power-brown-water-001",
+  "problem_alias": "p33",
+  "note": "Water utility help pages for discoloured water and leaks."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-tvo-learn-mathify",
   "problem": "prb-ca-school-homework-help-001",
   "problem_alias": "p35",
@@ -211,6 +344,27 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-gojek",
+  "problem": "prb-id-transport-congestion-001",
+  "problem_alias": "p37",
+  "note": "Ride-hailing and on-demand services super-app."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-grab",
+  "problem": "prb-id-transport-congestion-001",
+  "problem_alias": "p37",
+  "note": "Ride-hailing, food and payments super-app in Southeast Asia."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-rapido",
+  "problem": "prb-id-transport-congestion-001",
+  "problem_alias": "p37",
+  "note": "Bike-taxi and auto-rickshaw booking."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-transport-for-london-congestion-charge",
   "problem": "prb-gb-transport-congestion-001",
   "problem_alias": "p38",
@@ -229,6 +383,13 @@
   "problem": "prb-sg-transport-congestion-001",
   "problem_alias": "p40",
   "note": "Official ERP page: gantries, operating hours, rates reviewed quarterly to keep traffic moving."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-grab",
+  "problem": "prb-sg-transport-congestion-001",
+  "problem_alias": "p40",
+  "note": "Ride-hailing, food and payments super-app in Southeast Asia."
  },
  {
   "type": "solution-based-on",
