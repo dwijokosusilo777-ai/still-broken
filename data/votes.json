@@ -1,3 +1,10 @@
 {
- "votes": {}
+ "votes": {
+  "p02": {
+   "dwijokosusilo777-ai": {
+    "choice": "agree",
+    "issue": 1
+   }
+  }
+ }
 }
