@@ -79,8 +79,10 @@ cover its small costs, not growth at any price.
    onto the notice with a status: `Proposed`, `In progress`, or `Proven`.
    What fails stays in the inbox with its written reason.
 
-The site is fully static (GitHub Pages friendly). There is no server and no
-database; the board itself is the open data file.
+The site itself is static (GitHub Pages friendly) and the board is the open
+data file. The one small backend is the vote receiver (Cloudflare Worker +
+D1, see `worker/`): GitHub sign-in pop-up, vote counted automatically,
+live totals for everyone.
 
 > Maintainer note: once the public repo exists, set `REPO` at the top of
 > `assets/app.js` to its URL so the GitHub-issue button points at the real
@@ -191,24 +193,21 @@ MIT. Copy it for your town, school, or neighbourhood.
 ## Vote + submit (social stage, honest limits)
 
 Citizens can tap **"I feel this too"** (agree) or **"I don't feel
-this"** (disagree) on any problem. Each notice shows the agree/disagree
-percentage as a two-colour bar, plus the voter count underneath so a
-small sample is not dressed up as a big one. **Most felt** sorts by
+this"** (disagree) on any problem. A GitHub sign-in pop-up opens
+(public identity only: no repo, no email), they approve once, and the
+vote is counted automatically in the background — no form, no submit
+button. Each notice shows the agree/disagree percentage as a
+two-colour bar, plus the voter count underneath so a small sample is
+not dressed up as a big one. The percentage is a **live total from
+all voters**, one vote per GitHub account per problem (enforced by
+the vote database primary key; duplicates do not double-count,
+changed votes move, tapping again undoes). **Most felt** sorts by
 percentage agree, then number of voters. Citizens can also **submit a
 solution** on a notice and **report a problem** from the form on the
 board — all text only, no account needed to copy the ready text, GitHub
-issue to file it publicly. The site is still static with no server:
-your one choice per problem lives in your browser (you can change or
-remove it) and is shown on top of the public recorded `votes_agree` /
-`votes_disagree` counts in `data/problems.json` (legacy `votes` mirrors
-`votes_agree`; both start at 0, never invented). "Make my vote count"
-files a short public GitHub issue and a GitHub Action counts it into
-the public total automatically — no manual moderation; `data/votes.json`
-remembers each account's choice so duplicates do not double-count and
-changed votes move. The displayed percentage is
-therefore not yet a live total from all visitors. The staged plan to a real shared
-counter and accounts — GitHub Issues first, then Supabase, Decidim/
-Consul only at city scale — is in `docs/backend-plan.md`.
+issue to file it publicly. Counts start at 0 — never invented. The
+vote receiver is a free-tier Cloudflare Worker + D1 (`worker/`); what
+it stores is listed in `worker/README.md` and the privacy policy.
 
 ## Source rule: verified news only
 

@@ -114,21 +114,17 @@ Honest evidence only. No invented statistics — qualitative is fine, say
 "observation" when that is what it is. No ads, no self-promotion, no
 billion-dollar abstractions. Daily problems, daily fixes.
 
-## Vote, report, submit (no GitHub needed to copy)
+## Vote, report, submit
 
 - **Vote:** tap "I feel this too" (agree) or "I don't feel this"
-  (disagree) on a notice. The notice shows the agree/disagree
-  percentage, a two-colour bar, and the voter count. One choice per
-  problem is saved in your browser and can be changed or removed;
-  "Make my vote count" files a short public GitHub issue and it is
-  counted into the public `votes_agree` / `votes_disagree` total
-  automatically by a GitHub Action — no waiting, no manual moderation
-  (legacy `votes` mirrors `votes_agree`; one vote per GitHub account
-  per problem, duplicates do not double-count, changed votes move). Until shared storage/backend
-  exists, the displayed percentage is the public recorded count plus
-  your browser choice — not a live total from all visitors. Every
-  problem starts at 0% / 0% / 0 voters — counts are never invented or
-  bought.
+  (disagree) on a notice. A GitHub sign-in pop-up opens (public
+  identity only: no repo, no email); approve once and the vote is
+  counted automatically — no form. The notice shows the
+  agree/disagree percentage, a two-colour bar, and the voter count.
+  The percentage is a live total from all voters, one vote per GitHub
+  account per problem; duplicates do not double-count, changed votes
+  move, tapping again undoes. Every problem starts at
+  0% / 0% / 0 voters — counts are never invented or bought.
 - **Report a problem:** use the form on the board (problem, country, city/
   area detail for the description, category, who feels it, verified news
   link). Copy the ready text or send the prefilled GitHub issue. It enters

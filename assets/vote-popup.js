@@ -1,15 +1,11 @@
-/* StillProblem popup GitHub vote.
- *
- * Inactive until WORKER_URL is set at activation (see worker/README.md).
- * While inactive the site keeps the previous flow exactly: browser vote
- * plus "Make my vote count" prefilled GitHub form.
+/* StillProblem popup GitHub vote (live since 14 Dec 2026).
  *
  * Active flow: tap a vote -> GitHub sign-in popup (public identity
  * only) -> vote recorded by the worker -> popup closes, percentage is
  * live for everyone. Later votes post directly with the session token.
  */
 (function () {
-  var WORKER_URL = ""; /* activation: "https://stillproblem-vote.<account>.workers.dev" */
+  var WORKER_URL = "https://stillproblem-vote.stillproblem.workers.dev";
   var TOKEN_KEY = "sp-vote-token";
   var state = { totals: null, mine: null, login: null };
   var listeners = [];

@@ -1,8 +1,13 @@
 # StillProblem vote pop-up — activation
 
-Status: built and locally tested, NOT live yet. The site already ships
-`assets/vote-popup.js` inactive (empty `WORKER_URL`), so voting keeps
-the previous flow until activation. Activation is one config value.
+Status: LIVE since 14 Dec 2026 at
+https://stillproblem-vote.stillproblem.workers.dev — Worker + D1
+deployed, GitHub OAuth App "StillProblem" created, client secret held
+only as a Worker secret, `WORKER_URL` set in `assets/vote-popup.js`,
+"How votes work" and privacy text updated to the live wording, the
+one pre-existing recorded vote (p02) migrated into D1 so the count
+stays one, and the hourly `stillproblem-count-votes` issue-counting
+cron switched off.
 
 Visitor flow once live: tap a vote → GitHub sign-in popup → approve
 once (public identity only: no repo, no email) → popup closes, vote
