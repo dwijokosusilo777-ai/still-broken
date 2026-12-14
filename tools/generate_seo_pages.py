@@ -308,7 +308,7 @@ Verified news only, with clear attribution. Open source, MIT licence.
                 f'<span class="share-label">Share</span>{a}'
                 f'<button type="button" data-share-copy="{esc(text)}">Copy link</button>'
                 f'<button type="button" class="share-image-btn" data-share-image="1"'
-                f'{attrs} data-card-url="{esc(url)}">Share image</button></div>')
+                f'{attrs} data-card-url="{esc(url)}">Tell others</button></div>')
 
     def problem_item(self, p, show_country=True):
         agree, disagree, total, agree_pct, _ = vote_numbers(p)

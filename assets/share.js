@@ -60,7 +60,7 @@
       '<button type="button" data-share-copy="' + esc(shareText(title, vote, url)) +
       '">Copy link</button>' +
       '<button type="button" class="share-image-btn"' + cardAttrs(card) +
-      '>Share image</button></div>';
+      '>Tell others</button></div>';
   }
   window.StillShare = { row: row, text: shareText };
 
