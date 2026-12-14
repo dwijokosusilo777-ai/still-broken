@@ -38,21 +38,22 @@ cover its small costs, not growth at any price.
   country > city > area tree. Even the smallest social problem is still
   recorded, under its country. (Older pilot entries keep their city/area
   fields in the data; they show in the description, not as filters.)
-- **At most 100 submissions reviewed per month.** Anyone can submit a
-  problem (with a verified news link) or a text-only solution. Up to 100
-  submissions are reviewed each month; anything beyond that waits in the
-  queue for the next month, in order. Nothing is thrown away for arriving
-  late.
-- **Moderation once a month, on the 1st.** The moderator reviews the queue
-  and announces the result on the board: how many came in, how many were
-  pinned, how many were turned down, and why. The community can propose,
-  flag, and vote — "I feel this too" is a signal of how widely a problem is
-  felt, never proof that a claim is true. The final decision is the
-  moderator's.
+- **AI publishes what passes screening.** Since 2026-12-14 there is no
+  monthly moderation queue: the moderator approved the AI publishing
+  submissions and catalogue entries that pass strict screening — official
+  link verified live, no duplicates, country/category from the official
+  lists, and problems only with a verified news source. Publishing is
+  gradual: a screened service is pinned first where it attaches precisely
+  to a problem already on the board; entries that do not attach precisely
+  yet stay in the inbox for a later stage, and rejected entries keep
+  their written reason. Nothing is thrown away, the daily report says
+  what was published, and the moderator can stop or change this rule at
+  any time. Votes — "I feel this too" — are a signal of how widely a
+  problem is felt, never proof that a claim is true.
 - **The verified-news rule does not shrink.** Only problems based on verified
   news media are pinned, with attribution and a checkable link (outlet,
   article title, date). No campaigning, no candidate or party names, right
-  of reply for anyone mentioned, moderation before anything appears.
+  of reply for anyone mentioned, screening before anything appears.
 
 ## How a solution gets pinned (text only, no backend)
 
@@ -62,11 +63,11 @@ cover its small costs, not growth at any price.
    if you like. No uploads, no photos, no account.
 3. **Copy ready text** puts a formatted proposal on your clipboard — paste it
    anywhere. **Send via GitHub issue** opens a prefilled issue in the repo.
-4. It joins the monthly queue: at most 100 submissions are reviewed per
-   month, moderation happens on the 1st, and extras queue for the next
-   month. The moderator pins accepted solutions onto the notice with a
-   status: `Proposed`, `In progress`, or `Proven`, and announces how many
-   came in, were pinned, or were turned down and why.
+4. It enters the inbox and is screened automatically (duplicates, official
+   spellings, verified news for problems). What passes screening is
+   published by the AI gradually — no monthly moderation queue — pinned
+   onto the notice with a status: `Proposed`, `In progress`, or `Proven`.
+   What fails stays in the inbox with its written reason.
 
 The site is fully static (GitHub Pages friendly). There is no server and no
 database; the board itself is the open data file.
@@ -90,8 +91,8 @@ push this folder to a repo, enable Pages on the main branch.
   at https://stillproblem.my.id
 - `problem/`, `country/`, `category/`, `opportunities/`, `solutions/` —
   generated SEO pages, one per problem / country / category, plus the
-  open-gap and already-solving indexes. Regenerate after every moderation
-  round, when `data/problems.json` changes:
+  open-gap and already-solving indexes. Regenerate after every AI
+  publishing round, when `data/problems.json` changes:
   `python3 tools/generate_seo_pages.py` — it also rewrites `sitemap.xml`,
   `assets/seo-links.js`, and the homepage browse section. Do not edit the
   generated pages by hand.
@@ -111,8 +112,9 @@ Add one object to `data/problems.json` with: `id`, `title`, `place`,
 the same problem in other places), and `solutions` (start with `[]`).
 `country` is the filing that matters; write the city/area detail in
 `place`/the description (leave it empty if you do not know it — never
-guess). New submissions join the monthly queue (100 reviewed per month,
-moderation on the 1st). Honest evidence only — no invented
+guess). New submissions are screened automatically and what passes is
+published by the AI gradually (no monthly moderation queue). Honest
+evidence only — no invented
 statistics. Then open a pull request.
 
 ## Contribute a solution (text only)
@@ -165,9 +167,9 @@ text and the GitHub issue. By hand, add to the problem's
 ```
 
 Only official, live links that were checked on the `checked` date. No
-invented product names or URLs. Monthly moderation still applies (at
-most 100 submissions reviewed per month, on the 1st), and the
-verified-news rule for problems does not change.
+invented product names or URLs. The AI publishes what passes screening,
+gradually and strictly, and the verified-news rule for problems does
+not change.
 
 ## Licence
 MIT. Copy it for your town, school, or neighbourhood.
@@ -212,8 +214,9 @@ Every problem must trace to verified news reporting.
 - **No campaigning:** no candidate names, no party names, no election appeals.
 - **Right of reply:** a government, company, or person mentioned may pin
   their response and solution on the same notice.
-- **Moderation before pinning:** nothing submitted appears automatically; a
-  maintainer checks the news source first.
+- **Screening before pinning:** nothing appears unscreened; the AI checks
+  the news source, the official link, duplicates, and official spellings
+  first, then publishes what passes, gradually.
 
 ### Media verification checklist
 
