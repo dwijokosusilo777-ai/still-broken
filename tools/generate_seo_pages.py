@@ -81,6 +81,24 @@ def handler_class(handler):
 
 LEGEND = "Solved = nationwide + proven results · Partially solved = service exists, not yet nationwide/proven · Open gap = no service mapped yet."
 
+# Idea-generator feasibility labels. These are StillProblem's own assessment
+# for a local first version — estimates to filter by, not facts, not a
+# market size, and not a promise a startup will succeed.
+FEASIBILITY_FIELDS = [
+    ("capital", "Capital to start"),
+    ("technical", "Technical difficulty"),
+    ("payer", "Who pays"),
+    ("regulatory_risk", "Regulatory risk"),
+]
+CAPITAL_BANDS = ("Near-zero = a phone, free tools, or a printed board · "
+                 "Small = one local pilot built part-time · "
+                 "Medium = a small team, integrations, or field operations · "
+                 "Large = infrastructure or national rollout.")
+FEASIBILITY_DISCLAIMER = (
+    "Feasibility labels are <strong>our assessment</strong> for a local first "
+    "version — estimates to help a founder filter, not facts, not a market "
+    "size, and not a promise a startup will succeed. " + CAPITAL_BANDS)
+
 
 def label_of(p):
     """Solved only with nationwide coverage AND verified proof the problem
@@ -201,6 +219,35 @@ Verified news only, with clear attribution. Open source, MIT licence.
             parts.append('<span class="seo-badge amber">Not yet news-verified</span>')
         return ('<div class="seo-badges">' + "".join(parts) + "</div>"
                 f'<p class="seo-meta">{esc(LEGEND)}</p>')
+
+    def feasibility_chips(self, p):
+        """Compact label chips for opportunity cards."""
+        f = p.get("feasibility") or {}
+        if not f:
+            return ""
+        chips = "".join(
+            f'<span class="feas-chip"><b>{esc(label)}:</b> {esc(f.get(key))}</span>'
+            for key, label in FEASIBILITY_FIELDS if f.get(key))
+        return f'<div class="feas-chips" aria-label="Feasibility assessment">{chips}</div>'
+
+    def feasibility_grid(self, p):
+        """Full label grid for a problem page, with the honest basis."""
+        f = p.get("feasibility") or {}
+        if not f:
+            return ""
+        notes = {"capital": f.get("capital_note"),
+                 "regulatory_risk": f.get("regulatory_note")}
+        cells = ""
+        for key, label in FEASIBILITY_FIELDS:
+            if not f.get(key):
+                continue
+            note = notes.get(key)
+            cells += (f'<div class="feas-cell"><span>{esc(label)}</span>'
+                      f'<b>{esc(f.get(key))}</b>'
+                      + (f'<p>{esc(note)}</p>' if note else "") + "</div>")
+        return (f'<h3>Feasibility — our assessment</h3>'
+                f'<div class="feas-grid">{cells}</div>'
+                f'<p class="seo-meta">{FEASIBILITY_DISCLAIMER}</p>')
 
     def vote_box(self, p):
         agree, disagree, total, agree_pct, disagree_pct = vote_numbers(p)
@@ -360,16 +407,19 @@ link from the board.</p>"""
 <p class="nosol">None yet. This notice is waiting for its first fix — yours could be
 it, in plain text.</p>"""
 
-        business = p.get("business_idea")
+        business = p.get("business_idea") or {}
         business_section = ""
-        if business:
+        if business or p.get("feasibility"):
             business_section = f"""
 <section class="seo-panel biz"><h2>Business opportunity — the supply gap</h2>
 <p><strong>What is scarce / not built yet:</strong> {esc(business.get('gap'))}</p>
 <p><strong>Who would pay:</strong> {esc(business.get('customer'))}</p>
 <p><strong>How it makes money:</strong> {esc(business.get('monetisation'))}</p>
+{self.feasibility_grid(p)}
 <p class="seo-meta">No market size is claimed here; the gap, the customer, and the
-monetisation are stated plainly so a local builder can judge them.</p></section>"""
+monetisation are stated plainly so a local builder can judge them.
+Filter open gaps by these labels on the
+<a href="/opportunities/">opportunities page</a>.</p></section>"""
 
         media = p.get("source_media")
         if p.get("news_verified") and media and media.get("url"):
@@ -627,10 +677,12 @@ can be verified.</p>"""
         description = clip(
             f"{len(self.gaps)} everyday problems with no existing service mapped "
             f"yet, across {len({p['country'] for p in self.gaps})} countries: "
-            f"the supply gap, who feels it, and who would pay.")
+            f"the supply gap, who would pay, and feasibility labels to filter "
+            f"by capital, technical difficulty, payer, and regulatory risk.")
         cards = ""
         for p in self.gaps:
             business = p.get("business_idea") or {}
+            feas = p.get("feasibility") or {}
             agree, disagree, total, agree_pct, _ = vote_numbers(p)
             vote = (f"{agree_pct}% agree · {total} voters" if total
                     else "no votes yet")
@@ -639,28 +691,56 @@ can be verified.</p>"""
                 detail = (f"<p><strong>Who would pay:</strong> {esc(business.get('customer'))}</p>"
                           f"<p><strong>How it makes money:</strong> "
                           f"{esc(business.get('monetisation'))}</p>")
+            attrs = "".join(
+                f' data-{key.replace("_", "-")}="{esc(slugify(feas.get(key) or ""))}"'
+                for key, _label in FEASIBILITY_FIELDS)
             cards += f"""
-<article class="seo-item">
+<article class="seo-item opp-card"{attrs}>
  <div class="seo-meta">{esc(place_of(p))} · {esc(cat_path(p))} · open gap · {esc(vote)}</div>
  <h3><a href="{self.problem_url(p)}">{esc(p['title'])}</a></h3>
+ {self.feasibility_chips(p)}
  <p><strong>The gap:</strong> {esc(business.get('gap') or p['gap'])}</p>
  <p><strong>Who feels it:</strong> {esc(p['who'])} — {esc(p['frequency'].lower())}.</p>
  <p><strong>A fix a local could build:</strong> {esc(p['idea'])}</p>
  {detail}
  <p><a href="{self.problem_url(p)}">Read the problem, vote, or submit a solution →</a></p>
 </article>"""
+        # Filter options come from the open gaps themselves, with counts,
+        # so no option is offered that matches nothing.
+        order = {"capital": ["Near-zero", "Small", "Medium", "Large"],
+                 "technical": ["No-code", "Simple app", "Needs official data",
+                               "Needs hardware"],
+                 "regulatory_risk": ["Low", "Medium", "High"]}
+        selects = ""
+        for key, label in FEASIBILITY_FIELDS:
+            counts = Counter((p.get("feasibility") or {}).get(key)
+                             for p in self.gaps)
+            counts.pop(None, None)
+            values = sorted(counts, key=lambda v: (
+                order.get(key, []).index(v) if v in order.get(key, [])
+                else len(order.get(key, [])), v))
+            options = f'<option value="">Any — {esc(label.lower())}</option>' + "".join(
+                f'<option value="{esc(slugify(v))}">{esc(v)} ({counts[v]})</option>'
+                for v in values)
+            selects += (f'<label class="opp-filter"><span>{esc(label)}</span>'
+                        f'<select data-opp-filter="{esc(key.replace("_", "-"))}" '
+                        f'aria-label="Filter by {esc(label.lower())}">{options}'
+                        f'</select></label>')
         by_country = Counter(p["country"] for p in self.gaps)
         body = f"""
 <p class="seo-crumb"><a href="/">StillProblem</a> › Open gaps</p>
 <main>
 <section class="seo-hero">
- <div class="kicker">Business opportunities · verified problems</div>
+ <div class="kicker">Business opportunities · idea generator</div>
  <h1>Unsolved everyday problems</h1>
  <p class="seo-lede">These {len(self.gaps)} problems have no SaaS, government
  website, or community service mapped yet. That is the supply gap made visible:
  a real, recurring need with nobody verified serving it. A business, a government
  desk, or a community group can be first — or copy a fix that already works in
- another country, from the <a href="/solutions/">partially-solved map</a>.</p>
+ another country, from the <a href="/solutions/">partially-solved map</a>.
+ Pick one you could actually build: filter by the capital you have, the
+ technical difficulty you can handle, who would pay, and the regulatory risk
+ you accept.</p>
  {self.stats_row(self.gaps)}
  <div class="seo-links">{''.join(
      f'<a href="{self.country_url(c)}">{esc(c)} ({n} open)</a>'
@@ -672,12 +752,55 @@ can be verified.</p>"""
                        "problem": "Unsolved everyday problems",
                        "label": "Open gap"})}
 </section>
-<section class="seo-panel"><h2>Open gaps ({len(self.gaps)})</h2>
- <div class="seo-list">{cards}</div>
+<section class="seo-panel"><h2>Open gaps ({len(self.gaps)}) — filter by feasibility</h2>
+ <div class="opp-filters" role="group" aria-label="Filter open gaps by feasibility">
+  {selects}
+  <button type="button" class="opp-reset" data-opp-reset>Reset filters</button>
+ </div>
+ <p class="seo-meta" data-opp-count aria-live="polite">{len(self.gaps)} of {len(self.gaps)} open gaps shown</p>
+ <p class="seo-meta">{FEASIBILITY_DISCLAIMER}</p>
+ <div class="seo-list" id="opp-list">{cards}</div>
+ <p class="nosol" data-opp-empty hidden>No open gap matches that combination yet.
+ Loosen one filter — or submit the problem you are looking for.</p>
  {self.cta_row()}
 </section>
 </main>"""
-        self.write_page(path, title, description, body, "0.8")
+        script = """<script>
+(function () {
+  var selects = Array.prototype.slice.call(
+    document.querySelectorAll("[data-opp-filter]"));
+  var cards = Array.prototype.slice.call(
+    document.querySelectorAll("#opp-list .opp-card"));
+  var count = document.querySelector("[data-opp-count]");
+  var empty = document.querySelector("[data-opp-empty]");
+  var reset = document.querySelector("[data-opp-reset]");
+  if (!selects.length || !cards.length) return;
+  function apply() {
+    var shown = 0;
+    cards.forEach(function (card) {
+      var hit = selects.every(function (sel) {
+        var want = sel.value;
+        return !want ||
+          card.getAttribute("data-" + sel.getAttribute("data-opp-filter")) === want;
+      });
+      card.style.display = hit ? "" : "none";
+      if (hit) shown++;
+    });
+    if (count) count.textContent =
+      shown + " of " + cards.length + " open gaps shown";
+    if (empty) empty.hidden = shown !== 0;
+  }
+  selects.forEach(function (sel) {
+    sel.addEventListener("change", apply);
+  });
+  if (reset) reset.addEventListener("click", function () {
+    selects.forEach(function (sel) { sel.value = ""; });
+    apply();
+  });
+})();
+</script>"""
+        self.write_page(path, title, description, body, "0.8",
+                        extra_script=script)
 
     def solutions_page(self):
         path = "/solutions/"

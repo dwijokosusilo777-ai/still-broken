@@ -20,10 +20,20 @@ traffic copies London's congestion charge, Singapore's road pricing and
 Bogotá's busway; the graph draws these as thick red dashed “copies” lines).
 Clicking any graph dot shows a plain-sentence caption: in [place] there is
 a problem [X] that can be tackled by [solution] handled by [handler].
-Problems with a scarce supply of solutions also carry a **business idea**
-(`business_idea`): the supply gap, who would pay, and how it makes money
-(per-transaction fee, subscription, ads, commission, government contract)
-— honest and plausible, no invented market numbers. BinCheck AU (Australia, "Which bin does this go in?") is the
+Every problem carries a **business idea** (`business_idea`): the supply gap,
+who would pay, and how it makes money (per-transaction fee, subscription,
+ads, commission, government contract) — honest and plausible, no invented
+market numbers. Every problem also carries **feasibility labels**
+(`feasibility`): capital to start (Near-zero / Small / Medium / Large),
+technical difficulty (No-code / Simple app / Needs official data / Needs
+hardware), who pays, and regulatory risk (Low / Medium / High), with a short
+note on the capital and the risk. These labels are StillProblem's own
+assessment for a local first version — estimates a founder can filter by on
+the [opportunities page](https://stillproblem.my.id/opportunities/), not
+facts, not a market size, and not a promise a startup will succeed. Capital
+bands: Near-zero = a phone, free tools, or a printed board; Small = one
+local pilot built part-time; Medium = a small team, integrations, or field
+operations; Large = infrastructure or national rollout. BinCheck AU (Australia, "Which bin does this go in?") is the
 worked example of a community solution already proven in part.
 
 ## Staying small on purpose (the operating model)

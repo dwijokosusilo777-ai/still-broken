@@ -16,6 +16,22 @@
   "monetisation": "Ads from staple brands, subscription price alerts for small food stalls, government contract for price publication."
  },
  {
+  "id": "opp-p03",
+  "problem": "prb-id-transport-public-transport-times-001",
+  "problem_alias": "p03",
+  "gap": "Smaller cities have no live bus position or even a reliable first/last bus time, so riders wait blind while big metros get apps.",
+  "customer": "City transport offices that need riders back; route operators; riders who would use a free departure board.",
+  "monetisation": "City contract for a departure board, per-operator subscription for dispatch records, and local ads. Keep the rider view free; do not charge per trip."
+ },
+ {
+  "id": "opp-p04",
+  "problem": "prb-ke-waste-collection-missed-001",
+  "problem_alias": "p04",
+  "gap": "Missed rubbish collection is invisible street by street, so nobody — residents, contractor, or ward office — can see which streets were skipped or who must clear them.",
+  "customer": "County/ward waste desks and estates that need accountability; households on skipped streets who may pay for backup collection.",
+  "monetisation": "Contract for a missed-collection report board and contractor dashboard, plus per-bag fees for a permitted backup collection on skipped streets."
+ },
+ {
   "id": "opp-p05",
   "problem": "prb-ph-water-and-power-drinking-water-001",
   "problem_alias": "p05",
@@ -24,12 +40,44 @@
   "monetisation": "Government/NGO contract for testing + publishing, ads/sponsorship from filter and bottled-water brands, SMS alert subscription."
  },
  {
+  "id": "opp-p06",
+  "problem": "prb-za-water-and-power-power-cuts-001",
+  "problem_alias": "p06",
+  "gap": "Planned load-shedding is published, but a local fault versus a planned cut is still not explained in one plain, street-level place with an update time.",
+  "customer": "Households and small businesses planning cooking, work, and backup power; estates and landlords who field the complaints.",
+  "monetisation": "Alert subscription for households and businesses, estate/landlord dashboard, and sponsorship from backup-power sellers with disclosure. Must beat or complement the schedule apps that already exist."
+ },
+ {
+  "id": "opp-p07",
+  "problem": "prb-id-documents-queues-and-appointments-001",
+  "problem_alias": "p07",
+  "gap": "The exact documents, fee, counter, and queue for each service at each office are learned at the counter, after queueing — so people queue twice for one missing photocopy.",
+  "customer": "Residents renewing documents; district offices that want shorter queues; neighbourhood help desks that check papers the day before.",
+  "monetisation": "Government contract for checked service pages, sponsorship on checklist pages, and a transparent fee for human document-check help. Never broker fees or unofficial charges."
+ },
+ {
   "id": "opp-p08",
   "problem": "prb-br-housing-rent-listings-001",
   "problem_alias": "p08",
   "gap": "Rent listings hide the real price until late; no local service verifies the true total (rent + fees + deposit) before a viewing trip.",
   "customer": "Renters who waste trips and deposits; honest landlords who want serious applicants.",
   "monetisation": "Per-verified-listing fee from landlords, commission on a signed lease, featured verified listings."
+ },
+ {
+  "id": "opp-p09",
+  "problem": "prb-in-health-clinics-and-doctors-001",
+  "problem_alias": "p09",
+  "gap": "Patients travel far to a primary clinic with no trustworthy same-day roster, and find the doctor absent with no live alternative shown.",
+  "customer": "District health offices and clinics that need attendance visible; patients, who should not pay to learn whether a doctor is in.",
+  "monetisation": "Health-office or NGO contract for a daily roster board and clinic subscription for roster publishing. No patient fee and no patient data."
+ },
+ {
+  "id": "opp-p10",
+  "problem": "prb-ng-school-school-fees-001",
+  "problem_alias": "p10",
+  "gap": "School levies appear in pieces and parents learn the real term total late, at the gate, with no dated fee sheet per school to plan against.",
+  "customer": "Parents budgeting each term; schools and parent associations that want fewer fee disputes; education offices.",
+  "monetisation": "Per-school fee for publishing and archiving the dated fee sheet, parent alert subscription, or donor funding. The basic fee sheet stays free to parents."
  },
  {
   "id": "opp-p11",
@@ -56,12 +104,44 @@
   "monetisation": "Freemium worker app, per-employer subscription for payroll records, NGO/union contracts."
  },
  {
+  "id": "opp-p14",
+  "problem": "prb-mx-safety-street-lighting-001",
+  "problem_alias": "p14",
+  "gap": "Responsibility for a broken streetlight splits between city, utility, and developer, and no pole-by-pole map says who owns which light or when it was last repaired.",
+  "customer": "Municipalities and utilities that receive misdirected reports; residents on dark streets; local electrician co-ops.",
+  "monetisation": "Municipal contract per pole mapped and per report routed, a status dashboard for the responsible office, and fixed-price small-repair contracts for a licensed co-op."
+ },
+ {
+  "id": "opp-p15",
+  "problem": "prb-bd-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p15",
+  "gap": "Cooking-gas refill price and stock vary by shop and week, with no dated local price board for a basic necessity households buy monthly.",
+  "customer": "Households using LPG cylinders; dealers who want refill customers to find them first.",
+  "monetisation": "Dealer listing and local ads, a small commission on reserved refills, and price-alert subscription. Publish observed prices only — never coordinate prices between dealers."
+ },
+ {
+  "id": "opp-p16",
+  "problem": "prb-de-transport-public-transport-times-001",
+  "problem_alias": "p16",
+  "gap": "Departure boards show a delay number, not the reason or the knock-on, and small stations get the least plain-language information when it matters most.",
+  "customer": "Commuters outside big hubs; employers whose staff travel regional lines; the rail operator, which owns the disruption facts.",
+  "monetisation": "Commuter alert subscription, employer travel dashboard, or an operator contract for plain-language disruption notes, using rail data under its licence terms."
+ },
+ {
   "id": "opp-p17",
   "problem": "prb-vn-housing-finding-tradespeople-001",
   "problem_alias": "p17",
   "gap": "Trustworthy plumbers exist but are invisible; no neighbourhood service with real reviews, fixed call-out prices and a guarantee.",
   "customer": "Households with a leak today; good tradespeople who want steady work without paying for ads.",
   "monetisation": "Commission per completed job, call-out booking fee, subscription for landlords covering several units."
+ },
+ {
+  "id": "opp-p18",
+  "problem": "prb-ma-school-dates-and-closures-001",
+  "problem_alias": "p18",
+  "gap": "Exam dates and school closures travel as rumour faster than official notices, and parents have no single dated source they trust over social posts.",
+  "customer": "Students and parents each term; schools and district offices that need one confirmed notice board.",
+  "monetisation": "District or school contract for a timestamped notice board, parent SMS/message alerts, or local sponsorship. Basic confirmed notices stay free."
  },
  {
   "id": "opp-p19",
@@ -72,12 +152,44 @@
   "monetisation": "Per-referral fee from agents, float-forecasting subscription for agent networks, ads from banks/telcos."
  },
  {
+  "id": "opp-p20",
+  "problem": "prb-bd-weather-drains-before-rain-001",
+  "problem_alias": "p20",
+  "gap": "Drains are cleared after flooding, not before, and no pre-season checklist shows which ward drains were cleared, when, with a photo.",
+  "customer": "Ward and city offices responsible before the monsoon; households on flood-prone lanes; local clearing crews.",
+  "monetisation": "City/ward contract for a drain map with cleared dates, paid clearing work for local crews, and sponsorship. Photo proof per drain, updated before the rains."
+ },
+ {
+  "id": "opp-p21",
+  "problem": "prb-pe-transport-stops-and-routes-001",
+  "problem_alias": "p21",
+  "gap": "Informal bus stops are known only to locals — no sign, route, or first/last bus — so new residents cannot find or trust where to wait.",
+  "customer": "City transport authorities and route operators; riders new to the area; local shops that gain foot traffic at a real stop.",
+  "monetisation": "Authority contract per stop mapped and signed, sign sponsorship from local shops, and operator listings. The stop information itself stays free."
+ },
+ {
   "id": "opp-p22",
   "problem": "prb-th-health-hospital-queues-001",
   "problem_alias": "p22",
   "gap": "Hospital queue length is invisible until you arrive; no honest live wait-time board per department.",
   "customer": "Patients choosing when/where to go; private hospitals competing on shorter waits.",
   "monetisation": "Subscription sold to hospitals for queue display + booking, per-booking fee, insurer partnerships."
+ },
+ {
+  "id": "opp-p23",
+  "problem": "prb-gb-safety-scams-001",
+  "problem_alias": "p23",
+  "gap": "Scam scripts change faster than generic bank warnings, and the exact current script is not shared plainly where older residents will see it in time.",
+  "customer": "Banks and community-safety teams that carry the losses and complaints; libraries, clinics, and families protecting older residents.",
+  "monetisation": "Bank or community-safety sponsorship, printed weekly board packs for libraries and clinics, and paid awareness sessions. Never charge victims or people reporting a scam."
+ },
+ {
+  "id": "opp-p24",
+  "problem": "prb-au-weather-heat-001",
+  "problem_alias": "p24",
+  "gap": "Libraries and halls open as heat refuges, but no one-tap map shows which air-conditioned public places are open today, near you, with today's hours.",
+  "customer": "Councils running heat plans; older residents and outdoor workers; cafes and shops willing to be cool stops; employers of outdoor crews.",
+  "monetisation": "Council contract for a checked heat-refuge map, cool-stop sponsorship, and employer heat alerts. The refuge list stays free during a heatwave."
  },
  {
   "id": "opp-p25",
@@ -96,12 +208,84 @@
   "monetisation": "Commission per delivered load, priority booking fee in dry weeks, subscription for housing associations."
  },
  {
+  "id": "opp-p27",
+  "problem": "prb-id-work-market-stalls-001",
+  "problem_alias": "p27",
+  "gap": "Market stall rent and retribution vary and are rarely written down, so a new trader cannot check the public tariff before signing or paying.",
+  "customer": "Traders renting a stall; trader associations; market management that wants fee disputes down.",
+  "monetisation": "Trader-association subscription for a tariff and receipt archive, market-management contract, and new-trader guidance. The official tariff itself stays public and free."
+ },
+ {
+  "id": "opp-p28",
+  "problem": "prb-ph-documents-lost-documents-001",
+  "problem_alias": "p28",
+  "gap": "Steps after losing an ID or licence differ per document, and people queue at the wrong office first because no ordered checklist shows step, office, fee, and days.",
+  "customer": "Anyone who lost a document and needs the first step in order; government service desks; print shops near those offices.",
+  "monetisation": "Sponsorship and ads on checklist pages, printed checklist packs, or a government communication contract. Never handle people's identity documents or official fees."
+ },
+ {
+  "id": "opp-p29",
+  "problem": "prb-jp-transport-roadworks-001",
+  "problem_alias": "p29",
+  "gap": "Roadworks are announced on paper near the site only, so drivers, cyclists, and shop owners cannot check a ward works map before the week starts.",
+  "customer": "Ward and city offices; utilities and contractors who dig; shops whose access is blocked; residents planning a route.",
+  "monetisation": "City or utility contract for a works map, alert subscription for shops and fleets, and local ads. Dates and who is digging must come from the responsible office."
+ },
+ {
   "id": "opp-p30",
   "problem": "prb-za-money-funeral-costs-001",
   "problem_alias": "p30",
   "gap": "Funeral costs are quoted as one opaque number at the worst moment; no itemised price comparison families can check calmly.",
   "customer": "Families arranging a funeral; honest undertakers who win on transparent pricing.",
   "monetisation": "Per-referral commission, featured itemised listings, pre-paid plan partnerships (with clear consumer protection)."
+ },
+ {
+  "id": "opp-p31",
+  "problem": "prb-jp-health-elderly-care-001",
+  "problem_alias": "p31",
+  "gap": "Daily check-in for an elderly parent living alone exists but is costly or app-heavy, with no low-cost, low-tech 'I'm okay' signal both sides trust.",
+  "customer": "Adult children living far away; neighbourhood associations; municipalities and care providers watching over ageing streets.",
+  "monetisation": "Family subscription for a morning signal and absent-by-noon alert, municipal or NGO contract, and neighbour-rota coordination. State plainly it is not an emergency service."
+ },
+ {
+  "id": "opp-p32",
+  "problem": "prb-id-health-mobility-aids-001",
+  "problem_alias": "p32",
+  "gap": "Second-hand wheelchairs are listed without seat width, condition, or distance, so families who need one urgently cannot find the right size nearby.",
+  "customer": "Families needing a mobility aid fast; rental and second-hand sellers; repair workshops; charities lending chairs.",
+  "monetisation": "Commission on rental or sale, repair-service fees, and a lending-pool deposit/admin fee. Search by size first, price second, with condition photos."
+ },
+ {
+  "id": "opp-p33",
+  "problem": "prb-gb-water-and-power-brown-water-001",
+  "problem_alias": "p33",
+  "gap": "After pipe work, tap water runs brown and advice stays generic — no street-level notice says flush until clear, by when, for your street.",
+  "customer": "Water utilities that field the calls; households deciding to drink or wait; landlords responsible for tenants.",
+  "monetisation": "Utility contract for street-level repair and clear-by notices, landlord alert subscription, and disclosed sponsorship. Drinking-safety wording must come from the utility or regulator, not the board."
+ },
+ {
+  "id": "opp-p34",
+  "problem": "prb-th-work-permits-and-pitches-001",
+  "problem_alias": "p34",
+  "gap": "How to get a night-market pitch legally — process, fee, vacancies, waiting list — is opaque to newcomer small food sellers.",
+  "customer": "Small food sellers starting out; market managers and city offices that allocate pitches and want the queue trusted.",
+  "monetisation": "Market contract for a dated pitch and vacancy board, seller alert subscription, and a transparent application-help fee. Never sell pitches or queue places unofficially."
+ },
+ {
+  "id": "opp-p35",
+  "problem": "prb-ca-school-homework-help-001",
+  "problem_alias": "p35",
+  "gap": "Free homework help exists across libraries and community groups, but no single board shows it by language, subject, evening, and place for newcomer families.",
+  "customer": "Newcomer families; libraries and schools hosting help; sponsors funding sessions in community languages.",
+  "monetisation": "Library or school contract for the board, sponsor-funded sessions, and a vetted tutor marketplace commission. Child safeguarding and tutor checks come before any listing."
+ },
+ {
+  "id": "opp-p36",
+  "problem": "prb-au-waste-bin-day-and-schedule-001",
+  "problem_alias": "p36",
+  "gap": "Holiday bin-day changes are announced once and missed, so the changed day never reaches the fridge door in time.",
+  "customer": "Councils that get contamination and missed-bin calls; every household on the street; street captains who relay the change.",
+  "monetisation": "Council contract for street-level holiday reminders, printable yearly calendar sponsorship, and local ads. The basic changed-day reminder stays free."
  },
  {
   "id": "opp-p37",
@@ -112,67 +296,91 @@
   "monetisation": "B2B subscription for fleets (route + cost alerts), government contract for policy communication, and ads from transport services. The charge itself is government revenue, not the business's."
  },
  {
+  "id": "opp-p38",
+  "problem": "prb-gb-transport-congestion-001",
+  "problem_alias": "p38",
+  "gap": "London's congestion charge works, but other cities lack a packaged, plain-language way to adapt boundary, price, exemptions, and driver information to local incomes and alternatives.",
+  "customer": "City governments considering a charge; transport consultancies; fleets and drivers in an adopting city who need cost clarity.",
+  "monetisation": "Advisory and implementation-support contracts, driver cost-alert subscription in adopting cities, and research reports. The charge revenue itself is the government's, not the business's."
+ },
+ {
+  "id": "opp-p39",
+  "problem": "prb-co-transport-congestion-001",
+  "problem_alias": "p39",
+  "gap": "Bogotá's separated bus lanes work, but copying cities lack packaged know-how on lanes cars cannot enter, level boarding, feeders, and one fare — adapted to their corridors.",
+  "customer": "City governments that cannot wait for a metro; bus operators; fare-system and passenger-information vendors.",
+  "monetisation": "Planning and operations advisory, passenger-information services, and vendor integration contracts. The infrastructure itself is public finance, not a startup balance sheet."
+ },
+ {
+  "id": "opp-p40",
+  "problem": "prb-sg-transport-congestion-001",
+  "problem_alias": "p40",
+  "gap": "Singapore's time-varying road pricing works alongside strong public transport, but copying cities lack packaged guidance on fair pricing, privacy, and the bus alternative that must come first.",
+  "customer": "City governments pricing busy roads; fleet operators who need per-entry cost clarity; pricing-system vendors.",
+  "monetisation": "Advisory contracts, fleet cost-alert subscription, and vendor integration. Toll revenue is the government's, and privacy limits must be designed in, not added later."
+ },
+ {
   "id": "opp-p41",
   "problem": "prb-th-weather-flooding-001",
   "problem_alias": "p41",
   "gap": "Warnings say rain is coming, but residents still lack a street-by-street, station-by-station view of river levels and passable roads in plain alert levels.",
-  "customer": "Residents, drivers and hospitals in flood-prone districts",
-  "monetisation": "To be proven locally: public or donor funding for the alert/register layer, or paid services for institutions; no market size claimed."
+  "customer": "Residents, drivers, and hospitals in flood-prone districts, who get basic alerts free; provincial disaster offices that own the warning.",
+  "monetisation": "Government or donor contract for the station-to-alert layer, alert subscription for hospitals, fleets, and logistics, and sponsorship. Life-safety basics are never paywalled."
  },
  {
   "id": "opp-p42",
   "problem": "prb-vn-weather-flooding-001",
   "problem_alias": "p42",
   "gap": "National bulletins do not always arrive as locality- and language-specific flood and landslide actions a household can follow hour by hour.",
-  "customer": "Coastal and riverside households",
-  "monetisation": "To be proven locally: public or donor funding for the alert/register layer, or paid services for institutions; no market size claimed."
+  "customer": "Coastal and riverside households, who get locality actions free; provincial disaster offices, schools, and employers who must act hour by hour.",
+  "monetisation": "Government or donor contract for locality-and-language repackaging of official bulletins, plus institution alert subscription. Never sell a different warning from the official one."
  },
  {
   "id": "opp-p43",
   "problem": "prb-pk-weather-flooding-001",
   "problem_alias": "p43",
   "gap": "Fragmented agency warnings leave residents without one common-alerting portal they can check by location before and during an emergency.",
-  "customer": "Households in flood-prone districts",
-  "monetisation": "To be proven locally: public or donor funding for the alert/register layer, or paid services for institutions; no market size claimed."
+  "customer": "Households in flood-prone districts, who check one channel free; disaster agencies whose warnings must arrive together; telecoms and institutions relaying alerts.",
+  "monetisation": "Government or donor contract for one common-alerting portal, and integration fees for institutions and telecoms. The public alert itself stays free."
  },
  {
   "id": "opp-p44",
   "problem": "prb-lk-weather-flooding-001",
   "problem_alias": "p44",
   "gap": "Incident, damage, risk and relief data scattered across agencies makes it hard for residents and officials to see one shared picture of who is affected and where help is going.",
-  "customer": "Affected households and local officials",
-  "monetisation": "To be proven locally: public or donor funding for the alert/register layer, or paid services for institutions; no market size claimed."
+  "customer": "Affected households and local officials who need one shared picture; relief agencies and NGOs coordinating where help goes.",
+  "monetisation": "Government or donor contract for the incident-and-relief register, and coordination dashboards for agencies. Never sell affected people's data."
  },
  {
   "id": "opp-p45",
   "problem": "prb-ng-documents-queues-and-appointments-001",
   "problem_alias": "p45",
   "gap": "Applicants still need one official online flow for application, payment and live status tracking so queues, touting and unofficial charges have nowhere to hide.",
-  "customer": "Passport applicants",
-  "monetisation": "To be proven locally: public or donor funding for the alert/register layer, or paid services for institutions; no market size claimed."
+  "customer": "Passport applicants who need live status without touts; the passport service itself, which owns application, payment, and biometric steps.",
+  "monetisation": "Government contract for the online flow and status updates, or a transparent official service fee. No unofficial charges and no tout-like paid queue places."
  },
  {
   "id": "opp-p46",
   "problem": "prb-ca-school-childcare-001",
   "problem_alias": "p46",
   "gap": "Parents cannot see vacancies, fees, quality ratings and subsidy estimates for every approved service in one live register, so they call centres blindly.",
-  "customer": "Parents of children under five",
-  "monetisation": "To be proven locally: public or donor funding for the alert/register layer, or paid services for institutions; no market size claimed."
+  "customer": "Parents of children under five searching blindly; childcare centres with real openings; provinces running subsidy and quality registers.",
+  "monetisation": "Government register contract, centre subscription for vacancy listings, and parent opening alerts. Basic search, fees, and quality ratings stay free."
  },
  {
   "id": "opp-p47",
   "problem": "prb-kr-school-school-fees-001",
   "problem_alias": "p47",
   "gap": "Families pay rising private fees because a free national gateway to digital textbooks, classroom tools and learning resources is not the default for every pupil.",
-  "customer": "Parents of school-age children",
-  "monetisation": "To be proven locally: public or donor funding for the alert/register layer, or paid services for institutions; no market size claimed."
+  "customer": "Parents paying rising hagwon bills; schools and the education ministry, which can make a free learning gateway the default for every pupil.",
+  "monetisation": "Government or school contract for the gateway and licensed resources, with optional paid extras for families. The core textbooks and tools stay free; do not promise it replaces cram school on its own."
  },
  {
   "id": "opp-p48",
   "problem": "prb-ke-school-school-fees-001",
   "problem_alias": "p48",
   "gap": "Parents still lack one dated, per-school fee sheet they can plan against, so rumour fills the gap before reopening.",
-  "customer": "Parents of day-secondary pupils",
-  "monetisation": "To be proven locally: public or donor funding for the alert/register layer, or paid services for institutions; no market size claimed."
+  "customer": "Parents of day-secondary pupils planning before reopening; schools and education offices that publish the official fee structure.",
+  "monetisation": "Per-school or education-office fee for publishing the dated fee sheet, parent alert subscription, or donor funding. The basic per-school fee sheet stays free."
  }
 ]
