@@ -286,7 +286,8 @@ function build(problems) {
   var intro = document.getElementById('globe-intro');
   if (intro) intro.innerHTML = problems.length + ' everyday problems · ' +
     COUNTRIES.length + ' countries: <b>partially solved</b> where a service is mapped ' +
-    '(not yet nationwide or proven), <b>open gap</b> where none is. Tap a glowing country, vote, or submit yours.';
+    '(not yet nationwide or proven), <b>open gap</b> where none is. Tap a glowing country, vote, or submit yours.' +
+    '<span class="globe-cta"><a href="#noticeboard">Vote \u2193</a><a href="#report">Submit yours \u2193</a><a href="opportunities/">Open gaps \u2192</a></span>';
 }
 fetch('data/problems.json').then(function (r) { return r.json(); })
   .then(function (j) { build(j.problems || []); })
