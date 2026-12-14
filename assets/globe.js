@@ -239,7 +239,16 @@ function show(country) {
       country.problems.length + ' problems · ' + solved + ' solved · ' + partial +
         ' partially solved · ' + gap + ' open gap' +
         (v.total ? ' · ' + v.pct + '% agree' : ''),
-      location.origin + '/country/' + slug(country.name) + '/') : '');
+      location.origin + '/country/' + slug(country.name) + '/',
+      { country: country.name,
+        problem: country.problems.length === 1 ? country.problems[0].title
+          : 'Everyday problems in ' + country.name,
+        label: gap === country.problems.length ? 'Open gap'
+          : solved === country.problems.length ? 'Solved' : 'Partially solved',
+        vote: country.problems.length + ' problems · ' + solved + ' solved · ' +
+          partial + ' partially solved · ' + gap + ' open gap' +
+          (v.total ? ' · ' + v.pct + '% agree · ' + (100 - v.pct) +
+            '% disagree (' + v.total + ' voters shown)' : ' · No votes yet') }) : '');
   preview.classList.add('show');
   if (W > 760) {
     preview.style.left = 'auto'; preview.style.right = '18px'; preview.style.top = '112px';

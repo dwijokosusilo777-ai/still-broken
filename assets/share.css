@@ -3,6 +3,9 @@
 .share-row .share-label{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#c9ced6}
 .share-row a,.share-row button{display:inline-block;border:1px solid #ffffff2b;border-radius:999px;padding:8px 14px;background:#17191d;color:#f2f4f7;font:inherit;font-size:13px;font-weight:600;line-height:1.4;text-decoration:none;cursor:pointer}
 .share-row a:hover,.share-row button:hover{border-color:rgba(247,231,161,.65);color:#f7e7a1}
+.share-row .share-image-btn{background:#f7e7a1;border-color:#f7e7a1;color:#111;font-weight:700}
+.share-row .share-image-btn:hover{color:#111;filter:brightness(1.05)}
+.share-row .share-image-btn:disabled{opacity:.6;cursor:wait}
 .share-row button:focus-visible,.share-row a:focus-visible{outline:3px solid #fff;outline-offset:2px}
 #globe-preview .share-row{margin-top:12px}
 #globe-preview .share-row a,#globe-preview .share-row button{padding:7px 11px;font-size:12px;background:#ffffff14}

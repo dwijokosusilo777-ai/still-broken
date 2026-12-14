@@ -188,10 +188,15 @@ Verified news only, with clear attribution. Open source, MIT licence.
         cls = {"Solved": "green", "Partially solved": "yellow",
                "Open gap": "amber"}[label]
         parts = [f'<span class="seo-badge {cls}">{esc(label)}</span>']
-        if p.get("news_verified") and p.get("source_media"):
+        if p.get("news_verified") and p.get("source_media") \
+                and p["source_media"].get("url"):
             m = p["source_media"]
-            parts.append(f'<span class="seo-badge green">Verified news · '
-                         f'{esc(m.get("outlet"))}, {esc(m.get("date"))}</span>')
+            parts.append(
+                f'<a class="seo-badge green news-badge" href="{esc(m.get("url"))}" '
+                f'target="_blank" rel="noopener" title="{esc(m.get("title"))}" '
+                f'aria-label="Read the verified news: {esc(m.get("title"))}">'
+                f'✓ Verified news · {esc(m.get("outlet"))}, {esc(m.get("date"))}'
+                f' · Read the news ↗</a>')
         else:
             parts.append('<span class="seo-badge amber">Not yet news-verified</span>')
         return ('<div class="seo-badges">' + "".join(parts) + "</div>"
@@ -231,9 +236,11 @@ Verified news only, with clear attribution. Open source, MIT licence.
 </div>
 <p class="seo-meta">It's my problem, then submit yours.</p>"""
 
-    def share_box(self, title, path, vote=""):
-        """Share row: WhatsApp / X / Facebook / Telegram / copy link.
-        Text = title + vote percentage + tagline + page link."""
+    def share_box(self, title, path, vote="", card=None):
+        """Share row: WhatsApp / X / Facebook / Telegram / copy link /
+        share image (1080x1080 card drawn in the browser by share.js).
+        Text = title + vote percentage + tagline + page link.
+        card = {country, problem, label, vote} for the image."""
         url = BASE + path
         text = "\n".join(x for x in [title, vote,
                                      "It's my problem, then submit yours.", url] if x)
@@ -246,9 +253,16 @@ Verified news only, with clear attribution. Open source, MIT licence.
                  ("Telegram", f"https://t.me/share/url?url={u}&text={tg}")]
         a = "".join(f'<a href="{esc(href)}" target="_blank" rel="noopener">{name}</a>'
                     for name, href in links)
+        card = card or {}
+        attrs = "".join(
+            f' data-card-{k}="{esc(card.get(k) or d)}"'
+            for k, d in [("country", "Worldwide"), ("problem", title),
+                         ("label", ""), ("vote", vote)])
         return (f'<div class="share-row" aria-label="Share this page">'
                 f'<span class="share-label">Share</span>{a}'
-                f'<button type="button" data-share-copy="{esc(text)}">Copy link</button></div>')
+                f'<button type="button" data-share-copy="{esc(text)}">Copy link</button>'
+                f'<button type="button" class="share-image-btn" data-share-image="1"'
+                f'{attrs} data-card-url="{esc(url)}">Share image</button></div>')
 
     def problem_item(self, p, show_country=True):
         agree, disagree, total, agree_pct, _ = vote_numbers(p)
@@ -256,11 +270,22 @@ Verified news only, with clear attribution. Open source, MIT licence.
         status = label_of(p)
         vote = f" · {agree_pct}% agree ({total} voters shown)" if total else " · no votes yet"
         where = f"{place_of(p)} · " if show_country else ""
+        media = p.get("source_media") or {}
+        if p.get("news_verified") and media.get("url"):
+            news = (f'<p class="seo-news"><a class="news-source-link" '
+                    f'href="{esc(media.get("url"))}" target="_blank" '
+                    f'rel="noopener" title="{esc(media.get("title"))}">'
+                    f'✓ Verified news · {esc(media.get("outlet"))}, '
+                    f'{esc(media.get("date"))} · Read the news ↗</a></p>')
+        else:
+            news = ('<p class="seo-news unverified">'
+                    'Not yet news-verified</p>')
         return f"""
 <article class="seo-item">
  <div class="seo-meta">{esc(where + cat_path(p))} · {esc(status)}{esc(vote)}</div>
  <h3><a href="{self.problem_url(p)}">{esc(p['title'])}</a></h3>
  <p>{esc(p['gap'])}</p>
+ {news}
 </article>"""
 
     def stats_row(self, problems):
@@ -350,7 +375,7 @@ monetisation are stated plainly so a local builder can judge them.</p></section>
         if p.get("news_verified") and media and media.get("url"):
             source_section = f"""<h2>News source</h2>
 <p>According to <strong>{esc(media.get('outlet'))}</strong>, {esc(media.get('date'))}:
-<a href="{esc(media.get('url'))}" target="_blank" rel="noopener">{esc(media.get('title'))}</a>
+<a class="news-source-link" href="{esc(media.get('url'))}" target="_blank" rel="noopener">{esc(media.get('title'))} ↗</a>
 (Tier {esc(media.get('tier') or 2)}). This board states only what that report said,
 with attribution; it adds no accusation of its own. Anyone mentioned may pin a reply
 or solution on this notice.</p>"""
@@ -404,8 +429,11 @@ can be verified.</p>"""
  {self.cta_row(p)}
  {self.share_box(p['title'] + " — " + place_of(p), path,
                  (lambda a, d, t, ap, dp: f"{ap}% agree · {dp}% disagree ({t} voters shown)"
-                  if t else "No votes yet — be the first")(*vote_numbers(p)))}
+                  if t else "No votes yet — be the first")(*vote_numbers(p)),
+                 card={"country": p['country'], "problem": p['title'],
+                       "label": label_of(p)})}
 </section>
+<section class="seo-panel news-panel">{source_section}</section>
 <div class="seo-grid">
  <section class="seo-panel"><h2>Who feels it</h2>
   <p>{esc(p['who'])}</p>
@@ -419,7 +447,6 @@ can be verified.</p>"""
 <section class="seo-panel">{existing_section}</section>
 <section class="seo-panel">{solutions_section}</section>
 {business_section}
-<section class="seo-panel">{source_section}</section>
 <section class="seo-panel">{related_section}{category_section}
  <div class="seo-links">
   <a href="{self.country_url(p['country'])}">All problems in {esc(p['country'])}</a>
@@ -505,7 +532,13 @@ can be verified.</p>"""
  <p class="seo-lede">{esc(lede)}</p>
  {self.stats_row(problems)}
  {self.cta_row()}
- {self.share_box(title.split(' | ')[0], path)}
+ {self.share_box(title.split(' | ')[0], path,
+                 f"{len(problems)} problems · {len(mapped)} partially solved · "
+                 f"{len(gaps)} open gap" + ("s" if len(gaps) != 1 else ""),
+                 card={"country": name if kind == "country" else "Worldwide",
+                       "problem": title.split(' | ')[0],
+                       "label": "Open gap" if gaps and not mapped else
+                                "Partially solved" if mapped else ""})}
 </section>
 {block("Open gaps — nobody mapped yet", gaps)}
 {block("Partially solved — a service is mapped", mapped)}
@@ -633,7 +666,10 @@ can be verified.</p>"""
      for c, n in sorted(by_country.items()))}</div>
  {self.cta_row()}
  {self.share_box("Unsolved everyday problems — open gaps worldwide", path,
-                 f"{len(self.gaps)} open gaps, no service mapped yet")}
+                 f"{len(self.gaps)} open gaps, no service mapped yet",
+                 card={"country": "Worldwide",
+                       "problem": "Unsolved everyday problems",
+                       "label": "Open gap"})}
 </section>
 <section class="seo-panel"><h2>Open gaps ({len(self.gaps)})</h2>
  <div class="seo-list">{cards}</div>
@@ -680,7 +716,10 @@ can be verified.</p>"""
  {self.stats_row(self.mapped)}
  {self.cta_row()}
  {self.share_box("Partially solved — services mapped, to copy", path,
-                 f"{links} verified services mapped — partially solved, none proven nationwide yet")}
+                 f"{links} verified services mapped — partially solved, none proven nationwide yet",
+                 card={"country": "Worldwide",
+                       "problem": "Partially solved — services mapped, to copy",
+                       "label": "Partially solved"})}
 </section>
 <section class="seo-panel"><h2>Mapped services ({links})</h2>
  <div class="list-filter"><input type="search" data-list-filter="#solutions-list"
