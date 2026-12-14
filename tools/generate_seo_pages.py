@@ -181,7 +181,7 @@ class Site:
     def foot(self, extra_script=""):
         return f"""
 <footer><strong>StillProblem — Everyday Problems Atlas.</strong>
-{len(self.problems)} everyday problems from {len(self.countries)} countries, each mapped to the
+Everyday problems from around the world, each mapped to the
 services mapped to it — partially solved, or the open gap nobody has filled yet.
 Solved is only claimed with nationwide coverage and proven results.
 Verified news only, with clear attribution. Open source, MIT licence.
@@ -339,12 +339,11 @@ Verified news only, with clear attribution. Open source, MIT licence.
         gaps = len(problems) - mapped
         verified = sum(1 for p in problems if p.get("news_verified"))
         solutions = sum(len(p.get("solutions") or []) for p in problems)
-        cells = [(len(problems), "problems pinned"), (mapped, "partially solved"),
-                 (gaps, "open gaps"), (verified, "verified by news"),
-                 (solutions, "text solutions")]
+        cells = ["Problems pinned", "Partially solved", "Open gaps",
+                 "Verified by news", "Text solutions"]
         return ('<div class="seo-stats">' + "".join(
-            f'<div class="seo-stat"><b>{n}</b><span>{esc(label)}</span></div>'
-            for n, label in cells) + "</div>")
+            f'<div class="seo-stat"><span>{esc(label)}</span></div>'
+            for label in cells) + "</div>")
 
     # ---------- one page per problem ----------
     def problem_page(self, p):
@@ -512,16 +511,16 @@ no accusations. Found a verified report? Submit the link.</p>"""
         if kind == "country":
             title = f"Everyday problems in {name} | StillProblem"
             description = clip(
-                f"{len(problems)} everyday problems pinned in {name}: "
-                f"{len(mapped)} partially solved (a service mapped, not yet "
-                f"nationwide or proven), {len(gaps)} open gaps. Vote, submit "
-                f"a problem, or take a solution.")
+                f"Everyday problems pinned in {name}: partially solved where "
+                f"a service is mapped (not yet nationwide or proven), open "
+                f"gaps where none is yet. Vote, submit a problem, or take "
+                f"a solution.")
             lede = (f"Everyday problems people in {name} keep complaining about, "
-                    f"pinned with verified news where available. "
-                    f"{len(mapped)} are partially solved — a government, private, or "
-                    f"community service is mapped, but not yet nationwide or proven; "
-                    f"{len(gaps)} are open gaps — a customer need "
-                    f"nobody is serving yet.")
+                    f"pinned with verified news where available. Some are "
+                    f"partially solved — a government, private, or community "
+                    f"service is mapped, but not yet nationwide or proven; "
+                    f"others are open gaps — a customer need nobody is "
+                    f"serving yet.")
             other_label, others = "Other countries", [
                 (c, self.country_url(c), len(self.by_country[c]))
                 for c in self.countries if c != name]
@@ -531,18 +530,14 @@ no accusations. Found a verified report? Submit the link.</p>"""
         else:
             title = f"{name} problems worldwide | StillProblem"
             description = clip(
-                f"{len(problems)} {name.lower()} problems across "
-                f"{len({p['country'] for p in problems})} countries: "
-                f"{len(mapped)} partially solved (a service mapped, not yet "
-                f"nationwide or proven), {len(gaps)} open gaps. See what one "
-                f"country built that "
+                f"{name} problems around the world: partially solved where "
+                f"a service is mapped (not yet nationwide or proven), open "
+                f"gaps where none is yet. See what one country built that "
                 f"another can copy.")
-            lede = (f"{name} problems pinned across "
-                    f"{len({p['country'] for p in problems})} countries. "
-                    f"{len(mapped)} are partially solved — a service is mapped "
-                    f"somewhere, not yet nationwide or proven; {len(gaps)} are "
-                    f"open gaps where a local "
-                    f"builder can be first.")
+            lede = (f"{name} problems pinned around the world. Some are "
+                    f"partially solved — a service is mapped somewhere, not "
+                    f"yet nationwide or proven; others are open gaps where "
+                    f"a local builder can be first.")
             other_label, others = "Other categories", [
                 (c, self.category_url(c), len(self.by_category[c]))
                 for c in self.categories if c != name]
@@ -553,8 +548,8 @@ no accusations. Found a verified report? Submit the link.</p>"""
         def block(heading, items):
             if not items:
                 return ""
-            return (f"<section class=\"seo-panel\"><h2>{esc(heading)} "
-                    f"({len(items)})</h2><div class=\"seo-list\">"
+            return (f"<section class=\"seo-panel\"><h2>{esc(heading)}</h2>"
+                    f"<div class=\"seo-list\">"
                     + "".join(self.problem_item(p) for p in items) + "</div></section>")
 
         jsonld = {
@@ -578,8 +573,8 @@ no accusations. Found a verified report? Submit the link.</p>"""
  {self.stats_row(problems)}
  {self.cta_row()}
  {self.share_box(title.split(' | ')[0], path,
-                 f"{len(problems)} problems · {len(mapped)} partially solved · "
-                 f"{len(gaps)} open gap" + ("s" if len(gaps) != 1 else ""),
+                 "Everyday problems · partially solved where a service is "
+                 "mapped · open gaps where none is yet",
                  card={"country": name if kind == "country" else "Worldwide",
                        "problem": title.split(' | ')[0],
                        "label": "Open gap" if gaps and not mapped else
@@ -590,7 +585,7 @@ no accusations. Found a verified report? Submit the link.</p>"""
 <section class="seo-panel"><h2>{esc(cross_label)}</h2>
  <div class="seo-links">{''.join(f'<a href="{u}">{esc(n)}</a>' for n, u in cross_links)}</div>
  <h2>{esc(other_label)}</h2>
- <div class="seo-links">{''.join(f'<a href="{u}">{esc(n)} ({count})</a>' for n, u, count in others)}</div>
+ <div class="seo-links">{''.join(f'<a href="{u}">{esc(n)}</a>' for n, u, count in others)}</div>
  {self.cta_row()}
 </section>
 </main>"""
@@ -601,9 +596,9 @@ no accusations. Found a verified report? Submit the link.</p>"""
         if kind == "problem":
             path, title = "/problem/", "All everyday problems | StillProblem"
             description = clip(
-                f"All {len(self.problems)} everyday problems pinned on StillProblem "
-                f"across {len(self.countries)} countries, each labelled solved, "
-                f"partially solved, or open gap.")
+                "All everyday problems pinned on StillProblem, from around "
+                "the world, each labelled solved, partially solved, or "
+                "open gap.")
             lede = "Every problem, one page each: the news, the services, the gap."
             items = "".join(self.problem_item(p) for p in self.problems)
             listing = f'<div class="seo-list">{items}</div>'
@@ -611,14 +606,12 @@ no accusations. Found a verified report? Submit the link.</p>"""
         elif kind == "country":
             path, title = "/country/", "Everyday problems by country | StillProblem"
             description = clip(
-                f"Everyday problems in {len(self.countries)} countries, from "
-                f"{', '.join(self.countries[:4])} to {self.countries[-1]} — what is "
-                f"solved or partially solved, and where the open gaps are.")
+                "Everyday problems by country, from around the world — what "
+                "is solved or partially solved, and where the open gaps are.")
             lede = "Pick a country: partially solved, or open gap?"
             listing = '<div class="seo-list">' + "".join(
                 f"""<article class="seo-item"><div class="seo-meta">
-{len(self.by_country[c])} problems · {sum(1 for p in self.by_country[c] if p.get('existing_solutions'))} with a service mapped ·
-{sum(1 for p in self.by_country[c] if not p.get('existing_solutions'))} open gaps</div>
+Partially solved where a service is mapped · open gaps where none is yet</div>
 <h3><a href="{self.country_url(c)}">Everyday problems in {esc(c)}</a></h3>
 <p>{esc('; '.join(p['title'] for p in self.by_country[c][:3]))}</p></article>"""
                 for c in self.countries) + "</div>"
@@ -626,17 +619,16 @@ no accusations. Found a verified report? Submit the link.</p>"""
         else:
             path, title = "/category/", "Everyday problems by category | StillProblem"
             description = clip(
-                f"{len(self.categories)} categories of everyday problems — "
+                "Categories of everyday problems — "
                 f"{', '.join(c.lower() for c in self.categories[:5])} and more — "
-                f"partially solved where a service is mapped, open gap where none is.")
+                "partially solved where a service is mapped, open gap where none is.")
             lede = ("Problems grouped by the part of daily life they break. A "
                     "service mapped in one country is a template another can copy; "
                     "it only counts as solved with nationwide coverage and proven "
                     "results.")
             listing = '<div class="seo-list">' + "".join(
                 f"""<article class="seo-item"><div class="seo-meta">
-{len(self.by_category[c])} problems · {len({p['country'] for p in self.by_category[c]})} countries ·
-{sum(1 for p in self.by_category[c] if not p.get('existing_solutions'))} open gaps</div>
+Around the world · partially solved where a service is mapped · open gaps where none is yet</div>
 <h3><a href="{self.category_url(c)}">{esc(c)} problems worldwide</a></h3>
 <p>{esc('; '.join(p['title'] for p in self.by_category[c][:3]))}</p></article>"""
                 for c in self.categories) + "</div>"
@@ -665,10 +657,10 @@ no accusations. Found a verified report? Submit the link.</p>"""
         path = "/opportunities/"
         title = "Unsolved everyday problems — open gaps | StillProblem"
         description = clip(
-            f"{len(self.gaps)} everyday problems with no existing service mapped "
-            f"yet, across {len({p['country'] for p in self.gaps})} countries: "
-            f"the supply gap, who would pay, and feasibility labels to filter "
-            f"by capital, technical difficulty, payer, and regulatory risk.")
+            "Everyday problems with no existing service mapped yet, from "
+            "around the world: the supply gap, who would pay, and "
+            "feasibility labels to filter by capital, technical "
+            "difficulty, payer, and regulatory risk.")
         cards = ""
         for p in self.gaps:
             business = p.get("business_idea") or {}
@@ -710,7 +702,7 @@ no accusations. Found a verified report? Submit the link.</p>"""
                 order.get(key, []).index(v) if v in order.get(key, [])
                 else len(order.get(key, [])), v))
             options = f'<option value="">Any — {esc(label.lower())}</option>' + "".join(
-                f'<option value="{esc(slugify(v))}">{esc(v)} ({counts[v]})</option>'
+                f'<option value="{esc(slugify(v))}">{esc(v)}</option>'
                 for v in values)
             selects += (f'<label class="opp-filter"><span>{esc(label)}</span>'
                         f'<select data-opp-filter="{esc(key.replace("_", "-"))}" '
@@ -723,27 +715,27 @@ no accusations. Found a verified report? Submit the link.</p>"""
 <section class="seo-hero">
  <div class="kicker">Business opportunities · idea generator</div>
  <h1>Unsolved everyday problems</h1>
- <p class="seo-lede">{len(self.gaps)} problems with no service mapped yet —
+ <p class="seo-lede">Problems with no service mapped yet —
  a real need, nobody verified serving it. Be first, or copy a fix that works
  elsewhere from the <a href="/solutions/">partially-solved map</a>. Filter by
  capital, difficulty, who pays, and risk.</p>
  {self.stats_row(self.gaps)}
  <div class="seo-links">{''.join(
-     f'<a href="{self.country_url(c)}">{esc(c)} ({n} open)</a>'
+     f'<a href="{self.country_url(c)}">{esc(c)}</a>'
      for c, n in sorted(by_country.items()))}</div>
  {self.cta_row()}
  {self.share_box("Unsolved everyday problems — open gaps worldwide", path,
-                 f"{len(self.gaps)} open gaps, no service mapped yet",
+                 "Open gaps, no service mapped yet",
                  card={"country": "Worldwide",
                        "problem": "Unsolved everyday problems",
                        "label": "Open gap"})}
 </section>
-<section class="seo-panel"><h2>Open gaps ({len(self.gaps)}) — filter by feasibility</h2>
+<section class="seo-panel"><h2>Open gaps — filter by feasibility</h2>
  <div class="opp-filters" role="group" aria-label="Filter open gaps by feasibility">
   {selects}
   <button type="button" class="opp-reset" data-opp-reset>Reset filters</button>
  </div>
- <p class="seo-meta" data-opp-count aria-live="polite">{len(self.gaps)} of {len(self.gaps)} open gaps shown</p>
+ <p class="seo-meta" data-opp-count aria-live="polite">Open gaps shown</p>
  <p class="seo-meta">{FEASIBILITY_DISCLAIMER}</p>
  <div class="seo-list" id="opp-list">{cards}</div>
  <p class="nosol" data-opp-empty hidden>No open gap matches that combination yet.
@@ -773,7 +765,7 @@ no accusations. Found a verified report? Submit the link.</p>"""
       if (hit) shown++;
     });
     if (count) count.textContent =
-      shown + " of " + cards.length + " open gaps shown";
+      shown ? "Matching open gaps shown" : "No open gaps match";
     if (empty) empty.hidden = shown !== 0;
   }
   selects.forEach(function (sel) {
@@ -793,9 +785,9 @@ no accusations. Found a verified report? Submit the link.</p>"""
         title = "Partially solved — services mapped, to copy | StillProblem"
         links = sum(len(p.get("existing_solutions") or []) for p in self.mapped)
         description = clip(
-            f"{links} verified government, private, and community services mapped "
-            f"to {len(self.mapped)} everyday problems, all partially solved — "
-            f"none yet nationwide with proven results.")
+            "Verified government, private, and community services mapped "
+            "to everyday problems, all partially solved — none yet "
+            "nationwide with proven results.")
         cards = ""
         for p in self.mapped:
             for x in p.get("existing_solutions") or []:
@@ -814,20 +806,20 @@ no accusations. Found a verified report? Submit the link.</p>"""
 <section class="seo-hero">
  <div class="kicker">Solutions that already exist · copy what works</div>
  <h1>Partially solved — services mapped</h1>
- <p class="seo-lede">{links} verified services mapped to {len(self.mapped)} of
- {len(self.problems)} problems. None is <strong>Solved</strong> yet — that needs
+ <p class="seo-lede">Verified services mapped to everyday problems around
+ the world. None is <strong>Solved</strong> yet — that needs
  nationwide coverage <em>and</em> proof. Copy one where the same problem is an
  <a href="/opportunities/">open gap</a>; check what must change locally first.</p>
  <p class="seo-meta">{esc(LEGEND)}</p>
  {self.stats_row(self.mapped)}
  {self.cta_row()}
  {self.share_box("Partially solved — services mapped, to copy", path,
-                 f"{links} verified services mapped — partially solved, none proven nationwide yet",
+                 "Verified services mapped — partially solved, none proven nationwide yet",
                  card={"country": "Worldwide",
                        "problem": "Partially solved — services mapped, to copy",
                        "label": "Partially solved"})}
 </section>
-<section class="seo-panel"><h2>Mapped services ({links})</h2>
+<section class="seo-panel"><h2>Mapped services</h2>
  <div class="list-filter"><input type="search" data-list-filter="#solutions-list"
   placeholder="Search services, countries, problems…" aria-label="Search mapped services">
   <div class="list-count" data-list-count>{links} of {links} shown</div></div>

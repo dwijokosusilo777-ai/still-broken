@@ -234,7 +234,7 @@ function formHtml(p){
   <label>A service already exists? Service / website name (optional)<input id="svc-name-${p.id}" type="text" placeholder="e.g. FixMyStreet"></label>
   <label>Who runs it?<select id="svc-han-${p.id}"><option value="">—</option>${HANDLERS.map(h=>`<option>${h}</option>`).join('')}</select></label>
  </div>
- <label>Service country / coverage (optional)<input id="svc-country-${p.id}" class="country-search" data-allow-global="1" type="text" autocomplete="off" placeholder="Type to search 195 countries… or Global"></label>
+ <label>Service country / coverage (optional)<input id="svc-country-${p.id}" class="country-search" data-allow-global="1" type="text" autocomplete="off" placeholder="Type to search countries… or Global"></label>
  <label>Official link to that service (optional)<input id="svc-url-${p.id}" type="url" placeholder="https://… official SaaS / government / community page"></label>
  <div class="propose-btns">
   <a class="toggle" id="gh-${p.id}" href="#" target="_blank" rel="noopener" onclick="return openIssue('${p.id}')">Send my submission →</a>
@@ -254,7 +254,7 @@ function solutionText(id){
 }
 function copySolution(id){
  const s=solutionText(id),ok=$('#ok-'+id);
- if(!s.svcCountryValid){ok.textContent='Pick the service country from the searchable list — type to search the 195 countries, or choose Global coverage.';return}
+ if(!s.svcCountryValid){ok.textContent='Pick the service country from the searchable list — type to search the country list, or choose Global coverage.';return}
  if(!s.text&&!(s.svcName&&s.svcUrl)){ok.textContent='Write the solution first — or add the name and official link of a service that already solves this.';return}
  const done=()=>{ok.textContent='Copied. Paste it anywhere to send it in — it will be screened strictly, and what passes is published gradually.'};
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s.body).then(done,()=>fallbackCopy(s.body,done))}
@@ -266,7 +266,7 @@ function fallbackCopy(text,done){
 }
 function openIssue(id){
  const s=solutionText(id),ok=$('#ok-'+id);
- if(!s.svcCountryValid){ok.textContent='Pick the service country from the searchable list — type to search the 195 countries, or choose Global coverage.';return false}
+ if(!s.svcCountryValid){ok.textContent='Pick the service country from the searchable list — type to search the country list, or choose Global coverage.';return false}
  if(!s.text&&!(s.svcName&&s.svcUrl)){ok.textContent='Write the solution first — or add the name and official link of a service that already solves this.';return false}
  const url=REPO+'/issues/new?title='+encodeURIComponent('Solution: '+s.p.title)+'&body='+encodeURIComponent(s.body);
  window.open(url,'_blank','noopener');return false;
@@ -286,7 +286,7 @@ function reportText(){
 }
 function copyReport(){const r=reportText(),ok=$('#rp-ok');
  if(!r.title||!r.country||!r.who){ok.textContent='Fill the problem, country, and who feels it first — the rest can be short.';return}
- if(!r.countryValid){ok.textContent='Pick the country from the searchable list — type to search the 195 countries, so the spelling is always the official one.';return}
+ if(!r.countryValid){ok.textContent='Pick the country from the searchable list — type to search the country list, so the spelling is always the official one.';return}
  if(!r.svcCountryValid){ok.textContent='Pick the service country from the searchable list, or choose Global coverage.';return}
  if(!r.newsUrl||!r.newsOutlet||!r.newsTitle||!r.newsDate){ok.textContent='A verified news link is required: outlet, article title, date, and link. A complaint without a news source cannot be pinned.';return}
  const done=()=>{ok.textContent='Copied. Paste it anywhere to send it in — it will be screened strictly, and what passes is published gradually.'};
@@ -294,7 +294,7 @@ function copyReport(){const r=reportText(),ok=$('#rp-ok');
  else fallbackCopy(r.body,done);}
 function openReportIssue(){const r=reportText(),ok=$('#rp-ok');
  if(!r.title||!r.country||!r.who){ok.textContent='Fill the problem, country, and who feels it first — the rest can be short.';return false}
- if(!r.countryValid){ok.textContent='Pick the country from the searchable list — type to search the 195 countries, so the spelling is always the official one.';return false}
+ if(!r.countryValid){ok.textContent='Pick the country from the searchable list — type to search the country list, so the spelling is always the official one.';return false}
  if(!r.svcCountryValid){ok.textContent='Pick the service country from the searchable list, or choose Global coverage.';return false}
  if(!r.newsUrl||!r.newsOutlet||!r.newsTitle||!r.newsDate){ok.textContent='A verified news link is required: outlet, article title, date, and link. A complaint without a news source cannot be pinned.';return false}
  window.open(REPO+'/issues/new?title='+encodeURIComponent('Problem: '+r.title)+'&body='+encodeURIComponent(r.body),'_blank','noopener');return false}
@@ -322,7 +322,7 @@ function render(){
  const mappedCount=DATA.filter(p=>existingList(p).length).length;
  const countEl=$('#count');
  const solvedCount=DATA.filter(p=>labelOf(p)==='Solved').length;
- countEl.dataset.baseSummary=list.length+' of '+DATA.length+' problems pinned · '+verCount+' verified by news · '+solvedCount+' solved · '+(mappedCount-solvedCount)+' partially solved · '+(DATA.length-mappedCount)+' open gaps · '+totalSol+' text solutions';
+ countEl.dataset.baseSummary='Everyday problems around the world · verified news where available · solved only when nationwide and proven · partially solved where a service is mapped · open gaps where none is yet';
  countEl.dataset.voteSummary=voteTotals.total+' voters across the board ('+voteTotals.agree+' agree · '+voteTotals.disagree+' disagree)';
  countEl.textContent=countEl.dataset.baseSummary+' · '+countEl.dataset.voteSummary;
  $('#empty').style.display=list.length?'none':'block';

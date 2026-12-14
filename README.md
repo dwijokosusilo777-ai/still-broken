@@ -11,7 +11,7 @@ Not billion-dollar problems. Daily ones. The board has two sides:
 the solutions. A problem with no solution pinned yet is an open
 opportunity — a customer need nobody is serving.
 
-**Pilot:** 48 problems across 25 countries, 47 solutions pinned. Problems are
+**Pilot:** everyday problems from around the world, growing over time. Problems are
 filed by **country** (the main filter; city/area detail lives in the
 description) and **category** (see `data/taxonomy.json`) — and similar
 problems are linked across countries (`related_problems`). A solution that

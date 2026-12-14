@@ -285,7 +285,7 @@ function build(problems) {
   });
   var intro = document.getElementById('globe-intro');
   if (intro) intro.innerHTML = '<button type="button" class="intro-summary" aria-expanded="false">' +
-    problems.length + ' everyday problems \u00b7 ' + COUNTRIES.length + ' countries' +
+    'Everyday problems from around the world' +
     ' <span class="intro-chevron" aria-hidden="true">\u25be</span></button>' +
     '<span class="intro-more">: <b>partially solved</b> where a service is mapped ' +
     '(not yet nationwide or proven), <b>open gap</b> where none is. Tap a glowing country, vote, or submit yours.</span>' +
