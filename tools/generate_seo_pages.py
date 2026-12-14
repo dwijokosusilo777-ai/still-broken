@@ -95,9 +95,8 @@ CAPITAL_BANDS = ("Near-zero = a phone, free tools, or a printed board · "
                  "Medium = a small team, integrations, or field operations · "
                  "Large = infrastructure or national rollout.")
 FEASIBILITY_DISCLAIMER = (
-    "Feasibility labels are <strong>our assessment</strong> for a local first "
-    "version — estimates to help a founder filter, not facts, not a market "
-    "size, and not a promise a startup will succeed. " + CAPITAL_BANDS)
+    "Labels are <strong>our assessment</strong> — not facts, market size, "
+    "or a promise of success. " + CAPITAL_BANDS)
 
 
 def label_of(p):
@@ -416,9 +415,7 @@ it, in plain text.</p>"""
 <p><strong>Who would pay:</strong> {esc(business.get('customer'))}</p>
 <p><strong>How it makes money:</strong> {esc(business.get('monetisation'))}</p>
 {self.feasibility_grid(p)}
-<p class="seo-meta">No market size is claimed here; the gap, the customer, and the
-monetisation are stated plainly so a local builder can judge them.
-Filter open gaps by these labels on the
+<p class="seo-meta">No market size claimed. Filter by these labels on the
 <a href="/opportunities/">opportunities page</a>.</p></section>"""
 
         media = p.get("source_media")
@@ -426,15 +423,12 @@ Filter open gaps by these labels on the
             source_section = f"""<h2>News source</h2>
 <p>According to <strong>{esc(media.get('outlet'))}</strong>, {esc(media.get('date'))}:
 <a class="news-source-link" href="{esc(media.get('url'))}" target="_blank" rel="noopener">{esc(media.get('title'))} ↗</a>
-(Tier {esc(media.get('tier') or 2)}). This board states only what that report said,
-with attribution; it adds no accusation of its own. Anyone mentioned may pin a reply
-or solution on this notice.</p>"""
+(Tier {esc(media.get('tier') or 2)}). We state only what it reported.
+Anyone mentioned may reply here.</p>"""
         else:
             source_section = """<h2>News source</h2>
-<p><strong>Not yet news-verified</strong> — this pilot entry came from observation,
-not verified news. It is kept honestly and must not contain accusations against any
-named party. Found a verified news report about it? Submit it with the link so it
-can be verified.</p>"""
+<p><strong>Not yet news-verified</strong> — from observation, kept honestly,
+no accusations. Found a verified report? Submit the link.</p>"""
         if p.get("source"):
             source_section += (f'<p><a href="{esc(p["source"])}" target="_blank" '
                                f'rel="noopener">Source / working example</a></p>')
@@ -610,9 +604,7 @@ can be verified.</p>"""
                 f"All {len(self.problems)} everyday problems pinned on StillProblem "
                 f"across {len(self.countries)} countries, each labelled solved, "
                 f"partially solved, or open gap.")
-            lede = ("Every problem on the board, one page each: who feels it, the "
-                    "verified news behind it, the services mapped to it, and "
-                    "the gap a local builder can fill.")
+            lede = "Every problem, one page each: the news, the services, the gap."
             items = "".join(self.problem_item(p) for p in self.problems)
             listing = f'<div class="seo-list">{items}</div>'
             problems = self.problems
@@ -622,9 +614,7 @@ can be verified.</p>"""
                 f"Everyday problems in {len(self.countries)} countries, from "
                 f"{', '.join(self.countries[:4])} to {self.countries[-1]} — what is "
                 f"solved or partially solved, and where the open gaps are.")
-            lede = ("Pick a country and see its pinned problems: which already have "
-                    "a service mapped (partially solved), and which "
-                    "are open gaps waiting for a first builder.")
+            lede = "Pick a country: partially solved, or open gap?"
             listing = '<div class="seo-list">' + "".join(
                 f"""<article class="seo-item"><div class="seo-meta">
 {len(self.by_country[c])} problems · {sum(1 for p in self.by_country[c] if p.get('existing_solutions'))} with a service mapped ·
@@ -733,14 +723,10 @@ can be verified.</p>"""
 <section class="seo-hero">
  <div class="kicker">Business opportunities · idea generator</div>
  <h1>Unsolved everyday problems</h1>
- <p class="seo-lede">These {len(self.gaps)} problems have no SaaS, government
- website, or community service mapped yet. That is the supply gap made visible:
- a real, recurring need with nobody verified serving it. A business, a government
- desk, or a community group can be first — or copy a fix that already works in
- another country, from the <a href="/solutions/">partially-solved map</a>.
- Pick one you could actually build: filter by the capital you have, the
- technical difficulty you can handle, who would pay, and the regulatory risk
- you accept.</p>
+ <p class="seo-lede">{len(self.gaps)} problems with no service mapped yet —
+ a real need, nobody verified serving it. Be first, or copy a fix that works
+ elsewhere from the <a href="/solutions/">partially-solved map</a>. Filter by
+ capital, difficulty, who pays, and risk.</p>
  {self.stats_row(self.gaps)}
  <div class="seo-links">{''.join(
      f'<a href="{self.country_url(c)}">{esc(c)} ({n} open)</a>'
@@ -820,8 +806,7 @@ can be verified.</p>"""
  <h3><a href="{esc(x.get('url'))}" target="_blank" rel="noopener">{esc(x.get('name'))}</a></h3>
  <p>{esc(x.get('note'))}</p>
  <p>Mapped to: <a href="{self.problem_url(p)}">{esc(p['title'])}</a>
- ({esc(place_of(p))}). Partial coverage is stated honestly on the problem page —
- a city service is never dressed up as a national one.</p>
+ ({esc(place_of(p))}). Coverage stated honestly there.</p>
 </article>"""
         body = f"""
 <p class="seo-crumb"><a href="/">StillProblem</a> › Partially solved</p>
@@ -829,13 +814,10 @@ can be verified.</p>"""
 <section class="seo-hero">
  <div class="kicker">Solutions that already exist · copy what works</div>
  <h1>Partially solved — services mapped</h1>
- <p class="seo-lede">{links} verified services — government, private, and
- community — mapped to {len(self.mapped)} of the {len(self.problems)} pinned
- problems. None of these problems is labelled <strong>Solved</strong> yet:
- that needs nationwide coverage <em>and</em> verified proof the problem itself
- fell. Each service is still a template: a local version can work where the
- same problem is an <a href="/opportunities/">open gap</a>. Check what must
- change locally before copying.</p>
+ <p class="seo-lede">{links} verified services mapped to {len(self.mapped)} of
+ {len(self.problems)} problems. None is <strong>Solved</strong> yet — that needs
+ nationwide coverage <em>and</em> proof. Copy one where the same problem is an
+ <a href="/opportunities/">open gap</a>; check what must change locally first.</p>
  <p class="seo-meta">{esc(LEGEND)}</p>
  {self.stats_row(self.mapped)}
  {self.cta_row()}
@@ -893,12 +875,7 @@ can be verified.</p>"""
         section = f"""<!-- seo-browse:start -->
 <section class="notice browse-seo" id="browse">
 <h2>Browse the atlas</h2>
-<p>Every problem has its own page — who feels it, the verified news behind it, the
-services mapped to it (partially solved), or the open gap nobody has filled yet.
-Solved is only claimed with nationwide coverage and proven results. Start from a
-<a href="/problem/">problem</a>, a <a href="/country/">country</a>, a
-<a href="/category/">category</a>, the <a href="/opportunities/">open gaps</a>, or
-the <a href="/solutions/">partially solved services</a>.</p>
+<p>Start from a <a href="/problem/">problem</a>, <a href="/country/">country</a>, <a href="/category/">category</a>, the <a href="/opportunities/">open gaps</a>, or <a href="/solutions/">mapped services</a>.</p>
 <h3>Problems by country</h3><div class="seo-links">{countries}</div>
 <h3>Problems by category</h3><div class="seo-links">{categories}</div>
 </section>
