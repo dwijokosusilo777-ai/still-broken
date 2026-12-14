@@ -10,17 +10,18 @@ prefilled GitHub issue.
   the city, neighbourhood, market, or route inside the description. There is
   no country > city > area tree to learn. Even the smallest social problem
   is recorded, under its country.
-- **At most 100 submissions are reviewed per month.** Problems and text
-  solutions both count. Anything beyond 100 waits in the queue for the next
-  month, in order — nothing is lost for arriving late.
-- **Moderation happens once a month, on the 1st.** The moderator announces
-  the result: how many came in, how many were pinned, how many were turned
-  down, and why. The community can propose, flag, and vote; votes are a
-  signal of how widely a problem is felt, never proof of truth. The final
-  decision is the moderator's.
+- **AI publishes what passes screening.** Since 2026-12-14 there is no
+  monthly moderation queue: the moderator approved the AI publishing what
+  passes strict screening — official link verified live, no duplicates,
+  country/category from the official lists, problems only with verified
+  news. Publishing is gradual: screened services pin first where they
+  attach precisely to a board problem; entries that do not attach yet stay
+  in the inbox, rejected entries keep their written reason, and nothing
+  is lost. Votes are a signal of how widely a problem is felt, never
+  proof of truth. The moderator can stop or change this rule any time.
 - **Verified-news rule stays:** verified news only, with outlet + article title +
   date + link, attribution only, no campaigning or candidate/party names,
-  right of reply, moderation before anything appears (details below).
+  right of reply, screening before anything appears (details below).
 
 ## Pin a problem
 Add one object to `data/problems.json`: a real, everyday problem — title,
@@ -91,9 +92,9 @@ text and the GitHub issue. By hand, add to the problem's
 ```
 
 Only official, live links that were checked on the `checked` date. No
-invented product names or URLs. Monthly moderation still applies (at
-most 100 submissions reviewed per month, on the 1st), and the
-verified-news rule for problems does not change.
+invented product names or URLs. The AI publishes what passes screening,
+gradually and strictly, and the verified-news rule for problems does
+not change.
 
 ## Add a business idea
 For a problem whose supply of solutions is scarce or missing, add
@@ -124,8 +125,9 @@ billion-dollar abstractions. Daily problems, daily fixes.
   bought.
 - **Report a problem:** use the form on the board (problem, country, city/
   area detail for the description, category, who feels it, verified news
-  link). Copy the ready text or send the prefilled GitHub issue. It joins
-  the monthly queue: 100 reviewed per month, moderation on the 1st.
+  link). Copy the ready text or send the prefilled GitHub issue. It enters
+  the inbox, is screened automatically, and what passes is published by
+  the AI gradually — no monthly moderation queue.
 - **Submit a solution:** use the form on the notice (alias, handler,
   text). Same copy-or-issue flow.
 
@@ -149,7 +151,8 @@ pinning a problem.
   find them a news source instead.
 - No campaigning: no candidate names, no party names, no election appeals.
 - Right of reply: anyone mentioned may pin a response/solution on the notice.
-- Moderation before pinning: a maintainer checks the news source first.
+- Screening before pinning: the AI checks the news source, official link,
+  duplicates, and official spellings first, then publishes what passes.
 
 ### Media verification checklist (use this when finding a news source)
 
