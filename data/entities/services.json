@@ -22,6 +22,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-towaste-app-and-waste-wizard-city-of-toronto",
+  "name": "TOwaste App and Waste Wizard (City of Toronto)",
+  "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/towaste-app/",
+  "handler": "government",
+  "home_country": "CA",
+  "coverage_note": "Canada",
+  "note": "City app with a Waste Wizard search covering over 2,500 items, collection schedules and drop-off depot maps; most cities still leave sorting rules in static PDFs, so a searchable item-level answer is the supply gap.",
+  "checked": "2026-12-14",
+  "status": "proven"
+ },
+ {
   "id": "svc-pihps-nasional-bank-indonesia",
   "name": "PIHPS Nasional — Bank Indonesia",
   "url": "https://www.bi.go.id/hargapangan",
@@ -30,6 +41,28 @@
   "coverage_note": "Indonesia",
   "note": "Daily strategic food prices, including rice and chillies, collected across provinces.",
   "checked": "2026-12-12",
+  "status": "proven"
+ },
+ {
+  "id": "svc-esoko",
+  "name": "Esoko",
+  "url": "https://www.esoko.com",
+  "handler": "private",
+  "home_country": null,
+  "coverage_note": "Global",
+  "note": "Esoko distributes daily commodity prices from markets across Africa plus weather and crop advisories by mobile channels. Farmer-facing market price messaging at scale is a gap in the gap countries.",
+  "checked": "2026-12-14",
+  "status": "proven"
+ },
+ {
+  "id": "svc-panel-harga-pangan",
+  "name": "Panel Harga Pangan",
+  "url": "https://panelharga.badanpangan.go.id",
+  "handler": "government",
+  "home_country": "ID",
+  "coverage_note": "Indonesia",
+  "note": "Panel Harga Pangan is Indonesia's National Food Agency dashboard of daily retail staple prices by province. Official daily consumer food price panels are missing in the gap countries.",
+  "checked": "2026-12-14",
   "status": "proven"
  },
  {
@@ -74,6 +107,17 @@
   "coverage_note": "United States",
   "note": "Open-source real-time bus arrival information.",
   "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
+  "id": "svc-moovit",
+  "name": "Moovit",
+  "url": "https://moovitapp.com/",
+  "handler": "private",
+  "home_country": null,
+  "coverage_note": "Global",
+  "note": "Multi-country public transport guide with routes, timetables and live guidance across 112+ countries; many cities still lack one trusted real-time planner covering all operators.",
+  "checked": "2026-12-14",
   "status": "proven"
  },
  {
@@ -209,6 +253,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-flywire",
+  "name": "Flywire",
+  "url": "https://www.flywire.com/industries/education/solution/accept-pay",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Flywire lets students and families pay education fees in local currencies across many countries, with real-time tracking and posting to the student record. Local schools in the gap countries rarely offer such transparent cross-border fee payment with tracking for families.",
+  "checked": "2026-12-14",
+  "status": "proven"
+ },
+ {
   "id": "svc-petabencana-id",
   "name": "PetaBencana.id",
   "url": "https://petabencana.id/",
@@ -275,6 +330,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-pradhan-mantri-ujjwala-yojana",
+  "name": "Pradhan Mantri Ujjwala Yojana",
+  "url": "https://www.pmuy.gov.in/",
+  "handler": "government",
+  "home_country": "IN",
+  "coverage_note": "India",
+  "note": "Pradhan Mantri Ujjwala Yojana is India's government scheme giving deposit-free LPG connections to women in poor households. National clean-cooking connection programmes of this scale are a gap in the gap countries.",
+  "checked": "2026-12-14",
+  "status": "proven"
+ },
+ {
   "id": "svc-deutsche-bahn-bahn-de-db-navigator",
   "name": "Deutsche Bahn (bahn.de / DB Navigator)",
   "url": "https://int.bahn.de/en/help/kiana",
@@ -283,6 +349,17 @@
   "coverage_note": "Germany",
   "note": "Official journey planner and app with real-time train information and delay help per connection.",
   "checked": "2026-12-12",
+  "status": "proven"
+ },
+ {
+  "id": "svc-bvg-fahrinfo",
+  "name": "BVG Fahrinfo",
+  "url": "https://www.bvg.de/en/connections",
+  "handler": "government",
+  "home_country": "DE",
+  "coverage_note": "Germany",
+  "note": "Berlin transport authority connection search with routes, stops, network maps and disruption and construction news; real-time disruption-aware planning is missing in many city networks.",
+  "checked": "2026-12-14",
   "status": "proven"
  },
  {
@@ -297,6 +374,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-airtasker",
+  "name": "Airtasker",
+  "url": "https://www.airtasker.com",
+  "handler": "private",
+  "home_country": null,
+  "coverage_note": "Global",
+  "note": "Airtasker lets people post a home task, compare offers and reviews from local tradespeople, and pay through the platform. Reviewed task marketplaces for home trades are a gap in the gap countries.",
+  "checked": "2026-12-14",
+  "status": "proven"
+ },
+ {
   "id": "svc-atu-autoridad-de-transporte-urbano-lima-y-callao",
   "name": "ATU — Autoridad de Transporte Urbano (Lima y Callao)",
   "url": "https://www.gob.pe/atu",
@@ -305,6 +393,17 @@
   "coverage_note": "Peru (Lima and Callao)",
   "note": "The official transport authority that organises Lima and Callao's integrated transport system. Partial: no general tool yet to identify a route from an unsigned stop.",
   "checked": "2026-12-12",
+  "status": "proven"
+ },
+ {
+  "id": "svc-rome2rio",
+  "name": "Rome2Rio",
+  "url": "https://www.rome2rio.com/about/rome2rio-app/",
+  "handler": "private",
+  "home_country": null,
+  "coverage_note": "Global",
+  "note": "Multimodal route search comparing train, bus, ferry, flight and driving legs with schedules and fare estimates worldwide; cross-border door-to-door planning is still fragmented for most travellers.",
+  "checked": "2026-12-14",
   "status": "proven"
  },
  {
@@ -385,6 +484,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-brightwheel",
+  "name": "Brightwheel",
+  "url": "https://mybrightwheel.com/crm-and-enrollment-forecasting/",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Brightwheel is childcare management software covering enrolment, waitlists, billing, attendance and parent messaging. Affordable all-in-one tools for small childcare centres are still uncommon in many countries.",
+  "checked": "2026-12-14",
+  "status": "proven"
+ },
+ {
   "id": "svc-delhi-jal-board-schedule-of-water-tankers",
   "name": "Delhi Jal Board — Schedule of water tankers",
   "url": "https://delhijalboard.delhi.gov.in/jalboard/schedule-water-tankers",
@@ -437,6 +547,28 @@
   "coverage_note": "Japan",
   "note": "Daily automated check-in phone call at a chosen time, results emailed to family, plus optional monthly post-office visits.",
   "checked": "2026-12-12",
+  "status": "proven"
+ },
+ {
+  "id": "svc-motability",
+  "name": "Motability",
+  "url": "https://www.motability.co.uk/",
+  "handler": "community",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Motability lets people use a qualifying mobility allowance to lease a new vehicle with insurance, servicing and breakdown cover included. No equivalent allowance-to-lease scheme with adaptations and all-inclusive cover is widely available in the gap countries.",
+  "checked": "2026-12-14",
+  "status": "proven"
+ },
+ {
+  "id": "svc-wheelmap",
+  "name": "Wheelmap",
+  "url": "https://news.wheelmap.org/en/FAQ/",
+  "handler": "community",
+  "home_country": "DE",
+  "coverage_note": "Germany",
+  "note": "Wheelmap is a community map from Germany where anyone can find and rate wheelchair-accessible places and toilets with a simple traffic-light system. Coverage outside well-mapped areas is still thin, so many cities lack reliable accessibility data for everyday trips.",
+  "checked": "2026-12-14",
   "status": "proven"
  },
  {
@@ -495,6 +627,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-prodigy-education",
+  "name": "Prodigy Education",
+  "url": "https://www.prodigygame.com/main-en/teachers",
+  "handler": "private",
+  "home_country": "CA",
+  "coverage_note": "Canada",
+  "note": "Prodigy Education provides free game-based maths and English practice for grades 1-8, with teacher assignments, assessments and progress reports. Curriculum-aligned, game-based homework practice that is free for teachers is still limited in the gap countries.",
+  "checked": "2026-12-14",
+  "status": "proven"
+ },
+ {
   "id": "svc-city-of-marion-bin-collection-days",
   "name": "City of Marion — Bin collection days",
   "url": "https://www.marion.sa.gov.au/resident-information/waste-and-recycling/bin-collection-days",
@@ -550,6 +693,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-tomtom-traffic",
+  "name": "TomTom Traffic",
+  "url": "https://www.tomtom.com/",
+  "handler": "private",
+  "home_country": null,
+  "coverage_note": "Global",
+  "note": "Real-time traffic incidents service reporting congestion, closures, roadworks and delay length across dozens of countries for navigation rerouting; live incident data is thin outside major road networks.",
+  "checked": "2026-12-14",
+  "status": "proven"
+ },
+ {
   "id": "svc-transport-for-london-congestion-charge",
   "name": "Transport for London — Congestion Charge",
   "url": "https://tfl.gov.uk/modes/driving/congestion-charge/paying-the-congestion-charge",
@@ -580,6 +734,127 @@
   "coverage_note": "Singapore",
   "note": "Official ERP page: gantries, operating hours, rates reviewed quarterly to keep traffic moving.",
   "checked": "2026-12-12",
+  "status": "proven"
+ },
+ {
+  "id": "svc-home-affairs-south-africa",
+  "name": "Home Affairs South Africa",
+  "url": "https://www.dha.gov.za/",
+  "handler": "government",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "Identity, passport and civic services.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
+  "id": "svc-edstart",
+  "name": "Edstart",
+  "url": "https://edstart.com.au/",
+  "handler": "private",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "School-fee payment plans.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
+  "id": "svc-planet-ark-recyclingnearyou",
+  "name": "Planet Ark RecyclingNearYou",
+  "url": "https://recyclingnearyou.com.au/",
+  "handler": "community",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Australian directory of recycling and reuse drop-off points by item.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
+  "id": "svc-terracycle-public-drop-off-points",
+  "name": "TerraCycle public drop-off points",
+  "url": "https://www.terracycle.com/en-GB/about-terracycle/drop_off_locations",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Map of volunteer-run public drop-off points and brand-funded free recycling programmes for items kerbside services reject, such as wrappers and personal-care packaging; supply depends on brand sponsorship, so uncovered waste streams remain a gap.",
+  "checked": "2026-12-14",
+  "status": "proven"
+ },
+ {
+  "id": "svc-re-turn-ireland-deposit-return-scheme",
+  "name": "Re-turn (Ireland Deposit Return Scheme)",
+  "url": "https://re-turn.ie/consumer/#barcodeChecker",
+  "handler": "private",
+  "home_country": "IE",
+  "coverage_note": "Ireland",
+  "note": "Nationwide deposit return scheme with reverse vending machines and manual take-back at participating shops, plus a barcode checker for eligible containers; places without deposit return rely on kerbside bins and get lower, dirtier returns.",
+  "checked": "2026-12-14",
+  "status": "proven"
+ },
+ {
+  "id": "svc-safeboda",
+  "name": "SafeBoda",
+  "url": "https://www.safeboda.com/",
+  "handler": "private",
+  "home_country": "KE",
+  "coverage_note": "Kenya",
+  "note": "Motorcycle taxi app with trained riders and helmets.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
+  "id": "svc-brake-the-road-safety-charity",
+  "name": "Brake, the road safety charity",
+  "url": "https://www.brake.org.uk/about-brake",
+  "handler": "community",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "UK charity campaigning for safer streets, running Road Safety Week and supporting road crash victims and bereaved families; dedicated victim support and national campaigns are missing in many countries.",
+  "checked": "2026-12-14",
+  "status": "proven"
+ },
+ {
+  "id": "svc-parkopedia",
+  "name": "Parkopedia",
+  "url": "https://www.parkopedia.com/",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Parking locator with prices and opening hours.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
+  "id": "svc-spothero",
+  "name": "SpotHero",
+  "url": "https://spothero.com/",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Reserve and prepay parking spaces.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
+  "id": "svc-parkmobile",
+  "name": "ParkMobile",
+  "url": "https://parkmobile.io/",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "App and web service to find, reserve and pay for street, garage, airport and event parking across hundreds of North American cities; advance reservable parking remains scarce elsewhere.",
+  "checked": "2026-12-14",
+  "status": "proven"
+ },
+ {
+  "id": "svc-tymebank-south-africa",
+  "name": "TymeBank South Africa",
+  "url": "https://www.tymebank.co.za/",
+  "handler": "private",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "Digital bank.",
+  "checked": "2026-12-13",
   "status": "proven"
  }
 ]

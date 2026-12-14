@@ -15,10 +15,31 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-towaste-app-and-waste-wizard-city-of-toronto",
+  "problem": "prb-au-waste-which-bin-001",
+  "problem_alias": "p01",
+  "note": "City app with a Waste Wizard search covering over 2,500 items, collection schedules and drop-off depot maps; most cities still leave sorting rules in static PDFs, so a searchable item-level answer is the supply gap."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-pihps-nasional-bank-indonesia",
   "problem": "prb-id-food-and-prices-market-prices-001",
   "problem_alias": "p02",
   "note": "Daily strategic food prices, including rice and chillies, collected across provinces."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-esoko",
+  "problem": "prb-id-food-and-prices-market-prices-001",
+  "problem_alias": "p02",
+  "note": "Esoko distributes daily commodity prices from markets across Africa plus weather and crop advisories by mobile channels. Farmer-facing market price messaging at scale is a gap in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-panel-harga-pangan",
+  "problem": "prb-id-food-and-prices-market-prices-001",
+  "problem_alias": "p02",
+  "note": "Panel Harga Pangan is Indonesia's National Food Agency dashboard of daily retail staple prices by province. Official daily consumer food price panels are missing in the gap countries."
  },
  {
   "type": "service-solves-problem",
@@ -47,6 +68,13 @@
   "problem": "prb-id-transport-public-transport-times-001",
   "problem_alias": "p03",
   "note": "Open-source real-time bus arrival information."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-moovit",
+  "problem": "prb-id-transport-public-transport-times-001",
+  "problem_alias": "p03",
+  "note": "Multi-country public transport guide with routes, timetables and live guidance across 112+ countries; many cities still lack one trusted real-time planner covering all operators."
  },
  {
   "type": "service-solves-problem",
@@ -134,6 +162,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-flywire",
+  "problem": "prb-ng-school-school-fees-001",
+  "problem_alias": "p10",
+  "note": "Flywire lets students and families pay education fees in local currencies across many countries, with real-time tracking and posting to the student record. Local schools in the gap countries rarely offer such transparent cross-border fee payment with tracking for families."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-petabencana-id",
   "problem": "prb-id-weather-flooding-001",
   "problem_alias": "p11",
@@ -176,6 +211,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-pradhan-mantri-ujjwala-yojana",
+  "problem": "prb-bd-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p15",
+  "note": "Pradhan Mantri Ujjwala Yojana is India's government scheme giving deposit-free LPG connections to women in poor households. National clean-cooking connection programmes of this scale are a gap in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-deutsche-bahn-bahn-de-db-navigator",
   "problem": "prb-de-transport-public-transport-times-001",
   "problem_alias": "p16",
@@ -190,10 +232,24 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-bvg-fahrinfo",
+  "problem": "prb-de-transport-public-transport-times-001",
+  "problem_alias": "p16",
+  "note": "Berlin transport authority connection search with routes, stops, network maps and disruption and construction news; real-time disruption-aware planning is missing in many city networks."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-calibee-plumbing",
   "problem": "prb-vn-housing-finding-tradespeople-001",
   "problem_alias": "p17",
   "note": "Plumbing repair with a price quote before work starts and a labour warranty."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-airtasker",
+  "problem": "prb-vn-housing-finding-tradespeople-001",
+  "problem_alias": "p17",
+  "note": "Airtasker lets people post a home task, compare offers and reviews from local tradespeople, and pay through the platform. Reviewed task marketplaces for home trades are a gap in the gap countries."
  },
  {
   "type": "service-solves-problem",
@@ -208,6 +264,13 @@
   "problem": "prb-pe-transport-stops-and-routes-001",
   "problem_alias": "p21",
   "note": "The official transport authority that organises Lima and Callao's integrated transport system. Partial: no general tool yet to identify a route from an unsigned stop."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-rome2rio",
+  "problem": "prb-pe-transport-stops-and-routes-001",
+  "problem_alias": "p21",
+  "note": "Multimodal route search comparing train, bus, ferry, flight and driving legs with schedules and fare estimates worldwide; cross-border door-to-door planning is still fragmented for most travellers."
  },
  {
   "type": "service-solves-problem",
@@ -260,6 +323,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-brightwheel",
+  "problem": "prb-us-school-childcare-001",
+  "problem_alias": "p25",
+  "note": "Brightwheel is childcare management software covering enrolment, waitlists, billing, attendance and parent messaging. Affordable all-in-one tools for small childcare centres are still uncommon in many countries."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-delhi-jal-board-schedule-of-water-tankers",
   "problem": "prb-in-water-and-power-water-supply-001",
   "problem_alias": "p26",
@@ -292,6 +362,20 @@
   "problem": "prb-jp-health-elderly-care-001",
   "problem_alias": "p31",
   "note": "Daily automated check-in phone call at a chosen time, results emailed to family, plus optional monthly post-office visits."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-motability",
+  "problem": "prb-id-health-mobility-aids-001",
+  "problem_alias": "p32",
+  "note": "Motability lets people use a qualifying mobility allowance to lease a new vehicle with insurance, servicing and breakdown cover included. No equivalent allowance-to-lease scheme with adaptations and all-inclusive cover is widely available in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-wheelmap",
+  "problem": "prb-id-health-mobility-aids-001",
+  "problem_alias": "p32",
+  "note": "Wheelmap is a community map from Germany where anyone can find and rate wheelchair-accessible places and toilets with a simple traffic-light system. Coverage outside well-mapped areas is still thin, so many cities lack reliable accessibility data for everyday trips."
  },
  {
   "type": "service-solves-problem",
@@ -330,6 +414,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-prodigy-education",
+  "problem": "prb-ca-school-homework-help-001",
+  "problem_alias": "p35",
+  "note": "Prodigy Education provides free game-based maths and English practice for grades 1-8, with teacher assignments, assessments and progress reports. Curriculum-aligned, game-based homework practice that is free for teachers is still limited in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-city-of-marion-bin-collection-days",
   "problem": "prb-au-waste-bin-day-and-schedule-001",
   "problem_alias": "p36",
@@ -365,6 +456,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-tomtom-traffic",
+  "problem": "prb-id-transport-congestion-001",
+  "problem_alias": "p37",
+  "note": "Real-time traffic incidents service reporting congestion, closures, roadworks and delay length across dozens of countries for navigation rerouting; live incident data is thin outside major road networks."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-transport-for-london-congestion-charge",
   "problem": "prb-gb-transport-congestion-001",
   "problem_alias": "p38",
@@ -390,6 +488,83 @@
   "problem": "prb-sg-transport-congestion-001",
   "problem_alias": "p40",
   "note": "Ride-hailing, food and payments super-app in Southeast Asia."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-home-affairs-south-africa",
+  "problem": "prb-ng-documents-queues-and-appointments-001",
+  "problem_alias": "p45",
+  "note": "Identity, passport and civic services."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-edstart",
+  "problem": "prb-ke-school-school-fees-001",
+  "problem_alias": "p48",
+  "note": "School-fee payment plans."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-planet-ark-recyclingnearyou",
+  "problem": "prb-gb-waste-recycling-drop-off-001",
+  "problem_alias": "p49",
+  "note": "Australian directory of recycling and reuse drop-off points by item."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-terracycle-public-drop-off-points",
+  "problem": "prb-gb-waste-recycling-drop-off-001",
+  "problem_alias": "p49",
+  "note": "Map of volunteer-run public drop-off points and brand-funded free recycling programmes for items kerbside services reject, such as wrappers and personal-care packaging; supply depends on brand sponsorship, so uncovered waste streams remain a gap."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-re-turn-ireland-deposit-return-scheme",
+  "problem": "prb-gb-waste-recycling-drop-off-001",
+  "problem_alias": "p49",
+  "note": "Nationwide deposit return scheme with reverse vending machines and manual take-back at participating shops, plus a barcode checker for eligible containers; places without deposit return rely on kerbside bins and get lower, dirtier returns."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-safeboda",
+  "problem": "prb-ke-safety-road-safety-001",
+  "problem_alias": "p50",
+  "note": "Motorcycle taxi app with trained riders and helmets."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-brake-the-road-safety-charity",
+  "problem": "prb-ke-safety-road-safety-001",
+  "problem_alias": "p50",
+  "note": "UK charity campaigning for safer streets, running Road Safety Week and supporting road crash victims and bereaved families; dedicated victim support and national campaigns are missing in many countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkopedia",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "note": "Parking locator with prices and opening hours."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-spothero",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "note": "Reserve and prepay parking spaces."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkmobile",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "note": "App and web service to find, reserve and pay for street, garage, airport and event parking across hundreds of North American cities; advance reservable parking remains scarce elsewhere."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-tymebank-south-africa",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "problem_alias": "p54",
+  "note": "Digital bank."
  },
  {
   "type": "solution-based-on",
@@ -834,5 +1009,139 @@
   "problem": "prb-ke-school-school-fees-001",
   "related_problem": "prb-ng-school-school-fees-001",
   "related_alias": "p10"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-gb-waste-recycling-drop-off-001",
+  "source": "src-greatest-hits-radio-gloucestershire-hello-rayo-2026-12-12-p49"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-gb-waste-recycling-drop-off-001",
+  "related_problem": "prb-au-waste-which-bin-001",
+  "related_alias": "p01"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-gb-waste-recycling-drop-off-001",
+  "related_problem": "prb-au-waste-bin-day-and-schedule-001",
+  "related_alias": "p36"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-ke-safety-road-safety-001",
+  "source": "src-people-daily-2025-11-17-p50"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ke-safety-road-safety-001",
+  "related_problem": "prb-mx-safety-street-lighting-001",
+  "related_alias": "p14"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-gh-water-and-power-drinking-water-001",
+  "source": "src-ghanamma-com-2026-12-14-p51"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-gh-water-and-power-drinking-water-001",
+  "related_problem": "prb-ph-water-and-power-drinking-water-001",
+  "related_alias": "p05"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-gh-water-and-power-drinking-water-001",
+  "related_problem": "prb-in-water-and-power-water-supply-001",
+  "related_alias": "p26"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-kg-work-market-stalls-001",
+  "source": "src-open-kg-2026-11-18-p52"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-kg-work-market-stalls-001",
+  "related_problem": "prb-id-work-market-stalls-001",
+  "related_alias": "p27"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-kg-work-market-stalls-001",
+  "related_problem": "prb-th-work-permits-and-pitches-001",
+  "related_alias": "p34"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-us-transport-parking-001",
+  "source": "src-afrola-2026-09-23-p53"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "source": "src-sowetan-2026-05-22-p54"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "related_problem": "prb-id-transport-public-transport-times-001",
+  "related_alias": "p03"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-ug-waste-collection-missed-001",
+  "source": "src-kampala-post-2026-08-14-p55"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ug-waste-collection-missed-001",
+  "related_problem": "prb-ke-waste-collection-missed-001",
+  "related_alias": "p04"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-zm-water-and-power-water-supply-001",
+  "source": "src-zambia-24-2026-11-19-p56"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-zm-water-and-power-water-supply-001",
+  "related_problem": "prb-in-water-and-power-water-supply-001",
+  "related_alias": "p26"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-pl-health-clinics-and-doctors-001",
+  "source": "src-polishnews-us-polish-press-agency-2026-11-30-p57"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-pl-health-clinics-and-doctors-001",
+  "related_problem": "prb-in-health-clinics-and-doctors-001",
+  "related_alias": "p09"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-pl-health-clinics-and-doctors-001",
+  "related_problem": "prb-th-health-hospital-queues-001",
+  "related_alias": "p22"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-lk-transport-public-transport-times-001",
+  "source": "src-newslanka-2026-11-26-p58"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-lk-transport-public-transport-times-001",
+  "related_problem": "prb-id-transport-public-transport-times-001",
+  "related_alias": "p03"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-lk-transport-public-transport-times-001",
+  "related_problem": "prb-pe-transport-stops-and-routes-001",
+  "related_alias": "p21"
  }
 ]

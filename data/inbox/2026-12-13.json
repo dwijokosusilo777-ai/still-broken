@@ -4728,7 +4728,7 @@
   "inbox_id": "inb-2026-12-13-6e51e432",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -4745,7 +4745,12 @@
     "Canada"
    ],
    "note": "Australian directory of recycling and reuse drop-off points by item. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p49"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-83a57ba4",
@@ -4842,7 +4847,7 @@
   "inbox_id": "inb-2026-12-13-8e04f588",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -4859,7 +4864,12 @@
     "Indonesia"
    ],
    "note": "Motorcycle taxi app with trained riders and helmets. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p50"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-4cf6d8a4",
@@ -5486,7 +5496,7 @@
   "inbox_id": "inb-2026-12-13-cf9ec048",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -5503,7 +5513,12 @@
     "United States"
    ],
    "note": "Parking locator with prices and opening hours. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p53"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-be002c63",
@@ -5926,7 +5941,7 @@
   "inbox_id": "inb-2026-12-13-403f3245",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -5943,7 +5958,12 @@
     "Nigeria"
    ],
    "note": "Identity, passport and civic services. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p45"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-9861c587",
@@ -6052,7 +6072,7 @@
   "inbox_id": "inb-2026-12-13-8caf55ee",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6069,7 +6089,12 @@
     "Australia"
    ],
    "note": "Reserve and prepay parking spaces. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p53"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-db8d094c",
@@ -6374,7 +6399,7 @@
   "inbox_id": "inb-2026-12-13-2d4c10b8",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6391,7 +6416,12 @@
     "Nigeria"
    ],
    "note": "Digital bank. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p54"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-aa0ff5f5",
@@ -6914,7 +6944,7 @@
   "inbox_id": "inb-2026-12-13-9e7c2b07",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6931,7 +6961,12 @@
     "Kenya"
    ],
    "note": "School-fee payment plans. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p48"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-643f31ed",

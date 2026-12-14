@@ -429,5 +429,95 @@
   "handler": "private",
   "status": "proposed",
   "by": "Modelled on 10 Minute School free batches (Bangladesh), daily catalogue 2026-12-13"
+ },
+ {
+  "id": "sol-p49-00",
+  "problem": "prb-gb-waste-recycling-drop-off-001",
+  "problem_alias": "p49",
+  "text": "A live drop-off finder showing each centre's open/closed status, booking slots, accepted items and the nearest alternative with real travel distance, updated by the council.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p50-00",
+  "problem": "prb-ke-safety-road-safety-001",
+  "problem_alias": "p50",
+  "text": "A crowd-reported pothole map for the corridor with photo, location and date, plus a public repair-status board per segment that transport operators can check before travelling.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p51-00",
+  "problem": "prb-gh-water-and-power-drinking-water-001",
+  "problem_alias": "p51",
+  "text": "A community water-point board listing working public taps and vetted tanker sellers with prices per container, plus SMS alerts when a public supply point is refilled.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p52-00",
+  "problem": "prb-kg-work-market-stalls-001",
+  "problem_alias": "p52",
+  "text": "A published stall-fee calculator and registry for the market showing every charge per container type, payment receipts, and a legal stall-transfer listing so traders can plan or exit fairly.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p53-00",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "text": "A block-level parking board where residents and shops report long-parked cars and see permit-district progress, paired with shared off-street spaces rented by the hour from churches and schools.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p54-00",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "problem_alias": "p54",
+  "text": "A commuter fare tracker listing current bus and taxi fares per route with change dates, plus a monthly cost calculator that flags cheaper weekly or monthly options.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p55-00",
+  "problem": "prb-ug-waste-collection-missed-001",
+  "problem_alias": "p55",
+  "text": "A village-level collection calendar by SMS and web showing collector, day, fee and a missed-pickup report button that the collector must close out.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p56-00",
+  "problem": "prb-zm-water-and-power-water-supply-001",
+  "problem_alias": "p56",
+  "text": "A neighbourhood water board showing planned supply interruptions, reported leaks with repair status, and rainwater storage options for compounds.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p57-00",
+  "problem": "prb-pl-health-clinics-and-doctors-001",
+  "problem_alias": "p57",
+  "text": "A county clinic watch page listing staffing risks, clinic hours and nearest alternatives per specialty, updated by hospitals so patients can plan travel early.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p58-00",
+  "problem": "prb-lk-transport-public-transport-times-001",
+  "problem_alias": "p58",
+  "text": "A route board showing scheduled state and private bus times, live fullness reports from passengers, and a public request log for extra buses on overcrowded routes.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day"
  }
 ]

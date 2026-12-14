@@ -94,18 +94,21 @@ function sourceDetail(p){const m=p.source_media;
 function handlerClass(h){return h==='Government'?'gov':h==='Private'?'priv':'comm'}
 function existingList(p){return p.existing_solutions||[]}
 /* Label rule: Solved only with nationwide coverage AND verified proof the
-   problem fell (solved_proof). A mapped service alone = Partially solved.
-   No service mapped = Open gap. */
+   problem fell (solved_proof). Partially solved needs a mapped service
+   operating in this country (or Global); a foreign example alone stays
+   Open gap. */
+function localService(p){return existingList(p).some(x=>{const c=String(x.country||'');
+ return c===p.country||c.startsWith(p.country+' ')||c==='Global'||c.startsWith('Global')})}
 function labelOf(p){const pr=p.solved_proof||{};
- if(existingList(p).length&&pr.url&&pr.text)return 'Solved';
- return existingList(p).length?'Partially solved':'Open gap'}
+ if(localService(p)&&pr.url&&pr.text)return 'Solved';
+ return localService(p)?'Partially solved':'Open gap'}
 function labelClass(p){const l=labelOf(p);return l==='Solved'?'solved':l==='Partially solved'?'part':'gap'}
 function existingLine(p){const e=existingList(p);
  if(!e.length)return `<p class="existing-line none"><strong>Open gap</strong> — no service mapped yet. That empty space is the gap.</p>`;
- return `<p class="existing-line"><strong>${labelOf(p)}</strong> — services mapped: `+e.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a> <span>(${esc(x.handler)}, ${esc(x.country)})</span>`).join(' · ')+`</p>`}
+ return `<p class="existing-line"><strong>${labelOf(p)}</strong> — ${labelOf(p)==='Open gap'?'no service operating here yet; foreign examples mapped':'services mapped'}: `+e.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a> <span>(${esc(x.handler)}, ${esc(x.country)})</span>`).join(' · ')+`</p>`}
 function existingHtml(p){const e=existingList(p);
  if(!e.length)return `<h3>Open gap — no service mapped yet</h3><p class="nosol">No SaaS, government website, or community service is mapped for this problem yet. Know one that already works? Add its official link in the form below.</p>`;
- return `<h3>${labelOf(p)} — services mapped (${e.length})</h3><p class="nosol">A mapped service does not mean the problem is solved: <strong>Solved</strong> needs nationwide coverage and verified proof the problem itself fell. Until then this stays <strong>Partially solved</strong>.</p>`+e.map(x=>`
+ return `<h3>${labelOf(p)} — services mapped (${e.length})</h3><p class="nosol">A mapped service does not mean the problem is solved: <strong>Solved</strong> needs nationwide coverage and verified proof the problem itself fell. A foreign example alone does not make it partially solved.</p>`+e.map(x=>`
   <div class="sol existing"><span class="handler ${handlerClass(x.handler)}">${esc(x.handler)}</span>
   <span class="solstatus">${esc(x.status||'Proven')} · ${esc(x.country)}</span>
   <p><a href="${esc(x.url)}" target="_blank" rel="noopener"><strong>${esc(x.name)}</strong></a> — ${esc(x.note)}</p>

@@ -221,7 +221,7 @@ function problemCaption(p){
       +'a business, a government desk, or a community group can be the first to fix it. ';
   }
   var ex=p.existing_solutions||[];
-  if(ex.length)t+='Partially solved — services mapped: '+ex.map(function(x){return x.name+' ('+x.handler+', '+x.country+')'}).join('; ')+'. A mapped service is not proof the problem fell nationwide, so it is not labelled solved. ';
+  if(ex.length)t+=(p.status||'Open gap')+' — services mapped: '+ex.map(function(x){return x.name+' ('+x.handler+', '+x.country+')'}).join('; ')+'. A mapped service is not proof the problem fell nationwide, so it is not labelled solved. ';
   else t+='Open gap — no existing SaaS, government website, or community service is mapped for it yet; that empty space is the supply gap. ';
   sols.forEach(function(s){
     if(!s.based_on)return;
@@ -262,7 +262,7 @@ function showProblemPanel(p){
       +'Propose one in plain text on the notice.</p>';
   }
   var ex=p.existing_solutions||[];
-  if(ex.length)h+='<div class="biz"><h3 class="panel-h">Partially solved — services mapped</h3>'+ex.map(function(x){
+  if(ex.length)h+='<div class="biz"><h3 class="panel-h">'+(p.status||'Open gap')+' — services mapped</h3>'+ex.map(function(x){
     return '<p><a href="'+esc(x.url)+'" target="_blank" rel="noopener"><strong>'+esc(x.name)+'</strong></a> ('+esc(x.handler)+', '+esc(x.country)+') — '+esc(x.note)+'</p>'}).join('')+'</div>';
   if(p.business_idea){var b=p.business_idea;
     h+='<div class="biz"><h3 class="panel-h">Business idea — the supply gap</h3>'

@@ -382,5 +382,85 @@
   "gap": "Parents still lack one dated, per-school fee sheet they can plan against, so rumour fills the gap before reopening.",
   "customer": "Parents of day-secondary pupils planning before reopening; schools and education offices that publish the official fee structure.",
   "monetisation": "Per-school or education-office fee for publishing the dated fee sheet, parent alert subscription, or donor funding. The basic per-school fee sheet stays free."
+ },
+ {
+  "id": "opp-p49",
+  "problem": "prb-gb-waste-recycling-drop-off-001",
+  "problem_alias": "p49",
+  "gap": "Residents have no confirmed reopening date and must travel much further, with booking and capacity information scattered across county sites.",
+  "customer": "Households near Gloucester; the county council running the centres.",
+  "monetisation": "Council contract for the status service; basic finder stays free."
+ },
+ {
+  "id": "opp-p50",
+  "problem": "prb-ke-safety-road-safety-001",
+  "problem_alias": "p50",
+  "gap": "No reliable public map of the worst stretches or repair schedule, so drivers cannot plan safe routes or hold anyone to a fix date.",
+  "customer": "Drivers and transport operators on the corridor; the highways authority.",
+  "monetisation": "Highways-authority or operator association fee; driver view stays free."
+ },
+ {
+  "id": "opp-p51",
+  "problem": "prb-gh-water-and-power-drinking-water-001",
+  "problem_alias": "p51",
+  "gap": "No affordable, trusted nearby water point and no clear public timeline for the dam rehabilitation, so households depend on costly tanker water of uncertain source.",
+  "customer": "Bilpiela households buying tanker water; the city assembly and water utility.",
+  "monetisation": "Small listing fee for vetted tanker sellers; household board stays free."
+ },
+ {
+  "id": "opp-p52",
+  "problem": "prb-kg-work-market-stalls-001",
+  "problem_alias": "p52",
+  "gap": "Traders have no clear, written fee schedule they can plan around or a transparent way to transfer or rent a stall legally.",
+  "customer": "Kara-Suu container traders; the market administration.",
+  "monetisation": "Market administration fee; trader fee table stays free."
+ },
+ {
+  "id": "opp-p53",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "gap": "No shared view of which blocks are full, no resident permit scheme in this area, and slow handling of long-parked vehicles.",
+  "customer": "West Adams residents and shops; churches and schools with spare spaces.",
+  "monetisation": "Hourly shared-space commission; resident reporting stays free."
+ },
+ {
+  "id": "opp-p54",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "problem_alias": "p54",
+  "gap": "Fare changes are announced route by route with little advance notice, so commuters cannot compare the cheapest combination for their monthly trip.",
+  "customer": "Soweto-Johannesburg commuters planning a monthly budget.",
+  "monetisation": "Commuter subscription for fare-change alerts; fare table stays free."
+ },
+ {
+  "id": "opp-p55",
+  "problem": "prb-ug-waste-collection-missed-001",
+  "problem_alias": "p55",
+  "gap": "Residents do not have a simple public schedule showing which collector serves their village, on which day, and what to do when a pickup is missed.",
+  "customer": "Kampala households and the nine contracted collectors.",
+  "monetisation": "Collector/city contract per zone; resident calendar stays free."
+ },
+ {
+  "id": "opp-p56",
+  "problem": "prb-zm-water-and-power-water-supply-001",
+  "problem_alias": "p56",
+  "gap": "Residents cannot see which areas face shortages when, or report leaks and faulty meters in a way that shows repair progress.",
+  "customer": "Lusaka households; the water utility handling leak repairs.",
+  "monetisation": "Utility contract for leak-report handling; resident board stays free."
+ },
+ {
+  "id": "opp-p57",
+  "problem": "prb-pl-health-clinics-and-doctors-001",
+  "problem_alias": "p57",
+  "gap": "Patients in small towns have no early, plain-language notice of which clinics may close or where the nearest alternative specialist will be.",
+  "customer": "Small-town patients; county hospitals publishing clinic status.",
+  "monetisation": "Hospital/county fee; patient page stays free."
+ },
+ {
+  "id": "opp-p58",
+  "problem": "prb-lk-transport-public-transport-times-001",
+  "problem_alias": "p58",
+  "gap": "No dependable published timetable or capacity guarantee, so commuters must board overcrowded buses or miss school and clinic trips.",
+  "customer": "Samimale and Guardmore commuters; the Hatton bus depot.",
+  "monetisation": "Depot or provincial fee; passenger board stays free."
  }
 ]

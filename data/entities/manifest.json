@@ -1,15 +1,15 @@
 {
  "generated_from": "data/problems.json (published board view, unchanged)",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "counts": {
-  "countries": 25,
+  "countries": 30,
   "categories": 12,
-  "problems": 48,
-  "services": 53,
-  "solutions": 47,
-  "sources": 22,
-  "opportunities": 48,
-  "links": 135
+  "problems": 58,
+  "services": 78,
+  "solutions": 57,
+  "sources": 32,
+  "opportunities": 58,
+  "links": 184
  },
  "alias_to_id": {
   "p01": "prb-au-waste-which-bin-001",
@@ -59,7 +59,17 @@
   "p45": "prb-ng-documents-queues-and-appointments-001",
   "p46": "prb-ca-school-childcare-001",
   "p47": "prb-kr-school-school-fees-001",
-  "p48": "prb-ke-school-school-fees-001"
+  "p48": "prb-ke-school-school-fees-001",
+  "p49": "prb-gb-waste-recycling-drop-off-001",
+  "p50": "prb-ke-safety-road-safety-001",
+  "p51": "prb-gh-water-and-power-drinking-water-001",
+  "p52": "prb-kg-work-market-stalls-001",
+  "p53": "prb-us-transport-parking-001",
+  "p54": "prb-za-money-fees-and-charges-001",
+  "p55": "prb-ug-waste-collection-missed-001",
+  "p56": "prb-zm-water-and-power-water-supply-001",
+  "p57": "prb-pl-health-clinics-and-doctors-001",
+  "p58": "prb-lk-transport-public-transport-times-001"
  },
  "note": "Old aliases p01..p40 never change; entity ids are stable. Regenerate with: python3 tools/inbox.py migrate"
 }

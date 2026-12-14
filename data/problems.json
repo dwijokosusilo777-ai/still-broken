@@ -1,7 +1,7 @@
 {
  "name": "Still Broken — Everyday Problems Atlas",
  "license": "MIT",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "problems": [
   {
    "id": "p01",
@@ -81,6 +81,15 @@
      "note": "Official South Australian A–Z guide to which bin each confusing item goes in.",
      "status": "Proven",
      "checked": "2026-12-12"
+    },
+    {
+     "name": "TOwaste App and Waste Wizard (City of Toronto)",
+     "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/towaste-app/",
+     "handler": "Government",
+     "country": "Canada",
+     "note": "City app with a Waste Wizard search covering over 2,500 items, collection schedules and drop-off depot maps; most cities still leave sorting rules in static PDFs, so a searchable item-level answer is the supply gap.",
+     "status": "Proven",
+     "checked": "2026-12-14"
     }
    ],
    "feasibility": {
@@ -162,6 +171,24 @@
      "note": "Daily strategic food prices, including rice and chillies, collected across provinces.",
      "status": "Proven",
      "checked": "2026-12-12"
+    },
+    {
+     "name": "Esoko",
+     "url": "https://www.esoko.com",
+     "handler": "Private",
+     "country": "Global",
+     "note": "Esoko distributes daily commodity prices from markets across Africa plus weather and crop advisories by mobile channels. Farmer-facing market price messaging at scale is a gap in the gap countries.",
+     "status": "Proven",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Panel Harga Pangan",
+     "url": "https://panelharga.badanpangan.go.id",
+     "handler": "Government",
+     "country": "Indonesia",
+     "note": "Panel Harga Pangan is Indonesia's National Food Agency dashboard of daily retail staple prices by province. Official daily consumer food price panels are missing in the gap countries.",
+     "status": "Proven",
+     "checked": "2026-12-14"
     }
    ],
    "feasibility": {
@@ -257,6 +284,15 @@
      "note": "Open-source real-time bus arrival information.",
      "status": "Proven",
      "checked": "2026-12-13"
+    },
+    {
+     "name": "Moovit",
+     "url": "https://moovitapp.com/",
+     "handler": "Private",
+     "country": "Global",
+     "note": "Multi-country public transport guide with routes, timetables and live guidance across 112+ countries; many cities still lack one trusted real-time planner covering all operators.",
+     "status": "Proven",
+     "checked": "2026-12-14"
     }
    ],
    "feasibility": {
@@ -728,7 +764,17 @@
    "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
-   "existing_solutions": [],
+   "existing_solutions": [
+    {
+     "name": "Flywire",
+     "url": "https://www.flywire.com/industries/education/solution/accept-pay",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Flywire lets students and families pay education fees in local currencies across many countries, with real-time tracking and posting to the student record. Local schools in the gap countries rarely offer such transparent cross-border fee payment with tracking for families.",
+     "status": "Proven",
+     "checked": "2026-12-14"
+    }
+   ],
    "feasibility": {
     "capital": "Near-zero",
     "capital_note": "A dated fee sheet per school can start as a photographed, archived page.",
@@ -932,7 +978,7 @@
    "existing": "Phone hotlines, council visits.",
    "gap": "No map of who owns which light, pole by pole.",
    "idea": "Pole-number lookup: owner, report link, last repair date.",
-   "status": "Partially solved",
+   "status": "Open gap",
    "source": "",
    "solutions": [
     {
@@ -1027,7 +1073,17 @@
    "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
-   "existing_solutions": [],
+   "existing_solutions": [
+    {
+     "name": "Pradhan Mantri Ujjwala Yojana",
+     "url": "https://www.pmuy.gov.in/",
+     "handler": "Government",
+     "country": "India",
+     "note": "Pradhan Mantri Ujjwala Yojana is India's government scheme giving deposit-free LPG connections to women in poor households. National clean-cooking connection programmes of this scale are a gap in the gap countries.",
+     "status": "Proven",
+     "checked": "2026-12-14"
+    }
+   ],
    "feasibility": {
     "capital": "Near-zero",
     "capital_note": "A weekly photo-verified dealer price board can start on messaging tools.",
@@ -1102,6 +1158,15 @@
      "note": "Live train running status that works with patchy connectivity.",
      "status": "Proven",
      "checked": "2026-12-13"
+    },
+    {
+     "name": "BVG Fahrinfo",
+     "url": "https://www.bvg.de/en/connections",
+     "handler": "Government",
+     "country": "Germany",
+     "note": "Berlin transport authority connection search with routes, stops, network maps and disruption and construction news; real-time disruption-aware planning is missing in many city networks.",
+     "status": "Proven",
+     "checked": "2026-12-14"
     }
    ],
    "feasibility": {
@@ -1152,6 +1217,15 @@
      "note": "Plumbing repair with a price quote before work starts and a labour warranty.",
      "status": "Proven",
      "checked": "2026-12-12"
+    },
+    {
+     "name": "Airtasker",
+     "url": "https://www.airtasker.com",
+     "handler": "Private",
+     "country": "Global",
+     "note": "Airtasker lets people post a home task, compare offers and reviews from local tradespeople, and pay through the platform. Reviewed task marketplaces for home trades are a gap in the gap countries.",
+     "status": "Proven",
+     "checked": "2026-12-14"
     }
    ],
    "feasibility": {
@@ -1256,7 +1330,7 @@
    "existing": "City crews after complaints.",
    "gap": "No pre-season checklist showing which drains were cleared, when.",
    "idea": "Ward drain map with cleared date + photo, updated before monsoon.",
-   "status": "Partially solved",
+   "status": "Open gap",
    "source": "",
    "solutions": [
     {
@@ -1353,6 +1427,15 @@
      "note": "The official transport authority that organises Lima and Callao's integrated transport system. Partial: no general tool yet to identify a route from an unsigned stop.",
      "status": "Proven",
      "checked": "2026-12-12"
+    },
+    {
+     "name": "Rome2Rio",
+     "url": "https://www.rome2rio.com/about/rome2rio-app/",
+     "handler": "Private",
+     "country": "Global",
+     "note": "Multimodal route search comparing train, bus, ferry, flight and driving legs with schedules and fare estimates worldwide; cross-border door-to-door planning is still fragmented for most travellers.",
+     "status": "Proven",
+     "checked": "2026-12-14"
     }
    ],
    "feasibility": {
@@ -1613,6 +1696,15 @@
      "note": "Official childcare finder and guidance.",
      "status": "Proven",
      "checked": "2026-12-13"
+    },
+    {
+     "name": "Brightwheel",
+     "url": "https://mybrightwheel.com/crm-and-enrollment-forecasting/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Brightwheel is childcare management software covering enrolment, waitlists, billing, attendance and parent messaging. Affordable all-in-one tools for small childcare centres are still uncommon in many countries.",
+     "status": "Proven",
+     "checked": "2026-12-14"
     }
    ],
    "feasibility": {
@@ -2012,7 +2104,26 @@
    "votes_disagree": 0,
    "source_media": null,
    "news_verified": false,
-   "existing_solutions": [],
+   "existing_solutions": [
+    {
+     "name": "Motability",
+     "url": "https://www.motability.co.uk/",
+     "handler": "Community",
+     "country": "United Kingdom",
+     "note": "Motability lets people use a qualifying mobility allowance to lease a new vehicle with insurance, servicing and breakdown cover included. No equivalent allowance-to-lease scheme with adaptations and all-inclusive cover is widely available in the gap countries.",
+     "status": "Proven",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Wheelmap",
+     "url": "https://news.wheelmap.org/en/FAQ/",
+     "handler": "Community",
+     "country": "Germany",
+     "note": "Wheelmap is a community map from Germany where anyone can find and rate wheelchair-accessible places and toilets with a simple traffic-light system. Coverage outside well-mapped areas is still thin, so many cities lack reliable accessibility data for everyday trips.",
+     "status": "Proven",
+     "checked": "2026-12-14"
+    }
+   ],
    "feasibility": {
     "capital": "Small",
     "capital_note": "A size-first local board with condition photos; repair and lending add a workshop.",
@@ -2180,6 +2291,15 @@
      "note": "Free nonprofit learning in 50+ languages. Partial: self-study, not a live tutor in your language.",
      "status": "Proven",
      "checked": "2026-12-12"
+    },
+    {
+     "name": "Prodigy Education",
+     "url": "https://www.prodigygame.com/main-en/teachers",
+     "handler": "Private",
+     "country": "Canada",
+     "note": "Prodigy Education provides free game-based maths and English practice for grades 1-8, with teacher assignments, assessments and progress reports. Curriculum-aligned, game-based homework practice that is free for teachers is still limited in the gap countries.",
+     "status": "Proven",
+     "checked": "2026-12-14"
     }
    ],
    "feasibility": {
@@ -2357,6 +2477,15 @@
      "note": "Bike-taxi and auto-rickshaw booking.",
      "status": "Proven",
      "checked": "2026-12-13"
+    },
+    {
+     "name": "TomTom Traffic",
+     "url": "https://www.tomtom.com/",
+     "handler": "Private",
+     "country": "Global",
+     "note": "Real-time traffic incidents service reporting congestion, closures, roadworks and delay length across dozens of countries for navigation rerouting; live incident data is thin outside major road networks.",
+     "status": "Proven",
+     "checked": "2026-12-14"
     }
    ],
    "feasibility": {
@@ -2847,7 +2976,17 @@
     "tier": 1
    },
    "news_verified": true,
-   "existing_solutions": [],
+   "existing_solutions": [
+    {
+     "name": "Home Affairs South Africa",
+     "url": "https://www.dha.gov.za/",
+     "handler": "Government",
+     "country": "South Africa",
+     "note": "Identity, passport and civic services.",
+     "status": "Proven",
+     "checked": "2026-12-13"
+    }
+   ],
    "feasibility": {
     "capital": "Medium",
     "capital_note": "Application, payment, status, and biometric steps in one official flow.",
@@ -3016,7 +3155,17 @@
     "tier": 2
    },
    "news_verified": true,
-   "existing_solutions": [],
+   "existing_solutions": [
+    {
+     "name": "Edstart",
+     "url": "https://edstart.com.au/",
+     "handler": "Private",
+     "country": "Australia",
+     "note": "School-fee payment plans.",
+     "status": "Proven",
+     "checked": "2026-12-13"
+    }
+   ],
    "feasibility": {
     "capital": "Near-zero",
     "capital_note": "A dated fee sheet per school each term, archived so changes are visible.",
@@ -3025,6 +3174,654 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Publish the school's own figures with dates; an alleged rise must never be stated as confirmed.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   }
+  },
+  {
+   "id": "p49",
+   "title": "Where do I take my recycling while our local centre stays closed?",
+   "place": "Hempsted, Gloucester",
+   "country": "United Kingdom",
+   "category": "Waste",
+   "who": "Households near Gloucester who use the Hempsted household recycling centre",
+   "frequency": "Whenever bulky or non-kerbside waste needs dropping off",
+   "evidence": "According to Greatest Hits Radio Gloucestershire via Hello Rayo (2026-12-12), Hempsted Recycling Centre on the outskirts of Gloucester has been closed since August, leaving nearby people facing a 12-mile trip to their nearest household recycling facility; a planned 12 December reopening was put on hold because of problems with third-party waste compactors, and existing bookings were to be honoured at other county centres.",
+   "existing": "Other Gloucestershire household recycling centres at Wingmoor Farm, Pyke Quarry, Oak Quarry and Fosse Cross honour existing Hempsted bookings.",
+   "gap": "Residents have no confirmed reopening date and must travel much further, with booking and capacity information scattered across county sites.",
+   "idea": "A live drop-off finder showing each centre's open/closed status, booking slots, accepted items and the nearest alternative with real travel distance, updated by the council.",
+   "status": "Partially solved",
+   "source": "https://www.hellorayo.co.uk/greatest-hits/gloucestershire/news/hempsted-recycling-centre-closed",
+   "solutions": [
+    {
+     "text": "A live drop-off finder showing each centre's open/closed status, booking slots, accepted items and the nearest alternative with real travel distance, updated by the council.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Recycling drop-off",
+   "city": "",
+   "area": "Hempsted, Gloucester",
+   "related_problems": [
+    "p01",
+    "p36"
+   ],
+   "business_idea": {
+    "gap": "Residents have no confirmed reopening date and must travel much further, with booking and capacity information scattered across county sites.",
+    "customer": "Households near Gloucester; the county council running the centres.",
+    "monetisation": "Council contract for the status service; basic finder stays free."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "Greatest Hits Radio Gloucestershire (Hello Rayo)",
+    "title": "Hempsted Recycling Centre to reopen with eco-friendly upgrades",
+    "date": "2026-12-12",
+    "url": "https://www.hellorayo.co.uk/greatest-hits/gloucestershire/news/hempsted-recycling-centre-closed",
+    "tier": 2
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Planet Ark RecyclingNearYou",
+     "url": "https://recyclingnearyou.com.au/",
+     "handler": "Community",
+     "country": "Australia",
+     "note": "Australian directory of recycling and reuse drop-off points by item.",
+     "status": "Proven",
+     "checked": "2026-12-13"
+    },
+    {
+     "name": "TerraCycle public drop-off points",
+     "url": "https://www.terracycle.com/en-GB/about-terracycle/drop_off_locations",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Map of volunteer-run public drop-off points and brand-funded free recycling programmes for items kerbside services reject, such as wrappers and personal-care packaging; supply depends on brand sponsorship, so uncovered waste streams remain a gap.",
+     "status": "Proven",
+     "checked": "2026-12-14"
+    },
+    {
+     "name": "Re-turn (Ireland Deposit Return Scheme)",
+     "url": "https://re-turn.ie/consumer/#barcodeChecker",
+     "handler": "Private",
+     "country": "Ireland",
+     "note": "Nationwide deposit return scheme with reverse vending machines and manual take-back at participating shops, plus a barcode checker for eligible containers; places without deposit return rely on kerbside bins and get lower, dirtier returns.",
+     "status": "Proven",
+     "checked": "2026-12-14"
+    }
+   ],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "A status page fed by council centre data and booking slots.",
+    "technical": "No-code",
+    "payer": "Institutions",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Publish only council-confirmed status and dates.",
+    "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   }
+  },
+  {
+   "id": "p50",
+   "title": "How do I drive this highway without wrecking my tyres on potholes?",
+   "place": "Kisumu-Busia highway",
+   "country": "Kenya",
+   "category": "Safety",
+   "who": "Drivers, bus operators and traders using the Kisumu-Busia highway in western Kenya",
+   "frequency": "Every trip, worse at night and in the rainy season",
+   "evidence": "According to People Daily (2025-11-17), the 112-kilometre Kisumu-Busia highway has deep potholes and crumbling edges on nearly every stretch, with the Yala-Ugunja segment described by drivers as an obstacle course; occasional patch-ups wash away each rainy season, and travellers reported blown tyres, stranded buses and near-misses.",
+   "existing": "Occasional patch-up repairs by the highways authority and a planned multinational expressway that is still at planning stage.",
+   "gap": "No reliable public map of the worst stretches or repair schedule, so drivers cannot plan safe routes or hold anyone to a fix date.",
+   "idea": "A crowd-reported pothole map for the corridor with photo, location and date, plus a public repair-status board per segment that transport operators can check before travelling.",
+   "status": "Partially solved",
+   "source": "https://peopledaily.digital/news/kenha-blamed-for-neglect-as-potholes-turn-kisumu-busia-road-into-a-nightmare",
+   "solutions": [
+    {
+     "text": "A crowd-reported pothole map for the corridor with photo, location and date, plus a public repair-status board per segment that transport operators can check before travelling.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Road safety",
+   "city": "",
+   "area": "Kisumu-Busia highway",
+   "related_problems": [
+    "p14"
+   ],
+   "business_idea": {
+    "gap": "No reliable public map of the worst stretches or repair schedule, so drivers cannot plan safe routes or hold anyone to a fix date.",
+    "customer": "Drivers and transport operators on the corridor; the highways authority.",
+    "monetisation": "Highways-authority or operator association fee; driver view stays free."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "People Daily",
+    "title": "KeNHA blamed for neglect as potholes turn Kisumu–Busia Road into a nightmare",
+    "date": "2025-11-17",
+    "url": "https://peopledaily.digital/news/kenha-blamed-for-neglect-as-potholes-turn-kisumu-busia-road-into-a-nightmare",
+    "tier": 1
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "SafeBoda",
+     "url": "https://www.safeboda.com/",
+     "handler": "Private",
+     "country": "Kenya",
+     "note": "Motorcycle taxi app with trained riders and helmets.",
+     "status": "Proven",
+     "checked": "2026-12-13"
+    },
+    {
+     "name": "Brake, the road safety charity",
+     "url": "https://www.brake.org.uk/about-brake",
+     "handler": "Community",
+     "country": "United Kingdom",
+     "note": "UK charity campaigning for safer streets, running Road Safety Week and supporting road crash victims and bereaved families; dedicated victim support and national campaigns are missing in many countries.",
+     "status": "Proven",
+     "checked": "2026-12-14"
+    }
+   ],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "Crowd reports plus a segment repair board; field checking is the cost.",
+    "technical": "Low-code",
+    "payer": "Institutions",
+    "regulatory_risk": "Medium",
+    "regulatory_note": "Reports must be dated and located; no blame claims beyond the source.",
+    "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   }
+  },
+  {
+   "id": "p51",
+   "title": "Where do we get drinking water now that our dam has dried up?",
+   "place": "Bilpiela, Tamale",
+   "country": "Ghana",
+   "category": "Water & Power",
+   "who": "Residents of Bilpiela and surrounding communities in Tamale, especially women and schoolchildren who fetch water",
+   "frequency": "Daily, hardest in the dry season",
+   "evidence": "According to Ghanamma.com (2026-12-14), Bilpiela's only dam has completely dried up, worsening Tamale's persistent water crisis; residents said they pay GH¢30 to GH¢40 a day buying water from tanker operators, some walk long distances to fetch water, and a student said she sometimes arrives late at school because of the morning water search.",
+   "existing": "Private tanker operators selling water, and a planned Tamale Urban Resilience Project meant to rehabilitate the Bilpiela and other dams, which residents said had seen little progress locally.",
+   "gap": "No affordable, trusted nearby water point and no clear public timeline for the dam rehabilitation, so households depend on costly tanker water of uncertain source.",
+   "idea": "A community water-point board listing working public taps and vetted tanker sellers with prices per container, plus SMS alerts when a public supply point is refilled.",
+   "status": "Open gap",
+   "source": "https://www.ghanamma.com/2026/12/14/nr-residents-call-for-govt-intervention-as-dams-dry-up/",
+   "solutions": [
+    {
+     "text": "A community water-point board listing working public taps and vetted tanker sellers with prices per container, plus SMS alerts when a public supply point is refilled.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Drinking water",
+   "city": "",
+   "area": "Bilpiela, Tamale",
+   "related_problems": [
+    "p05",
+    "p26"
+   ],
+   "business_idea": {
+    "gap": "No affordable, trusted nearby water point and no clear public timeline for the dam rehabilitation, so households depend on costly tanker water of uncertain source.",
+    "customer": "Bilpiela households buying tanker water; the city assembly and water utility.",
+    "monetisation": "Small listing fee for vetted tanker sellers; household board stays free."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "Ghanamma.com",
+    "title": "NR Residents Call For Govt Intervention As Dams Dry Up",
+    "date": "2026-12-14",
+    "url": "https://www.ghanamma.com/2026/12/14/nr-residents-call-for-govt-intervention-as-dams-dry-up/",
+    "tier": 2
+   },
+   "news_verified": true,
+   "existing_solutions": [],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "SMS/USSD board of water points and prices; needs local verification visits.",
+    "technical": "Low-code",
+    "payer": "Mixed",
+    "regulatory_risk": "Medium",
+    "regulatory_note": "Water quality must not be claimed without testing.",
+    "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   }
+  },
+  {
+   "id": "p52",
+   "title": "Can I still afford my market stall if the fees double?",
+   "place": "Kara-Suu market",
+   "country": "Kyrgyzstan",
+   "category": "Work",
+   "who": "Traders selling from containers at the Kara-Suu (Turatali) market",
+   "frequency": "Every rent period",
+   "evidence": "According to Open.kg (2026-11-18), Kara-Suu market sellers protested new conditions including higher land and container maintenance charges - owners of 20-ton containers who paid about 4,000 soms would pay 8,973 soms - a new fee for second-floor containers, and a ban on renting out containers, which traders said made their work nearly impossible.",
+   "existing": "A state-managed market with plans announced for a modern trading complex, and traders who own or rent container stalls.",
+   "gap": "Traders have no clear, written fee schedule they can plan around or a transparent way to transfer or rent a stall legally.",
+   "idea": "A published stall-fee calculator and registry for the market showing every charge per container type, payment receipts, and a legal stall-transfer listing so traders can plan or exit fairly.",
+   "status": "Open gap",
+   "source": "https://open.kg/en/news/economy/139065-nas-ostavljajut-ni-s-chem-torgovcy-rynka-v-kara-suu-vyshli-na-miting.html",
+   "solutions": [
+    {
+     "text": "A published stall-fee calculator and registry for the market showing every charge per container type, payment receipts, and a legal stall-transfer listing so traders can plan or exit fairly.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Market stalls",
+   "city": "",
+   "area": "Kara-Suu market",
+   "related_problems": [
+    "p27",
+    "p34"
+   ],
+   "business_idea": {
+    "gap": "Traders have no clear, written fee schedule they can plan around or a transparent way to transfer or rent a stall legally.",
+    "customer": "Kara-Suu container traders; the market administration.",
+    "monetisation": "Market administration fee; trader fee table stays free."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "Open.kg",
+    "title": "\"They Leave Us with Nothing\". Market Traders in Kara-Suu Held a Rally",
+    "date": "2026-11-18",
+    "url": "https://open.kg/en/news/economy/139065-nas-ostavljajut-ni-s-chem-torgovcy-rynka-v-kara-suu-vyshli-na-miting.html",
+    "tier": 2
+   },
+   "news_verified": true,
+   "existing_solutions": [],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "A published fee table and receipt registry for one market.",
+    "technical": "No-code",
+    "payer": "Institutions",
+    "regulatory_risk": "Medium",
+    "regulatory_note": "Fees shown must be the market's own written schedule.",
+    "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   }
+  },
+  {
+   "id": "p53",
+   "title": "Where can I park near my home or shop without circling for half an hour?",
+   "place": "West Adams, Los Angeles",
+   "country": "United States",
+   "category": "Transport",
+   "who": "Residents, customers and small business owners around West Adams Boulevard in Los Angeles",
+   "frequency": "Daily, hardest at weekends and school drop-off times",
+   "evidence": "According to AfroLA (2026-09-23), West Adams business owners said customers take about half an hour and circle the block five to six times to find parking, sometimes leaving or parking in red zones and getting tickets; residents, customers, employees, churchgoers and school parents compete for the same unmetered curb space, and some vehicles stay parked for months.",
+   "existing": "Free unmetered street parking, a 72-hour limit enforced on complaint, and preferential parking districts elsewhere in Los Angeles that require petitions and council approval.",
+   "gap": "No shared view of which blocks are full, no resident permit scheme in this area, and slow handling of long-parked vehicles.",
+   "idea": "A block-level parking board where residents and shops report long-parked cars and see permit-district progress, paired with shared off-street spaces rented by the hour from churches and schools.",
+   "status": "Partially solved",
+   "source": "https://afrolanews.org/2026/09/west-adams-parking-shortage-businesses/",
+   "solutions": [
+    {
+     "text": "A block-level parking board where residents and shops report long-parked cars and see permit-district progress, paired with shared off-street spaces rented by the hour from churches and schools.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Parking",
+   "city": "",
+   "area": "West Adams, Los Angeles",
+   "related_problems": [],
+   "business_idea": {
+    "gap": "No shared view of which blocks are full, no resident permit scheme in this area, and slow handling of long-parked vehicles.",
+    "customer": "West Adams residents and shops; churches and schools with spare spaces.",
+    "monetisation": "Hourly shared-space commission; resident reporting stays free."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "AfroLA",
+    "title": "West Adams business owners say a parking shortage is costing them customers",
+    "date": "2026-09-23",
+    "url": "https://afrolanews.org/2026/09/west-adams-parking-shortage-businesses/",
+    "tier": 2
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Parkopedia",
+     "url": "https://www.parkopedia.com/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Parking locator with prices and opening hours.",
+     "status": "Proven",
+     "checked": "2026-12-13"
+    },
+    {
+     "name": "SpotHero",
+     "url": "https://spothero.com/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Reserve and prepay parking spaces.",
+     "status": "Proven",
+     "checked": "2026-12-13"
+    },
+    {
+     "name": "ParkMobile",
+     "url": "https://parkmobile.io/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "App and web service to find, reserve and pay for street, garage, airport and event parking across hundreds of North American cities; advance reservable parking remains scarce elsewhere.",
+     "status": "Proven",
+     "checked": "2026-12-14"
+    }
+   ],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "Block reporting plus shared off-street space listings.",
+    "technical": "Low-code",
+    "payer": "Mixed",
+    "regulatory_risk": "Medium",
+    "regulatory_note": "Permit rules and towing stay with the city; no vigilante reporting.",
+    "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   }
+  },
+  {
+   "id": "p54",
+   "title": "How do I budget for work when my bus and taxi fares keep rising?",
+   "place": "Soweto to Johannesburg commute",
+   "country": "South Africa",
+   "category": "Money",
+   "who": "Daily bus and minibus taxi commuters between Soweto and Johannesburg",
+   "frequency": "Every working day",
+   "evidence": "According to Sowetan (2026-05-22), bus operator Putco announced a 10% fare increase from 1 June, adding up to R43 a week or about R171 a month for some monthly commuters, while minibus taxi affiliates were advised to raise short-distance fares by R3 to R6 and long-distance fares by R10 to R30; commuters said they already spend over R1,375 a month and would have to rework household budgets.",
+   "existing": "Weekly and monthly bus coupons, minibus taxis on set routes, and some subsidised services that said they would not raise fares mid-year.",
+   "gap": "Fare changes are announced route by route with little advance notice, so commuters cannot compare the cheapest combination for their monthly trip.",
+   "idea": "A commuter fare tracker listing current bus and taxi fares per route with change dates, plus a monthly cost calculator that flags cheaper weekly or monthly options.",
+   "status": "Partially solved",
+   "source": "https://www.sowetan.co.za/news/2026-05-22-commuters-dread-higher-travel-costs-as-putco-fare-hike-set-to-take-effect/",
+   "solutions": [
+    {
+     "text": "A commuter fare tracker listing current bus and taxi fares per route with change dates, plus a monthly cost calculator that flags cheaper weekly or monthly options.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Fees & charges",
+   "city": "",
+   "area": "Soweto to Johannesburg commute",
+   "related_problems": [
+    "p03"
+   ],
+   "business_idea": {
+    "gap": "Fare changes are announced route by route with little advance notice, so commuters cannot compare the cheapest combination for their monthly trip.",
+    "customer": "Soweto-Johannesburg commuters planning a monthly budget.",
+    "monetisation": "Commuter subscription for fare-change alerts; fare table stays free."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "Sowetan",
+    "title": "Commuters dread higher travel costs as Putco fare hike set to take effect",
+    "date": "2026-05-22",
+    "url": "https://www.sowetan.co.za/news/2026-05-22-commuters-dread-higher-travel-costs-as-putco-fare-hike-set-to-take-effect/",
+    "tier": 1
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "TymeBank South Africa",
+     "url": "https://www.tymebank.co.za/",
+     "handler": "Private",
+     "country": "South Africa",
+     "note": "Digital bank.",
+     "status": "Proven",
+     "checked": "2026-12-13"
+    }
+   ],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "Route fare table with change dates and a monthly calculator.",
+    "technical": "No-code",
+    "payer": "Users",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Fares dated per route; associations confirm changes.",
+    "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   }
+  },
+  {
+   "id": "p55",
+   "title": "When will the garbage truck actually come to my village?",
+   "place": "Kampala citywide",
+   "country": "Uganda",
+   "category": "Waste",
+   "who": "Households and businesses across Kampala's 857 villages",
+   "frequency": "Daily waste generation, collection on scheduled days",
+   "evidence": "According to Kampala Post (2026-08-14), Kampala generates between 2,000 and 2,500 tonnes of garbage daily, overwhelming existing municipal infrastructure; the city authority contracted nine private collectors, introduced a bring-to-truck system requiring residents to hand sorted waste to scheduled trucks, and set standard fees per 50-kilogramme bag.",
+   "existing": "Nine contracted private waste collectors assigned to city zones, city authority trucks, and standardised per-bag disposal fees.",
+   "gap": "Residents do not have a simple public schedule showing which collector serves their village, on which day, and what to do when a pickup is missed.",
+   "idea": "A village-level collection calendar by SMS and web showing collector, day, fee and a missed-pickup report button that the collector must close out.",
+   "status": "Open gap",
+   "source": "https://kampalapost.com/articles/kcca-unveils-waste-management-strategy-to-clean-up-kampala",
+   "solutions": [
+    {
+     "text": "A village-level collection calendar by SMS and web showing collector, day, fee and a missed-pickup report button that the collector must close out.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Collection missed",
+   "city": "",
+   "area": "Kampala citywide",
+   "related_problems": [
+    "p04"
+   ],
+   "business_idea": {
+    "gap": "Residents do not have a simple public schedule showing which collector serves their village, on which day, and what to do when a pickup is missed.",
+    "customer": "Kampala households and the nine contracted collectors.",
+    "monetisation": "Collector/city contract per zone; resident calendar stays free."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "Kampala Post",
+    "title": "KCCA Unveils Waste Management Strategy to Clean Up Kampala",
+    "date": "2026-08-14",
+    "url": "https://kampalapost.com/articles/kcca-unveils-waste-management-strategy-to-clean-up-kampala",
+    "tier": 2
+   },
+   "news_verified": true,
+   "existing_solutions": [],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "Village collection calendar by SMS/web with missed-pickup closure.",
+    "technical": "Low-code",
+    "payer": "Institutions",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Collector assignments and fees from the city authority.",
+    "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   }
+  },
+  {
+   "id": "p56",
+   "title": "Why is there not enough tap water for our neighbourhood?",
+   "place": "Lusaka",
+   "country": "Zambia",
+   "category": "Water & Power",
+   "who": "Households in Lusaka relying on the city water utility",
+   "frequency": "Daily",
+   "evidence": "According to Zambia 24 (2026-11-19), Lusaka Province faces a daily water deficit of about 195 million litres, needing roughly 480 million litres a day against production capacity of about 285 million litres; the utility and minister also raised losses from leakages, illegal connections and inaccurate metering.",
+   "existing": "The Lusaka Water Supply and Sanitation Company network, plus government interest in rainwater harvesting and storage sites.",
+   "gap": "Residents cannot see which areas face shortages when, or report leaks and faulty meters in a way that shows repair progress.",
+   "idea": "A neighbourhood water board showing planned supply interruptions, reported leaks with repair status, and rainwater storage options for compounds.",
+   "status": "Open gap",
+   "source": "https://zambia24.com/2026/11/19/water-demand-outstrips-lusakas-supply-capacity/",
+   "solutions": [
+    {
+     "text": "A neighbourhood water board showing planned supply interruptions, reported leaks with repair status, and rainwater storage options for compounds.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Water supply",
+   "city": "",
+   "area": "Lusaka",
+   "related_problems": [
+    "p26"
+   ],
+   "business_idea": {
+    "gap": "Residents cannot see which areas face shortages when, or report leaks and faulty meters in a way that shows repair progress.",
+    "customer": "Lusaka households; the water utility handling leak repairs.",
+    "monetisation": "Utility contract for leak-report handling; resident board stays free."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "Zambia 24",
+    "title": "Water Demand Outstrips Lusakas Supply Capacity",
+    "date": "2026-11-19",
+    "url": "https://zambia24.com/2026/11/19/water-demand-outstrips-lusakas-supply-capacity/",
+    "tier": 2
+   },
+   "news_verified": true,
+   "existing_solutions": [],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "Interruption board plus leak reporting with repair status.",
+    "technical": "Low-code",
+    "payer": "Institutions",
+    "regulatory_risk": "Medium",
+    "regulatory_note": "Supply data must come from the utility, not rumour.",
+    "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   }
+  },
+  {
+   "id": "p57",
+   "title": "Will there still be a doctor at our county clinic?",
+   "place": "Aleksandrów Kujawski and other county towns",
+   "country": "Poland",
+   "category": "Health",
+   "who": "Patients in smaller Polish towns who rely on county hospital clinics and wards",
+   "frequency": "Whenever they need a specialist clinic or ward care close to home",
+   "evidence": "According to PolishNews.us reporting the Polish Press Agency (2026-11-30), county hospitals were expected to lose part of their staff under rules limiting doctors working at several facilities, risking ward and clinic closures; in Aleksandrów Kujawski commuting doctors made up 50% to 60% of specialist clinic and on-call staffing, directors were already receiving contract termination notices, and doctor density outside metropolitan areas was far lower.",
+   "existing": "County hospitals staffed partly by doctors commuting from larger facilities, and a national health fund contracting system.",
+   "gap": "Patients in small towns have no early, plain-language notice of which clinics may close or where the nearest alternative specialist will be.",
+   "idea": "A county clinic watch page listing staffing risks, clinic hours and nearest alternatives per specialty, updated by hospitals so patients can plan travel early.",
+   "status": "Open gap",
+   "source": "https://polishnews.us/poland-county-hospitals-may-lose-doctors-new-rules/",
+   "solutions": [
+    {
+     "text": "A county clinic watch page listing staffing risks, clinic hours and nearest alternatives per specialty, updated by hospitals so patients can plan travel early.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Clinics & doctors",
+   "city": "",
+   "area": "Aleksandrów Kujawski and other county towns",
+   "related_problems": [
+    "p09",
+    "p22"
+   ],
+   "business_idea": {
+    "gap": "Patients in small towns have no early, plain-language notice of which clinics may close or where the nearest alternative specialist will be.",
+    "customer": "Small-town patients; county hospitals publishing clinic status.",
+    "monetisation": "Hospital/county fee; patient page stays free."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "PolishNews.us (Polish Press Agency)",
+    "title": "County Hospitals in Poland May Lose Doctors Over New Rules",
+    "date": "2026-11-30",
+    "url": "https://polishnews.us/poland-county-hospitals-may-lose-doctors-new-rules/",
+    "tier": 2
+   },
+   "news_verified": true,
+   "existing_solutions": [],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "Clinic staffing-risk and alternatives page updated by hospitals.",
+    "technical": "No-code",
+    "payer": "Institutions",
+    "regulatory_risk": "Medium",
+    "regulatory_note": "Staffing risk stated as reported, never as confirmed closure.",
+    "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   }
+  },
+  {
+   "id": "p58",
+   "title": "How do I get to school or the clinic when the only bus is dangerously full?",
+   "place": "Samimale and Guardmore, Nuwara Eliya",
+   "country": "Sri Lanka",
+   "category": "Transport",
+   "who": "Schoolchildren, patients and other commuters in Samimale and Guardmore in Nuwara Eliya district",
+   "frequency": "Daily trips to school, work and hospital clinics",
+   "evidence": "According to NewsLanka (2026-11-26), private buses in Samimale and Guardmore operate severely overcrowded with passengers hanging from footboards because state SLTB buses do not run regularly on these routes; residents said this affects schoolchildren, patients and pregnant mothers travelling to clinics in Maskeliya and Dickoya, and asked the Hatton depot to deploy at least two buses.",
+   "existing": "Private buses on the routes and the state-run Sri Lanka Transport Board, whose buses residents said do not operate regularly there.",
+   "gap": "No dependable published timetable or capacity guarantee, so commuters must board overcrowded buses or miss school and clinic trips.",
+   "idea": "A route board showing scheduled state and private bus times, live fullness reports from passengers, and a public request log for extra buses on overcrowded routes.",
+   "status": "Open gap",
+   "source": "https://newslanka.lk/en/news/samimale-guardmore-bus-risks",
+   "solutions": [
+    {
+     "text": "A route board showing scheduled state and private bus times, live fullness reports from passengers, and a public request log for extra buses on overcrowded routes.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Public transport times",
+   "city": "",
+   "area": "Samimale and Guardmore, Nuwara Eliya",
+   "related_problems": [
+    "p03",
+    "p21"
+   ],
+   "business_idea": {
+    "gap": "No dependable published timetable or capacity guarantee, so commuters must board overcrowded buses or miss school and clinic trips.",
+    "customer": "Samimale and Guardmore commuters; the Hatton bus depot.",
+    "monetisation": "Depot or provincial fee; passenger board stays free."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "NewsLanka",
+    "title": "Passengers risk lives on overcrowded buses in Nuwara Eliya",
+    "date": "2026-11-26",
+    "url": "https://newslanka.lk/en/news/samimale-guardmore-bus-risks",
+    "tier": 2
+   },
+   "news_verified": true,
+   "existing_solutions": [],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "Route timetable plus passenger fullness reports and request log.",
+    "technical": "No-code",
+    "payer": "Institutions",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Fullness reports are passenger observations, labelled as such.",
+    "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
    }
   }
  ],

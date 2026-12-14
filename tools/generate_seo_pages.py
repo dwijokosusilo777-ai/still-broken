@@ -99,13 +99,23 @@ FEASIBILITY_DISCLAIMER = (
     "or a promise of success. " + CAPITAL_BANDS)
 
 
+def _local_service(p):
+    for x in p.get("existing_solutions") or []:
+        c = str(x.get("country") or "")
+        if (c == p["country"] or c.startswith(p["country"] + " ")
+                or c == "Global" or c.startswith("Global")):
+            return True
+    return False
+
+
 def label_of(p):
     """Solved only with nationwide coverage AND verified proof the problem
-    fell (solved_proof). A mapped service alone is Partially solved."""
+    fell (solved_proof). Partially solved needs a mapped service operating
+    in this country (or Global); a foreign example alone stays Open gap."""
     proof = p.get("solved_proof") or {}
-    if p.get("existing_solutions") and proof.get("url") and proof.get("text"):
+    if _local_service(p) and proof.get("url") and proof.get("text"):
         return "Solved"
-    return "Partially solved" if p.get("existing_solutions") else "Open gap"
+    return "Partially solved" if _local_service(p) else "Open gap"
 
 
 class Site:
@@ -131,8 +141,8 @@ class Site:
         for p in self.problems:
             self.by_country[p["country"]].append(p)
             self.by_category[p["category"]].append(p)
-        self.mapped = [p for p in self.problems if p.get("existing_solutions")]
-        self.gaps = [p for p in self.problems if not p.get("existing_solutions")]
+        self.mapped = [p for p in self.problems if label_of(p) != "Open gap"]
+        self.gaps = [p for p in self.problems if label_of(p) == "Open gap"]
         self.urls = []  # (path, priority) for the sitemap
 
     def problem_url(self, p):

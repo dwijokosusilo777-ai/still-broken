@@ -267,12 +267,16 @@ document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hide
 function build(problems) {
   var byCountry = {};
   problems.forEach(function (p) {
+    var local = (p.existing_solutions || []).some(function (x) {
+      var c = String(x.country || '');
+      return c === p.country || c.indexOf(p.country + ' ') === 0 ||
+        c === 'Global' || c.indexOf('Global') === 0; });
     var svc = (p.existing_solutions && p.existing_solutions[0])
       ? p.existing_solutions[0].name : '';
     (byCountry[p.country] = byCountry[p.country] || []).push({
       id: p.id, title: p.title, category: p.category, has: !!svc, service: svc,
-      label: (svc && p.solved_proof && p.solved_proof.url && p.solved_proof.text)
-        ? 'Solved' : svc ? 'Partially solved' : 'Open gap',
+      label: (local && p.solved_proof && p.solved_proof.url && p.solved_proof.text)
+        ? 'Solved' : local ? 'Partially solved' : 'Open gap',
       votesAgree: Math.max(0, typeof p.votes_agree === 'number' ? p.votes_agree : (p.votes || 0)),
       votesDisagree: Math.max(0, typeof p.votes_disagree === 'number' ? p.votes_disagree : 0)
     });

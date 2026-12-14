@@ -218,5 +218,105 @@
   "date": "2026-01-04",
   "url": "https://peopledaily.digital/news/ruto-allays-school-fees-increase-fears-ahead-of-reopening",
   "tier": 2
+ },
+ {
+  "id": "src-greatest-hits-radio-gloucestershire-hello-rayo-2026-12-12-p49",
+  "problem": "prb-gb-waste-recycling-drop-off-001",
+  "problem_alias": "p49",
+  "outlet": "Greatest Hits Radio Gloucestershire (Hello Rayo)",
+  "title": "Hempsted Recycling Centre to reopen with eco-friendly upgrades",
+  "date": "2026-12-12",
+  "url": "https://www.hellorayo.co.uk/greatest-hits/gloucestershire/news/hempsted-recycling-centre-closed",
+  "tier": 2
+ },
+ {
+  "id": "src-people-daily-2025-11-17-p50",
+  "problem": "prb-ke-safety-road-safety-001",
+  "problem_alias": "p50",
+  "outlet": "People Daily",
+  "title": "KeNHA blamed for neglect as potholes turn Kisumu–Busia Road into a nightmare",
+  "date": "2025-11-17",
+  "url": "https://peopledaily.digital/news/kenha-blamed-for-neglect-as-potholes-turn-kisumu-busia-road-into-a-nightmare",
+  "tier": 1
+ },
+ {
+  "id": "src-ghanamma-com-2026-12-14-p51",
+  "problem": "prb-gh-water-and-power-drinking-water-001",
+  "problem_alias": "p51",
+  "outlet": "Ghanamma.com",
+  "title": "NR Residents Call For Govt Intervention As Dams Dry Up",
+  "date": "2026-12-14",
+  "url": "https://www.ghanamma.com/2026/12/14/nr-residents-call-for-govt-intervention-as-dams-dry-up/",
+  "tier": 2
+ },
+ {
+  "id": "src-open-kg-2026-11-18-p52",
+  "problem": "prb-kg-work-market-stalls-001",
+  "problem_alias": "p52",
+  "outlet": "Open.kg",
+  "title": "\"They Leave Us with Nothing\". Market Traders in Kara-Suu Held a Rally",
+  "date": "2026-11-18",
+  "url": "https://open.kg/en/news/economy/139065-nas-ostavljajut-ni-s-chem-torgovcy-rynka-v-kara-suu-vyshli-na-miting.html",
+  "tier": 2
+ },
+ {
+  "id": "src-afrola-2026-09-23-p53",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "outlet": "AfroLA",
+  "title": "West Adams business owners say a parking shortage is costing them customers",
+  "date": "2026-09-23",
+  "url": "https://afrolanews.org/2026/09/west-adams-parking-shortage-businesses/",
+  "tier": 2
+ },
+ {
+  "id": "src-sowetan-2026-05-22-p54",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "problem_alias": "p54",
+  "outlet": "Sowetan",
+  "title": "Commuters dread higher travel costs as Putco fare hike set to take effect",
+  "date": "2026-05-22",
+  "url": "https://www.sowetan.co.za/news/2026-05-22-commuters-dread-higher-travel-costs-as-putco-fare-hike-set-to-take-effect/",
+  "tier": 1
+ },
+ {
+  "id": "src-kampala-post-2026-08-14-p55",
+  "problem": "prb-ug-waste-collection-missed-001",
+  "problem_alias": "p55",
+  "outlet": "Kampala Post",
+  "title": "KCCA Unveils Waste Management Strategy to Clean Up Kampala",
+  "date": "2026-08-14",
+  "url": "https://kampalapost.com/articles/kcca-unveils-waste-management-strategy-to-clean-up-kampala",
+  "tier": 2
+ },
+ {
+  "id": "src-zambia-24-2026-11-19-p56",
+  "problem": "prb-zm-water-and-power-water-supply-001",
+  "problem_alias": "p56",
+  "outlet": "Zambia 24",
+  "title": "Water Demand Outstrips Lusakas Supply Capacity",
+  "date": "2026-11-19",
+  "url": "https://zambia24.com/2026/11/19/water-demand-outstrips-lusakas-supply-capacity/",
+  "tier": 2
+ },
+ {
+  "id": "src-polishnews-us-polish-press-agency-2026-11-30-p57",
+  "problem": "prb-pl-health-clinics-and-doctors-001",
+  "problem_alias": "p57",
+  "outlet": "PolishNews.us (Polish Press Agency)",
+  "title": "County Hospitals in Poland May Lose Doctors Over New Rules",
+  "date": "2026-11-30",
+  "url": "https://polishnews.us/poland-county-hospitals-may-lose-doctors-new-rules/",
+  "tier": 2
+ },
+ {
+  "id": "src-newslanka-2026-11-26-p58",
+  "problem": "prb-lk-transport-public-transport-times-001",
+  "problem_alias": "p58",
+  "outlet": "NewsLanka",
+  "title": "Passengers risk lives on overcrowded buses in Nuwara Eliya",
+  "date": "2026-11-26",
+  "url": "https://newslanka.lk/en/news/samimale-guardmore-bus-risks",
+  "tier": 2
  }
 ]

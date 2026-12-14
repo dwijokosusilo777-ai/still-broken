@@ -28,6 +28,10 @@
   "name": "Germany"
  },
  {
+  "id": "GH",
+  "name": "Ghana"
+ },
+ {
   "id": "IN",
   "name": "India"
  },
@@ -42,6 +46,10 @@
  {
   "id": "KE",
   "name": "Kenya"
+ },
+ {
+  "id": "KG",
+  "name": "Kyrgyzstan"
  },
  {
   "id": "MX",
@@ -68,6 +76,10 @@
   "name": "Philippines"
  },
  {
+  "id": "PL",
+  "name": "Poland"
+ },
+ {
   "id": "SG",
   "name": "Singapore"
  },
@@ -88,6 +100,10 @@
   "name": "Thailand"
  },
  {
+  "id": "UG",
+  "name": "Uganda"
+ },
+ {
   "id": "GB",
   "name": "United Kingdom"
  },
@@ -98,5 +114,9 @@
  {
   "id": "VN",
   "name": "Vietnam"
+ },
+ {
+  "id": "ZM",
+  "name": "Zambia"
  }
 ]

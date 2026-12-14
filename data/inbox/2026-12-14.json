@@ -1,0 +1,2658 @@
+[
+ {
+  "inbox_id": "inb-2026-12-14-0d1e3c56",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "TOwaste App and Waste Wizard (City of Toronto)",
+   "url": "https://www.toronto.ca/services-payments/recycling-organics-garbage/towaste-app/",
+   "handler": "Government",
+   "country": "Canada",
+   "category": "Waste",
+   "subcategory": "Which bin",
+   "problem_title": "Residents do not know which bin an item belongs in",
+   "gap_countries": [
+    "United States",
+    "Australia"
+   ],
+   "note": "City app with a Waste Wizard search covering over 2,500 items, collection schedules and drop-off depot maps; most cities still leave sorting rules in static PDFs, so a searchable item-level answer is the supply gap. Official URL verified live 2026-12-15."
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p01"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-14-d63784ca",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "BSR Abfuhrkalender (Berlin collection calendar)",
+   "url": "https://www.bsr.de/abfuhrkalender",
+   "handler": "Government",
+   "country": "Germany",
+   "category": "Waste",
+   "subcategory": "Bin day & schedule",
+   "problem_title": "Households miss bin day because collection dates shift on holidays",
+   "gap_countries": [
+    "Netherlands",
+    "Poland"
+   ],
+   "note": "Address-exact online calendar for Berlin residual, organic and recyclables bins, with holiday changes already included and printable or downloadable dates; many municipalities publish only generic weekday rules, not per-address holiday-adjusted dates. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-f9bd03be",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [
+   "Global coverage, not a country — moderator checks the stated coverage"
+  ],
+  "entry": {
+   "kind": "service",
+   "name": "ShareWaste",
+   "url": "https://blog.sharewaste.com/faqs/",
+   "handler": "Community",
+   "country": "Global",
+   "category": "Waste",
+   "subcategory": "Recycling drop-off",
+   "problem_title": "Apartment residents have food scraps but nowhere to compost them",
+   "gap_countries": [
+    "Indonesia",
+    "Brazil"
+   ],
+   "note": "Volunteer-run global map and app connecting food-scrap donors with nearby compost hosts, community gardens and chicken keepers for arranged drop-offs; kerbside organics collection is absent in many dense neighbourhoods, leaving this peer network as the supply. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-4dde24bb",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "TerraCycle public drop-off points",
+   "url": "https://www.terracycle.com/en-GB/about-terracycle/drop_off_locations",
+   "handler": "Private",
+   "country": "United Kingdom",
+   "category": "Waste",
+   "subcategory": "Recycling drop-off",
+   "problem_title": "Hard-to-recycle packaging has no local recycling route",
+   "gap_countries": [
+    "United States",
+    "France"
+   ],
+   "note": "Map of volunteer-run public drop-off points and brand-funded free recycling programmes for items kerbside services reject, such as wrappers and personal-care packaging; supply depends on brand sponsorship, so uncovered waste streams remain a gap. Official URL verified live 2026-12-15."
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p49"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-14-42186ccf",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Return-It (Australia container deposit)",
+   "url": "https://www.returnit.com.au/wa/how-to-participate/",
+   "handler": "Private",
+   "country": "Australia",
+   "category": "Waste",
+   "subcategory": "Recycling drop-off",
+   "problem_title": "Drink bottles and cans end up as litter instead of being recycled",
+   "gap_countries": [
+    "New Zealand",
+    "South Africa"
+   ],
+   "note": "Container deposit network operator running depots, Drop and Go points and doorstep collection paying 10 cents per eligible container; countries without a deposit scheme lack this paid return supply chain. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-efe7ac3e",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Wecyclers",
+   "url": "http://wecyclers.com/",
+   "handler": "Private",
+   "country": "Nigeria",
+   "category": "Waste",
+   "subcategory": "Recycling drop-off",
+   "problem_title": "Low-income households have no formal recyclables collection",
+   "gap_countries": [
+    "Ghana",
+    "Kenya"
+   ],
+   "note": "Lagos rewards-for-recycling platform using cargo bikes to pick up recyclables from households and pay points per kilogram, plus drop-off and corporate services; formal collection rarely reaches low-income districts, which is the supply gap it fills. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-4cb6eaa6",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Duitin",
+   "url": "https://www.duitin.id/",
+   "handler": "Private",
+   "country": "Indonesia",
+   "category": "Waste",
+   "subcategory": "Recycling drop-off",
+   "problem_title": "Sorted recyclables pile up at home with no easy buyer or pickup",
+   "gap_countries": [
+    "Malaysia",
+    "Philippines"
+   ],
+   "note": "Indonesian circular-waste platform and app scheduling picker pickups of sorted recyclables from homes and businesses with rewards and digital traceability across waste banks; informal buyers are hard to find and unpriced, so scheduled pickup is the missing supply. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-2e3bb017",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Re-turn (Ireland Deposit Return Scheme)",
+   "url": "https://re-turn.ie/consumer/#barcodeChecker",
+   "handler": "Private",
+   "country": "Ireland",
+   "category": "Waste",
+   "subcategory": "Recycling drop-off",
+   "problem_title": "Plastic bottles and cans are littered instead of returned for recycling",
+   "gap_countries": [
+    "United Kingdom",
+    "Spain"
+   ],
+   "note": "Nationwide deposit return scheme with reverse vending machines and manual take-back at participating shops, plus a barcode checker for eligible containers; places without deposit return rely on kerbside bins and get lower, dirtier returns. Official URL verified live 2026-12-15."
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p49"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-14-9f9d52db",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Uisce Eireann water supply updates",
+   "url": "https://www.water.ie/",
+   "handler": "Government",
+   "country": "Ireland",
+   "category": "Water & Power",
+   "subcategory": "Water supply",
+   "problem_title": "Taps run dry after a burst main and residents do not know when water returns",
+   "gap_countries": [
+    "United Kingdom",
+    "South Africa"
+   ],
+   "note": "National water utility publishing outage updates, a supply and services map, free Eircode text alerts and alternative tanker supplies during bursts; many utilities give no address-level restoration updates, leaving residents guessing. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-412dd84d",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "SA Water faults and outages",
+   "url": "https://www.sawater.com.au/help-and-support/what-to-do-if-i-have-no-water",
+   "handler": "Government",
+   "country": "Australia",
+   "category": "Water & Power",
+   "subcategory": "Water supply",
+   "problem_title": "No water at home and no clear way to check if it is a street outage",
+   "gap_countries": [
+    "New Zealand",
+    "Canada"
+   ],
+   "note": "South Australian utility with a faults and outages map searchable by property address, SMS and email update subscriptions, and step-by-step no-water checks; address-level outage lookup with alerts is still missing from many water providers. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-178df503",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [
+   "possible duplicate of published svc-manila-water-service-advisories (Manila Water — Service Advisories) — moderator decides, not auto-merged"
+  ],
+  "entry": {
+   "kind": "service",
+   "name": "Maynilad service advisories",
+   "url": "https://www.mayniladwater.com.ph/corporate/customers/service-advisories/",
+   "handler": "Private",
+   "country": "Philippines",
+   "category": "Water & Power",
+   "subcategory": "Water supply",
+   "problem_title": "Water interruptions hit neighbourhoods without advance warning to store water",
+   "gap_countries": [
+    "Indonesia",
+    "Vietnam"
+   ],
+   "note": "Metro Manila west-zone concessionaire listing scheduled and emergency water interruptions by city and barangay with dates, times and reasons; households elsewhere often learn of cut-offs only when taps dry up. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-22490e71",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "UK Power Networks power cut map",
+   "url": "https://www.ukpowernetworks.co.uk/power-cut/map",
+   "handler": "Private",
+   "country": "United Kingdom",
+   "category": "Water & Power",
+   "subcategory": "Power cuts",
+   "problem_title": "Power goes off and residents cannot tell if it is a known fault or when it returns",
+   "gap_countries": [
+    "Ireland",
+    "France"
+   ],
+   "note": "Live list and map of planned and unplanned power cuts in London, the South East and East of England with affected postcodes and estimated restoration times; many network operators publish no live postcode-level cut tracker. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-ecbf83a4",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "BC Hydro outage map",
+   "url": "https://www.bchydro.com/power-outages/app/outage-map.html",
+   "handler": "Government",
+   "country": "Canada",
+   "category": "Water & Power",
+   "subcategory": "Power cuts",
+   "problem_title": "Storm outages leave households unsure whether the utility knows or when power returns",
+   "gap_countries": [
+    "United States",
+    "Australia"
+   ],
+   "note": "Provincial utility outage map with address search, outage status definitions, online reporting and estimated restoration times; without a public live map, residents flood call centres for basic status. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-8a605a76",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "ZESCO (Zambia Electricity Supply Corporation)",
+   "url": "https://www.zesco.co.zm/about",
+   "handler": "Government",
+   "country": "Zambia",
+   "category": "Water & Power",
+   "subcategory": "Power cuts",
+   "problem_title": "Load shedding cuts power for hours and households need the official schedule",
+   "gap_countries": [
+    "Zimbabwe",
+    "Malawi"
+   ],
+   "note": "Government-owned national power utility publishing a load management schedule, tariffs and supply updates for Zambia; where rationing schedules are not published clearly, households and small businesses cannot plan around cuts. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-0c2a4a80",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "CityTaps",
+   "url": "https://www.citytaps.org/",
+   "handler": "Private",
+   "country": "Niger",
+   "category": "Water & Power",
+   "subcategory": "Water supply",
+   "problem_title": "Low-income households cannot afford lump-sum water bills and lose piped access",
+   "gap_countries": [
+    "Burkina Faso",
+    "Senegal"
+   ],
+   "note": "Smart prepaid water metering and pay-as-you-consume software letting households top up small amounts by mobile money, first deployed with the Niamey utility in Niger; postpaid billing excludes poor households, so prepaid metering is the supply gap. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-104dc381",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Drinkwell Water ATMs",
+   "url": "https://drinkwellsystems.com/",
+   "handler": "Private",
+   "country": "Bangladesh",
+   "category": "Water & Power",
+   "subcategory": "Drinking water",
+   "problem_title": "Groundwater is contaminated with arsenic and safe drinking water is unaffordable",
+   "gap_countries": [
+    "India",
+    "Pakistan"
+   ],
+   "note": "Water ATM kiosks and filtration systems removing arsenic, fluoride and iron, run with utilities in Bangladesh and India on prepaid cards at utility tariffs; contaminated aquifers elsewhere lack an affordable pay-per-litre safe-water supply. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-f2999bd9",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Check for flooding (Environment Agency)",
+   "url": "https://check-for-flooding.service.gov.uk/alerts-and-warnings",
+   "handler": "Government",
+   "country": "United Kingdom",
+   "category": "Weather",
+   "subcategory": "Flooding",
+   "problem_title": "Residents do not know if their street is under a flood warning tonight",
+   "gap_countries": [
+    "Ireland",
+    "Netherlands"
+   ],
+   "note": "Official England service showing live flood alerts and warnings by town or postcode, a five-day flood forecast and river and sea levels; many flood-prone places have no single public warning lookup. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-c7f705a3",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "South African Weather Service (SAWS) warnings",
+   "url": "https://www.weathersa.co.za/",
+   "handler": "Government",
+   "country": "South Africa",
+   "category": "Weather",
+   "subcategory": "Heat",
+   "problem_title": "Extreme heat arrives without clear local warnings for outdoor workers and the elderly",
+   "gap_countries": [
+    "Namibia",
+    "Botswana"
+   ],
+   "note": "National weather service issuing impact-based severe weather warnings and heat advisories, including very hot to extremely hot conditions for the Karoo districts in December 2026; localised heat warnings are still absent in many hot regions. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-7a0ec7fd",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Barcelona Climate Shelter Network",
+   "url": "https://www.barcelona.cat/",
+   "handler": "Government",
+   "country": "Spain",
+   "category": "Weather",
+   "subcategory": "Heat",
+   "problem_title": "People in hot flats have nowhere cool to go during a heatwave",
+   "gap_countries": [
+    "Italy",
+    "Greece"
+   ],
+   "note": "Municipal network of over 500 climate shelters in libraries, community centres, museums and shaded parks, mapped so most residents are within a ten-minute walk; most hot cities have no organised public cool-space network. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-72f2db85",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "NYC Cooling Centers",
+   "url": "https://www.nyc.gov/",
+   "handler": "Government",
+   "country": "United States",
+   "category": "Weather",
+   "subcategory": "Heat",
+   "problem_title": "Residents without air conditioning need a free cool place during dangerous heat",
+   "gap_countries": [
+    "Canada",
+    "Mexico"
+   ],
+   "note": "City heat emergency plan activating hundreds of free air-conditioned cooling centers across five boroughs with an online finder, accessible and pet-friendly options, and outreach vans; heat refuge supply is unorganised in most cities. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-e1fd6039",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Hong Kong Observatory weather warnings",
+   "url": "https://www.hko.gov.hk/en/wservice/warning/details.htm",
+   "handler": "Government",
+   "country": "Hong Kong",
+   "category": "Weather",
+   "subcategory": "Flooding",
+   "problem_title": "Heavy rain floods low-lying streets with little warning to move cars and goods",
+   "gap_countries": [
+    "Singapore",
+    "Malaysia"
+   ],
+   "note": "Official warning system with amber, red and black rainstorm signals, flooding announcements for the northern New Territories and very hot weather warnings; clear graded rainstorm signals tied to public action are missing in many rainy cities. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-4ee1b4bd",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Auckland Council report a problem (blocked stormwater drains)",
+   "url": "https://www.aucklandcouncil.govt.nz/report-problem",
+   "handler": "Government",
+   "country": "New Zealand",
+   "category": "Weather",
+   "subcategory": "Drains before rain",
+   "problem_title": "Blocked street drains flood homes when heavy rain arrives",
+   "gap_countries": [
+    "Australia",
+    "United Kingdom"
+   ],
+   "note": "Council reporting channel for public stormwater problems such as blocked drains, catchpits and street flooding, so crews can clear them before and during rain; many cities give residents no single drain-reporting route. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-e2d1eaae",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [
+   "Global coverage, not a country — moderator checks the stated coverage"
+  ],
+  "entry": {
+   "kind": "service",
+   "name": "Moovit",
+   "url": "https://moovitapp.com/",
+   "handler": "Private",
+   "country": "Global",
+   "category": "Transport",
+   "subcategory": "Public transport times",
+   "problem_title": "Passengers cannot see live public transport times and routes in one place",
+   "gap_countries": [
+    "Indonesia",
+    "Nigeria"
+   ],
+   "note": "Multi-country public transport guide with routes, timetables and live guidance across 112+ countries; many cities still lack one trusted real-time planner covering all operators. Official URL verified live 2026-12-15."
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p03"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-14-58820f73",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "9292",
+   "url": "https://9292.nl/en/app-and-website/new-on-website/",
+   "handler": "Private",
+   "country": "Netherlands",
+   "category": "Transport",
+   "subcategory": "Stops & routes",
+   "problem_title": "Public transport stops, routes and connections are fragmented across operators",
+   "gap_countries": [
+    "Belgium",
+    "Indonesia"
+   ],
+   "note": "Dutch journey planner combining train, bus, tram, metro and ferry timetables from all operators with live vehicle locations; other countries often force riders to check each operator separately. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-736b05c6",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "HSL Journey Planner",
+   "url": "https://www.hsl.fi/en/hsl/journey-planner",
+   "handler": "Government",
+   "country": "Finland",
+   "category": "Transport",
+   "subcategory": "Public transport times",
+   "problem_title": "Passengers cannot see live public transport times and routes in one place",
+   "gap_countries": [
+    "Estonia",
+    "Latvia"
+   ],
+   "note": "Helsinki region planner with route and timetable information, nearby stops and bus crowding data; comparable live crowding and disruption guidance is missing in many smaller cities. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-fa9b025b",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Ruter",
+   "url": "https://ruter.no/en/the-ruter-app/guide",
+   "handler": "Government",
+   "country": "Norway",
+   "category": "Transport",
+   "subcategory": "Public transport times",
+   "problem_title": "Passengers cannot see live public transport times and routes in one place",
+   "gap_countries": [
+    "Sweden",
+    "Iceland"
+   ],
+   "note": "Oslo and Akershus app for departures, real-time vehicle positions, journey planning and tickets across tram, metro, bus and ferry; integrated ticketing plus live times is still rare elsewhere. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-e61b235f",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Rejseplanen",
+   "url": "https://www.rejseplanen.dk/",
+   "handler": "Government",
+   "country": "Denmark",
+   "category": "Transport",
+   "subcategory": "Stops & routes",
+   "problem_title": "Public transport stops, routes and connections are fragmented across operators",
+   "gap_countries": [
+    "Germany",
+    "Poland"
+   ],
+   "note": "Denmark's national journey planner covering bus, train, metro and ferry door to door with departure boards; many countries have no single national planner for all modes. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-bf6495c7",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Translink (Queensland)",
+   "url": "https://translink.com.au/plan-your-journey",
+   "handler": "Government",
+   "country": "Australia",
+   "category": "Transport",
+   "subcategory": "Stops & routes",
+   "problem_title": "Public transport stops, routes and connections are fragmented across operators",
+   "gap_countries": [
+    "New Zealand",
+    "South Africa"
+   ],
+   "note": "Queensland government journey planner, route and stop timetables and real-time information for bus, train, ferry and tram; regional areas elsewhere often publish only static PDFs. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-8e3f79c9",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "DriveBC",
+   "url": "https://www.drivebc.ca/",
+   "handler": "Government",
+   "country": "Canada",
+   "category": "Transport",
+   "subcategory": "Roadworks",
+   "problem_title": "Drivers are caught by roadworks, closures and delays they were not warned about",
+   "gap_countries": [
+    "United States",
+    "Chile"
+   ],
+   "note": "British Columbia government service with highway cameras, closures, delays, road conditions and chain-up information; many regions lack one official live map before mountain or rural trips. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-8bb967c5",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Traffic Scotland",
+   "url": "https://www.traffic.gov.scot/travel-news/live-traffic-information",
+   "handler": "Government",
+   "country": "United Kingdom",
+   "category": "Transport",
+   "subcategory": "Roadworks",
+   "problem_title": "Drivers are caught by roadworks, closures and delays they were not warned about",
+   "gap_countries": [
+    "Ireland",
+    "France"
+   ],
+   "note": "Live Scottish trunk-road incidents, roadworks closures, cameras and weather alerts updated through the day; comparable official real-time closure feeds are patchy in many countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-fb4d60ba",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [
+   "Global coverage, not a country — moderator checks the stated coverage"
+  ],
+  "entry": {
+   "kind": "service",
+   "name": "EasyPark",
+   "url": "https://www.easypark.com/en-fr",
+   "handler": "Private",
+   "country": "Global",
+   "category": "Transport",
+   "subcategory": "Parking",
+   "problem_title": "Finding and paying for parking is confusing and time-consuming",
+   "gap_countries": [
+    "Indonesia",
+    "Thailand"
+   ],
+   "note": "Parking app to find spaces and start, extend or stop paid parking by phone in 20+ countries; cash meters and unclear tariffs still dominate parking in many cities. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-87b4a853",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "ParkMobile",
+   "url": "https://parkmobile.io/",
+   "handler": "Private",
+   "country": "United States",
+   "category": "Transport",
+   "subcategory": "Parking",
+   "problem_title": "Finding and paying for parking is confusing and time-consuming",
+   "gap_countries": [
+    "Mexico",
+    "Brazil"
+   ],
+   "note": "App and web service to find, reserve and pay for street, garage, airport and event parking across hundreds of North American cities; advance reservable parking remains scarce elsewhere. Official URL verified live 2026-12-15."
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p53"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-14-a45e1b92",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "JustPark",
+   "url": "https://www.justpark.com/how-it-works",
+   "handler": "Private",
+   "country": "United Kingdom",
+   "category": "Transport",
+   "subcategory": "Parking",
+   "problem_title": "Finding and paying for parking is confusing and time-consuming",
+   "gap_countries": [
+    "Ireland",
+    "Spain"
+   ],
+   "note": "Marketplace to reserve driveways, car parks and on-street spaces in advance with upfront prices and access instructions; underused private spaces are rarely bookable in most cities. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-38bb3743",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [
+   "Global coverage, not a country — moderator checks the stated coverage"
+  ],
+  "entry": {
+   "kind": "service",
+   "name": "TomTom Traffic",
+   "url": "https://www.tomtom.com/",
+   "handler": "Private",
+   "country": "Global",
+   "category": "Transport",
+   "subcategory": "Congestion",
+   "problem_title": "Traffic congestion wastes hours with no reliable live warning or alternative route",
+   "gap_countries": [
+    "Indonesia",
+    "India"
+   ],
+   "note": "Real-time traffic incidents service reporting congestion, closures, roadworks and delay length across dozens of countries for navigation rerouting; live incident data is thin outside major road networks. Official URL verified live 2026-12-15."
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p37"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-14-5e3df3d7",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [
+   "Global coverage, not a country — moderator checks the stated coverage"
+  ],
+  "entry": {
+   "kind": "service",
+   "name": "Rome2Rio",
+   "url": "https://www.rome2rio.com/about/rome2rio-app/",
+   "handler": "Private",
+   "country": "Global",
+   "category": "Transport",
+   "subcategory": "Stops & routes",
+   "problem_title": "Public transport stops, routes and connections are fragmented across operators",
+   "gap_countries": [
+    "Vietnam",
+    "Peru"
+   ],
+   "note": "Multimodal route search comparing train, bus, ferry, flight and driving legs with schedules and fare estimates worldwide; cross-border door-to-door planning is still fragmented for most travellers. Official URL verified live 2026-12-15."
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p21"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-14-02d93f7f",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "BVG Fahrinfo",
+   "url": "https://www.bvg.de/en/connections",
+   "handler": "Government",
+   "country": "Germany",
+   "category": "Transport",
+   "subcategory": "Public transport times",
+   "problem_title": "Passengers cannot see live public transport times and routes in one place",
+   "gap_countries": [
+    "Austria",
+    "Czechia"
+   ],
+   "note": "Berlin transport authority connection search with routes, stops, network maps and disruption and construction news; real-time disruption-aware planning is missing in many city networks. Official URL verified live 2026-12-15."
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p16"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-14-7c2d87fc",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Scamwatch",
+   "url": "https://www.scamwatch.gov.au/report-a-scam",
+   "handler": "Government",
+   "country": "Australia",
+   "category": "Safety",
+   "subcategory": "Scams",
+   "problem_title": "People lose money to scams with nowhere clear to report or check them",
+   "gap_countries": [
+    "New Zealand",
+    "Malaysia"
+   ],
+   "note": "Australian government scam reporting form feeding the National Anti-Scam Centre to disrupt scam sites, calls and ads; many countries have no single national scam intelligence intake. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-c3a7904e",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Canadian Anti-Fraud Centre",
+   "url": "https://antifraudcentre.ca/about-ausujet/index-eng.htm",
+   "handler": "Government",
+   "country": "Canada",
+   "category": "Safety",
+   "subcategory": "Scams",
+   "problem_title": "People lose money to scams with nowhere clear to report or check them",
+   "gap_countries": [
+    "United States",
+    "Mexico"
+   ],
+   "note": "Canada's national police service gathering fraud intelligence and helping citizens and businesses report fraud; victims elsewhere often face scattered local reporting with no national picture. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-4f7b89b6",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Internet Crime Complaint Center (IC3)",
+   "url": "https://www.ic3.gov/",
+   "handler": "Government",
+   "country": "United States",
+   "category": "Safety",
+   "subcategory": "Scams",
+   "problem_title": "People lose money to scams with nowhere clear to report or check them",
+   "gap_countries": [
+    "Philippines",
+    "Indonesia"
+   ],
+   "note": "FBI central hub for reporting cyber-enabled fraud and scams, referring complaints to law enforcement; most countries lack one clear online intake for internet crime. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-456d4f50",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Netsafe",
+   "url": "https://netsafe.org.nz/report",
+   "handler": "Community",
+   "country": "New Zealand",
+   "category": "Safety",
+   "subcategory": "Scams",
+   "problem_title": "People lose money to scams with nowhere clear to report or check them",
+   "gap_countries": [
+    "Australia",
+    "Fiji"
+   ],
+   "note": "New Zealand not-for-profit helpline and online report forms for scams and online harm with free expert advice; free non-judgmental scam support is unavailable in many places. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-d89e0023",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [
+   "Global coverage, not a country — moderator checks the stated coverage"
+  ],
+  "entry": {
+   "kind": "service",
+   "name": "Euro NCAP",
+   "url": "https://www.euroncap.com/",
+   "handler": "Community",
+   "country": "Global",
+   "category": "Safety",
+   "subcategory": "Road safety",
+   "problem_title": "Road crashes kill and seriously injure people every day",
+   "gap_countries": [
+    "Indonesia",
+    "South Africa"
+   ],
+   "note": "Independent European car safety programme publishing star ratings from crash and crash-avoidance testing of new cars; buyers in many markets have no local independent safety rating to compare. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-eacd7abf",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "ANCAP",
+   "url": "https://www.ancap.com.au/",
+   "handler": "Community",
+   "country": "Australia",
+   "category": "Safety",
+   "subcategory": "Road safety",
+   "problem_title": "Road crashes kill and seriously injure people every day",
+   "gap_countries": [
+    "Indonesia",
+    "Thailand"
+   ],
+   "note": "Independent Australasian new-car safety ratings for Australia and New Zealand based on crash testing; similar transparent ratings do not cover many car models sold in neighbouring markets. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-37cd4eb2",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Brake, the road safety charity",
+   "url": "https://www.brake.org.uk/about-brake",
+   "handler": "Community",
+   "country": "United Kingdom",
+   "category": "Safety",
+   "subcategory": "Road safety",
+   "problem_title": "Road crashes kill and seriously injure people every day",
+   "gap_countries": [
+    "Ireland",
+    "Kenya"
+   ],
+   "note": "UK charity campaigning for safer streets, running Road Safety Week and supporting road crash victims and bereaved families; dedicated victim support and national campaigns are missing in many countries. Official URL verified live 2026-12-15."
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p50"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-14-febc8e83",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Love Clean Streets",
+   "url": "https://userguide.lovecleanstreets.com/app-guide",
+   "handler": "Private",
+   "country": "United Kingdom",
+   "category": "Safety",
+   "subcategory": "Street lighting",
+   "problem_title": "Broken street lights leave streets dark and unsafe",
+   "gap_countries": [
+    "Ireland",
+    "Indonesia"
+   ],
+   "note": "Reporting app routing photo and location reports, including faulty streetlights, to the responsible local authority with progress updates; residents elsewhere often do not know who owns a broken light. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-7d5cf8e1",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Doctolib",
+   "url": "https://www.doctolib.fr/",
+   "handler": "Private",
+   "country": "France",
+   "category": "Health",
+   "subcategory": "Clinics & doctors",
+   "problem_title": "Finding a doctor with a free slot without phoning practice after practice",
+   "gap_countries": [
+    "Indonesia",
+    "Brazil"
+   ],
+   "note": "Doctolib lets patients search practitioners by specialty and location, see real appointment slots and book online in France. Many countries still lack one booking layer across local practices, so patients queue on the phone. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-2341fb4f",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Doctor Anywhere",
+   "url": "https://doctoranywhere.com/",
+   "handler": "Private",
+   "country": "Singapore",
+   "category": "Health",
+   "subcategory": "Clinics & doctors",
+   "problem_title": "Seeing a GP quickly for a common illness without waiting at a clinic",
+   "gap_countries": [
+    "Indonesia",
+    "Vietnam"
+   ],
+   "note": "Doctor Anywhere offers 24/7 video consultations with licensed GPs in Singapore, with prescribed medication delivered islandwide within hours. Round-the-clock teleconsult plus fast medicine delivery is still uncommon in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-52ee5423",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Zocdoc",
+   "url": "https://www.zocdoc.com/",
+   "handler": "Private",
+   "country": "United States",
+   "category": "Health",
+   "subcategory": "Clinics & doctors",
+   "problem_title": "Finding a doctor who takes your insurance and has an open slot",
+   "gap_countries": [
+    "Canada",
+    "Mexico"
+   ],
+   "note": "Zocdoc lets patients filter doctors by insurance plan, location and live availability and book instantly online. Patients in the gap countries usually still rely on static insurer directories and phone calls. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-7c0c4ba6",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "mDoc",
+   "url": "https://www.mymdoc.com/",
+   "handler": "Private",
+   "country": "Nigeria",
+   "category": "Health",
+   "subcategory": "Clinics & doctors",
+   "problem_title": "Managing diabetes or hypertension between rare clinic visits",
+   "gap_countries": [
+    "Kenya",
+    "Ghana"
+   ],
+   "note": "mDoc provides virtual self-care coaching for chronic conditions in Nigeria via app, SMS and USSD, plus community NudgeHubs. Low-bandwidth chronic-care coaching that works on basic phones is still scarce in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-96e23772",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "DabaDoc",
+   "url": "https://www.dabadoc.com/",
+   "handler": "Private",
+   "country": "Morocco",
+   "category": "Health",
+   "subcategory": "Clinics & doctors",
+   "problem_title": "Booking a doctor's appointment without travelling to the practice to ask",
+   "gap_countries": [
+    "Algeria",
+    "Senegal"
+   ],
+   "note": "DabaDoc lets patients in Morocco search health professionals, see available slots and book or teleconsult online for free. Similar nationwide appointment booking across private practices is still limited in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-a51f8ccf",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Shezlong",
+   "url": "https://www.shezlong.com/",
+   "handler": "Private",
+   "country": "Egypt",
+   "category": "Health",
+   "subcategory": "Clinics & doctors",
+   "problem_title": "Finding a trusted therapist or psychiatrist without travelling to a clinic",
+   "gap_countries": [
+    "Indonesia",
+    "Bangladesh"
+   ],
+   "note": "Shezlong lets people book online counselling with listed psychologists and psychiatrists, showing fees, ratings and nearest appointments. A similar private, bookable online therapy marketplace is still scarce for everyday users in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-d4369d9f",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "GoodRx",
+   "url": "https://www.goodrx.com/search",
+   "handler": "Private",
+   "country": "United States",
+   "category": "Health",
+   "subcategory": "Medicine stock",
+   "problem_title": "The same prescription costs wildly different prices at different pharmacies",
+   "gap_countries": [
+    "Indonesia",
+    "Philippines"
+   ],
+   "note": "GoodRx compares prescription prices across US pharmacies and provides free discount coupons to show at the counter. Transparent per-pharmacy medicine price comparison is largely missing in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-117ada66",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "mPharma",
+   "url": "https://mpharma.com/",
+   "handler": "Private",
+   "country": "Ghana",
+   "category": "Health",
+   "subcategory": "Medicine stock",
+   "problem_title": "Pharmacies run out of essential medicines and prices vary unpredictably",
+   "gap_countries": [
+    "Tanzania",
+    "Uganda"
+   ],
+   "note": "mPharma connects a network of community pharmacies in West Africa to keep medicines reliably in stock and affordable through its mutti membership. Pharmacy inventory networks that prevent stock-outs at this scale are still rare in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-2f76f085",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Dawaai",
+   "url": "https://dawaai.pk/aboutus",
+   "handler": "Private",
+   "country": "Pakistan",
+   "category": "Health",
+   "subcategory": "Medicine stock",
+   "problem_title": "Getting authentic prescribed medicine delivered when local pharmacies are out of stock",
+   "gap_countries": [
+    "Nepal",
+    "Sri Lanka"
+   ],
+   "note": "Dawaai is a licensed pharmacy-led service delivering authentic medicines to patients' doorsteps, handled by qualified pharmacists. Reliable licensed online pharmacies with pharmacist dispensing and home delivery remain limited in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-08c398cb",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Netmeds",
+   "url": "https://www.netmeds.com/faq/general-enquiries",
+   "handler": "Private",
+   "country": "India",
+   "category": "Health",
+   "subcategory": "Medicine stock",
+   "problem_title": "Going from pharmacy to pharmacy to find prescribed medicine in stock",
+   "gap_countries": [
+    "Indonesia",
+    "Bangladesh"
+   ],
+   "note": "Netmeds is an online pharmacy in India selling prescription and over-the-counter medicines online with home delivery. Many other countries still lack a trusted nationwide e-pharmacy, so patients must visit physical pharmacies to check stock. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-c861e9f0",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "HotDoc",
+   "url": "https://www.hotdoc.com.au/find/practitioner/NSW",
+   "handler": "Private",
+   "country": "Australia",
+   "category": "Health",
+   "subcategory": "Hospital queues",
+   "problem_title": "Waiting a long time and phoning around just to see a doctor",
+   "gap_countries": [
+    "Indonesia",
+    "Philippines"
+   ],
+   "note": "HotDoc lets patients in Australia find healthcare providers, see availability and book appointments instantly online instead of queueing or calling clinics one by one. Many other countries still lack one trusted booking layer across local clinics, so patients waste time checking who is free. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-9bc3e283",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "My Aged Care",
+   "url": "https://www.myagedcare.gov.au/",
+   "handler": "Government",
+   "country": "Australia",
+   "category": "Health",
+   "subcategory": "Elderly care",
+   "problem_title": "Families do not know where to start to get care for an elderly parent",
+   "gap_countries": [
+    "Indonesia",
+    "Thailand"
+   ],
+   "note": "My Aged Care is the Australian Government starting point to explore aged care, apply for assessment and find a provider for help at home or an aged care home. Many countries have no single official entry point, leaving families to search fragmented providers alone. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-7b8ae338",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Motability",
+   "url": "https://www.motability.co.uk/",
+   "handler": "Community",
+   "country": "United Kingdom",
+   "category": "Health",
+   "subcategory": "Mobility aids",
+   "problem_title": "Disabled people cannot afford an adapted vehicle, scooter or powered wheelchair",
+   "gap_countries": [
+    "Indonesia",
+    "South Africa"
+   ],
+   "note": "Motability lets people use a qualifying mobility allowance to lease a new vehicle with insurance, servicing and breakdown cover included. No equivalent allowance-to-lease scheme with adaptations and all-inclusive cover is widely available in the gap countries. Official URL verified live 2026-12-15."
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p32"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-14-c714321a",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Wheelmap",
+   "url": "https://news.wheelmap.org/en/FAQ/",
+   "handler": "Community",
+   "country": "Germany",
+   "category": "Health",
+   "subcategory": "Mobility aids",
+   "problem_title": "Wheelchair users cannot tell if a place is accessible before going there",
+   "gap_countries": [
+    "Indonesia",
+    "India"
+   ],
+   "note": "Wheelmap is a community map from Germany where anyone can find and rate wheelchair-accessible places and toilets with a simple traffic-light system. Coverage outside well-mapped areas is still thin, so many cities lack reliable accessibility data for everyday trips. Official URL verified live 2026-12-15."
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p32"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-14-8d9bfdda",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Flywire",
+   "url": "https://www.flywire.com/industries/education/solution/accept-pay",
+   "handler": "Private",
+   "country": "United States",
+   "category": "School",
+   "subcategory": "School fees",
+   "problem_title": "Paying school or university fees from abroad is slow, costly and hard to track",
+   "gap_countries": [
+    "Indonesia",
+    "Nigeria"
+   ],
+   "note": "Flywire lets students and families pay education fees in local currencies across many countries, with real-time tracking and posting to the student record. Local schools in the gap countries rarely offer such transparent cross-border fee payment with tracking for families. Official URL verified live 2026-12-15."
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p10"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-14-0a524d94",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Bukas",
+   "url": "https://bukas.ph/",
+   "handler": "Private",
+   "country": "Philippines",
+   "category": "School",
+   "subcategory": "School fees",
+   "problem_title": "Students cannot enrol because tuition is due upfront in one large payment",
+   "gap_countries": [
+    "Indonesia",
+    "Vietnam"
+   ],
+   "note": "Bukas offers tuition installment plans for Filipino college and graduate students, paid monthly over 3 to 12 months. Similar school-fee installment financing tied to partner schools is missing for many students in neighbouring countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-f8145d92",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Brightwheel",
+   "url": "https://mybrightwheel.com/crm-and-enrollment-forecasting/",
+   "handler": "Private",
+   "country": "United States",
+   "category": "School",
+   "subcategory": "Childcare",
+   "problem_title": "Childcare centres run enrolment, waitlists and parent updates on paper and spreadsheets",
+   "gap_countries": [
+    "Indonesia",
+    "India"
+   ],
+   "note": "Brightwheel is childcare management software covering enrolment, waitlists, billing, attendance and parent messaging. Affordable all-in-one tools for small childcare centres are still uncommon in many countries. Official URL verified live 2026-12-15."
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p25"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-14-75514618",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Famly",
+   "url": "https://www.famly.co/platform/parent-partnerships",
+   "handler": "Private",
+   "country": "Denmark",
+   "category": "School",
+   "subcategory": "Childcare",
+   "problem_title": "Nursery parents do not know what their child did, ate or learned during the day",
+   "gap_countries": [
+    "Indonesia",
+    "South Africa"
+   ],
+   "note": "Famly gives nurseries daily diaries, observations, messaging, invoicing and payments in one parent app. Many childcare settings elsewhere still rely on paper notes and chat groups instead. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-437394dc",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Brainly",
+   "url": "https://brainly.pl/",
+   "handler": "Private",
+   "country": "Poland",
+   "category": "School",
+   "subcategory": "Homework help",
+   "problem_title": "Students get stuck on homework with no one at home who can explain it",
+   "gap_countries": [
+    "Nigeria",
+    "Kenya"
+   ],
+   "note": "Brainly lets students ask homework questions and get answers and explanations from its community and experts. A local-language, curriculum-aligned version is still missing in many countries where homework help is scarce. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-42f3cd14",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [
+   "Global coverage, not a country — moderator checks the stated coverage"
+  ],
+  "entry": {
+   "kind": "service",
+   "name": "Photomath",
+   "url": "https://www.photomath.com/articles/photomath-101-get-math-with-photomath/",
+   "handler": "Private",
+   "country": "Global",
+   "category": "School",
+   "subcategory": "Homework help",
+   "problem_title": "Parents cannot help with maths homework they no longer remember",
+   "gap_countries": [
+    "Indonesia",
+    "Philippines"
+   ],
+   "note": "Photomath scans maths problems and walks students through each solving step. Equivalent step-by-step help in local languages and curricula remains limited in many school systems. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-021ce592",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Prodigy Education",
+   "url": "https://www.prodigygame.com/main-en/teachers",
+   "handler": "Private",
+   "country": "Canada",
+   "category": "School",
+   "subcategory": "Homework help",
+   "problem_title": "Children will not practise maths and English homework without engaging help",
+   "gap_countries": [
+    "Indonesia",
+    "Philippines"
+   ],
+   "note": "Prodigy Education provides free game-based maths and English practice for grades 1-8, with teacher assignments, assessments and progress reports. Curriculum-aligned, game-based homework practice that is free for teachers is still limited in the gap countries. Official URL verified live 2026-12-15."
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p35"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-14-7161dab1",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Twinkl",
+   "url": "https://www.twinkl.co.uk/homework-help",
+   "handler": "Private",
+   "country": "United Kingdom",
+   "category": "School",
+   "subcategory": "Homework help",
+   "problem_title": "Parents want to help with primary-school homework but do not know the subject or method",
+   "gap_countries": [
+    "Indonesia",
+    "Nigeria"
+   ],
+   "note": "Twinkl Homework Help provides child-friendly subject guides and activities across science, English, maths and more. Teacher-made homework support matched to other national curricula and languages is still thin. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-86455020",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Bangladesh e-Passport Online Registration Portal",
+   "url": "https://www.epassport.gov.bd/",
+   "handler": "Government",
+   "country": "Bangladesh",
+   "category": "Documents",
+   "subcategory": "Queues & appointments",
+   "problem_title": "Passport applicants queue at offices without a booked appointment slot",
+   "gap_countries": [
+    "Nepal",
+    "Pakistan"
+   ],
+   "note": "Citizens apply online, pay the passport fee and book a biometric enrolment appointment slot before visiting the passport office once. Supply gap: many countries still make applicants queue in person just to submit the form and get a date. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-99dcbb7c",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Nepal Department of Passports online application",
+   "url": "https://online.nepalpassport.gov.np/",
+   "handler": "Government",
+   "country": "Nepal",
+   "category": "Documents",
+   "subcategory": "Queues & appointments",
+   "problem_title": "Passport applicants queue at offices without a booked appointment slot",
+   "gap_countries": [
+    "Bangladesh",
+    "Sri Lanka"
+   ],
+   "note": "Applicants fill the pre-enrolment form online, upload documents and book the date and time of their appointment before attending for biometrics. Supply gap: walk-in-only passport offices elsewhere waste a full day of travel and waiting. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-abc96d03",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Absher",
+   "url": "https://www.absher.sa",
+   "handler": "Government",
+   "country": "Saudi Arabia",
+   "category": "Documents",
+   "subcategory": "Queues & appointments",
+   "problem_title": "Residents queue at government offices for ID, passport and licence services",
+   "gap_countries": [
+    "Egypt",
+    "Jordan"
+   ],
+   "note": "The Ministry of Interior platform lets citizens and residents book appointments and complete hundreds of ID, passport, traffic and civil-affairs services online instead of queueing at branches. Supply gap: in many countries each document still needs a separate in-person visit with no booked slot. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-7e6209de",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Ghana National Identification Authority Card Replacement Service",
+   "url": "https://nia.gov.gh/service/card-replacement-service/",
+   "handler": "Government",
+   "country": "Ghana",
+   "category": "Documents",
+   "subcategory": "Lost documents",
+   "problem_title": "People who lose their national ID card cannot get a replacement quickly",
+   "gap_countries": [
+    "Nigeria",
+    "Kenya"
+   ],
+   "note": "A defined replacement route for lost, stolen or damaged Ghana Cards: police extract, electronic request form, approval, payment by USSD or bank, then a new card printed after biometric capture at regional and district offices. Supply gap: unclear replacement steps elsewhere leave people without ID for banking, SIM registration and services. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-8836ed78",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Nigeria NIMC National Identification Number (NIN)",
+   "url": "https://nimc.gov.ng/nin/",
+   "handler": "Government",
+   "country": "Nigeria",
+   "category": "Documents",
+   "subcategory": "Lost documents",
+   "problem_title": "People who lose their ID slip cannot retrieve their national identity number",
+   "gap_countries": [
+    "Ghana",
+    "Uganda"
+   ],
+   "note": "NIMC enrols citizens free, issues a lifelong 11-digit NIN tied to biometrics, and lets people who lose their slip retrieve the number again instead of re-registering. Supply gap: paper-only ID systems elsewhere force a full re-registration when the card or slip is lost. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-84bae1f7",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "PSAHelpline.ph",
+   "url": "https://psahelpline.ph/blogs/how-to-get-a-psa-birth-certificate-online-requirements-fees-and-delivery",
+   "handler": "Private",
+   "country": "Philippines",
+   "category": "Documents",
+   "subcategory": "Fees & forms",
+   "problem_title": "Ordering a replacement birth certificate means travelling to a registry office",
+   "gap_countries": [
+    "Indonesia",
+    "Vietnam"
+   ],
+   "note": "An authorised Philippine Statistics Authority provider lets people order birth, marriage and death certificates online at published per-copy fees, with nationwide delivery, pickup or a digital e-certificate. Supply gap: civil-registry copies in many countries still require an in-person trip and unclear fees. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-c7ec7a0d",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Sanad",
+   "url": "https://sanad.gov.jo",
+   "handler": "Government",
+   "country": "Jordan",
+   "category": "Documents",
+   "subcategory": "Fees & forms",
+   "problem_title": "Citizens visit separate offices and pay fees in cash for each government document",
+   "gap_countries": [
+    "Egypt",
+    "Morocco"
+   ],
+   "note": "Jordan's official digital identity app and website gives access to government services, certified digital copies of ID, licence and certificates, digital signing and electronic payment of government fees. Supply gap: without a digital ID wallet, people elsewhere carry paper documents and pay each office separately. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-fb685e04",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Pix (Banco Central do Brasil)",
+   "url": "https://www.bcb.gov.br/en/financialstability/pix_en",
+   "handler": "Government",
+   "country": "Brazil",
+   "category": "Money",
+   "subcategory": "Mobile money",
+   "problem_title": "Sending money by phone is slow and charged per transfer",
+   "gap_countries": [
+    "Mexico",
+    "Indonesia"
+   ],
+   "note": "The central bank's instant payment system lets anyone with a bank or payment account send and receive money in seconds, 24/7, free for individuals, using a phone number, email or QR code. Supply gap: in many countries instant transfers still carry per-transaction fees or only work inside one bank or wallet. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-34dd824b",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Wave",
+   "url": "https://www.wave.com/en/business/",
+   "handler": "Private",
+   "country": "Senegal",
+   "category": "Money",
+   "subcategory": "Mobile money",
+   "problem_title": "Mobile money cash-in, cash-out and transfer fees eat small incomes",
+   "gap_countries": [
+    "Nigeria",
+    "Ghana"
+   ],
+   "note": "Mobile money with free deposits and withdrawals and a flat 1% sending fee, usable through local agents even without a smartphone. Supply gap: tiered telco fee tables elsewhere make small transfers and cash-outs disproportionately expensive. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-5229e1e2",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Easypaisa",
+   "url": "https://easypaisa.com.pk/payments/",
+   "handler": "Private",
+   "country": "Pakistan",
+   "category": "Money",
+   "subcategory": "Mobile money",
+   "problem_title": "People without a bank account cannot send money or pay bills by phone",
+   "gap_countries": [
+    "Bangladesh",
+    "Nepal"
+   ],
+   "note": "A mobile account opened with a national ID number lets users send money to any account or ID holder, pay utility bills, receive remittances and cash out through agents. Supply gap: unbanked households elsewhere still rely on cash couriers and informal transfer agents. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-9726e365",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "EcoCash",
+   "url": "https://ecocash.co.zw/faqs/",
+   "handler": "Private",
+   "country": "Zimbabwe",
+   "category": "Money",
+   "subcategory": "Mobile money",
+   "problem_title": "Cash shortages leave people unable to pay, save or receive money from abroad",
+   "gap_countries": [
+    "Malawi",
+    "Zambia"
+   ],
+   "note": "A USSD and app mobile wallet with free registration and no minimum balance for sending money, paying bills and merchants, and cashing out remittances at agents nationwide. Supply gap: where mobile money is weak, families depend on scarce physical cash and costly informal channels. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-ffb66bb7",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Funeral Consumers Alliance funeral price surveys",
+   "url": "https://www.funerals.org/funeral-price-surveys/",
+   "handler": "Community",
+   "country": "United States",
+   "category": "Money",
+   "subcategory": "Funeral costs",
+   "problem_title": "Grieving families cannot compare funeral prices before choosing a funeral home",
+   "gap_countries": [
+    "United Kingdom",
+    "Australia"
+   ],
+   "note": "Nonprofit local affiliates collect funeral homes' written general price lists and publish side-by-side price surveys by state and area so families can compare before buying. Supply gap: in most places funeral prices are only quoted in person, when families are least able to shop around. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-2cac32e3",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Bare Funerals",
+   "url": "https://bare.com.au/all-funeral-services/logan",
+   "handler": "Private",
+   "country": "Australia",
+   "category": "Money",
+   "subcategory": "Funeral costs",
+   "problem_title": "Funeral packages hide their total cost until families have already committed",
+   "gap_countries": [
+    "New Zealand",
+    "United Kingdom"
+   ],
+   "note": "An online funeral provider publishing fixed package prices including tax, with itemised quotes, no upfront payment and no hidden fees. Supply gap: traditional funeral pricing elsewhere is quoted face-to-face with add-ons families only discover later. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-ea8a92aa",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "CONDUSEF Registro de Comisiones (RECO)",
+   "url": "https://registros.condusef.gob.mx/reco/glosario.php",
+   "handler": "Government",
+   "country": "Mexico",
+   "category": "Money",
+   "subcategory": "Fees & charges",
+   "problem_title": "Bank and card fees are buried in contracts customers cannot compare",
+   "gap_countries": [
+    "Colombia",
+    "Peru"
+   ],
+   "note": "Mexico's financial consumer protection commission requires financial institutions to register every fee they charge, with a public glossary and catalogue so users can compare commissions across products. Supply gap: without a public fee register, customers elsewhere only learn charges after they are deducted. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-83391bd2",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [
+   "Global coverage, not a country — moderator checks the stated coverage"
+  ],
+  "entry": {
+   "kind": "service",
+   "name": "WageIndicator minimum wages database",
+   "url": "https://wageindicator.org/work/minimum-wage/",
+   "handler": "Community",
+   "country": "Global",
+   "category": "Work",
+   "subcategory": "Wages & hours",
+   "problem_title": "Workers do not know the legal minimum wage for their job and country",
+   "gap_countries": [
+    "Indonesia",
+    "India"
+   ],
+   "note": "A nonprofit foundation publishes statutory minimum wage rates for more than 200 countries, updated monthly from labour ministries and wage boards, plus salary comparisons. Supply gap: minimum wage rules elsewhere are scattered across official gazettes workers never see. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-467b926a",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Fair Work Ombudsman Pay and Conditions Tool (PACT)",
+   "url": "https://www.fairwork.gov.au/workplace-problems/common-workplace-problems/im-not-sure-what-to-pay-my-employees",
+   "handler": "Government",
+   "country": "Australia",
+   "category": "Work",
+   "subcategory": "Wages & hours",
+   "problem_title": "Workers cannot check whether their hourly pay, penalty rates and overtime are correct",
+   "gap_countries": [
+    "New Zealand",
+    "United Kingdom"
+   ],
+   "note": "The national workplace regulator's free tool finds the applicable award and calculates minimum base pay, allowances, penalty and overtime rates, shift pay and leave balances. Supply gap: complex pay rules elsewhere leave workers unable to prove underpayment. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-0113a30d",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "National Wages and Productivity Commission (NWPC) wage orders",
+   "url": "https://nwpc.dole.gov.ph/ncr/",
+   "handler": "Government",
+   "country": "Philippines",
+   "category": "Work",
+   "subcategory": "Wages & hours",
+   "problem_title": "Workers do not know the current minimum wage in their region and sector",
+   "gap_countries": [
+    "Indonesia",
+    "Vietnam"
+   ],
+   "note": "The commission publishes current daily minimum wage rates by region, sector and domestic-worker category, with the wage order and effectivity date for each. Supply gap: regional wage differences elsewhere are announced in documents ordinary workers never find. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-b2b88b80",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "eSocial Doméstico",
+   "url": "https://www.gov.br/esocial/pt-br/empregador-domestico/perguntas-frequentes",
+   "handler": "Government",
+   "country": "Brazil",
+   "category": "Work",
+   "subcategory": "Wages & hours",
+   "problem_title": "Domestic workers are paid informally without recorded hours or social protection",
+   "gap_countries": [
+    "Mexico",
+    "Indonesia"
+   ],
+   "note": "Household employers register domestic workers online, record the contract and monthly payroll, and pay all labour and social-security charges through one monthly slip. Supply gap: domestic work elsewhere stays off the books, with no proof of wages, hours or pension contributions. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-812b7ce1",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Kampala Capital City Authority (KCCA) public markets",
+   "url": "https://www.kcca.go.ug/",
+   "handler": "Government",
+   "country": "Uganda",
+   "category": "Work",
+   "subcategory": "Market stalls",
+   "problem_title": "Street vendors are evicted with nowhere legal and affordable to trade",
+   "gap_countries": [
+    "Kenya",
+    "Tanzania"
+   ],
+   "note": "The city authority manages public markets, advertises thousands of available stalls across named markets and allocates workspaces to vendors displaced from streets, prioritising women, youth and persons with disabilities. Supply gap: evictions elsewhere happen without published vacant stalls or a fair allocation route. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-a77b6647",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "City of Johannesburg Informal Trader Portal",
+   "url": "https://informaltrader.joburg.org.za/Home/Home",
+   "handler": "Government",
+   "country": "South Africa",
+   "category": "Work",
+   "subcategory": "Permits & pitches",
+   "problem_title": "Informal traders cannot get a permit and a legal trading pitch",
+   "gap_countries": [
+    "Kenya",
+    "Nigeria"
+   ],
+   "note": "Traders register online, apply for a market stall and pay for a three-year trader permit card, with the steps and required documents published on the portal. Supply gap: permit systems elsewhere run through offices and intermediaries, leaving traders exposed to confiscation and bribes. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-053f26d1",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Ventanilla Única Empresarial (VUE)",
+   "url": "https://www.vue.gov.co",
+   "handler": "Government",
+   "country": "Colombia",
+   "category": "Work",
+   "subcategory": "Permits & pitches",
+   "problem_title": "Starting a small business means visiting several offices for separate registrations",
+   "gap_countries": [
+    "Peru",
+    "Ecuador"
+   ],
+   "note": "A single online window to create a business, obtain the tax registration and mercantile registration through the chambers of commerce, with a cost pre-calculator before paying. Supply gap: fragmented registration elsewhere keeps small traders informal because each permit is a separate queue. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-4f3dd4cb",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "E-Trade License Bangladesh",
+   "url": "https://etradelicense.gov.bd",
+   "handler": "Government",
+   "country": "Bangladesh",
+   "category": "Work",
+   "subcategory": "Permits & pitches",
+   "problem_title": "Small shops need a trade licence but face slow, opaque local-office processing",
+   "gap_countries": [
+    "Nepal",
+    "Pakistan"
+   ],
+   "note": "The Local Government Division's online portal lets businesses in participating city corporations and municipalities apply for and renew trade licences digitally instead of paper submissions. Supply gap: paper trade licensing elsewhere invites delays and unofficial payments before a shop can legally open. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-52654320",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "SpareRoom",
+   "url": "https://www.spareroom.co.uk",
+   "handler": "Private",
+   "country": "United Kingdom",
+   "category": "Housing",
+   "subcategory": "Rent listings",
+   "problem_title": "Finding an affordable room to rent is hard when listings are scattered and quickly taken",
+   "gap_countries": [
+    "Indonesia",
+    "Philippines"
+   ],
+   "note": "SpareRoom lists rooms in flatshares and houseshares across the UK with search by area and commute. Similar room-only rental platforms with verified listings are scarce in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-ff878f5a",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Daft.ie",
+   "url": "https://www.daft.ie",
+   "handler": "Private",
+   "country": "Ireland",
+   "category": "Housing",
+   "subcategory": "Rent listings",
+   "problem_title": "Renters cannot easily see all available homes and asking rents in one place",
+   "gap_countries": [
+    "Bangladesh",
+    "Nepal"
+   ],
+   "note": "Daft.ie aggregates property-to-rent listings across Ireland with prices and locations. A single trusted national rental listings portal is missing in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-6f45e0a8",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Idealista",
+   "url": "https://www.idealista.com",
+   "handler": "Private",
+   "country": "Spain",
+   "category": "Housing",
+   "subcategory": "Rent listings",
+   "problem_title": "House hunters struggle to compare rental homes, prices and neighbourhoods",
+   "gap_countries": [
+    "Morocco",
+    "Tunisia"
+   ],
+   "note": "Idealista is Spain's large property portal for homes to rent and buy, with filters and price reports. Comparable transparent rental portals are limited in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-2c0aaa5c",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "SeLoger",
+   "url": "https://www.seloger.com",
+   "handler": "Private",
+   "country": "France",
+   "category": "Housing",
+   "subcategory": "Rent listings",
+   "problem_title": "Renters waste time visiting agencies because available rentals are not in one searchable place",
+   "gap_countries": [
+    "Senegal",
+    "Cameroon"
+   ],
+   "note": "SeLoger lists homes to rent and buy across France from professional agencies, with a rent option on its homepage. Agency-listing portals of this scale are a supply gap in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-c11970cb",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "BuyRentKenya",
+   "url": "https://www.buyrentkenya.com",
+   "handler": "Private",
+   "country": "Kenya",
+   "category": "Housing",
+   "subcategory": "Rent listings",
+   "problem_title": "Finding a rental home through trusted agents is difficult and listings are often outdated",
+   "gap_countries": [
+    "Uganda",
+    "Ethiopia"
+   ],
+   "note": "BuyRentKenya connects renters with agents, developers and landlords, with current rental listings in Nairobi and other cities. Verified-agent rental marketplaces are still thin in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-636ac658",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Private Property Nigeria",
+   "url": "https://privateproperty.ng",
+   "handler": "Private",
+   "country": "Nigeria",
+   "category": "Housing",
+   "subcategory": "Rent listings",
+   "problem_title": "Tenants cannot tell what a fair rent is for a flat in their city",
+   "gap_countries": [
+    "Ghana",
+    "Zambia"
+   ],
+   "note": "Private Property lists Nigerian homes for rent and publishes a monthly rent index by state and property size. Public rent-price transparency of this kind is lacking in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-df03bc32",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [
+   "Global coverage, not a country — moderator checks the stated coverage"
+  ],
+  "entry": {
+   "kind": "service",
+   "name": "Airtasker",
+   "url": "https://www.airtasker.com",
+   "handler": "Private",
+   "country": "Global",
+   "category": "Housing",
+   "subcategory": "Finding tradespeople",
+   "problem_title": "Homeowners cannot find a reliable local tradesperson for small home jobs",
+   "gap_countries": [
+    "Indonesia",
+    "Vietnam"
+   ],
+   "note": "Airtasker lets people post a home task, compare offers and reviews from local tradespeople, and pay through the platform. Reviewed task marketplaces for home trades are a gap in the gap countries. Official URL verified live 2026-12-15."
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p17"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-14-cf2fca9a",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [
+   "Global coverage, not a country — moderator checks the stated coverage"
+  ],
+  "entry": {
+   "kind": "service",
+   "name": "TaskRabbit",
+   "url": "https://www.taskrabbit.com",
+   "handler": "Private",
+   "country": "Global",
+   "category": "Housing",
+   "subcategory": "Finding tradespeople",
+   "problem_title": "People need vetted help for home repairs and assembly but do not know who to trust",
+   "gap_countries": [
+    "Thailand",
+    "Malaysia"
+   ],
+   "note": "TaskRabbit books background-checked local Taskers for home repairs, mounting and assembly at upfront hourly rates. Vetted, price-transparent handyman booking is limited in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-fb09ebef",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "GetNinjas",
+   "url": "https://www.getninjas.com.br",
+   "handler": "Private",
+   "country": "Brazil",
+   "category": "Housing",
+   "subcategory": "Finding tradespeople",
+   "problem_title": "Finding an electrician, plumber or painter by word of mouth is slow and unreliable",
+   "gap_countries": [
+    "Peru",
+    "Colombia"
+   ],
+   "note": "GetNinjas matches Brazilian customers with local professionals such as electricians, bricklayers and painters who send quotes. Large quote-based trades marketplaces are less developed in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-c99f4fdf",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [
+   "Global coverage, not a country — moderator checks the stated coverage"
+  ],
+  "entry": {
+   "kind": "service",
+   "name": "ProntoPro",
+   "url": "https://prontopro.it",
+   "handler": "Private",
+   "country": "Global",
+   "category": "Housing",
+   "subcategory": "Finding tradespeople",
+   "problem_title": "Comparing quotes from plumbers, electricians and other home professionals takes many phone calls",
+   "gap_countries": [
+    "Egypt",
+    "Jordan"
+   ],
+   "note": "ProntoPro lets users request and compare quotes from verified professionals across thousands of home service categories. Structured quote comparison for trades is a supply gap in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-ef6185e6",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [
+   "Global coverage, not a country — moderator checks the stated coverage"
+  ],
+  "entry": {
+   "kind": "service",
+   "name": "iFixit",
+   "url": "https://www.ifixit.com",
+   "handler": "Private",
+   "country": "Global",
+   "category": "Housing",
+   "subcategory": "Repairs",
+   "problem_title": "Broken appliances and devices are thrown away because repair instructions are hard to find",
+   "gap_countries": [
+    "Indonesia",
+    "Pakistan"
+   ],
+   "note": "iFixit provides free step-by-step repair guides, a community answers forum, and parts and tools. Local-language repair guide libraries for household devices are scarce in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-11ec1e90",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [
+   "Global coverage, not a country — moderator checks the stated coverage"
+  ],
+  "entry": {
+   "kind": "service",
+   "name": "Repair Café",
+   "url": "https://www.repaircafe.org/en/",
+   "handler": "Community",
+   "country": "Global",
+   "category": "Housing",
+   "subcategory": "Repairs",
+   "problem_title": "People throw away broken household items because small repairs are expensive or unavailable",
+   "gap_countries": [
+    "India",
+    "Bangladesh"
+   ],
+   "note": "Repair Café is a worldwide network of free community meeting places where volunteers help neighbours repair household items together. Organised community repair events are rare in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-c7bdfcb3",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "AGMARKNET",
+   "url": "https://agmarknet.gov.in/",
+   "handler": "Government",
+   "country": "India",
+   "category": "Food & Prices",
+   "subcategory": "Market prices",
+   "problem_title": "Farmers and buyers do not know today's wholesale market price for food crops",
+   "gap_countries": [
+    "Bangladesh",
+    "Nepal"
+   ],
+   "note": "AGMARKNET is India's government agricultural marketing network publishing daily mandi prices and arrivals by commodity and market. Daily public wholesale food price reporting is weaker in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-60fc8874",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [
+   "Global coverage, not a country — moderator checks the stated coverage"
+  ],
+  "entry": {
+   "kind": "service",
+   "name": "Esoko",
+   "url": "https://www.esoko.com",
+   "handler": "Private",
+   "country": "Global",
+   "category": "Food & Prices",
+   "subcategory": "Market prices",
+   "problem_title": "Small farmers sell crops without knowing market prices in nearby towns",
+   "gap_countries": [
+    "Indonesia",
+    "Philippines"
+   ],
+   "note": "Esoko distributes daily commodity prices from markets across Africa plus weather and crop advisories by mobile channels. Farmer-facing market price messaging at scale is a gap in the gap countries. Official URL verified live 2026-12-15."
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p02"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-14-82d69a04",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Panel Harga Pangan",
+   "url": "https://panelharga.badanpangan.go.id",
+   "handler": "Government",
+   "country": "Indonesia",
+   "category": "Food & Prices",
+   "subcategory": "Market prices",
+   "problem_title": "Shoppers cannot check whether staple food prices at their market are fair",
+   "gap_countries": [
+    "Myanmar",
+    "Cambodia"
+   ],
+   "note": "Panel Harga Pangan is Indonesia's National Food Agency dashboard of daily retail staple prices by province. Official daily consumer food price panels are missing in the gap countries. Official URL verified live 2026-12-15."
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p02"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-14-19850a33",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "KopaGas",
+   "url": "https://www.kopagas.com/",
+   "handler": "Private",
+   "country": "Tanzania",
+   "category": "Food & Prices",
+   "subcategory": "Cooking fuel",
+   "problem_title": "Families cook with charcoal because a full LPG cylinder refill costs too much at once",
+   "gap_countries": [
+    "Uganda",
+    "Mozambique"
+   ],
+   "note": "KopaGas distributes LPG in Tanzania through smart meters that let families pay as they go with mobile money. Pay-as-you-go LPG metering is still uncommon in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-3acc3573",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Pradhan Mantri Ujjwala Yojana",
+   "url": "https://www.pmuy.gov.in/",
+   "handler": "Government",
+   "country": "India",
+   "category": "Food & Prices",
+   "subcategory": "Cooking fuel",
+   "problem_title": "Poor households cook with firewood and dung because clean cooking gas connections are unaffordable",
+   "gap_countries": [
+    "Bangladesh",
+    "Pakistan"
+   ],
+   "note": "Pradhan Mantri Ujjwala Yojana is India's government scheme giving deposit-free LPG connections to women in poor households. National clean-cooking connection programmes of this scale are a gap in the gap countries. Official URL verified live 2026-12-15."
+  },
+  "published_date": "2026-12-15",
+  "published_to": [
+   "p15"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-14-f3fc7544",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [
+   "Global coverage, not a country — moderator checks the stated coverage"
+  ],
+  "entry": {
+   "kind": "service",
+   "name": "BURN",
+   "url": "https://www.burnstoves.com/",
+   "handler": "Private",
+   "country": "Global",
+   "category": "Food & Prices",
+   "subcategory": "Cooking fuel",
+   "problem_title": "Households burn large amounts of charcoal and wood in inefficient stoves to cook daily meals",
+   "gap_countries": [
+    "Indonesia",
+    "Philippines"
+   ],
+   "note": "BURN manufactures fuel-efficient biomass, LPG and electric cookstoves in Kenya and distributes them across African countries. Locally manufactured efficient cookstoves at scale are a supply gap in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-d48490be",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [
+   "Global coverage, not a country — moderator checks the stated coverage"
+  ],
+  "entry": {
+   "kind": "service",
+   "name": "Too Good To Go",
+   "url": "https://www.toogoodtogo.com",
+   "handler": "Private",
+   "country": "Global",
+   "category": "Food & Prices",
+   "subcategory": "Food access",
+   "problem_title": "Good unsold food is thrown away while people nearby struggle to afford meals",
+   "gap_countries": [
+    "Indonesia",
+    "Thailand"
+   ],
+   "note": "Too Good To Go lets shops and restaurants sell surplus food in discounted Surprise Bags that customers reserve and collect via the app. Surplus-food marketplaces are not yet established in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-0dd95d44",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [
+   "Global coverage, not a country — moderator checks the stated coverage"
+  ],
+  "entry": {
+   "kind": "service",
+   "name": "Olio",
+   "url": "https://olioapp.com",
+   "handler": "Private",
+   "country": "Global",
+   "category": "Food & Prices",
+   "subcategory": "Food access",
+   "problem_title": "Surplus food in homes and shops goes to waste instead of reaching neighbours who need it",
+   "gap_countries": [
+    "Malaysia",
+    "Vietnam"
+   ],
+   "note": "Olio is a food-sharing app where neighbours and trained volunteers give away surplus food from homes and local shops for free. Free neighbour-to-neighbour food sharing platforms are a gap in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-0426ecf1",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "FoodCloud",
+   "url": "https://food.cloud",
+   "handler": "Community",
+   "country": "Ireland",
+   "category": "Food & Prices",
+   "subcategory": "Food access",
+   "problem_title": "Charities feeding people cannot easily get surplus food from businesses before it is wasted",
+   "gap_countries": [
+    "Portugal",
+    "Greece"
+   ],
+   "note": "FoodCloud connects Irish food businesses with charities and community groups through its app and regional redistribution hubs. Technology-led surplus food redistribution is less developed in the gap countries. Official URL verified live 2026-12-15."
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-14-065284e2",
+  "received": "2026-12-14",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "SecondBite",
+   "url": "https://secondbite.org/",
+   "handler": "Community",
+   "country": "Australia",
+   "category": "Food & Prices",
+   "subcategory": "Food access",
+   "problem_title": "Edible surplus food from farms and supermarkets is landfilled while families face food insecurity",
+   "gap_countries": [
+    "New Zealand",
+    "South Africa"
+   ],
+   "note": "SecondBite rescues surplus food from growers, manufacturers and retailers across Australia and redistributes it free through charity partners. National free food-rescue logistics at this scale are a gap in the gap countries. Official URL verified live 2026-12-15."
+  }
+ }
+]
