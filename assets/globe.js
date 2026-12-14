@@ -284,11 +284,26 @@ function build(problems) {
              problems: byCountry[name] };
   });
   var intro = document.getElementById('globe-intro');
-  if (intro) intro.innerHTML = problems.length + ' everyday problems · ' +
-    COUNTRIES.length + ' countries: <b>partially solved</b> where a service is mapped ' +
-    '(not yet nationwide or proven), <b>open gap</b> where none is. Tap a glowing country, vote, or submit yours.' +
+  if (intro) intro.innerHTML = '<button type="button" class="intro-summary" aria-expanded="false">' +
+    problems.length + ' everyday problems \u00b7 ' + COUNTRIES.length + ' countries' +
+    ' <span class="intro-chevron" aria-hidden="true">\u25be</span></button>' +
+    '<span class="intro-more">: <b>partially solved</b> where a service is mapped ' +
+    '(not yet nationwide or proven), <b>open gap</b> where none is. Tap a glowing country, vote, or submit yours.</span>' +
     '<span class="globe-cta"><a href="#noticeboard">Vote \u2193</a><a href="#report">Submit yours \u2193</a><a href="opportunities/">Open gaps \u2192</a></span>';
 }
+/* Phones: the intro card starts folded to one summary line so it never
+   covers the globe; tapping the line opens the explanation. Desktop
+   always shows the full text (see globe.css). */
+document.addEventListener('click', function (e) {
+  var t = e.target.closest && e.target.closest('.intro-summary');
+  if (!t) return;
+  var intro = document.getElementById('globe-intro');
+  if (!intro) return;
+  var open = intro.classList.toggle('open');
+  t.setAttribute('aria-expanded', open ? 'true' : 'false');
+  var ch = t.querySelector('.intro-chevron');
+  if (ch) ch.textContent = open ? '\u25b4' : '\u25be';
+});
 fetch('data/problems.json').then(function (r) { return r.json(); })
   .then(function (j) { build(j.problems || []); })
   .catch(function () {
