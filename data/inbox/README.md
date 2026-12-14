@@ -1,10 +1,13 @@
-# Inbox — new ideas waiting for monthly moderation
+# Inbox — new ideas, screened and published by the AI
 
 One file per day (`YYYY-MM-DD.json`), counts in `index.json`.
 Statuses: `waiting` → `screened` → `published` | `rejected`.
-AI screens for duplicates and official spellings; the moderator decides
-once a month, at most 100 reviewed per month. Nothing here is on the
-public board until it is accepted and added to `data/problems.json`.
+Since 2026-12-14 there is no monthly moderation queue: the AI publishes
+what passes strict screening (official live link, no duplicates, official
+country/category lists, problems only with verified news), gradually —
+screened services pin first where they attach precisely to a board
+problem; the rest stay screened for a later stage, and rejected entries
+keep their written reason. Nothing is lost.
 
-How ideas get in, the batch shape, and the screening rules:
+How ideas get in, the batch shape, the screening rules, and publishing:
 see `docs/idea-inbox.md` and the header of `tools/inbox.py`.
