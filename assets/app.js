@@ -214,7 +214,7 @@ function enhanceCountryPickers(root){
 }
 function formHtml(p){
  return `<div class="propose"><h3>Submit a solution — text only</h3>
- <p class="howto">No account, no uploads, no photos. Write the fix in plain words, say who should handle it, then copy the text or send it as a GitHub issue. It joins the monthly queue — at most 100 submissions reviewed per month, moderation on the 1st, extras wait for next month. The moderator pins accepted solutions onto this notice.</p>
+ <p class="howto">Write the fix in plain words and say who should handle it, then tap Send my submission — that's it. It opens a prefilled form with everything you wrote. Submissions are screened strictly, and what passes is published gradually. No uploads, no photos.</p>
  <div class="propose-row">
   <label>Your name or alias (optional)<input id="by-${p.id}" type="text" placeholder="Anonymous is fine"></label>
   <label>Who should handle it?<select id="han-${p.id}">${HANDLERS.map(h=>`<option>${h}</option>`).join('')}</select></label>
@@ -227,8 +227,8 @@ function formHtml(p){
  <label>Service country / coverage (optional)<input id="svc-country-${p.id}" class="country-search" data-allow-global="1" type="text" autocomplete="off" placeholder="Type to search 195 countries… or Global"></label>
  <label>Official link to that service (optional)<input id="svc-url-${p.id}" type="url" placeholder="https://… official SaaS / government / community page"></label>
  <div class="propose-btns">
-  <button type="button" class="toggle" onclick="copySolution('${p.id}')">Copy ready text</button>
-  <a class="toggle ghost" id="gh-${p.id}" href="#" target="_blank" rel="noopener" onclick="return openIssue('${p.id}')">Send via GitHub issue</a>
+  <a class="toggle" id="gh-${p.id}" href="#" target="_blank" rel="noopener" onclick="return openIssue('${p.id}')">Send my submission →</a>
+  <button type="button" class="toggle ghost" onclick="copySolution('${p.id}')">Copy instead</button>
  </div>
  <p class="copied" id="ok-${p.id}"></p></div>`;
 }
@@ -246,7 +246,7 @@ function copySolution(id){
  const s=solutionText(id),ok=$('#ok-'+id);
  if(!s.svcCountryValid){ok.textContent='Pick the service country from the searchable list — type to search the 195 countries, or choose Global coverage.';return}
  if(!s.text&&!(s.svcName&&s.svcUrl)){ok.textContent='Write the solution first — or add the name and official link of a service that already solves this.';return}
- const done=()=>{ok.textContent='Copied. Paste it into a GitHub issue or send it to the maintainer — it joins the monthly queue (100 reviewed per month, moderation on the 1st).'};
+ const done=()=>{ok.textContent='Copied. Paste it anywhere to send it in — it will be screened strictly, and what passes is published gradually.'};
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s.body).then(done,()=>fallbackCopy(s.body,done))}
  else fallbackCopy(s.body,done);
 }
@@ -269,7 +269,7 @@ function reportText(){
   svcCountryRaw=v('#rp-svc-country');
  const country=canonicalCountry(countryRaw,false)||countryRaw;
  const svcCountry=canonicalCountry(svcCountryRaw,true)||svcCountryRaw;
- const body=`New problem report (verified news required)\n\nNews outlet: ${newsOutlet}\nArticle title: ${newsTitle}\nArticle date: ${newsDate}\nNews link: ${newsUrl}\n\nTitle: ${title}\nCountry: ${country}\nCity / area (detail for the description): ${place}\nCategory: ${category}\nWho feels it: ${who}\nHow often: ${frequency}\nReported by: ${by||'Anonymous'}\nExisting service, if any (optional): ${svcName||'-'}\nOfficial link: ${svcUrl||'-'}\nRun by: ${svcHan||'-'}\nService country / coverage: ${svcCountry||'-'}\n\nWhat is missing / tried so far:\n${gap}\n\nMaintainer: monthly queue — at most 100 submissions reviewed per month, moderation on the 1st, extras queue for next month. Check the news link first (verified-news rule: state only what the outlet reported, with attribution; no campaigning, no candidate/party names, right of reply). Country is the main filter; city/area detail goes in the description. votes_agree and votes_disagree start at 0.`;
+ const body=`New problem report (verified news required)\n\nNews outlet: ${newsOutlet}\nArticle title: ${newsTitle}\nArticle date: ${newsDate}\nNews link: ${newsUrl}\n\nTitle: ${title}\nCountry: ${country}\nCity / area (detail for the description): ${place}\nCategory: ${category}\nWho feels it: ${who}\nHow often: ${frequency}\nReported by: ${by||'Anonymous'}\nExisting service, if any (optional): ${svcName||'-'}\nOfficial link: ${svcUrl||'-'}\nRun by: ${svcHan||'-'}\nService country / coverage: ${svcCountry||'-'}\n\nWhat is missing / tried so far:\n${gap}\n\nMaintainer: screen strictly and publish gradually what passes; rejected entries keep their written reason. Check the news link first (verified-news rule: state only what the outlet reported, with attribution; no campaigning, no candidate/party names, right of reply). Country is the main filter; city/area detail goes in the description. votes_agree and votes_disagree start at 0.`;
  return {title,country,who,newsUrl,newsOutlet,newsTitle,newsDate,body,
   countryValid:!!canonicalCountry(countryRaw,false),
   svcCountryValid:!svcCountryRaw||!!canonicalCountry(svcCountryRaw,true)};
@@ -279,7 +279,7 @@ function copyReport(){const r=reportText(),ok=$('#rp-ok');
  if(!r.countryValid){ok.textContent='Pick the country from the searchable list — type to search the 195 countries, so the spelling is always the official one.';return}
  if(!r.svcCountryValid){ok.textContent='Pick the service country from the searchable list, or choose Global coverage.';return}
  if(!r.newsUrl||!r.newsOutlet||!r.newsTitle||!r.newsDate){ok.textContent='A verified news link is required: outlet, article title, date, and link. A complaint without a news source cannot be pinned.';return}
- const done=()=>{ok.textContent='Copied. Paste it into a GitHub issue or send it to the maintainer — no GitHub account needed to copy.'};
+ const done=()=>{ok.textContent='Copied. Paste it anywhere to send it in — it will be screened strictly, and what passes is published gradually.'};
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(r.body).then(done,()=>fallbackCopy(r.body,done))}
  else fallbackCopy(r.body,done);}
 function openReportIssue(){const r=reportText(),ok=$('#rp-ok');

@@ -61,8 +61,8 @@ cover its small costs, not growth at any price.
 2. Write the fix in plain words in the "Propose a solution" form, choose who
    should handle it (Government / Private / Community), add a name or alias
    if you like. No uploads, no photos, no account.
-3. **Copy ready text** puts a formatted proposal on your clipboard — paste it
-   anywhere. **Send via GitHub issue** opens a prefilled issue in the repo.
+3. **Send my submission** opens a prefilled form with everything you wrote.
+   **Copy instead** puts the same text on your clipboard — paste it anywhere.
 4. It enters the inbox and is screened automatically (duplicates, official
    spellings, verified news for problems). What passes screening is
    published by the AI gradually — no monthly moderation queue — pinned
