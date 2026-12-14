@@ -102,3 +102,17 @@
  #globe-hint{bottom:96px}
  #globe-legend{bottom:212px}
 }
+
+/* Intro card fold (2026-12-15, Joko: globe must not be covered on phones):
+   desktop reads as plain text; phones start as one summary line + the
+   Vote / Submit / Open gaps buttons, explanation opens on tap. */
+.intro-summary{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;text-align:left;cursor:pointer}
+.intro-chevron{display:none;color:#f4c542}
+@media(max-width:760px){
+ #globe-intro{left:10px;right:10px;max-width:none}
+ .intro-summary{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;font-weight:700}
+ .intro-chevron{display:inline;font-size:15px;line-height:1}
+ #globe-intro .intro-more{display:none}
+ #globe-intro.open .intro-more{display:inline}
+ #globe-intro .globe-cta{margin-top:2px}
+}
