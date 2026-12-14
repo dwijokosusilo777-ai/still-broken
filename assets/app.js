@@ -83,12 +83,19 @@ function sourceDetail(p){const m=p.source_media;
  return `<h3>News source</h3><p><strong>Not yet news-verified</strong> — this pilot entry came from observation, not verified news. It is kept honestly and must not contain accusations against any named party. Found a verified news report about it? Propose it with the link so it can be verified.</p>`}
 function handlerClass(h){return h==='Government'?'gov':h==='Private'?'priv':'comm'}
 function existingList(p){return p.existing_solutions||[]}
+/* Label rule: Solved only with nationwide coverage AND verified proof the
+   problem fell (solved_proof). A mapped service alone = Partially solved.
+   No service mapped = Open gap. */
+function labelOf(p){const pr=p.solved_proof||{};
+ if(existingList(p).length&&pr.url&&pr.text)return 'Solved';
+ return existingList(p).length?'Partially solved':'Open gap'}
+function labelClass(p){const l=labelOf(p);return l==='Solved'?'solved':l==='Partially solved'?'part':'gap'}
 function existingLine(p){const e=existingList(p);
- if(!e.length)return `<p class="existing-line none">No existing service mapped yet — nobody verified is solving this. That empty space is the gap.</p>`;
- return `<p class="existing-line">Already solving this: `+e.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a> <span>(${esc(x.handler)}, ${esc(x.country)})</span>`).join(' · ')+`</p>`}
+ if(!e.length)return `<p class="existing-line none"><strong>Open gap</strong> — no service mapped yet. That empty space is the gap.</p>`;
+ return `<p class="existing-line"><strong>${labelOf(p)}</strong> — services mapped: `+e.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a> <span>(${esc(x.handler)}, ${esc(x.country)})</span>`).join(' · ')+`</p>`}
 function existingHtml(p){const e=existingList(p);
- if(!e.length)return `<h3>Already solving this</h3><p class="nosol">No SaaS, government website, or community service is mapped for this problem yet. Know one that already works? Add its official link in the form below — it joins the monthly queue.</p>`;
- return `<h3>Already solving this (${e.length})</h3>`+e.map(x=>`
+ if(!e.length)return `<h3>Open gap — no service mapped yet</h3><p class="nosol">No SaaS, government website, or community service is mapped for this problem yet. Know one that already works? Add its official link in the form below.</p>`;
+ return `<h3>${labelOf(p)} — services mapped (${e.length})</h3><p class="nosol">A mapped service does not mean the problem is solved: <strong>Solved</strong> needs nationwide coverage and verified proof the problem itself fell. Until then this stays <strong>Partially solved</strong>.</p>`+e.map(x=>`
   <div class="sol existing"><span class="handler ${handlerClass(x.handler)}">${esc(x.handler)}</span>
   <span class="solstatus">${esc(x.status||'Proven')} · ${esc(x.country)}</span>
   <p><a href="${esc(x.url)}" target="_blank" rel="noopener"><strong>${esc(x.name)}</strong></a> — ${esc(x.note)}</p>
@@ -214,7 +221,7 @@ function formHtml(p){
  </div>
  <label>Your solution<textarea id="sol-${p.id}" rows="3" placeholder="e.g. Council posts the fee table at every market gate…"></textarea></label>
  <div class="propose-row">
-  <label>Already solving this? Service / website name (optional)<input id="svc-name-${p.id}" type="text" placeholder="e.g. FixMyStreet"></label>
+  <label>A service already exists? Service / website name (optional)<input id="svc-name-${p.id}" type="text" placeholder="e.g. FixMyStreet"></label>
   <label>Who runs it?<select id="svc-han-${p.id}"><option value="">—</option>${HANDLERS.map(h=>`<option>${h}</option>`).join('')}</select></label>
  </div>
  <label>Service country / coverage (optional)<input id="svc-country-${p.id}" class="country-search" data-allow-global="1" type="text" autocomplete="off" placeholder="Type to search 195 countries… or Global"></label>
@@ -233,7 +240,7 @@ function solutionText(id){
  const svcCountry=canonicalCountry(svcCountryRaw,true)||svcCountryRaw;
  return {p,text,handler,by,svcName,svcUrl,svcHan,svcCountry,
   svcCountryValid:!svcCountryRaw||!!canonicalCountry(svcCountryRaw,true),
-  body:`Solution for: ${p.title} (${locPath(p)}) [${p.id}]\nCategory: ${catPath(p)}\nCopies/adapts (based_on, e.g. p38#0, optional): \nHandler: ${handler}\nStatus: Proposed\nBy: ${by||'Anonymous'}\nAlready solving this (existing service, optional): ${svcName||'-'}\nOfficial link: ${svcUrl||'-'}\nRun by: ${svcHan||'-'}\nService country / coverage: ${svcCountry||'-'}\n\n${text}`};
+  body:`Solution for: ${p.title} (${locPath(p)}) [${p.id}]\nCategory: ${catPath(p)}\nCopies/adapts (based_on, e.g. p38#0, optional): \nHandler: ${handler}\nStatus: Proposed\nBy: ${by||'Anonymous'}\nExisting service, if any (optional): ${svcName||'-'}\nOfficial link: ${svcUrl||'-'}\nRun by: ${svcHan||'-'}\nService country / coverage: ${svcCountry||'-'}\n\n${text}`};
 }
 function copySolution(id){
  const s=solutionText(id),ok=$('#ok-'+id);
@@ -262,7 +269,7 @@ function reportText(){
   svcCountryRaw=v('#rp-svc-country');
  const country=canonicalCountry(countryRaw,false)||countryRaw;
  const svcCountry=canonicalCountry(svcCountryRaw,true)||svcCountryRaw;
- const body=`New problem report (verified news required)\n\nNews outlet: ${newsOutlet}\nArticle title: ${newsTitle}\nArticle date: ${newsDate}\nNews link: ${newsUrl}\n\nTitle: ${title}\nCountry: ${country}\nCity / area (detail for the description): ${place}\nCategory: ${category}\nWho feels it: ${who}\nHow often: ${frequency}\nReported by: ${by||'Anonymous'}\nAlready solving this (existing service, optional): ${svcName||'-'}\nOfficial link: ${svcUrl||'-'}\nRun by: ${svcHan||'-'}\nService country / coverage: ${svcCountry||'-'}\n\nWhat is missing / tried so far:\n${gap}\n\nMaintainer: monthly queue — at most 100 submissions reviewed per month, moderation on the 1st, extras queue for next month. Check the news link first (verified-news rule: state only what the outlet reported, with attribution; no campaigning, no candidate/party names, right of reply). Country is the main filter; city/area detail goes in the description. votes_agree and votes_disagree start at 0.`;
+ const body=`New problem report (verified news required)\n\nNews outlet: ${newsOutlet}\nArticle title: ${newsTitle}\nArticle date: ${newsDate}\nNews link: ${newsUrl}\n\nTitle: ${title}\nCountry: ${country}\nCity / area (detail for the description): ${place}\nCategory: ${category}\nWho feels it: ${who}\nHow often: ${frequency}\nReported by: ${by||'Anonymous'}\nExisting service, if any (optional): ${svcName||'-'}\nOfficial link: ${svcUrl||'-'}\nRun by: ${svcHan||'-'}\nService country / coverage: ${svcCountry||'-'}\n\nWhat is missing / tried so far:\n${gap}\n\nMaintainer: monthly queue — at most 100 submissions reviewed per month, moderation on the 1st, extras queue for next month. Check the news link first (verified-news rule: state only what the outlet reported, with attribution; no campaigning, no candidate/party names, right of reply). Country is the main filter; city/area detail goes in the description. votes_agree and votes_disagree start at 0.`;
  return {title,country,who,newsUrl,newsOutlet,newsTitle,newsDate,body,
   countryValid:!!canonicalCountry(countryRaw,false),
   svcCountryValid:!svcCountryRaw||!!canonicalCountry(svcCountryRaw,true)};
@@ -290,7 +297,7 @@ function setupReportForm(){
 }
 function render(){
  const q=$('#q').value.toLowerCase(),c=$('#country').value,cat=$('#category').value,st=$('#status').value,han=$('#handler').value,ver=$('#verified')?$('#verified').value:'';
- let list=DATA.filter(p=>(!c||p.country===c)&&(!cat||p.category===cat)&&(!st||p.status===st)
+ let list=DATA.filter(p=>(!c||p.country===c)&&(!cat||p.category===cat)&&(!st||labelOf(p)===st)
   &&(!han||(han==='__none'?!solCount(p):(p.solutions||[]).some(s=>s.handler===han)))
   &&(ver===''||String(p.news_verified?1:0)===ver)
   &&(!q||JSON.stringify(p).toLowerCase().includes(q)));
@@ -304,12 +311,13 @@ function render(){
  const verCount=DATA.filter(p=>p.news_verified).length;
  const mappedCount=DATA.filter(p=>existingList(p).length).length;
  const countEl=$('#count');
- countEl.dataset.baseSummary=list.length+' of '+DATA.length+' problems pinned · '+verCount+' verified by news · '+mappedCount+' with an existing service mapped · '+totalSol+' text solutions';
+ const solvedCount=DATA.filter(p=>labelOf(p)==='Solved').length;
+ countEl.dataset.baseSummary=list.length+' of '+DATA.length+' problems pinned · '+verCount+' verified by news · '+solvedCount+' solved · '+(mappedCount-solvedCount)+' partially solved · '+(DATA.length-mappedCount)+' open gaps · '+totalSol+' text solutions';
  countEl.dataset.voteSummary=voteTotals.total+' voters shown across the board ('+voteTotals.agree+' agree · '+voteTotals.disagree+' disagree; public recorded votes + your browser)';
  countEl.textContent=countEl.dataset.baseSummary+' · '+countEl.dataset.voteSummary;
  $('#empty').style.display=list.length?'none':'block';
  $('#board').innerHTML=list.map(p=>`<article class="card" id="notice-${p.id}">
-  <span class="cat">${esc(catPath(p))}</span><span class="status ${p.status==='Partially solved'?'part':''}">${esc(p.status)}</span>
+  <span class="cat">${esc(catPath(p))}</span><span class="status ${labelClass(p)}">${esc(labelOf(p))}</span>
   <h2>${window.SEO_LINKS&&SEO_LINKS[p.id]?`<a href="${SEO_LINKS[p.id]}" style="color:inherit;text-decoration:none">${esc(p.title)}</a>`:esc(p.title)}</h2><div class="place">${esc(locPath(p))}</div>${sourceLabel(p)}
   <p class="meta"><strong>Who:</strong> ${esc(p.who)}<br><strong>How often:</strong> ${esc(p.frequency)}</p>
   <p class="gap"><strong>The gap:</strong> ${esc(p.gap)}</p>
@@ -349,7 +357,7 @@ function setupBoardFilters(){
 async function init(){
  if(!DATA){const r=await fetch('data/problems.json');DATA=(await r.json()).problems}
  if(!TAXONOMY){try{const tr=await fetch('data/taxonomy.json');TAXONOMY=await tr.json()}catch(e){}}
- fill('#country',DATA.map(p=>p.country));fill('#category',DATA.map(p=>p.category));fill('#status',DATA.map(p=>p.status));
+ fill('#country',DATA.map(p=>p.country));fill('#category',DATA.map(p=>p.category));fill('#status',['Solved','Partially solved','Open gap'].filter(s=>DATA.some(p=>labelOf(p)===s)));
  setupReportForm();
  setupBoardFilters();
  ['#q','#country','#category','#status','#handler','#sort','#verified'].forEach(s=>{const el=$(s);if(el)el.addEventListener('input',render)});render();openFromHash();

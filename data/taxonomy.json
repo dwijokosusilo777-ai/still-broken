@@ -550,5 +550,11 @@
  "links": {
   "related_problems": "ids of similar problems, ideally in another country, e.g. [\"p38\"]",
   "based_on": "on a solution: \"p38#0\" = this solution copies/adapts solution 0 of problem p38. Say what must change locally."
- }
+ },
+ "problem_status": [
+  "Solved",
+  "Partially solved",
+  "Open gap"
+ ],
+ "problem_status_rule": "Solved only when a service covers the whole country AND verified evidence shows the problem itself fell (for example fewer violations or fewer people affected). Partially solved when a service is mapped but is not nationwide, or its results are not proven yet. Open gap when no service is mapped yet."
 }

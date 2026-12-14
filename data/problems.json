@@ -96,7 +96,7 @@
    "existing": "Government price panels, market gossip, WhatsApp groups.",
    "gap": "No trusted, same-day, per-market price a shopper can check before leaving home.",
    "idea": "Volunteer price reporters per market, photo of the stall board, simple daily table.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [
     {
@@ -168,7 +168,7 @@
    "existing": "Driver knowledge, asking at the stop, some city apps in big metros.",
    "gap": "Smaller cities have no live position or even a reliable first/last bus time.",
    "idea": "Driver-shared live location plus a printed route card with landmark stops.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [
     {
@@ -250,7 +250,7 @@
    "existing": "Private collectors, burning, dumping.",
    "gap": "No public map showing which streets were missed and who is responsible.",
    "idea": "Street-level missed-collection report board, photo + date, visible to the ward office.",
-   "status": "Open",
+   "status": "Open gap",
    "source": "",
    "solutions": [
     {
@@ -308,7 +308,7 @@
    "existing": "Boil-water advisories, bottled water, filters.",
    "gap": "No single dated, place-specific answer a family can check in the morning.",
    "idea": "Water district posts one daily status line per barangay; SMS mirror for offline homes.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [],
    "subcategory": "Drinking water",
@@ -451,7 +451,7 @@
    "existing": "Office noticeboards, brokers, community WhatsApp.",
    "gap": "No checked list of exact documents per service, per office, in plain language.",
    "idea": "One page per service: bring exactly this, fee, counter, typical queue time.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [
     {
@@ -514,7 +514,7 @@
    "existing": "Listing portals, brokers.",
    "gap": "Total monthly cost is not comparable across listings.",
    "idea": "Listing standard: rent + fees + deposit in one number, enforced by the board.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [],
    "subcategory": "Rent listings",
@@ -564,7 +564,7 @@
    "existing": "Word of mouth, phone calls that go unanswered.",
    "gap": "No trustworthy same-day roster per clinic.",
    "idea": "Clinic posts today's roster by 8am on a simple board; absence is visible.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [],
    "subcategory": "Clinics & doctors",
@@ -610,7 +610,7 @@
    "existing": "School letters, parent groups.",
    "gap": "No single dated fee sheet per school that parents can plan against.",
    "idea": "Published fee sheet per term, archived so changes are visible.",
-   "status": "Open",
+   "status": "Open gap",
    "source": "",
    "solutions": [],
    "subcategory": "School fees",
@@ -637,7 +637,7 @@
    "existing": "Social media, traffic radio, city apps.",
    "gap": "No timestamped, street-level passable/not-passable status.",
    "idea": "Residents post depth + photo + time; posts expire after 3 hours.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [
     {
@@ -710,7 +710,7 @@
    "existing": "Phoning around, pharmacist networks.",
    "gap": "Stock is invisible; the search costs a day.",
    "idea": "Pharmacies post in-stock for common medicines; patients reserve by message.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [],
    "subcategory": "Medicine stock",
@@ -760,7 +760,7 @@
    "existing": "Notebooks, employer word.",
    "gap": "No simple shared record both sides accept.",
    "idea": "SMS/WhatsApp timesheet both sides confirm daily; exportable proof.",
-   "status": "Open",
+   "status": "Open gap",
    "source": "",
    "solutions": [],
    "subcategory": "Wages & hours",
@@ -791,7 +791,7 @@
    "existing": "Phone hotlines, council visits.",
    "gap": "No map of who owns which light, pole by pole.",
    "idea": "Pole-number lookup: owner, report link, last repair date.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [
     {
@@ -854,7 +854,7 @@
    "existing": "Shop visits, dealer calls.",
    "gap": "No dated local price board for a basic necessity.",
    "idea": "Dealer price board updated weekly, photo-verified.",
-   "status": "Open",
+   "status": "Open gap",
    "source": "",
    "solutions": [],
    "subcategory": "Cooking fuel",
@@ -946,7 +946,7 @@
    "existing": "Neighbour referrals, Facebook groups.",
    "gap": "No open record of who did good work on your street, at what price.",
    "idea": "Street-level trades board: job, price paid, neighbour vouches.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [],
    "subcategory": "Finding tradespeople",
@@ -987,7 +987,7 @@
    "existing": "School gate notices, social posts.",
    "gap": "No single dated source parents trust over rumour.",
    "idea": "One official board per district, every notice timestamped.",
-   "status": "Open",
+   "status": "Open gap",
    "source": "",
    "solutions": [],
    "subcategory": "Dates & closures",
@@ -1014,7 +1014,7 @@
    "existing": "Trying the next agent.",
    "gap": "Float status is invisible until you arrive.",
    "idea": "Agents toggle 'cash available' status; map shows nearest with float.",
-   "status": "Open",
+   "status": "Open gap",
    "source": "",
    "solutions": [],
    "subcategory": "Mobile money",
@@ -1045,7 +1045,7 @@
    "existing": "City crews after complaints.",
    "gap": "No pre-season checklist showing which drains were cleared, when.",
    "idea": "Ward drain map with cleared date + photo, updated before monsoon.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [
     {
@@ -1092,7 +1092,7 @@
    "existing": "Asking drivers, following the crowd.",
    "gap": "New residents cannot find or trust the stop.",
    "idea": "Community-mapped stops with routes and first/last bus, printed on a pole card.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [
     {
@@ -1140,7 +1140,7 @@
    "existing": "Arriving at dawn to be safe.",
    "gap": "No live, honest waiting estimate per department.",
    "idea": "Department posts current queue number; patients estimate from home.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [],
    "subcategory": "Hospital queues",
@@ -1181,7 +1181,7 @@
    "existing": "Bank warnings, family advice.",
    "gap": "Warnings are generic; the exact current script is not shared plainly.",
    "idea": "Weekly plain-language 'script of the week' board, printable for fridge doors.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [],
    "subcategory": "Scams",
@@ -1224,7 +1224,7 @@
    "existing": "Council websites, news.",
    "gap": "No one-tap map of open, air-conditioned public places today.",
    "idea": "Heat refuge map with today's opening hours, checked each morning.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [
     {
@@ -1291,7 +1291,7 @@
    "existing": "Calling centres one by one.",
    "gap": "No shared view of real openings and waitlist position.",
    "idea": "Centres post openings; one waitlist parents can actually see.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [],
    "subcategory": "Childcare",
@@ -1356,7 +1356,7 @@
    "existing": "Neighbour alerts, driver calls.",
    "gap": "No published route or time window per street.",
    "idea": "Tanker route board with today's streets and time windows.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [],
    "subcategory": "Water supply",
@@ -1397,7 +1397,7 @@
    "existing": "Market office, fellow traders.",
    "gap": "No public tariff a new trader can check before signing.",
    "idea": "Published stall tariff per market, receipt photo archive.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [
     {
@@ -1452,7 +1452,7 @@
    "existing": "Asking friends, office counters.",
    "gap": "No ordered checklist with fees and where each step happens.",
    "idea": "One checklist per document: step, office, fee, days.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [
     {
@@ -1536,7 +1536,7 @@
    "existing": "Funeral parlour quotes.",
    "gap": "No itemised comparison when families can least negotiate.",
    "idea": "Itemised price board per parlour, updated and dated.",
-   "status": "Open",
+   "status": "Open gap",
    "source": "",
    "solutions": [],
    "subcategory": "Funeral costs",
@@ -1627,7 +1627,7 @@
    "existing": "Marketplace listings, charity groups.",
    "gap": "No trusted local board with measurements and condition.",
    "idea": "Local aid board: item, size, condition photo, lend or sell.",
-   "status": "Open",
+   "status": "Open gap",
    "source": "",
    "solutions": [
     {
@@ -1671,7 +1671,7 @@
    "existing": "Utility website, neighbours.",
    "gap": "No street-level 'flush until clear by when' notice.",
    "idea": "Repair notice per street with expected clear time, updated.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [],
    "subcategory": "Brown water",
@@ -1726,7 +1726,7 @@
    "existing": "Market managers, other sellers.",
    "gap": "No published process, fee, or waiting list.",
    "idea": "Pitch board: process, fee, vacancies, dated.",
-   "status": "Open",
+   "status": "Open gap",
    "source": "",
    "solutions": [],
    "subcategory": "Permits & pitches",
@@ -1755,7 +1755,7 @@
    "existing": "Library programmes, community groups.",
    "gap": "No single board by language, subject, and evening.",
    "idea": "Library-hosted board: language, subject, time, place.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "solutions": [],
    "subcategory": "Homework help",
@@ -1858,7 +1858,7 @@
    "existing": "TransJakarta busway on some corridors, odd-even plate rules on some roads, MRT and KRL on fixed lines.",
    "gap": "Road space is shared by everyone at once; buses sit in the same jam as cars, so switching does not reliably save time.",
    "idea": "Copy what already works elsewhere, adapted: charge cars for the busiest centre at peak hours and spend it on bus lanes that actually stay clear — see the linked London, Singapore and Bogotá notices.",
-   "status": "Open",
+   "status": "Partially solved",
    "source": "",
    "related_problems": [
     "p38",
@@ -2130,5 +2130,6 @@
    "Cross-check at least two outlets for sensitive problems"
   ]
  },
- "existing_solutions_note": "existing_solutions maps services that already solve (or partly solve) a problem: official SaaS, government websites, or community services, each with who runs it (Government/Private/Community), the country it covers, status Proven (it is running), and the date the link was checked. Partial coverage is stated in the note, never hidden. A problem with an empty list means no verified existing service was found yet — that empty space is the supply gap. Contributors may propose an official link with evidence; it joins the monthly moderation queue (at most 100 submissions reviewed per month, on the 1st)."
+ "existing_solutions_note": "existing_solutions maps services that already solve (or partly solve) a problem: official SaaS, government websites, or community services, each with who runs it (Government/Private/Community), the country it covers, status Proven (it is running), and the date the link was checked. Partial coverage is stated in the note, never hidden. A problem with an empty list means no verified existing service was found yet — that empty space is the supply gap. Contributors may propose an official link with evidence; it joins the monthly moderation queue (at most 100 submissions reviewed per month, on the 1st).",
+ "status_rule": "Solved only when a service covers the whole country AND verified evidence shows the problem itself fell (for example fewer violations or fewer people affected). Partially solved when a service is mapped but is not nationwide, or its results are not proven yet. Open gap when no service is mapped yet. No problem is labelled Solved without a solved_proof {text,url,checked} entry."
 }

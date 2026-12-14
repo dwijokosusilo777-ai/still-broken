@@ -559,6 +559,10 @@ def publish(limit=None, dry_run=False):
                 })
                 links += 1
             existing_urls.add(norm_url(en["url"]))
+            # Label rule: a mapped service is Partially solved. Solved
+            # needs nationwide coverage + solved_proof of results.
+            if not (prob.get("solved_proof") or {}).get("url"):
+                prob["status"] = "Partially solved"
             row["status"] = "published"
             row["published_date"] = today
             row["published_to"] = [prob["id"] for prob in targets]

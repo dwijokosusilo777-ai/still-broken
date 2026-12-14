@@ -123,9 +123,12 @@ function project(la, lo) {
   return { x: cx + x * R, y: cy - y * R, z: z, R: R, cx: cx, cy: cy };
 }
 function state(c) {
-  var s = c.problems.some(function (p) { return p.has; }),
-      g = c.problems.some(function (p) { return !p.has; });
-  return s && g ? 'mixed' : s ? 'solved' : 'gap';
+  /* green only when every problem is Solved (nationwide + proven results);
+     yellow when a service is mapped but not proven nationwide (partially
+     solved, or a mix); amber when every problem is an open gap. */
+  if (c.problems.every(function (p) { return p.label === 'Solved'; })) return 'solved';
+  if (c.problems.every(function (p) { return p.label === 'Open gap'; })) return 'gap';
+  return 'partial';
 }
 function visible(c) {
   return filter === 'all' || c.problems.some(function (p) {
@@ -205,20 +208,22 @@ function voteAgg(country) {
 }
 function show(country) {
   selected = country;
-  var solved = country.problems.filter(function (p) { return p.has; }).length;
-  var gap = country.problems.length - solved;
+  var solved = country.problems.filter(function (p) { return p.label === 'Solved'; }).length;
+  var partial = country.problems.filter(function (p) { return p.label === 'Partially solved'; }).length;
+  var gap = country.problems.length - solved - partial;
   var v = voteAgg(country);
   var list = country.problems.map(function (p) {
     var href = (window.SEO_LINKS && SEO_LINKS[p.id]) || ('#notice-' + p.id);
-    return '<div class="globe-problem"><span class="status ' + (p.has ? 'solved' : 'gap') + '">' +
-      (p.has ? 'Already solving' : 'Open gap') + '</span>' +
+    return '<div class="globe-problem"><span class="status ' +
+      (p.label === 'Solved' ? 'solved' : p.label === 'Open gap' ? 'gap' : 'partial') + '">' +
+      esc(p.label) + '</span>' +
       '<a href="' + esc(href) + '"><b>' + esc(p.title) + '</b></a>' +
       '<span>' + esc(p.category) + (p.service ? ' · ' + esc(p.service) : '') + '</span></div>';
   }).join('');
   preview.innerHTML =
     '<button type="button" class="close" aria-label="Close preview">×</button>' +
     '<div class="num">' + country.problems.length + ' PROBLEM' + (country.problems.length > 1 ? 'S' : '') +
-    ' · ' + solved + ' SOLVING · ' + gap + ' OPEN GAP</div>' +
+    ' · ' + solved + ' SOLVED · ' + partial + ' PARTIALLY SOLVED · ' + gap + ' OPEN GAP</div>' +
     '<h2>' + esc(country.name) + '</h2>' + list +
     '<div class="vote-mini"><span class="va">' + v.pct + '% agree</span>' +
     '<span class="vd">' + (v.total ? 100 - v.pct : 0) + '% disagree</span></div>' +
@@ -231,7 +236,8 @@ function show(country) {
     '<a class="open-board" href="#noticeboard">Open on the board ↓</a>' +
     (window.StillShare ? StillShare.row(
       'Everyday problems in ' + country.name,
-      country.problems.length + ' problems · ' + solved + ' solving · ' + gap + ' open gap' +
+      country.problems.length + ' problems · ' + solved + ' solved · ' + partial +
+        ' partially solved · ' + gap + ' open gap' +
         (v.total ? ' · ' + v.pct + '% agree' : ''),
       location.origin + '/country/' + slug(country.name) + '/') : '');
   preview.classList.add('show');
@@ -253,6 +259,8 @@ function build(problems) {
       ? p.existing_solutions[0].name : '';
     (byCountry[p.country] = byCountry[p.country] || []).push({
       id: p.id, title: p.title, category: p.category, has: !!svc, service: svc,
+      label: (svc && p.solved_proof && p.solved_proof.url && p.solved_proof.text)
+        ? 'Solved' : svc ? 'Partially solved' : 'Open gap',
       votesAgree: Math.max(0, typeof p.votes_agree === 'number' ? p.votes_agree : (p.votes || 0)),
       votesDisagree: Math.max(0, typeof p.votes_disagree === 'number' ? p.votes_disagree : 0)
     });
@@ -265,8 +273,8 @@ function build(problems) {
   });
   var intro = document.getElementById('globe-intro');
   if (intro) intro.innerHTML = problems.length + ' everyday problems · ' +
-    COUNTRIES.length + ' countries, mapped to the services already solving them — or the ' +
-    '<b>open gap</b> nobody has filled yet. Tap a glowing country, vote, or submit yours.';
+    COUNTRIES.length + ' countries: <b>partially solved</b> where a service is mapped ' +
+    '(not yet nationwide or proven), <b>open gap</b> where none is. Tap a glowing country, vote, or submit yours.';
 }
 fetch('data/problems.json').then(function (r) { return r.json(); })
   .then(function (j) { build(j.problems || []); })

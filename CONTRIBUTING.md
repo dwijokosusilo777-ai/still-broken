@@ -26,7 +26,7 @@ prefilled GitHub issue.
 ## Pin a problem
 Add one object to `data/problems.json`: a real, everyday problem — title,
 place, who it hurts, how often, honest evidence, what exists now, the gap,
-a fix a local could build, status (`Open` / `Partially solved`), source
+a fix a local could build, status (`Solved` / `Partially solved` / `Open gap` — see the label rule below), source
 link or empty, and `"solutions": []`.
 
 File it simply (`data/taxonomy.json`) — pick, do not invent:
@@ -65,9 +65,14 @@ to its `solutions` list by pull request:
 
 ## Map an existing service (SaaS / government / community)
 
-Where a solution already exists, the notice maps it: **"Already solving
-this: [name] (Government / Private / Community, country)"** with the
-official link and the date it was checked. As of 2026-12-12, 31 of 40
+**Label rule.** **Solved** only when a service covers the whole country
+*and* verified evidence shows the problem itself fell (fewer violations,
+fewer people affected) — recorded as `solved_proof` {text, url, checked}.
+**Partially solved** when a service is mapped but is not nationwide, or
+its results are not proven yet. **Open gap** when no service is mapped.
+Where a service exists, the notice maps it: **"Partially solved —
+services mapped: [name] (Government / Private / Community, country)"**
+with the official link and the date it was checked. As of 2026-12-12, 31 of 40
 problems have an existing service mapped (33 official links) — e.g.
 BinCheck AU (Community, Australia), PIHPS Bank Indonesia (Government,
 Indonesia), Transport for London Congestion Charge (Government, United

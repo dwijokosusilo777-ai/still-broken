@@ -83,6 +83,7 @@
 .globe-problem .status{float:right;font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:999px}
 .globe-problem .status.solved{color:#07130c;background:#58d68d}
 .globe-problem .status.gap{color:#171006;background:#f0ad4e}
+.globe-problem .status.partial{color:#171006;background:#f5d76e}
 @media(max-width:760px){
  #globe-legend{left:10px;bottom:196px;font-size:10px;padding:7px 10px}
  #globe-preview{bottom:104px;max-height:52svh}

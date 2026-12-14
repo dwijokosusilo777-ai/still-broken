@@ -39,7 +39,10 @@ input,select,textarea{width:100%;padding:11px;border:1px solid var(--line);backg
 .card{position:relative;background:linear-gradient(145deg,#20242a,#111318);border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 34px #0009;padding:20px}
 .cat{display:inline-block;background:rgba(244,197,66,.16);color:var(--amber);border:1px solid rgba(244,197,66,.45);padding:3px 10px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .status{float:right;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);border:1px solid rgba(244,197,66,.5);padding:3px 10px;border-radius:999px}
-.status.part{color:var(--green);border-color:rgba(53,217,154,.5)}
+.status.part{color:#f5d76e;border-color:rgba(245,215,110,.55)}
+.status.solved{color:var(--green);border-color:rgba(53,217,154,.5)}
+.status.gap{color:var(--amber);border-color:rgba(244,197,66,.5)}
+.board-legend{font-size:12px;color:var(--muted);margin:18px 0 4px}
 .card h2{font-size:20px;line-height:1.35;margin:14px 0 8px;letter-spacing:-.02em}
 .place{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
 .card p{line-height:1.65;margin:10px 0}
@@ -223,6 +226,7 @@ button,input,select,textarea{font-family:inherit}
 .seo-badge{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
 .seo-badge.green{color:var(--green);border-color:rgba(53,217,154,.5)}
 .seo-badge.amber{color:var(--amber);border-color:rgba(244,197,66,.55)}
+.seo-badge.yellow{color:#f5d76e;border-color:rgba(245,215,110,.55)}
 .seo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:16px}
 .seo-panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 14px 34px #0009}
 .seo-panel h2{font-size:20px;margin:0 0 10px;letter-spacing:-.02em}

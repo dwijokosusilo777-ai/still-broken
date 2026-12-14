@@ -107,8 +107,7 @@ push this folder to a repo, enable Pages on the main branch.
 ## Contribute a problem
 Add one object to `data/problems.json` with: `id`, `title`, `place`,
 `country`, `city`, `area`, `category`, `subcategory`, `who`, `frequency`,
-`evidence`, `existing`, `gap`, `idea`, `status` (`Open` or
-`Partially solved`), `source` (link or empty), `related_problems` (ids of
+`evidence`, `existing`, `gap`, `idea`, `status` (`Solved`, `Partially solved`, or `Open gap` — see the label rule below), `source` (link or empty), `related_problems` (ids of
 the same problem in other places), and `solutions` (start with `[]`).
 `country` is the filing that matters; write the city/area detail in
 `place`/the description (leave it empty if you do not know it — never
@@ -140,9 +139,14 @@ that problem's `solutions` list:
 
 ## Map an existing service (SaaS / government / community)
 
-Where a solution already exists, the notice maps it: **"Already solving
-this: [name] (Government / Private / Community, country)"** with the
-official link and the date it was checked. As of 2026-12-12, 31 of 40
+**Label rule.** **Solved** only when a service covers the whole country
+*and* verified evidence shows the problem itself fell (fewer violations,
+fewer people affected) — recorded as `solved_proof` {text, url, checked}.
+**Partially solved** when a service is mapped but is not nationwide, or
+its results are not proven yet. **Open gap** when no service is mapped.
+Where a service exists, the notice maps it: **"Partially solved —
+services mapped: [name] (Government / Private / Community, country)"**
+with the official link and the date it was checked. As of 2026-12-12, 31 of 40
 problems have an existing service mapped (33 official links) — e.g.
 BinCheck AU (Community, Australia), PIHPS Bank Indonesia (Government,
 Indonesia), Transport for London Congestion Charge (Government, United

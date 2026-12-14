@@ -6,7 +6,7 @@ One data file, four kinds of page (see the SEO plan):
   /country/<slug>/     one page per country
   /category/<slug>/    one page per category
   /opportunities/      problems with no existing service mapped yet
-  /solutions/          services already solving a mapped problem
+  /solutions/          services mapped to a problem (partially solved)
 plus hub pages (/problem/, /country/, /category/), an updated
 sitemap.xml, assets/seo-links.js for the board/globe, and a crawlable
 browse section on the homepage.
@@ -77,6 +77,18 @@ def cat_path(p):
 
 def handler_class(handler):
     return {"Government": "gov", "Private": "priv"}.get(handler, "comm")
+
+
+LEGEND = "Solved = nationwide + proven results · Partially solved = service exists, not yet nationwide/proven · Open gap = no service mapped yet."
+
+
+def label_of(p):
+    """Solved only with nationwide coverage AND verified proof the problem
+    fell (solved_proof). A mapped service alone is Partially solved."""
+    proof = p.get("solved_proof") or {}
+    if p.get("existing_solutions") and proof.get("url") and proof.get("text"):
+        return "Solved"
+    return "Partially solved" if p.get("existing_solutions") else "Open gap"
 
 
 class Site:
@@ -153,8 +165,9 @@ class Site:
         return f"""
 <footer><strong>StillProblem — Everyday Problems Atlas.</strong>
 {len(self.problems)} everyday problems from {len(self.countries)} countries, each mapped to the
-services already solving it — or the open gap nobody has filled yet. Verified news only,
-with clear attribution. Open source, MIT licence.
+services mapped to it — partially solved, or the open gap nobody has filled yet.
+Solved is only claimed with nationwide coverage and proven results.
+Verified news only, with clear attribution. Open source, MIT licence.
 <a href="/about.html">About</a> · <a href="/privacy.html">Privacy policy</a> ·
 <a href="/contact.html">Contact</a></footer>
 </div><script src="/assets/share.js"></script>{extra_script}</body></html>
@@ -171,19 +184,18 @@ with clear attribution. Open source, MIT licence.
         self.urls.append((path, priority))
 
     def badges(self, p):
-        mapped = bool(p.get("existing_solutions"))
-        parts = [
-            f'<span class="seo-badge">{esc(p["status"])}</span>',
-            ('<span class="seo-badge green">Already solving this</span>' if mapped
-             else '<span class="seo-badge amber">Open gap — no service mapped yet</span>'),
-        ]
+        label = label_of(p)
+        cls = {"Solved": "green", "Partially solved": "yellow",
+               "Open gap": "amber"}[label]
+        parts = [f'<span class="seo-badge {cls}">{esc(label)}</span>']
         if p.get("news_verified") and p.get("source_media"):
             m = p["source_media"]
             parts.append(f'<span class="seo-badge green">Verified news · '
                          f'{esc(m.get("outlet"))}, {esc(m.get("date"))}</span>')
         else:
             parts.append('<span class="seo-badge amber">Not yet news-verified</span>')
-        return '<div class="seo-badges">' + "".join(parts) + "</div>"
+        return ('<div class="seo-badges">' + "".join(parts) + "</div>"
+                f'<p class="seo-meta">{esc(LEGEND)}</p>')
 
     def vote_box(self, p):
         agree, disagree, total, agree_pct, disagree_pct = vote_numbers(p)
@@ -241,7 +253,7 @@ with clear attribution. Open source, MIT licence.
     def problem_item(self, p, show_country=True):
         agree, disagree, total, agree_pct, _ = vote_numbers(p)
         mapped = bool(p.get("existing_solutions"))
-        status = ("Already solving this" if mapped else "Open gap")
+        status = label_of(p)
         vote = f" · {agree_pct}% agree ({total} voters shown)" if total else " · no votes yet"
         where = f"{place_of(p)} · " if show_country else ""
         return f"""
@@ -256,7 +268,7 @@ with clear attribution. Open source, MIT licence.
         gaps = len(problems) - mapped
         verified = sum(1 for p in problems if p.get("news_verified"))
         solutions = sum(len(p.get("solutions") or []) for p in problems)
-        cells = [(len(problems), "problems pinned"), (mapped, "with a service mapped"),
+        cells = [(len(problems), "problems pinned"), (mapped, "partially solved"),
                  (gaps, "open gaps"), (verified, "verified by news"),
                  (solutions, "text solutions")]
         return ('<div class="seo-stats">' + "".join(
@@ -270,7 +282,7 @@ with clear attribution. Open source, MIT licence.
         mapped = bool(p.get("existing_solutions"))
         description = clip(
             f"{p['gap']} Who feels it: {p['who']}. "
-            + ("Services already solving it are mapped on this page."
+            + (f"Labelled {label_of(p).lower()}: services are mapped on this page."
                if mapped else "No existing service is mapped yet — an open gap."))
         related = [self.by_id[r] for r in p.get("related_problems") or []
                    if r in self.by_id and r != p["id"]]
@@ -286,13 +298,20 @@ with clear attribution. Open source, MIT licence.
   — {esc(x.get('note'))}</p>
   <p class="solby">Official link checked {esc(x.get('checked'))}</p></div>"""
                                     for x in existing)
-            existing_section = f"<h2>Already solving this ({len(existing)})</h2>{existing_html}"
+            existing_section = (f"<h2>{esc(label_of(p))} — services mapped "
+                                f"({len(existing)})</h2>"
+                                "<p class=\"seo-meta\">A mapped service does not mean "
+                                "the problem is solved: <strong>Solved</strong> needs "
+                                "nationwide coverage and verified proof the problem "
+                                "itself fell. Until then this stays "
+                                "<strong>Partially solved</strong>.</p>"
+                                + existing_html)
         else:
             existing_section = """<h2>Open gap — nobody mapped yet</h2>
 <p class="nosol">No SaaS, government website, or community service is mapped for this
 problem yet. That empty space is the supply gap: a business, a government desk, or a
 community group can be first. Know a service that already works? Submit its official
-link from the board — it joins the monthly moderation queue.</p>"""
+link from the board.</p>"""
 
         solutions = p.get("solutions") or []
         if solutions:
@@ -422,13 +441,14 @@ can be verified.</p>"""
             title = f"Everyday problems in {name} | StillProblem"
             description = clip(
                 f"{len(problems)} everyday problems pinned in {name}: "
-                f"{len(mapped)} with a service already solving them, "
-                f"{len(gaps)} open gaps nobody has filled yet. Vote, submit "
+                f"{len(mapped)} partially solved (a service mapped, not yet "
+                f"nationwide or proven), {len(gaps)} open gaps. Vote, submit "
                 f"a problem, or take a solution.")
             lede = (f"Everyday problems people in {name} keep complaining about, "
                     f"pinned with verified news where available. "
-                    f"{len(mapped)} already have a government, private, or community "
-                    f"service mapped; {len(gaps)} are open gaps — a customer need "
+                    f"{len(mapped)} are partially solved — a government, private, or "
+                    f"community service is mapped, but not yet nationwide or proven; "
+                    f"{len(gaps)} are open gaps — a customer need "
                     f"nobody is serving yet.")
             other_label, others = "Other countries", [
                 (c, self.country_url(c), len(self.by_country[c]))
@@ -441,13 +461,15 @@ can be verified.</p>"""
             description = clip(
                 f"{len(problems)} {name.lower()} problems across "
                 f"{len({p['country'] for p in problems})} countries: "
-                f"{len(mapped)} with a service already solving them, "
-                f"{len(gaps)} open gaps. See what one country built that "
+                f"{len(mapped)} partially solved (a service mapped, not yet "
+                f"nationwide or proven), {len(gaps)} open gaps. See what one "
+                f"country built that "
                 f"another can copy.")
             lede = (f"{name} problems pinned across "
                     f"{len({p['country'] for p in problems})} countries. "
-                    f"{len(mapped)} already have a service mapped — proof a fix "
-                    f"exists somewhere; {len(gaps)} are open gaps where a local "
+                    f"{len(mapped)} are partially solved — a service is mapped "
+                    f"somewhere, not yet nationwide or proven; {len(gaps)} are "
+                    f"open gaps where a local "
                     f"builder can be first.")
             other_label, others = "Other categories", [
                 (c, self.category_url(c), len(self.by_category[c]))
@@ -486,7 +508,7 @@ can be verified.</p>"""
  {self.share_box(title.split(' | ')[0], path)}
 </section>
 {block("Open gaps — nobody mapped yet", gaps)}
-{block("Already solving this", mapped)}
+{block("Partially solved — a service is mapped", mapped)}
 <section class="seo-panel"><h2>{esc(cross_label)}</h2>
  <div class="seo-links">{''.join(f'<a href="{u}">{esc(n)}</a>' for n, u in cross_links)}</div>
  <h2>{esc(other_label)}</h2>
@@ -502,10 +524,10 @@ can be verified.</p>"""
             path, title = "/problem/", "All everyday problems | StillProblem"
             description = clip(
                 f"All {len(self.problems)} everyday problems pinned on StillProblem "
-                f"across {len(self.countries)} countries, each mapped to the services "
-                f"already solving it — or the open gap nobody has filled yet.")
+                f"across {len(self.countries)} countries, each labelled solved, "
+                f"partially solved, or open gap.")
             lede = ("Every problem on the board, one page each: who feels it, the "
-                    "verified news behind it, the services already solving it, and "
+                    "verified news behind it, the services mapped to it, and "
                     "the gap a local builder can fill.")
             items = "".join(self.problem_item(p) for p in self.problems)
             listing = f'<div class="seo-list">{items}</div>'
@@ -515,9 +537,9 @@ can be verified.</p>"""
             description = clip(
                 f"Everyday problems in {len(self.countries)} countries, from "
                 f"{', '.join(self.countries[:4])} to {self.countries[-1]} — what is "
-                f"already solved, and where the open gaps are.")
+                f"solved or partially solved, and where the open gaps are.")
             lede = ("Pick a country and see its pinned problems: which already have "
-                    "a government, private, or community service mapped, and which "
+                    "a service mapped (partially solved), and which "
                     "are open gaps waiting for a first builder.")
             listing = '<div class="seo-list">' + "".join(
                 f"""<article class="seo-item"><div class="seo-meta">
@@ -532,9 +554,11 @@ can be verified.</p>"""
             description = clip(
                 f"{len(self.categories)} categories of everyday problems — "
                 f"{', '.join(c.lower() for c in self.categories[:5])} and more — "
-                f"with the services already solving them and the open gaps.")
-            lede = ("Problems grouped by the part of daily life they break. A fix "
-                    "proven in one country is a template another country can copy.")
+                f"partially solved where a service is mapped, open gap where none is.")
+            lede = ("Problems grouped by the part of daily life they break. A "
+                    "service mapped in one country is a template another can copy; "
+                    "it only counts as solved with nationwide coverage and proven "
+                    "results.")
             listing = '<div class="seo-list">' + "".join(
                 f"""<article class="seo-item"><div class="seo-meta">
 {len(self.by_category[c])} problems · {len({p['country'] for p in self.by_category[c]})} countries ·
@@ -557,7 +581,7 @@ can be verified.</p>"""
  <div class="seo-links">
   <a href="/problem/">All problems</a><a href="/country/">By country</a>
   <a href="/category/">By category</a><a href="/opportunities/">Open gaps</a>
-  <a href="/solutions/">Already solving this</a>
+  <a href="/solutions/">Partially solved — services mapped</a>
  </div>
 </section>
 </main>"""
@@ -602,7 +626,7 @@ can be verified.</p>"""
  website, or community service mapped yet. That is the supply gap made visible:
  a real, recurring need with nobody verified serving it. A business, a government
  desk, or a community group can be first — or copy a fix that already works in
- another country, from the <a href="/solutions/">already-solving map</a>.</p>
+ another country, from the <a href="/solutions/">partially-solved map</a>.</p>
  {self.stats_row(self.gaps)}
  <div class="seo-links">{''.join(
      f'<a href="{self.country_url(c)}">{esc(c)} ({n} open)</a>'
@@ -620,12 +644,12 @@ can be verified.</p>"""
 
     def solutions_page(self):
         path = "/solutions/"
-        title = "Already solving this — services to copy | StillProblem"
+        title = "Partially solved — services mapped, to copy | StillProblem"
         links = sum(len(p.get("existing_solutions") or []) for p in self.mapped)
         description = clip(
-            f"{links} verified government, private, and community services already "
-            f"solving {len(self.mapped)} everyday problems — what each country "
-            f"built that another can copy.")
+            f"{links} verified government, private, and community services mapped "
+            f"to {len(self.mapped)} everyday problems, all partially solved — "
+            f"none yet nationwide with proven results.")
         cards = ""
         for p in self.mapped:
             for x in p.get("existing_solutions") or []:
@@ -635,25 +659,28 @@ can be verified.</p>"""
  {esc(x.get('status') or 'Proven')} · official link checked {esc(x.get('checked'))}</div>
  <h3><a href="{esc(x.get('url'))}" target="_blank" rel="noopener">{esc(x.get('name'))}</a></h3>
  <p>{esc(x.get('note'))}</p>
- <p>Solving: <a href="{self.problem_url(p)}">{esc(p['title'])}</a>
+ <p>Mapped to: <a href="{self.problem_url(p)}">{esc(p['title'])}</a>
  ({esc(place_of(p))}). Partial coverage is stated honestly on the problem page —
  a city service is never dressed up as a national one.</p>
 </article>"""
         body = f"""
-<p class="seo-crumb"><a href="/">StillProblem</a> › Already solving this</p>
+<p class="seo-crumb"><a href="/">StillProblem</a> › Partially solved</p>
 <main>
 <section class="seo-hero">
  <div class="kicker">Solutions that already exist · copy what works</div>
- <h1>Already solving this</h1>
+ <h1>Partially solved — services mapped</h1>
  <p class="seo-lede">{links} verified services — government, private, and
- community — already solving {len(self.mapped)} of the {len(self.problems)} pinned
- problems. Each one is a template: if it works there, a local version can work
- where the same problem is still an <a href="/opportunities/">open gap</a>.
- Check what must change locally before copying.</p>
+ community — mapped to {len(self.mapped)} of the {len(self.problems)} pinned
+ problems. None of these problems is labelled <strong>Solved</strong> yet:
+ that needs nationwide coverage <em>and</em> verified proof the problem itself
+ fell. Each service is still a template: a local version can work where the
+ same problem is an <a href="/opportunities/">open gap</a>. Check what must
+ change locally before copying.</p>
+ <p class="seo-meta">{esc(LEGEND)}</p>
  {self.stats_row(self.mapped)}
  {self.cta_row()}
- {self.share_box("Already solving this — services to copy", path,
-                 f"{links} verified services already solving everyday problems")}
+ {self.share_box("Partially solved — services mapped, to copy", path,
+                 f"{links} verified services mapped — partially solved, none proven nationwide yet")}
 </section>
 <section class="seo-panel"><h2>Mapped services ({links})</h2>
  <div class="list-filter"><input type="search" data-list-filter="#solutions-list"
@@ -704,10 +731,11 @@ can be verified.</p>"""
 <section class="notice browse-seo" id="browse">
 <h2>Browse the atlas</h2>
 <p>Every problem has its own page — who feels it, the verified news behind it, the
-services already solving it, or the open gap nobody has filled yet. Start from a
+services mapped to it (partially solved), or the open gap nobody has filled yet.
+Solved is only claimed with nationwide coverage and proven results. Start from a
 <a href="/problem/">problem</a>, a <a href="/country/">country</a>, a
 <a href="/category/">category</a>, the <a href="/opportunities/">open gaps</a>, or
-the <a href="/solutions/">services already solving this</a>.</p>
+the <a href="/solutions/">partially solved services</a>.</p>
 <h3>Problems by country</h3><div class="seo-links">{countries}</div>
 <h3>Problems by category</h3><div class="seo-links">{categories}</div>
 </section>
