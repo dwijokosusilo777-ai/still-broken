@@ -44,7 +44,7 @@ function voteHtml(p){const s=voteStats(p);
    <div class="vote-bar" aria-hidden="true"><span class="agree-bar" style="width:${s.agreePct}%"></span><span class="disagree-bar" style="width:${s.disagreePct}%"></span></div>
    <div class="vote-meta">${s.total?`${s.agree} agree · ${s.disagree} disagree · ${voterLabel}`:'No votes yet'}</div>
   </div>
-  <div class="vote-actions">${s.mine?`<a class="vote-note" href="#" onclick="return openVoteIssue('${p.id}')">Make my vote count →</a><span class="vote-change">One short GitHub form — counted automatically, no waiting. Tap again to undo.</span>`:'<span class="vote-change">Tap one — that\'s your vote.</span>'}</div>
+  <div class="vote-actions">${s.mine?`<a class="vote-note" href="#" onclick="return openVoteIssue('${p.id}')">Make my vote count →</a><span class="vote-change">Nothing to fill in: sign in to GitHub and press submit — counted automatically. Tap again to undo.</span>`:'<span class="vote-change">Tap one — that\'s your vote.</span>'}</div>
  </div>`}
 function setVote(id,choice){
  const v=myVotes();

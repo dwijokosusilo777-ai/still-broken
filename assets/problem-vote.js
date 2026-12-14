@@ -39,7 +39,7 @@
     var actions=box.querySelector('[data-vote-actions]');
     if(actions)actions.innerHTML=mine?
       '<a class="vote-note" href="#" data-vote-record>Make my vote count →</a>'+
-      '<span class="vote-change">One short GitHub form — counted automatically, no waiting. Tap again to undo.</span>':
+      '<span class="vote-change">Nothing to fill in: sign in to GitHub and press submit — counted automatically. Tap again to undo.</span>':
       '<span class="vote-change">Tap one — that\'s your vote.</span>';
   }
   box.addEventListener('click',function(e){
