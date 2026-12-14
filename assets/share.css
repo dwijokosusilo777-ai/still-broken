@@ -1,0 +1,12 @@
+/* StillProblem share row — globe style: black, pill controls, pale yellow. */
+.share-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
+.share-row .share-label{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#c9ced6}
+.share-row a,.share-row button{display:inline-block;border:1px solid #ffffff2b;border-radius:999px;padding:8px 14px;background:#17191d;color:#f2f4f7;font:inherit;font-size:13px;font-weight:600;line-height:1.4;text-decoration:none;cursor:pointer}
+.share-row a:hover,.share-row button:hover{border-color:rgba(247,231,161,.65);color:#f7e7a1}
+.share-row button:focus-visible,.share-row a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+#globe-preview .share-row{margin-top:12px}
+#globe-preview .share-row a,#globe-preview .share-row button{padding:7px 11px;font-size:12px;background:#ffffff14}
+.list-filter{margin:14px 0 4px}
+.list-filter input{width:100%;padding:12px 16px;border:1px solid #ffffff24;border-radius:999px;background:#0d0f12;color:#f2f4f7;font:inherit;font-size:15px}
+.list-filter .list-count{margin-top:8px;font-size:12px;color:#c9ced6}
+@media(max-width:640px){.share-row a,.share-row button{flex:1 1 30%;text-align:center}}
