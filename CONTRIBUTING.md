@@ -120,7 +120,7 @@ billion-dollar abstractions. Daily problems, daily fixes.
   (disagree) on a notice. The notice shows the agree/disagree
   percentage, a two-colour bar, and the voter count. One choice per
   problem is saved in your browser and can be changed or removed;
-  "Record my vote on GitHub" files it publicly so maintainers can add
+  "Make my vote count" files it publicly so maintainers can add
   it to the public recorded `votes_agree` / `votes_disagree` count
   (legacy `votes` mirrors `votes_agree`; one per person per problem,
   duplicates and changed votes checked). Until shared storage/backend

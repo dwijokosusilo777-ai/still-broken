@@ -26,9 +26,9 @@
     box.querySelector('.disagree-pct').textContent=disagreePct+'% disagree';
     box.querySelector('.agree-bar').style.width=agreePct+'%';
     box.querySelector('.disagree-bar').style.width=disagreePct+'%';
-    box.querySelector('.vote-meta').innerHTML=(total?
-      agree+' agree · '+disagree+' disagree · '+total+' voter'+(total===1?'':'s')+' shown':
-      'No votes yet · 0 voters shown')+' <span>(public recorded votes + your browser)</span>';
+    box.querySelector('.vote-meta').textContent=total?
+      agree+' agree · '+disagree+' disagree · '+total+' voter'+(total===1?'':'s'):
+      'No votes yet';
     ['agree','disagree'].forEach(function(choice){
       var btn=box.querySelector('[data-vote-choice="'+choice+'"]');
       var on=mine===choice;
@@ -36,8 +36,11 @@
       btn.setAttribute('aria-pressed',String(on));
       btn.textContent=(on?'✓ ':'')+(choice==='agree'?'I feel this too':"I don't feel this");
     });
-    var record=box.querySelector('[data-vote-record]');
-    record.textContent=mine?'Record my vote on GitHub':'Choose above, then record it on GitHub';
+    var actions=box.querySelector('[data-vote-actions]');
+    if(actions)actions.innerHTML=mine?
+      '<a class="vote-note" href="#" data-vote-record>Make my vote count →</a>'+
+      '<span class="vote-change">Adds it to the public count everyone sees. Tap again to undo.</span>':
+      '<span class="vote-change">Tap one — that\'s your vote.</span>';
   }
   box.addEventListener('click',function(e){
     var btn=e.target.closest('[data-vote-choice]');

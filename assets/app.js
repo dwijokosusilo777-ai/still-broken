@@ -32,19 +32,19 @@ function voteStats(p){
 }
 function voteCount(p){return voteStats(p).agree}
 function voteHtml(p){const s=voteStats(p);
- const voterLabel=s.total===1?'1 voter shown':s.total+' voters shown';
+ const voterLabel=s.total===1?'1 voter':s.total+' voters';
  return `<div class="vote-box" id="votebox-${p.id}">
   <div class="vote-question">Do you feel this problem too?</div>
   <div class="vote-row" role="group" aria-label="Vote on this problem">
    <button type="button" class="vote-btn agree${s.mine==='agree'?' voted':''}" id="vote-agree-${p.id}" aria-pressed="${s.mine==='agree'}" onclick="setVote('${p.id}','agree')">${s.mine==='agree'?'✓ ':''}I feel this too</button>
    <button type="button" class="vote-btn disagree${s.mine==='disagree'?' voted':''}" id="vote-disagree-${p.id}" aria-pressed="${s.mine==='disagree'}" onclick="setVote('${p.id}','disagree')">${s.mine==='disagree'?'✓ ':''}I don't feel this</button>
   </div>
-  <div class="vote-result" aria-label="${s.total?s.agreePct+' percent agree, '+s.disagreePct+' percent disagree, '+s.total+' voters shown':'No votes shown yet'}">
+  <div class="vote-result" aria-label="${s.total?s.agreePct+' percent agree, '+s.disagreePct+' percent disagree, '+s.total+' voters':'No votes yet'}">
    <div class="vote-pcts"><span class="agree-pct">${s.agreePct}% agree</span><span class="disagree-pct">${s.disagreePct}% disagree</span></div>
    <div class="vote-bar" aria-hidden="true"><span class="agree-bar" style="width:${s.agreePct}%"></span><span class="disagree-bar" style="width:${s.disagreePct}%"></span></div>
-   <div class="vote-meta">${s.total?`${s.agree} agree · ${s.disagree} disagree · ${voterLabel}`:'No votes yet · 0 voters shown'} <span>(public recorded votes + your browser)</span></div>
+   <div class="vote-meta">${s.total?`${s.agree} agree · ${s.disagree} disagree · ${voterLabel}`:'No votes yet'}</div>
   </div>
-  <div class="vote-actions"><a class="vote-note" href="#" onclick="return openVoteIssue('${p.id}')">${s.mine?'Record my vote on GitHub':'Choose above, then record it on GitHub'}</a>${s.mine?'<span class="vote-change">Tap your choice again to remove it, or tap the other side to change it.</span>':''}</div>
+  <div class="vote-actions">${s.mine?`<a class="vote-note" href="#" onclick="return openVoteIssue('${p.id}')">Make my vote count →</a><span class="vote-change">Adds it to the public count everyone sees. Tap again to undo.</span>`:'<span class="vote-change">Tap one — that\'s your vote.</span>'}</div>
  </div>`}
 function setVote(id,choice){
  const v=myVotes();
@@ -64,11 +64,11 @@ function setVote(id,choice){
 function updateVoteSummary(){
  const el=$('#count');if(!el||!DATA)return;
  const totals=DATA.reduce((a,p)=>{const s=voteStats(p);a.agree+=s.agree;a.disagree+=s.disagree;a.total+=s.total;return a},{agree:0,disagree:0,total:0});
- el.dataset.voteSummary=totals.total+' voters shown across the board ('+totals.agree+' agree · '+totals.disagree+' disagree; public recorded votes + your browser)';
+ el.dataset.voteSummary=totals.total+' voters across the board ('+totals.agree+' agree · '+totals.disagree+' disagree)';
  const base=el.textContent.split(' · ')[0];
  /* render() writes the full summary; this only refreshes it after an in-place vote. */
  if(el.dataset.baseSummary)el.textContent=el.dataset.baseSummary+' · '+el.dataset.voteSummary;
- else if(base)el.textContent=el.textContent.replace(/\d+ voters shown across the board.*$/,el.dataset.voteSummary);
+ else if(base)el.textContent=el.textContent.replace(/\d+ voters( shown)? across the board.*$/,el.dataset.voteSummary);
 }
 function openVoteIssue(id){const prob=byId(id),choice=myVotes()[id];
  if(!choice){const btn=document.getElementById('vote-agree-'+id);if(btn)btn.focus();return false}
@@ -313,7 +313,7 @@ function render(){
  const countEl=$('#count');
  const solvedCount=DATA.filter(p=>labelOf(p)==='Solved').length;
  countEl.dataset.baseSummary=list.length+' of '+DATA.length+' problems pinned · '+verCount+' verified by news · '+solvedCount+' solved · '+(mappedCount-solvedCount)+' partially solved · '+(DATA.length-mappedCount)+' open gaps · '+totalSol+' text solutions';
- countEl.dataset.voteSummary=voteTotals.total+' voters shown across the board ('+voteTotals.agree+' agree · '+voteTotals.disagree+' disagree; public recorded votes + your browser)';
+ countEl.dataset.voteSummary=voteTotals.total+' voters across the board ('+voteTotals.agree+' agree · '+voteTotals.disagree+' disagree)';
  countEl.textContent=countEl.dataset.baseSummary+' · '+countEl.dataset.voteSummary;
  $('#empty').style.display=list.length?'none':'block';
  $('#board').innerHTML=list.map(p=>`<article class="card" id="notice-${p.id}">

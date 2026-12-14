@@ -9,7 +9,7 @@ registered or paid for yet.
 
 - Vote button on every notice. Your vote is saved in your own browser
   (`localStorage`) and shown on top of the public count.
-- "Record vote on GitHub" opens a prefilled GitHub Issue. Maintainers
+- "Make my vote count" opens a prefilled GitHub Issue. Maintainers
   count those public vote issues and add them to `votes` in
   `data/problems.json` (starts at 0 for every problem — never invented,
   one vote per person per problem, duplicates checked by hand).

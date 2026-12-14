@@ -230,8 +230,8 @@ function show(country) {
     '<div class="vote-mini-bar" aria-hidden="true"><span style="width:' + v.pct + '%"></span>' +
     '<i style="width:' + (v.total ? 100 - v.pct : 0) + '%"></i></div>' +
     '<div class="vote-mini-meta">' + (v.total
-      ? v.agree + ' agree · ' + v.disagree + ' disagree · ' + v.total + ' voters shown'
-      : 'No votes yet · 0 voters shown') + ' (public recorded + your browser)</div>' +
+      ? v.agree + ' agree · ' + v.disagree + ' disagree · ' + v.total + ' voters'
+      : 'No votes yet') + '</div>' +
     '<a class="open-board" href="/country/' + slug(country.name) + '/">Country page →</a>' +
     '<a class="open-board" href="#noticeboard">Open on the board ↓</a>' +
     (window.StillShare ? StillShare.row(
@@ -248,7 +248,7 @@ function show(country) {
         vote: country.problems.length + ' problems · ' + solved + ' solved · ' +
           partial + ' partially solved · ' + gap + ' open gap' +
           (v.total ? ' · ' + v.pct + '% agree · ' + (100 - v.pct) +
-            '% disagree (' + v.total + ' voters shown)' : ' · No votes yet') }) : '');
+            '% disagree (' + v.total + ' voters)' : ' · No votes yet') }) : '');
   preview.classList.add('show');
   if (W > 760) {
     preview.style.left = 'auto'; preview.style.right = '18px'; preview.style.top = '112px';

@@ -205,8 +205,8 @@ Verified news only, with clear attribution. Open source, MIT licence.
     def vote_box(self, p):
         agree, disagree, total, agree_pct, disagree_pct = vote_numbers(p)
         meta = (f"{agree} agree · {disagree} disagree · {total} "
-                f"voter{'s' if total != 1 else ''} shown" if total
-                else "No votes yet · 0 voters shown")
+                f"voter{'s' if total != 1 else ''}" if total
+                else "No votes yet")
         return f"""
 <div class="vote-box" data-vote-problem="{esc(p['id'])}"
  data-votes-agree="{agree}" data-votes-disagree="{disagree}"
@@ -221,9 +221,9 @@ Verified news only, with clear attribution. Open source, MIT licence.
   <div class="vote-pcts"><span class="agree-pct">{agree_pct}% agree</span>
   <span class="disagree-pct">{disagree_pct}% disagree</span></div>
   <div class="vote-bar" aria-hidden="true"><span class="agree-bar" style="width:{agree_pct}%"></span><span class="disagree-bar" style="width:{disagree_pct}%"></span></div>
-  <div class="vote-meta">{esc(meta)} <span>(public recorded votes + your browser)</span></div>
+  <div class="vote-meta">{esc(meta)}</div>
  </div>
- <div class="vote-actions"><a class="vote-note" href="#" data-vote-record>Choose above, then record it on GitHub</a></div>
+ <div class="vote-actions" data-vote-actions><span class="vote-change">Tap one — that's your vote.</span></div>
 </div>"""
 
     def cta_row(self, p=None):
@@ -268,7 +268,7 @@ Verified news only, with clear attribution. Open source, MIT licence.
         agree, disagree, total, agree_pct, _ = vote_numbers(p)
         mapped = bool(p.get("existing_solutions"))
         status = label_of(p)
-        vote = f" · {agree_pct}% agree ({total} voters shown)" if total else " · no votes yet"
+        vote = f" · {agree_pct}% agree ({total} voters)" if total else " · no votes yet"
         where = f"{place_of(p)} · " if show_country else ""
         media = p.get("source_media") or {}
         if p.get("news_verified") and media.get("url"):
@@ -428,7 +428,7 @@ can be verified.</p>"""
  {self.vote_box(p)}
  {self.cta_row(p)}
  {self.share_box(p['title'] + " — " + place_of(p), path,
-                 (lambda a, d, t, ap, dp: f"{ap}% agree · {dp}% disagree ({t} voters shown)"
+                 (lambda a, d, t, ap, dp: f"{ap}% agree · {dp}% disagree ({t} voters)"
                   if t else "No votes yet — be the first")(*vote_numbers(p)),
                  card={"country": p['country'], "problem": p['title'],
                        "label": label_of(p)})}
@@ -631,7 +631,7 @@ can be verified.</p>"""
         for p in self.gaps:
             business = p.get("business_idea") or {}
             agree, disagree, total, agree_pct, _ = vote_numbers(p)
-            vote = (f"{agree_pct}% agree · {total} voters shown" if total
+            vote = (f"{agree_pct}% agree · {total} voters" if total
                     else "no votes yet")
             detail = ""
             if business:
