@@ -8,10 +8,10 @@ roughly 20,000 entries (see `docs/backend-plan.md`).
 
 ## The two layers
 
-**Published layer (what visitors see).** `data/problems.json` is unchanged:
-the globe, the board, the vote percentages, the floating filter and the SEO
-pages all read it exactly as before. Nothing in the inbox appears on the
-site by itself.
+**Published layer (what visitors see).** `data/problems.json` is what the
+globe, the board, the vote percentages, the floating filter and the SEO
+pages all read. Since 2026-12-14 the AI publishes screened inbox entries
+into it gradually (see Publishing below); unscreened entries never appear.
 
 **Entity layer (the same published data, split properly).**
 `data/entities/` holds one file per kind of thing, each row with a stable
@@ -40,9 +40,10 @@ per day, plus `data/inbox/index.json` with live counts. Every entry has one
 of four statuses:
 
 - `waiting` — received, not yet screened
-- `screened` — passed the automatic checks, waiting for the moderator
+- `screened` — passed the automatic checks, waiting for a precise
+  publishing match (see Publishing below)
 - `rejected` — failed a check, with the reason written on the entry
-- `published` — accepted at monthly moderation and added to the board
+- `published` — published by the AI after screening and added to the board
 
 ## How an idea gets in
 
@@ -63,14 +64,14 @@ Batch shape and field rules are documented at the top of `tools/inbox.py`.
 
 ## Automatic duplicate screening (AI pre-screen)
 
-Screening runs on `add`, before anything reaches the moderator:
+Screening runs on `add`, before anything can be published:
 
 1. **Same service URL = same service.** URLs are normalised (www, trailing
    slash, tracking parameters removed) and matched against published
    services and the queue. A match is rejected as a duplicate to merge,
    never added twice.
 2. **Similar name/title = possible duplicate.** Flagged on the entry for
-   the moderator; never auto-merged.
+   later checking; never auto-merged.
 3. **Official spellings only.** Country (name or ISO code), category and
    subcategory must be on the official lists in `data/taxonomy.json`. A
    new spelling is rejected with the reason — propose it first, do not
@@ -88,7 +89,7 @@ Screening runs on `add`, before anything reaches the moderator:
    in `country_aliases` for searching; an entry using an alias is
    rejected with the official spelling to use instead. "Global" is
    service coverage across many countries, not a country: a service may
-   use it (flagged for the moderator to check the stated coverage), a
+   use it (flagged to check the stated coverage), a
    problem may not — a problem is always filed under a country or
    territory. The submit-problem and submit-solution forms offer the
    same list as a searchable dropdown (type a name, ISO code or alias;
@@ -105,15 +106,29 @@ Screening runs on `add`, before anything reaches the moderator:
 Rejected entries stay in the file with their reason. Nothing disappears
 silently, and merged duplicates count as evidence a problem is widely felt.
 
-## Moderation (unchanged rules)
+## Publishing (AI publishes what passes screening)
 
-AI screens; the moderator decides. Once a month, on the 1st, at most 100
-submissions are reviewed — `tools/inbox.py decide <inbox-id> published|rejected`
-enforces that cap per month and records it. Everything beyond 100 waits for
-the next month; nothing is thrown away for arriving late. Publishing means
-adding the accepted entry to `data/problems.json`, then re-running
-`migrate` and the SEO page generator, so globe, board, votes and SEO pages
-all pick it up from the same data.
+Changed 2026-12-14 at the moderator's approval: there is no monthly
+moderation queue and no 100-per-month review cap. The AI publishes what
+passes screening, gradually and strictly:
+
+- Screening does not shrink: official link verified live, no duplicates,
+  country/category/subcategory from the official lists, and a problem is
+  only ever pinned with a verified news source. Rejected entries keep
+  their written reason; nothing disappears silently.
+- `python3 tools/inbox.py publish` pins screened services that attach
+  precisely to a problem already on the board — same category and
+  subcategory, and the problem's country is the service's country or one
+  of its stated gap countries — as `existing_solutions` with the official
+  URL and checked date. It never creates a new problem from a service
+  entry alone.
+- Screened entries that do not attach precisely yet stay `screened` for a
+  later stage (a better-matching problem, or a verified-news problem of
+  their own). Nothing is thrown away for arriving late.
+- After publishing, re-run `python3 tools/inbox.py migrate` and
+  `python3 tools/generate_seo_pages.py`, so globe, board, votes and SEO
+  pages all pick it up from the same data, and report what was published.
+- The moderator can stop or change this rule at any time.
 
 Check the queue any time:
 
