@@ -1,15 +1,15 @@
 {
  "generated_from": "data/problems.json (published board view, unchanged)",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "counts": {
   "countries": 23,
   "categories": 12,
   "problems": 40,
-  "services": 32,
+  "services": 53,
   "solutions": 39,
   "sources": 14,
   "opportunities": 14,
-  "links": 90
+  "links": 113
  },
  "alias_to_id": {
   "p01": "prb-au-waste-which-bin-001",
