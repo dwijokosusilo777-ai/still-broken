@@ -120,6 +120,91 @@ function solutionsHtml(p){
   <span class="solstatus">${esc(s.status)}</span>
   <p>${esc(s.text)}</p>${basedOnHtml(s)}${s.by?`<p class="solby">— ${esc(s.by)}</p>`:''}</div>`).join('');
 }
+/* Searchable dropdown over the official country list: the 195
+   UN-recognised countries plus Hong Kong as a territory, from
+   data/taxonomy.json. Typing filters by name, ISO code or alias
+   (USA, Holland, Ivory Coast…); choosing always writes the official
+   spelling, so no invented country can be submitted. Service-country
+   fields also offer Global coverage — a service may cover many
+   countries, a problem is always filed under one country/territory. */
+let _places=null;
+function normSearch(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim()}
+function officialPlaces(){
+ if(_places)return _places;
+ const loc=(TAXONOMY&&TAXONOMY.locations)||{};
+ const codes=loc.country_codes||{},aliases=loc.country_aliases||{};
+ const names=[...Object.keys(loc.countries||{}),...Object.keys(loc.territories||{})];
+ const list=(names.length?names:[...new Set((DATA||[]).map(p=>p.country))])
+  .map(name=>({name,code:codes[name]||'',
+   aliases:Object.keys(aliases).filter(a=>aliases[a]===name)}))
+  .sort((a,b)=>normSearch(a.name).localeCompare(normSearch(b.name)));
+ _places={list,aliases};
+ return _places;
+}
+function canonicalCountry(value,allowGlobal){
+ const q=normSearch(value);if(!q)return '';
+ if(allowGlobal&&q==='global')return 'Global';
+ const {list,aliases}=officialPlaces();
+ const hit=list.find(p=>normSearch(p.name)===q||normSearch(p.code)===q);
+ if(hit)return hit.name;
+ const alias=Object.keys(aliases).find(a=>normSearch(a)===q);
+ return alias?aliases[alias]:'';
+}
+function enhanceCountryPickers(root){
+ (root||document).querySelectorAll('.country-search:not([data-picker-ready])').forEach(input=>{
+  input.dataset.pickerReady='1';
+  const allowGlobal=input.dataset.allowGlobal==='1';
+  const wrap=document.createElement('span');wrap.className='country-picker';
+  input.parentNode.insertBefore(wrap,input);wrap.appendChild(input);
+  const list=document.createElement('span');list.className='country-list';
+  list.setAttribute('role','listbox');list.hidden=true;wrap.appendChild(list);
+  input.setAttribute('role','combobox');input.setAttribute('aria-autocomplete','list');
+  input.setAttribute('aria-expanded','false');
+  let active=-1,shown=[];
+  function close(){list.hidden=true;input.setAttribute('aria-expanded','false');active=-1}
+  function choose(name){input.value=name;close();input.dispatchEvent(new Event('change',{bubbles:true}))}
+  function paint(){
+   [...list.querySelectorAll('.country-option')].forEach((el,i)=>{
+    el.classList.toggle('active',i===active);
+    el.setAttribute('aria-selected',String(i===active));
+    if(i===active)el.scrollIntoView({block:'nearest'});
+   });
+  }
+  function show(){
+   const q=normSearch(input.value);
+   const {list:places}=officialPlaces();
+   shown=places.filter(p=>!q||normSearch(p.name).includes(q)
+     ||normSearch(p.code)===q||p.aliases.some(a=>normSearch(a).includes(q)));
+   if(allowGlobal&&(!q||'global'.includes(q)))
+    shown=[{name:'Global',code:'coverage',aliases:[]},...shown];
+   list.innerHTML=shown.length?shown.map(p=>
+    `<button type="button" class="country-option" role="option" aria-selected="false" data-name="${esc(p.name)}"><span>${esc(p.name)}${p.name==='Global'?' (coverage, not a country)':''}</span><small>${esc(p.code)}</small></button>`).join('')
+    :'<span class="country-empty">No official country matches — check the spelling, or pick from the list.</span>';
+   list.querySelectorAll('.country-option').forEach(el=>{
+    el.addEventListener('pointerdown',e=>{e.preventDefault();choose(el.dataset.name)});
+   });
+   list.hidden=false;input.setAttribute('aria-expanded','true');active=-1;
+  }
+  input.addEventListener('focus',show);
+  input.addEventListener('input',show);
+  input.addEventListener('blur',()=>{
+   const canon=canonicalCountry(input.value,allowGlobal);
+   if(canon)input.value=canon;
+   setTimeout(close,160);
+  });
+  input.addEventListener('keydown',e=>{
+   if(e.key==='Escape'){close();return}
+   if(list.hidden&&(e.key==='ArrowDown'||e.key==='ArrowUp')){show();return}
+   if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+    e.preventDefault();
+    active=e.key==='ArrowDown'?Math.min(active+1,shown.length-1):Math.max(active-1,0);
+    paint();
+   }else if(e.key==='Enter'&&active>=0&&shown[active]){
+    e.preventDefault();choose(shown[active].name);
+   }
+  });
+ });
+}
 function formHtml(p){
  return `<div class="propose"><h3>Submit a solution — text only</h3>
  <p class="howto">No account, no uploads, no photos. Write the fix in plain words, say who should handle it, then copy the text or send it as a GitHub issue. It joins the monthly queue — at most 100 submissions reviewed per month, moderation on the 1st, extras wait for next month. The moderator pins accepted solutions onto this notice.</p>
@@ -132,6 +217,7 @@ function formHtml(p){
   <label>Already solving this? Service / website name (optional)<input id="svc-name-${p.id}" type="text" placeholder="e.g. FixMyStreet"></label>
   <label>Who runs it?<select id="svc-han-${p.id}"><option value="">—</option>${HANDLERS.map(h=>`<option>${h}</option>`).join('')}</select></label>
  </div>
+ <label>Service country / coverage (optional)<input id="svc-country-${p.id}" class="country-search" data-allow-global="1" type="text" autocomplete="off" placeholder="Type to search 195 countries… or Global"></label>
  <label>Official link to that service (optional)<input id="svc-url-${p.id}" type="url" placeholder="https://… official SaaS / government / community page"></label>
  <div class="propose-btns">
   <button type="button" class="toggle" onclick="copySolution('${p.id}')">Copy ready text</button>
@@ -143,11 +229,15 @@ function solutionText(id){
  const p=DATA.find(x=>x.id===id);
  const text=$('#sol-'+id).value.trim(),handler=$('#han-'+id).value,by=$('#by-'+id).value.trim();
  const svcName=($('#svc-name-'+id)||{}).value?$('#svc-name-'+id).value.trim():'',svcUrl=($('#svc-url-'+id)||{}).value?$('#svc-url-'+id).value.trim():'',svcHan=($('#svc-han-'+id)||{}).value||'';
- return {p,text,handler,by,svcName,svcUrl,svcHan,
-  body:`Solution for: ${p.title} (${locPath(p)}) [${p.id}]\nCategory: ${catPath(p)}\nCopies/adapts (based_on, e.g. p38#0, optional): \nHandler: ${handler}\nStatus: Proposed\nBy: ${by||'Anonymous'}\nAlready solving this (existing service, optional): ${svcName||'-'}\nOfficial link: ${svcUrl||'-'}\nRun by: ${svcHan||'-'}\n\n${text}`};
+ const svcCountryRaw=($('#svc-country-'+id)||{}).value?$('#svc-country-'+id).value.trim():'';
+ const svcCountry=canonicalCountry(svcCountryRaw,true)||svcCountryRaw;
+ return {p,text,handler,by,svcName,svcUrl,svcHan,svcCountry,
+  svcCountryValid:!svcCountryRaw||!!canonicalCountry(svcCountryRaw,true),
+  body:`Solution for: ${p.title} (${locPath(p)}) [${p.id}]\nCategory: ${catPath(p)}\nCopies/adapts (based_on, e.g. p38#0, optional): \nHandler: ${handler}\nStatus: Proposed\nBy: ${by||'Anonymous'}\nAlready solving this (existing service, optional): ${svcName||'-'}\nOfficial link: ${svcUrl||'-'}\nRun by: ${svcHan||'-'}\nService country / coverage: ${svcCountry||'-'}\n\n${text}`};
 }
 function copySolution(id){
  const s=solutionText(id),ok=$('#ok-'+id);
+ if(!s.svcCountryValid){ok.textContent='Pick the service country from the searchable list — type to search the 195 countries, or choose Global coverage.';return}
  if(!s.text&&!(s.svcName&&s.svcUrl)){ok.textContent='Write the solution first — or add the name and official link of a service that already solves this.';return}
  const done=()=>{ok.textContent='Copied. Paste it into a GitHub issue or send it to the maintainer — it joins the monthly queue (100 reviewed per month, moderation on the 1st).'};
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(s.body).then(done,()=>fallbackCopy(s.body,done))}
@@ -159,26 +249,36 @@ function fallbackCopy(text,done){
 }
 function openIssue(id){
  const s=solutionText(id),ok=$('#ok-'+id);
+ if(!s.svcCountryValid){ok.textContent='Pick the service country from the searchable list — type to search the 195 countries, or choose Global coverage.';return false}
  if(!s.text&&!(s.svcName&&s.svcUrl)){ok.textContent='Write the solution first — or add the name and official link of a service that already solves this.';return false}
  const url=REPO+'/issues/new?title='+encodeURIComponent('Solution: '+s.p.title)+'&body='+encodeURIComponent(s.body);
  window.open(url,'_blank','noopener');return false;
 }
 function reportText(){
  const v=id=>{const el=$(id);return el?el.value.trim():''};
- const title=v('#rp-title'),country=v('#rp-country'),place=v('#rp-place'),
+ const title=v('#rp-title'),countryRaw=v('#rp-country'),place=v('#rp-place'),
   category=v('#rp-category'),who=v('#rp-who'),newsUrl=v('#rp-news-url'),newsOutlet=v('#rp-news-outlet'),newsTitle=v('#rp-news-title'),newsDate=v('#rp-news-date'),
-  frequency=v('#rp-frequency'),by=v('#rp-by'),gap=v('#rp-gap'),svcName=v('#rp-svc-name'),svcUrl=v('#rp-svc-url'),svcHan=v('#rp-svc-han');
- const body=`New problem report (verified news required)\n\nNews outlet: ${newsOutlet}\nArticle title: ${newsTitle}\nArticle date: ${newsDate}\nNews link: ${newsUrl}\n\nTitle: ${title}\nCountry: ${country}\nCity / area (detail for the description): ${place}\nCategory: ${category}\nWho feels it: ${who}\nHow often: ${frequency}\nReported by: ${by||'Anonymous'}\nAlready solving this (existing service, optional): ${svcName||'-'}\nOfficial link: ${svcUrl||'-'}\nRun by: ${svcHan||'-'}\n\nWhat is missing / tried so far:\n${gap}\n\nMaintainer: monthly queue — at most 100 submissions reviewed per month, moderation on the 1st, extras queue for next month. Check the news link first (verified-news rule: state only what the outlet reported, with attribution; no campaigning, no candidate/party names, right of reply). Country is the main filter; city/area detail goes in the description. votes_agree and votes_disagree start at 0.`;
- return {title,country,who,newsUrl,newsOutlet,newsTitle,newsDate,body};
+  frequency=v('#rp-frequency'),by=v('#rp-by'),gap=v('#rp-gap'),svcName=v('#rp-svc-name'),svcUrl=v('#rp-svc-url'),svcHan=v('#rp-svc-han'),
+  svcCountryRaw=v('#rp-svc-country');
+ const country=canonicalCountry(countryRaw,false)||countryRaw;
+ const svcCountry=canonicalCountry(svcCountryRaw,true)||svcCountryRaw;
+ const body=`New problem report (verified news required)\n\nNews outlet: ${newsOutlet}\nArticle title: ${newsTitle}\nArticle date: ${newsDate}\nNews link: ${newsUrl}\n\nTitle: ${title}\nCountry: ${country}\nCity / area (detail for the description): ${place}\nCategory: ${category}\nWho feels it: ${who}\nHow often: ${frequency}\nReported by: ${by||'Anonymous'}\nAlready solving this (existing service, optional): ${svcName||'-'}\nOfficial link: ${svcUrl||'-'}\nRun by: ${svcHan||'-'}\nService country / coverage: ${svcCountry||'-'}\n\nWhat is missing / tried so far:\n${gap}\n\nMaintainer: monthly queue — at most 100 submissions reviewed per month, moderation on the 1st, extras queue for next month. Check the news link first (verified-news rule: state only what the outlet reported, with attribution; no campaigning, no candidate/party names, right of reply). Country is the main filter; city/area detail goes in the description. votes_agree and votes_disagree start at 0.`;
+ return {title,country,who,newsUrl,newsOutlet,newsTitle,newsDate,body,
+  countryValid:!!canonicalCountry(countryRaw,false),
+  svcCountryValid:!svcCountryRaw||!!canonicalCountry(svcCountryRaw,true)};
 }
 function copyReport(){const r=reportText(),ok=$('#rp-ok');
  if(!r.title||!r.country||!r.who){ok.textContent='Fill the problem, country, and who feels it first — the rest can be short.';return}
+ if(!r.countryValid){ok.textContent='Pick the country from the searchable list — type to search the 195 countries, so the spelling is always the official one.';return}
+ if(!r.svcCountryValid){ok.textContent='Pick the service country from the searchable list, or choose Global coverage.';return}
  if(!r.newsUrl||!r.newsOutlet||!r.newsTitle||!r.newsDate){ok.textContent='A verified news link is required: outlet, article title, date, and link. A complaint without a news source cannot be pinned.';return}
  const done=()=>{ok.textContent='Copied. Paste it into a GitHub issue or send it to the maintainer — no GitHub account needed to copy.'};
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(r.body).then(done,()=>fallbackCopy(r.body,done))}
  else fallbackCopy(r.body,done);}
 function openReportIssue(){const r=reportText(),ok=$('#rp-ok');
  if(!r.title||!r.country||!r.who){ok.textContent='Fill the problem, country, and who feels it first — the rest can be short.';return false}
+ if(!r.countryValid){ok.textContent='Pick the country from the searchable list — type to search the 195 countries, so the spelling is always the official one.';return false}
+ if(!r.svcCountryValid){ok.textContent='Pick the service country from the searchable list, or choose Global coverage.';return false}
  if(!r.newsUrl||!r.newsOutlet||!r.newsTitle||!r.newsDate){ok.textContent='A verified news link is required: outlet, article title, date, and link. A complaint without a news source cannot be pinned.';return false}
  window.open(REPO+'/issues/new?title='+encodeURIComponent('Problem: '+r.title)+'&body='+encodeURIComponent(r.body),'_blank','noopener');return false}
 function setupReportForm(){
@@ -186,10 +286,7 @@ function setupReportForm(){
  const cats=TAXONOMY&&TAXONOMY.categories?TAXONOMY.categories:{};
  DATA.forEach(prob=>{if(!cats[prob.category])cats[prob.category]=[]});
  catEl.innerHTML=Object.keys(cats).sort().map(c=>`<option>${esc(c)}</option>`).join('');
- const dl=$('#rp-countries');
- if(dl){const countries=new Set(DATA.map(prob=>prob.country));
-  if(TAXONOMY&&TAXONOMY.locations&&TAXONOMY.locations.countries)Object.keys(TAXONOMY.locations.countries).forEach(c=>countries.add(c));
-  dl.innerHTML=[...countries].sort().map(c=>`<option value="${esc(c)}">`).join('');}
+ enhanceCountryPickers(document);
 }
 function render(){
  const q=$('#q').value.toLowerCase(),c=$('#country').value,cat=$('#category').value,st=$('#status').value,han=$('#handler').value,ver=$('#verified')?$('#verified').value:'';
@@ -225,6 +322,7 @@ function render(){
   <div class="detail">${sourceDetail(p)}<h3>Evidence</h3><p>${esc(p.evidence)}</p><h3>What exists now</h3><p>${esc(p.existing)}</p>
   ${p.source?`<p><a href="${esc(p.source)}" target="_blank" rel="noopener">Source / working example</a></p>`:''}
   ${existingHtml(p)}${businessHtml(p)}${relatedHtml(p)}${solutionsHtml(p)}${formHtml(p)}</div></article>`).join('');
+ enhanceCountryPickers($('#board'));
 }
 /* Floating, foldable board filters: folded by default (only the Filters
    pill shows), panel floats above the board when opened. */

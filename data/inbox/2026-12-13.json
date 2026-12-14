@@ -6039,7 +6039,18 @@
     "Philippines"
    ],
    "note": "Owner-to-tenant rentals without brokerage. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "rejected",
+    "previous_reasons": [
+     "duplicate: same URL already in the inbox queue"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-0bb3efab",
@@ -6674,7 +6685,18 @@
     "United Kingdom"
    ],
    "note": "Government childcare information and ratings. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "screen_history": [
+   {
+    "date": "2026-12-14",
+    "from_status": "rejected",
+    "to_status": "rejected",
+    "previous_reasons": [
+     "duplicate: same URL already in the inbox queue"
+    ]
+   }
+  ],
+  "rescreened": "2026-12-14"
  },
  {
   "inbox_id": "inb-2026-12-13-a0adb1aa",

@@ -59,18 +59,16 @@ INBOX = DATA / "inbox"
 STATUSES = ["waiting", "screened", "rejected", "published"]
 MONTHLY_REVIEW_CAP = 100
 
-ISO = {
-    "Argentina": "AR", "Australia": "AU", "Bangladesh": "BD",
-    "Brazil": "BR", "Canada": "CA", "Colombia": "CO", "Egypt": "EG",
-    "Germany": "DE", "Ghana": "GH", "Hong Kong": "HK", "India": "IN",
-    "Indonesia": "ID", "Israel": "IL", "Japan": "JP", "Kenya": "KE",
-    "Malaysia": "MY", "Mexico": "MX", "Morocco": "MA", "Nepal": "NP",
-    "New Zealand": "NZ", "Nigeria": "NG", "Pakistan": "PK", "Peru": "PE",
-    "Philippines": "PH", "Rwanda": "RW", "Saudi Arabia": "SA",
-    "Singapore": "SG", "South Africa": "ZA", "South Korea": "KR",
-    "Thailand": "TH", "United Arab Emirates": "AE",
-    "United Kingdom": "GB", "United States": "US", "Vietnam": "VN",
-}
+
+def _load_json(path, default):
+    return json.loads(path.read_text()) if path.exists() else default
+
+
+# Single source of truth: data/taxonomy.json holds the official list —
+# 195 UN-recognised countries (193 members + 2 observer states) plus
+# Hong Kong as a territory, each with its ISO 3166-1 alpha-2 code.
+_TAXONOMY = _load_json(DATA / "taxonomy.json", {})
+ISO = dict(_TAXONOMY.get("locations", {}).get("country_codes", {}))
 # Coverage labels, not countries. A service may honestly cover many
 # countries at once; a problem is always filed under one country/territory.
 COVERAGE = {"Global": "GLOBAL"}
@@ -105,7 +103,7 @@ def norm_url(url):
 
 
 def load(path, default):
-    return json.loads(path.read_text()) if path.exists() else default
+    return _load_json(path, default)
 
 
 def save(path, obj):
@@ -237,11 +235,14 @@ def official_lists():
     taxonomy = load(DATA / "taxonomy.json", {})
     locations = taxonomy.get("locations", {})
     countries = {}
-    for name in locations.get("countries", {}):
+    for name in list(locations.get("countries", {})) + \
+            list(locations.get("territories", {})):
         row = {"id": ISO.get(name), "name": name}
         countries[name.lower()] = row
         if row["id"]:
             countries[row["id"].lower()] = row
+    aliases = {alias.lower(): official for alias, official
+               in locations.get("country_aliases", {}).items()}
     for c in load(ENT / "countries.json", []):
         countries.setdefault(c["name"].lower(), c)
         countries.setdefault(c["id"].lower(), c)
@@ -253,7 +254,7 @@ def official_lists():
     ent_categories = load(ENT / "categories.json", [])
     categories = {c["name"].lower(): c for c in ent_categories}
     categories.update({c["id"]: c for c in ent_categories})
-    return countries, categories, coverages
+    return countries, categories, coverages, aliases
 
 
 def published_index():
@@ -279,7 +280,8 @@ def similar(a, b):
     return difflib.SequenceMatcher(None, a, b).ratio()
 
 
-def screen(entry, idx, countries, categories, queued, coverages=None):
+def screen(entry, idx, countries, categories, queued, coverages=None,
+           aliases=None):
     """Return (status, reasons, flags). AI pre-screen only; never publishes."""
     reasons, flags = [], []
     kind = entry.get("kind")
@@ -297,6 +299,11 @@ def screen(entry, idx, countries, categories, queued, coverages=None):
             reasons.append(f"{entry.get('country')!r} is coverage, not a "
                            "country; file the problem under a "
                            "country or territory")
+        elif not country and (aliases or {}).get(
+                str(entry.get("country", "")).strip().lower()):
+            official = aliases[str(entry["country"]).strip().lower()]
+            reasons.append(f"country {entry.get('country')!r} is an alias; "
+                           f"use the official spelling {official!r}")
         elif not country:
             reasons.append(f"country {entry.get('country')!r} not on official list")
         cat = categories.get(str(entry.get("category", "")).strip().lower())
@@ -373,7 +380,7 @@ def add(batch_path, source, day=None):
     if not (ENT / "manifest.json").exists():
         migrate()
     idx = published_index()
-    countries, categories, coverages = official_lists()
+    countries, categories, coverages, aliases = official_lists()
     queued = inbox_entries()
     day = day or date.today().isoformat()
     file = INBOX / f"{day}.json"
@@ -381,7 +388,7 @@ def add(batch_path, source, day=None):
     results = []
     for entry in batch:
         status, reasons, flags = screen(entry, idx, countries, categories,
-                                        queued + todays, coverages)
+                                        queued + todays, coverages, aliases)
         digest = hashlib.sha1(json.dumps(entry, sort_keys=True,
                                          ensure_ascii=False).encode()).hexdigest()[:8]
         row = {"inbox_id": f"inb-{day}-{digest}", "received": day,
@@ -411,7 +418,7 @@ def rescreen(day=None):
     kept in screen_history so nothing disappears silently.
     """
     idx = published_index()
-    countries, categories, coverages = official_lists()
+    countries, categories, coverages, aliases = official_lists()
     files = [(f, load(f, [])) for f in sorted(INBOX.glob("????-??-??.json"))
              if day is None or f.stem == day]
     all_rows = [row for _, rows in files for row in rows]
@@ -426,7 +433,7 @@ def rescreen(day=None):
             continue
         queued = [q for q in other_rows + all_rows if q is not row]
         status, reasons, flags = screen(row["entry"], idx, countries,
-                                        categories, queued, coverages)
+                                        categories, queued, coverages, aliases)
         history = row.setdefault("screen_history", [])
         history.append({"date": today,
                         "from_status": row["status"], "to_status": status,

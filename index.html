@@ -76,7 +76,7 @@
 <p>Propose a problem <strong>with a verified news link</strong> — a complaint without a news source cannot be pinned. Text only, no account. Copy the ready text, or send it as a GitHub issue. Country is the only filing that matters — write the city or area inside the description. Submissions join the monthly queue: at most 100 are reviewed per month, reviewed on the 1st, and anything beyond that waits for the next month without being lost. No campaigning, no candidate or party names, no accusations beyond what the news reported.</p>
 <div class="report-form">
 <label class="wide">The problem, in one line *<input id="rp-title" type="text" placeholder="e.g. The market gate fee changes every week with no posted table"></label>
-<label>Country *<input id="rp-country" type="text" list="rp-countries" placeholder="e.g. Kenya"><datalist id="rp-countries"></datalist></label>
+<label>Country *<input id="rp-country" class="country-search" type="text" autocomplete="off" placeholder="Type to search 195 countries…"></label>
 <label>City / area (goes in the description)<input id="rp-place" type="text" placeholder="e.g. Nairobi, a market, a bus route — only if you know it, never guess"></label>
 <label>Category<select id="rp-category"></select></label>
 <label>Who feels it? *<input id="rp-who" type="text" placeholder="e.g. Market traders and shoppers"></label>
@@ -88,6 +88,7 @@
 <label>Your name or alias (optional)<input id="rp-by" type="text" placeholder="Anonymous is fine"></label>
 <label>Already solving this? Service / website name (optional)<input id="rp-svc-name" type="text" placeholder="e.g. FixMyStreet, a government portal, a SaaS"></label>
 <label>Who runs it?<select id="rp-svc-han"><option value="">—</option><option>Government</option><option>Private</option><option>Community</option></select></label>
+<label>Service country / coverage (optional)<input id="rp-svc-country" class="country-search" data-allow-global="1" type="text" autocomplete="off" placeholder="Type to search… or Global"></label>
 <label class="wide">Official link to that service (optional)<input id="rp-svc-url" type="url" placeholder="https://… official SaaS / government / community page"></label>
 <label class="wide">What is missing / what have you tried?<textarea id="rp-gap" rows="3" placeholder="Honest evidence, no invented statistics. Say “observation” if that is what it is."></textarea></label>
 </div>

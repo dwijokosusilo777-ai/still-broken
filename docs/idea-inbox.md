@@ -74,18 +74,29 @@ Screening runs on `add`, before anything reaches the moderator:
 3. **Official spellings only.** Country (name or ISO code), category and
    subcategory must be on the official lists in `data/taxonomy.json`. A
    new spelling is rejected with the reason — propose it first, do not
-   invent it in an entry. The official country list (34) is wider than
-   the board (23 countries with published problems). It was expanded
-   2026-12-14 with the moderator's approval: Argentina (AR), Ghana (GH),
-   Hong Kong (HK, filed as a territory), Israel (IL), Malaysia (MY),
-   Nepal (NP), New Zealand (NZ), Rwanda (RW), Saudi Arabia (SA),
-   South Korea (KR) and United Arab Emirates (AE). "Global" is service
-   coverage across many countries, not a country: a service may use it
-   (flagged for the moderator to check the stated coverage), a problem
-   may not — a problem is always filed under a country or territory.
-   After the official lists grow, rejected entries are re-screened in
-   place with `python3 tools/inbox.py rescreen --day YYYY-MM-DD`; ids and
-   entries never change and the old result stays in `screen_history`.
+   invent it in an entry. The official list in `data/taxonomy.json` is
+   all 195 UN-recognised countries (193 member states + the Holy See /
+   Vatican City and Palestine as observer states), each with its ISO
+   3166-1 alpha-2 code in `country_codes`, plus Hong Kong (HK) filed as
+   a territory — 196 official filing places, wider than the board's 23
+   countries with published problems. It reached this size on
+   2026-12-14 at the moderator's order, after a first expansion the same
+   day (Argentina, Ghana, Hong Kong, Israel, Malaysia, Nepal,
+   New Zealand, Rwanda, Saudi Arabia, South Korea, United Arab
+   Emirates) that let all 30 entries rejected for their country pass on
+   re-screening. Common aliases (USA, Holland, Ivory Coast…) are listed
+   in `country_aliases` for searching; an entry using an alias is
+   rejected with the official spelling to use instead. "Global" is
+   service coverage across many countries, not a country: a service may
+   use it (flagged for the moderator to check the stated coverage), a
+   problem may not — a problem is always filed under a country or
+   territory. The submit-problem and submit-solution forms offer the
+   same list as a searchable dropdown (type a name, ISO code or alias;
+   choosing writes the official spelling), and refuse to copy/send a
+   country that is not on the list. After the official lists grow,
+   rejected entries are re-screened in place with
+   `python3 tools/inbox.py rescreen --day YYYY-MM-DD`; ids and entries
+   never change and the old result stays in `screen_history`.
 4. **Verified news required for problems.** Outlet, article title, date
    and link, or the entry is rejected. A news link already used on the
    board is flagged as extra evidence for that problem, not a new card.
