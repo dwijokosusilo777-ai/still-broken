@@ -1,0 +1,16 @@
+# StillProblem vote receiver. Free tier: Workers + D1, no card.
+# Activation: see README.md in this folder. Secrets are set with
+# `wrangler secret put`, never written here.
+name = "stillproblem-vote"
+main = "src/index.js"
+compatibility_date = "2026-12-14"
+workers_dev = true
+
+[vars]
+SITE_ORIGIN = "https://stillproblem.my.id"
+GITHUB_CLIENT_ID = "REPLACE_WITH_OAUTH_APP_CLIENT_ID"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "stillproblem-votes"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"

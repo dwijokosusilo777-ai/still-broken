@@ -199,8 +199,11 @@ function voteAgg(country) {
   try { mine = JSON.parse(localStorage.getItem('sb-votes-v2') || '{}') || {}; } catch (e) {}
   var agree = 0, disagree = 0;
   country.problems.forEach(function (p) {
-    agree += p.votesAgree + (mine[p.id] === 'agree' ? 1 : 0);
-    disagree += p.votesDisagree + (mine[p.id] === 'disagree' ? 1 : 0);
+    var live = window.SPVote && SPVote.totalsFor(p.id);
+    var recorded = window.SPVote ? SPVote.mineFor(p.id) : undefined;
+    var extra = recorded !== undefined ? 0 : 1;
+    agree += (live ? live.agree || 0 : p.votesAgree) + (extra && mine[p.id] === 'agree' ? 1 : 0);
+    disagree += (live ? live.disagree || 0 : p.votesDisagree) + (extra && mine[p.id] === 'disagree' ? 1 : 0);
   });
   var total = agree + disagree;
   return { agree: agree, disagree: disagree, total: total,

@@ -458,6 +458,7 @@ can be verified.</p>"""
 </section>
 </main>"""
         self.write_page(path, title, description, body, "0.8", jsonld,
+                        '<script src="/assets/vote-popup.js"></script>'
                         '<script src="/assets/problem-vote.js"></script>')
 
     # ---------- country / category listing pages ----------

@@ -16,9 +16,12 @@
     }catch(e){return{}}
   }
   function render(){
-    var mine=myVotes()[id];
-    var agree=pubAgree+(mine==='agree'?1:0);
-    var disagree=pubDisagree+(mine==='disagree'?1:0);
+    var live=window.SPVote&&SPVote.totalsFor(id);
+    var recorded=window.SPVote?SPVote.mineFor(id):undefined;
+    var mine=recorded!==undefined?recorded:myVotes()[id];
+    var extra=recorded!==undefined?0:1;
+    var agree=(live?live.agree||0:pubAgree)+(extra&&mine==='agree'?1:0);
+    var disagree=(live?live.disagree||0:pubDisagree)+(extra&&mine==='disagree'?1:0);
     var total=agree+disagree;
     var agreePct=total?Math.round(agree/total*100):0;
     var disagreePct=total?100-agreePct:0;
@@ -37,7 +40,10 @@
       btn.textContent=(on?'✓ ':'')+(choice==='agree'?'I feel this too':"I don't feel this");
     });
     var actions=box.querySelector('[data-vote-actions]');
-    if(actions)actions.innerHTML=mine?
+    if(actions&&window.SPVote&&SPVote.configured)actions.innerHTML=mine?
+      '<span class="vote-change">Counted live'+(SPVote.state.login?' · signed in as @'+SPVote.state.login:'')+'. Tap again to undo.</span>':
+      '<span class="vote-change">Tap one — GitHub sign-in pops up, vote counted automatically.</span>';
+    else if(actions)actions.innerHTML=mine?
       '<a class="vote-note" href="#" data-vote-record>Make my vote count →</a>'+
       '<span class="vote-change">Nothing to fill in: sign in to GitHub and press submit — counted automatically. Tap again to undo.</span>':
       '<span class="vote-change">Tap one — that\'s your vote.</span>';
@@ -46,9 +52,13 @@
     var btn=e.target.closest('[data-vote-choice]');
     if(btn){
       var choice=btn.getAttribute('data-vote-choice'),v=myVotes();
-      if(v[id]===choice)delete v[id];else v[id]=choice;
+      var desired=v[id]===choice?null:choice;
+      if(desired)v[id]=desired;else delete v[id];
       try{localStorage.setItem('sb-votes-v2',JSON.stringify(v))}catch(err){}
-      render();return;
+      render();
+      if(window.SPVote&&SPVote.configured)
+        SPVote.cast(id,desired).then(render).catch(function(){});
+      return;
     }
     if(e.target.closest('[data-vote-record]')){
       e.preventDefault();
@@ -62,5 +72,6 @@
         '&body='+encodeURIComponent(body),'_blank','noopener');
     }
   });
+  if(window.SPVote)SPVote.onReady(render);
   render();
 })();

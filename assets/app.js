@@ -19,13 +19,18 @@ function myVotes(){
  }catch(e){return{}}
 }
 function publicVotes(p){
+ const live=window.SPVote&&SPVote.totalsFor(p.id);
+ if(live)return{agree:live.agree||0,disagree:live.disagree||0,live:true};
  const agree=Number.isFinite(p.votes_agree)?p.votes_agree:(p.votes||0);
  const disagree=Number.isFinite(p.votes_disagree)?p.votes_disagree:0;
  return{agree:Math.max(0,agree),disagree:Math.max(0,disagree)};
 }
 function voteStats(p){
- const pub=publicVotes(p),mine=myVotes()[p.id];
- const agree=pub.agree+(mine==='agree'?1:0),disagree=pub.disagree+(mine==='disagree'?1:0);
+ const pub=publicVotes(p);
+ const recorded=window.SPVote?SPVote.mineFor(p.id):undefined;
+ const mine=recorded!==undefined?recorded:myVotes()[p.id];
+ const extra=recorded!==undefined?0:1; /* recorded vote already in live total */
+ const agree=pub.agree+(extra&&mine==='agree'?1:0),disagree=pub.disagree+(extra&&mine==='disagree'?1:0);
  const total=agree+disagree;
  const agreePct=total?Math.round(agree/total*100):0;
  return{agree,disagree,total,agreePct,disagreePct:total?100-agreePct:0,mine};
@@ -44,12 +49,17 @@ function voteHtml(p){const s=voteStats(p);
    <div class="vote-bar" aria-hidden="true"><span class="agree-bar" style="width:${s.agreePct}%"></span><span class="disagree-bar" style="width:${s.disagreePct}%"></span></div>
    <div class="vote-meta">${s.total?`${s.agree} agree · ${s.disagree} disagree · ${voterLabel}`:'No votes yet'}</div>
   </div>
-  <div class="vote-actions">${s.mine?`<a class="vote-note" href="#" onclick="return openVoteIssue('${p.id}')">Make my vote count →</a><span class="vote-change">Nothing to fill in: sign in to GitHub and press submit — counted automatically. Tap again to undo.</span>`:'<span class="vote-change">Tap one — that\'s your vote.</span>'}</div>
+  <div class="vote-actions">${window.SPVote&&SPVote.configured?(s.mine?`<span class="vote-change">Counted live${SPVote.state.login?' · signed in as @'+esc(SPVote.state.login):''}. Tap again to undo.</span>`:'<span class="vote-change">Tap one — GitHub sign-in pops up, vote counted automatically.</span>'):(s.mine?`<a class="vote-note" href="#" onclick="return openVoteIssue('${p.id}')">Make my vote count →</a><span class="vote-change">Nothing to fill in: sign in to GitHub and press submit — counted automatically. Tap again to undo.</span>`:'<span class="vote-change">Tap one — that\'s your vote.</span>')}</div>
  </div>`}
 function setVote(id,choice){
  const v=myVotes();
- if(v[id]===choice)delete v[id];else v[id]=choice;
+ const desired=v[id]===choice?null:choice;
+ if(desired)v[id]=desired;else delete v[id];
  try{localStorage.setItem('sb-votes-v2',JSON.stringify(v))}catch(e){}
+ if(window.SPVote&&SPVote.configured){
+  SPVote.cast(id,desired).then(()=>{const box=document.getElementById('votebox-'+id),prob=byId(id);
+   if(box&&prob)box.outerHTML=voteHtml(prob);updateVoteSummary()}).catch(()=>{});
+ }
  const sortEl=$('#sort');
  if(sortEl&&(sortEl.value==='votes'||sortEl.value==='open')){
   const open=[...document.querySelectorAll('.card .detail.open')].map(d=>d.closest('.card').id);render();
@@ -363,6 +373,7 @@ async function init(){
  ['#q','#country','#category','#status','#handler','#sort','#verified'].forEach(s=>{const el=$(s);if(el)el.addEventListener('input',render)});render();openFromHash();
 }
 init();
+if(window.SPVote)SPVote.onReady(()=>{if(DATA)render()});
 
 function openFromHash(){
  const m=location.hash.match(/^#notice-(.+)$/); if(!m)return;
