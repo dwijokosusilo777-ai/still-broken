@@ -261,3 +261,7 @@ How to verify in practice: check the newsroom / about-us page; check registratio
 regulator, or editorial-standards body, where one exists; check the archive and domain age;
 check whether the outlet corrects its mistakes; cross-check at least two
 outlets for sensitive problems.
+
+## Digital universe
+
+`/digital/` is the second StillProblem world: digital problems by kind (Files, Photos, Accounts, Home tech, Money & safety, Access) on a dotted office desk, same style, labels, vote pop-up and submit flow as the everyday globe. Data lives in `data/digital-problems.json`; `tools/generate_seo_pages.py` also generates `/digital/problem/<slug>/` pages and sitemap entries. Digital sources are labelled by kind — verified news/research, verified posts from accounts with over 1 million followers, forum threads legitimated by other members, official sources — never blurred together, and nothing is published that would stir polarisation, conflict, or SARA offence.

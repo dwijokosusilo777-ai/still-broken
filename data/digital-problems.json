@@ -1,0 +1,577 @@
+{
+ "world": "digital",
+ "updated": "2026-12-15",
+ "source_rules": "Verified news/research, verified posts from accounts with over 1 million followers, or forum threads legitimated by other members; labels kept apart; no polarisation, conflict or SARA offence.",
+ "problems": [
+  {
+   "id": "p90001",
+   "slug": "why-is-my-file-rejected-for-being-too-large-to-send",
+   "title": "Why is my file rejected for being too large to send?",
+   "marker": "Files",
+   "label": "Partially solved",
+   "desc": "Attachments often pass email and form limits, and zipping barely shrinks PDFs and photos that are already compressed. People are left guessing between compressing, splitting, or sending a cloud link.",
+   "source_kind": "Forum-legitimated",
+   "source_label": "Forum-legitimated · Microsoft Q&A",
+   "source_url": "https://learn.microsoft.com/en-us/answers/questions/6045674/how-do-i-send-a-pdf-that-is-too-large-for-outlook",
+   "service": "iLovePDF Compress PDF",
+   "service_url": "https://www.ilovepdf.com/blog/how-to-compress-large-pdf",
+   "feasibility": {
+    "capital": "Near-zero",
+    "technical": "Simple app",
+    "payer": "Residents",
+    "risk": "Uploading private documents."
+   }
+  },
+  {
+   "id": "p90002",
+   "slug": "why-does-my-pdf-fall-apart-when-converted-to-word",
+   "title": "Why does my PDF fall apart when converted to Word?",
+   "marker": "Files",
+   "label": "Partially solved",
+   "desc": "Fonts, tables, columns and forms shift on conversion, so the document needs manual repair — worst of all with scans and complex layouts.",
+   "source_kind": "Forum-legitimated",
+   "source_label": "Forum-legitimated · Adobe Community",
+   "source_url": "https://community.adobe.com/questions-9/exporting-to-word-without-changing-font-1655216",
+   "service": "Adobe Acrobat PDF to Word",
+   "service_url": "https://acrobat.adobe.com/tools/pdf-to-word",
+   "feasibility": {
+    "capital": "Medium",
+    "technical": "Needs official data",
+    "payer": "Small businesses",
+    "risk": "Silent errors in important documents."
+   }
+  },
+  {
+   "id": "p90003",
+   "slug": "where-is-the-file-i-saved-yesterday",
+   "title": "Where is the file I saved yesterday?",
+   "marker": "Files",
+   "label": "Open gap",
+   "desc": "Files scatter across laptop, phone, email, chat and clouds under inconsistent names, so searching by name fails exactly when the file is needed.",
+   "source_kind": "Verified news/research",
+   "source_label": "Research roundup · Foxit",
+   "source_url": "https://www.foxit.com/blog/just-the-numbers-10-document-management-stats-you-need-to-know/",
+   "service": "Everything by voidtools (Windows names only)",
+   "service_url": "https://www.voidtools.com/support/everything/using_everything/",
+   "feasibility": {
+    "capital": "Medium",
+    "technical": "Needs official data",
+    "payer": "Small businesses",
+    "risk": "Indexing sensitive files needs strong privacy."
+   }
+  },
+  {
+   "id": "p90004",
+   "slug": "why-is-a-short-video-still-too-large-to-send",
+   "title": "Why is a short video still too large to send?",
+   "marker": "Files",
+   "label": "Partially solved",
+   "desc": "A short phone video easily passes chat and email limits, and sending it as a document changes the preview and the quality.",
+   "source_kind": "Official",
+   "source_label": "Official limit cited · WhatsApp Help Center via SizeFit",
+   "source_url": "https://sizefit.app/guides/whatsapp-video-size-limit/",
+   "service": "HandBrake",
+   "service_url": "https://handbrake.fr/",
+   "feasibility": {
+    "capital": "Small",
+    "technical": "Simple app",
+    "payer": "Residents",
+    "risk": "Compute cost, video privacy."
+   }
+  },
+  {
+   "id": "p90005",
+   "slug": "why-is-my-phone-storage-always-full-after-deleting-photos",
+   "title": "Why is my phone storage always full after deleting photos?",
+   "marker": "Photos",
+   "label": "Partially solved",
+   "desc": "Photos, videos, old apps and chat copies pile up quietly until the storage warning appears at the worst possible moment.",
+   "source_kind": "Verified news/research",
+   "source_label": "Verified research · Three UK Media Centre 2025",
+   "source_url": "https://www.threemediacentre.co.uk/content/happy-snaps-brits-have-13000-memories-on-their-phone/",
+   "service": "Google Photos storage manager",
+   "service_url": "https://support.google.com/photos/answer/9284827?hl=en-GB&co=GENIE.Platform%3DiOS",
+   "feasibility": {
+    "capital": "Small",
+    "technical": "Simple app",
+    "payer": "Residents",
+    "risk": "Deleting irreplaceable memories."
+   }
+  },
+  {
+   "id": "p90006",
+   "slug": "can-a-small-blurry-photo-be-made-sharp-enough-to-print",
+   "title": "Can a small, blurry photo be made sharp enough to print?",
+   "marker": "Photos",
+   "label": "Partially solved",
+   "desc": "Enlarging stretches pixels, and AI tools guess the missing detail — faces and text can quietly change. How honest the result is stays unclear.",
+   "source_kind": "Forum-legitimated",
+   "source_label": "Forum-legitimated · Adobe Community",
+   "source_url": "https://community.adobe.com/announcements-710/how-to-fix-a-blurry-photo-in-photoshop-1653187",
+   "service": "Upscayl (open source)",
+   "service_url": "https://github.com/upscayl/upscayl?utm_source=aitrustlist.com",
+   "feasibility": {
+    "capital": "Medium",
+    "technical": "Simple app",
+    "payer": "Small businesses",
+    "risk": "Invented detail passed off as original."
+   }
+  },
+  {
+   "id": "p90007",
+   "slug": "why-is-removing-a-product-photo-background-still-messy",
+   "title": "Why is removing a product photo background still messy?",
+   "marker": "Photos",
+   "label": "Partially solved",
+   "desc": "Hair, glass, shadows and thin edges get cut or leave a halo, while marketplaces demand a pure white main image.",
+   "source_kind": "Official",
+   "source_label": "Official forum · Amazon Seller Central",
+   "source_url": "https://sellercentral.amazon.com/seller-forums/discussions/t/4cdbfe3c-4f4a-41e2-b77b-2f0802abe5ee?mons_sel_locale=en_US",
+   "service": "Adobe Photoshop Remove Background",
+   "service_url": "https://www.adobe.com/products/photoshop/remove-background.html",
+   "feasibility": {
+    "capital": "Medium",
+    "technical": "Simple app",
+    "payer": "Small businesses",
+    "risk": "Marketplace rejection."
+   }
+  },
+  {
+   "id": "p90008",
+   "slug": "why-does-the-same-photo-appear-again-and-again-eating-space",
+   "title": "Why does the same photo appear again and again, eating space?",
+   "marker": "Photos",
+   "label": "Partially solved",
+   "desc": "Copies from camera, chat, downloads and backups sit as separate files, and cleaning them by hand risks deleting the best version.",
+   "source_kind": "Forum-legitimated",
+   "source_label": "Forum-legitimated · Google Photos Community",
+   "source_url": "https://support.google.com/photos/thread/476624513/duplicate-photos",
+   "service": "Apple Photos Duplicates",
+   "service_url": "https://support.apple.com/en-am/104967",
+   "feasibility": {
+    "capital": "Small",
+    "technical": "Simple app",
+    "payer": "Residents",
+    "risk": "Permanent deletion, sync surprises."
+   }
+  },
+  {
+   "id": "p90009",
+   "slug": "why-do-i-keep-forgetting-passwords-and-feel-buried-by-them",
+   "title": "Why do I keep forgetting passwords and feel buried by them?",
+   "marker": "Accounts",
+   "label": "Partially solved",
+   "desc": "Too many accounts push people to reuse passwords, write them down, and reset them constantly. Surveys find most people feel overwhelmed by them.",
+   "source_kind": "Verified news/research",
+   "source_label": "Verified research · All About Cookies survey",
+   "source_url": "https://allaboutcookies.org/password-users-behavior-survey",
+   "service": "Bitwarden",
+   "service_url": "https://bitwarden.com/tools-and-features/",
+   "feasibility": {
+    "capital": "Medium",
+    "technical": "Needs official data",
+    "payer": "Residents",
+    "risk": "Security and trust."
+   }
+  },
+  {
+   "id": "p90010",
+   "slug": "why-can-one-locked-account-cut-off-email-photos-payments-and-work",
+   "title": "Why can one locked account cut off email, photos, payments and work?",
+   "marker": "Accounts",
+   "label": "Partially solved",
+   "desc": "A mistaken automatic block can lock many services tied to one account at once, and getting back in is slow and unclear.",
+   "source_kind": "Verified news/research",
+   "source_label": "Verified news · Digital Today Dec 2026",
+   "source_url": "https://www.digitaltoday.co.kr/en/view/133031/google-account-suspensions-sms-recovery-expansion-dec-1",
+   "service": "Google Account Recovery",
+   "service_url": "https://support.google.com/websearch/answer/7682439?hl=en",
+   "feasibility": {
+    "capital": "Medium",
+    "technical": "Needs official data",
+    "payer": "Residents",
+    "risk": "Recovery must not become account takeover."
+   }
+  },
+  {
+   "id": "p90011",
+   "slug": "why-did-an-app-update-move-or-remove-the-buttons-i-use-daily",
+   "title": "Why did an app update move or remove the buttons I use daily?",
+   "marker": "Accounts",
+   "label": "Open gap",
+   "desc": "Redesigns move buttons, remove shortcuts and scramble a learned workflow — with no way back to the layout that worked.",
+   "source_kind": "Verified news/research",
+   "source_label": "Verified news · Gadgets 360 Dec 2026",
+   "source_url": "https://www.gadgets360.com/ai/news/openai-acknowledges-chatgpt-app-redesign-issues-after-user-feedback-12433048/amp",
+   "service": "Delaying updates (Apple manual updates)",
+   "service_url": "https://support.apple.com/en-ca/102629",
+   "feasibility": {
+    "capital": "Near-zero",
+    "technical": "No-code",
+    "payer": "Residents",
+    "risk": "Old versions carry security problems."
+   }
+  },
+  {
+   "id": "p90012",
+   "slug": "why-does-my-printer-say-offline-when-the-wi-fi-works",
+   "title": "Why does my printer say offline when the Wi-Fi works?",
+   "marker": "Home tech",
+   "label": "Partially solved",
+   "desc": "Printers vanish after a router restart, password, band or address change, and nothing says clearly where the fault sits.",
+   "source_kind": "Official",
+   "source_label": "Official forum · HP Support Community",
+   "source_url": "https://h30434.www3.hp.com/t5/Printer-Wireless-Networking-Internet/Printer-offline/td-p/9592660",
+   "service": "HP setup guide and app",
+   "service_url": "https://www.hp.com/us-en/tech-takes/printers/how-to/hp-printer-setup-guide.html",
+   "feasibility": {
+    "capital": "Small",
+    "technical": "Simple app",
+    "payer": "Residents",
+    "risk": "Model and router variety."
+   }
+  },
+  {
+   "id": "p90013",
+   "slug": "why-is-wi-fi-strong-in-one-room-and-dead-in-another",
+   "title": "Why is Wi-Fi strong in one room and dead in another?",
+   "marker": "Home tech",
+   "label": "Partially solved",
+   "desc": "Router position, walls and floors leave bedrooms and work corners with a weak signal while the next room is fine.",
+   "source_kind": "Verified news/research",
+   "source_label": "Verified research · TechSee via Realtor.com 2025",
+   "source_url": "https://www.realtor.com/advice/home-improvement/wi%e2%80%91fi-connection-issues-home/",
+   "service": "Google Nest Wifi Pro mesh",
+   "service_url": "https://store.google.com/product/google_wifi",
+   "feasibility": {
+    "capital": "Small",
+    "technical": "Needs hardware",
+    "payer": "Residents",
+    "risk": "Depends on the building."
+   }
+  },
+  {
+   "id": "p90014",
+   "slug": "why-does-my-battery-drain-so-fast-after-an-update",
+   "title": "Why does my battery drain so fast after an update?",
+   "marker": "Home tech",
+   "label": "Partially solved",
+   "desc": "Background setup work runs after an update, but normal settling, a misbehaving app and a worn battery all look the same from outside.",
+   "source_kind": "Official",
+   "source_label": "Official support · Apple Support",
+   "source_url": "https://support.apple.com/en-us/120745",
+   "service": "AccuBattery",
+   "service_url": "https://play.google.com/store/apps/details?id=com.digibites.accubattery&hl=en",
+   "feasibility": {
+    "capital": "Near-zero",
+    "technical": "Simple app",
+    "payer": "Residents",
+    "risk": "OS limits battery data."
+   }
+  },
+  {
+   "id": "p90015",
+   "slug": "why-do-scam-messages-look-like-they-came-from-my-bank-or-courier",
+   "title": "Why do scam messages look like they came from my bank or courier?",
+   "marker": "Money & safety",
+   "label": "Partially solved",
+   "desc": "Fraud texts and chats imitate official senders and push people toward links and personal data before they can think.",
+   "source_kind": "Verified news/research",
+   "source_label": "Verified research · Consumer Reports 2025",
+   "source_url": "https://www.consumerreports.org/money/scams-fraud/texting-and-messaging-scam-attempts-increased-by-50-percent-a1001405682/",
+   "service": "Google Messages spam and scam protection",
+   "service_url": "https://support.google.com/messages/answer/9327903?hl=en",
+   "feasibility": {
+    "capital": "Medium",
+    "technical": "Needs official data",
+    "payer": "Institutions",
+    "risk": "Flagging real messages; privacy."
+   }
+  },
+  {
+   "id": "p90016",
+   "slug": "why-do-i-keep-paying-for-subscriptions-i-forgot-i-had",
+   "title": "Why do I keep paying for subscriptions I forgot I had?",
+   "marker": "Money & safety",
+   "label": "Partially solved",
+   "desc": "Small subscriptions spread across cards, app stores and email renew quietly, with no conscious moment of paying.",
+   "source_kind": "Verified news/research",
+   "source_label": "Verified research · CNET/YouGov via The Desk 2025",
+   "source_url": "https://thedesk.net/2025/05/cnet-subscription-survey-2025/",
+   "service": "Rocket Money",
+   "service_url": "https://help.rocketmoney.com/en/articles/9095189-managing-my-premium-membership",
+   "feasibility": {
+    "capital": "Medium",
+    "technical": "Needs official data",
+    "payer": "Residents",
+    "risk": "Financial data access."
+   }
+  },
+  {
+   "id": "p90017",
+   "slug": "why-cant-i-see-a-menu-without-scanning-a-qr-code",
+   "title": "Why can't I see a menu without scanning a QR code?",
+   "marker": "Access",
+   "label": "Partially solved",
+   "desc": "QR-only menus shut out anyone without a phone, data or battery, and often lead to a tiny PDF or a slow page. Compiled surveys find most diners still prefer paper.",
+   "source_kind": "Verified news/research",
+   "source_label": "Research compilation · Kartee (Ipsos, Toast, YouGov)",
+   "source_url": "https://kartee.tech/blog/do-customers-like-qr-code-menus",
+   "service": "Toast Mobile Order and Pay",
+   "service_url": "https://support.toasttab.com/en/article/Mobile-Order-and-Pay-Overview",
+   "feasibility": {
+    "capital": "Near-zero",
+    "technical": "No-code",
+    "payer": "Small businesses",
+    "risk": "Venues resist running two systems."
+   }
+  },
+  {
+   "id": "p90018",
+   "slug": "why-does-a-long-online-form-erase-everything-when-the-session-expires",
+   "title": "Why does a long online form erase everything when the session expires?",
+   "marker": "Access",
+   "label": "Partially solved",
+   "desc": "Forms time out while people hunt for documents, and logging back in wipes every field — even though accessibility standards say entered data should survive re-authentication.",
+   "source_kind": "Official",
+   "source_label": "Official standard · W3C WCAG",
+   "source_url": "https://www.w3.org/TR/UNDERSTANDING-WCAG20/time-limits-server-timeout.html",
+   "service": "Google Forms autosave",
+   "service_url": "https://workspace.google.com/products/forms/",
+   "feasibility": {
+    "capital": "Small",
+    "technical": "Simple app",
+    "payer": "Institutions",
+    "risk": "Stored sensitive data safety."
+   }
+  },
+  {
+   "id": "p90019",
+   "slug": "why-wont-this-heic-photo-open-on-my-computer-or-website",
+   "title": "Why won't this HEIC photo open on my computer or website?",
+   "marker": "Photos",
+   "label": "Partially solved",
+   "desc": "Phone photos in a space-saving format fail on older computers, websites and upload forms expecting JPEG.",
+   "source_kind": "Official",
+   "source_label": "Official support · Apple Support",
+   "source_url": "https://support.apple.com/en-au/116944",
+   "service": "Microsoft HEIF Image Extensions",
+   "service_url": "https://apps.microsoft.com/detail/9pmmsr1cgpwg?hl=en-US&gl=US",
+   "feasibility": {
+    "capital": "Near-zero",
+    "technical": "Simple app",
+    "payer": "Residents",
+    "risk": "Codec licensing, quality loss converting."
+   }
+  },
+  {
+   "id": "p90020",
+   "slug": "why-cant-my-phone-open-this-rar-or-password-protected-zip",
+   "title": "Why can't my phone open this RAR or password-protected ZIP?",
+   "marker": "Files",
+   "label": "Partially solved",
+   "desc": "Built-in tools handle plain ZIP; RAR, split archives and password files need another app.",
+   "source_kind": "Official",
+   "source_label": "Official support · Google Files Help",
+   "source_url": "https://support.google.com/files/answer/9048509?hl=en-GB",
+   "service": "RAR by RARLAB",
+   "service_url": "https://play.google.com/store/apps/details/?id=com.rarlab.rar&hl=en_ZA",
+   "feasibility": {
+    "capital": "Near-zero",
+    "technical": "Simple app",
+    "payer": "Residents",
+    "risk": "Archives from strangers can contain harmful files."
+   }
+  },
+  {
+   "id": "p90021",
+   "slug": "why-is-my-inbox-full-of-marketing-email-i-never-read",
+   "title": "Why is my inbox full of marketing email I never read?",
+   "marker": "Accounts",
+   "label": "Partially solved",
+   "desc": "Promotional mail buries useful messages; unsubscribing sender by sender takes too long.",
+   "source_kind": "Verified news/research",
+   "source_label": "Verified research · Litmus",
+   "source_url": "https://www.litmus.com/blog/why-your-best-marketing-channel-is-driving-customers-away",
+   "service": "Leave Me Alone",
+   "service_url": "https://leavemealone.com/how-to-unsubscribe-from-emails/",
+   "feasibility": {
+    "capital": "Small",
+    "technical": "Simple app",
+    "payer": "Residents",
+    "risk": "Mailbox access is sensitive."
+   }
+  },
+  {
+   "id": "p90022",
+   "slug": "why-do-spam-and-scam-calls-keep-reaching-my-phone",
+   "title": "Why do spam and scam calls keep reaching my phone?",
+   "marker": "Money & safety",
+   "label": "Partially solved",
+   "desc": "Spoofed numbers and automated dialling bypass simple blocking.",
+   "source_kind": "Official",
+   "source_label": "Official support · FCC",
+   "source_url": "https://www.fcc.gov/consumers/guides/stop-unwanted-robocalls-and-texts",
+   "service": "Hiya Spam Blocker",
+   "service_url": "https://www.hiya.com/products/apps/hiya-spam-blocker",
+   "feasibility": {
+    "capital": "Large",
+    "technical": "Needs official data",
+    "payer": "Residents",
+    "risk": "Legitimate calls blocked by mistake."
+   }
+  },
+  {
+   "id": "p90023",
+   "slug": "what-if-i-lose-the-phone-with-my-two-factor-codes",
+   "title": "What if I lose the phone with my two-factor codes?",
+   "marker": "Accounts",
+   "label": "Partially solved",
+   "desc": "Losing the only code device can lock people out of email, banking and work.",
+   "source_kind": "Official",
+   "source_label": "Official support · Google Account Help",
+   "source_url": "https://support.google.com/accounts/answer/185834?hl=en",
+   "service": "Twilio Authy",
+   "service_url": "https://apps.apple.com/us/app/twilio-authy/id494168017",
+   "feasibility": {
+    "capital": "Small",
+    "technical": "Simple app",
+    "payer": "Residents",
+    "risk": "Weak recovery helps takeover."
+   }
+  },
+  {
+   "id": "p90024",
+   "slug": "why-did-deleting-a-cloud-photo-delete-it-everywhere",
+   "title": "Why did deleting a cloud photo delete it everywhere?",
+   "marker": "Photos",
+   "label": "Partially solved",
+   "desc": "Synced libraries copy deletions to every device; cleaning one place erases the only copy.",
+   "source_kind": "Official",
+   "source_label": "Official support · Google Photos Help",
+   "source_url": "https://support.google.com/photos/answer/6128858?hl=en&co=GENIE.Platform=Android",
+   "service": "Google Photos backup",
+   "service_url": "https://support.google.com/photos/answer/6193313?hl=en-GB",
+   "feasibility": {
+    "capital": "Small",
+    "technical": "Simple app",
+    "payer": "Residents",
+    "risk": "Sync mistaken for independent backup."
+   }
+  },
+  {
+   "id": "p90025",
+   "slug": "why-is-cancelling-a-subscription-harder-than-joining",
+   "title": "Why is cancelling a subscription harder than joining?",
+   "marker": "Money & safety",
+   "label": "Partially solved",
+   "desc": "Hidden cancel paths, retention screens, unclear renewals keep people paying.",
+   "source_kind": "Verified news/research",
+   "source_label": "Verified news/research · TechCrunch on FTC study",
+   "source_url": "https://techcrunch.com/2024/07/10/ftc-study-finds-dark-patterns-used-by-a-majority-of-subscription-apps-and-websites/",
+   "service": "Rocket Money",
+   "service_url": "https://help.rocketmoney.com/en/articles/9095189-managing-my-premium-membership",
+   "feasibility": {
+    "capital": "Medium",
+    "technical": "Needs official data",
+    "payer": "Residents",
+    "risk": "Bank-data privacy; merchants refuse third-party cancellation."
+   }
+  },
+  {
+   "id": "p90026",
+   "slug": "why-did-everyone-join-the-meeting-at-a-different-hour",
+   "title": "Why did everyone join the meeting at a different hour?",
+   "marker": "Access",
+   "label": "Partially solved",
+   "desc": "Time-zone abbreviations, daylight saving and date-line differences mislead.",
+   "source_kind": "Official",
+   "source_label": "Official support · Google Calendar Help",
+   "source_url": "https://support.google.com/calendar/answer/37064",
+   "service": "World Time Buddy",
+   "service_url": "https://www.worldtimebuddy.com/",
+   "feasibility": {
+    "capital": "Near-zero",
+    "technical": "No-code",
+    "payer": "Small businesses",
+    "risk": "Daylight-saving/date errors slip through."
+   }
+  },
+  {
+   "id": "p90027",
+   "slug": "which-final-file-is-actually-the-final-one",
+   "title": "Which final file is actually the final one?",
+   "marker": "Files",
+   "label": "Partially solved",
+   "desc": "Copies named final, final-new, really-final leave teams unsure which is safe to send.",
+   "source_kind": "Research guidance",
+   "source_label": "Research guidance · George Washington University Library",
+   "source_url": "https://blogs.gwu.edu/himmelfarb/2022/10/21/file-naming-conventions/",
+   "service": "Google Drive file versions",
+   "service_url": "https://support.google.com/drive/answer/2409045",
+   "feasibility": {
+    "capital": "Near-zero",
+    "technical": "Simple app",
+    "payer": "Small businesses",
+    "risk": "Wrong version sent/overwritten."
+   }
+  },
+  {
+   "id": "p90028",
+   "slug": "does-this-photo-reveal-where-i-live",
+   "title": "Does this photo reveal where I live?",
+   "marker": "Photos",
+   "label": "Partially solved",
+   "desc": "Hidden photo data can carry place and time taken even when image looks harmless.",
+   "source_kind": "Verified news/research",
+   "source_label": "Verified research · University of Delaware / IEEE",
+   "source_url": "https://udspace.udel.edu/server/api/core/bitstreams/f2a04ac2-e998-49a4-b943-c26659c74fe4/content",
+   "service": "Apple Photos location controls",
+   "service_url": "https://support.apple.com/en-lb/guide/personal-safety/ips0d7a5df82/web",
+   "feasibility": {
+    "capital": "Near-zero",
+    "technical": "Simple app",
+    "payer": "Residents",
+    "risk": "Some apps keep location when sharing."
+   }
+  },
+  {
+   "id": "p90029",
+   "slug": "why-do-i-never-get-around-to-backing-up",
+   "title": "Why do I never get around to backing up?",
+   "marker": "Home tech",
+   "label": "Partially solved",
+   "desc": "Manual backups postponed until device lost, broken or stolen.",
+   "source_kind": "Verified news/research",
+   "source_label": "Verified research · Backblaze / Harris Poll",
+   "source_url": "https://www.backblaze.com/blog/2023-state-of-the-backup-as-data-needs-grow-backups-need-to-fill-the-gaps/",
+   "service": "Backblaze Computer Backup",
+   "service_url": "https://www.backblaze.com/cloud-backup/personal/windows-online-backup",
+   "feasibility": {
+    "capital": "Medium",
+    "technical": "Simple app",
+    "payer": "Residents",
+    "risk": "Silently failing backup gives false confidence."
+   }
+  },
+  {
+   "id": "p90030",
+   "slug": "why-is-phone-text-still-too-small-to-read",
+   "title": "Why is phone text still too small to read?",
+   "marker": "Access",
+   "label": "Partially solved",
+   "desc": "Small screens and low-contrast text hard with ageing or low vision.",
+   "source_kind": "Verified news/research",
+   "source_label": "Verified research · PNAS via PubMed Central",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7720185/",
+   "service": "Apple Larger Text",
+   "service_url": "https://support.apple.com/guide/iphone/make-text-easier-to-read-iph3c076905a/18.0/ios/18.0",
+   "feasibility": {
+    "capital": "Small",
+    "technical": "Simple app",
+    "payer": "Residents",
+    "risk": "Larger text breaks layouts, hides buttons."
+   }
+  }
+ ]
+}

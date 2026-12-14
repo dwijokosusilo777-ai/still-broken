@@ -174,7 +174,7 @@ class Site:
 <link rel="stylesheet" href="/assets/share.css"></head><body>
 <div class="wrap seo-wrap">
 <nav class="graph-nav seo-nav" aria-label="StillProblem">
-<a href="/#globe-home">Globe</a><a href="/#noticeboard">Board</a><a href="/graf.html">Graph</a>
+<a href="/#globe-home">Globe</a><a href="/digital/">Digital</a><a href="/#noticeboard">Board</a><a href="/graf.html">Graph</a>
 <a href="/opportunities/">Open gaps</a><a href="/about.html">About</a></nav>
 """
 
@@ -499,6 +499,113 @@ no accusations. Found a verified report? Submit the link.</p>"""
  </div>
  {self.cta_row(p)}
 </section>
+</main>"""
+        self.write_page(path, title, description, body, "0.8", jsonld,
+                        '<script src="/assets/vote-popup.js"></script>'
+                        '<script src="/assets/problem-vote.js"></script>')
+
+
+    # ---------- digital universe problem pages ----------
+    def digital_pages(self):
+        """One page per digital problem from data/digital-problems.json.
+        Cross-country by kind, so markers replace countries. Source kinds
+        stay labelled apart: verified news/research, verified posts from
+        accounts with over 1 million followers, forum-legitimated threads,
+        official sources. No polarisation, conflict or SARA offence."""
+        path = ROOT / "data" / "digital-problems.json"
+        if not path.exists():
+            return
+        digital = json.loads(path.read_text(encoding="utf-8"))["problems"]
+        target = ROOT / "digital" / "problem"
+        if target.exists():
+            shutil.rmtree(target)
+        for p in digital:
+            self.digital_problem_page(p, digital)
+
+    def digital_problem_page(self, p, digital):
+        path = f"/digital/problem/{p['slug']}/"
+        title = f"{p['title']} — Digital | StillProblem"
+        description = clip(
+            f"{p['desc']} Labelled {p['label'].lower()} in the StillProblem "
+            f"digital universe. Source: {p['source_label']}.")
+        feas = p.get("feasibility") or {}
+        feas_p = {"feasibility": {
+            "capital": feas.get("capital"), "technical": feas.get("technical"),
+            "payer": feas.get("payer"),
+            "regulatory_risk": feas.get("risk")}}
+        help_lead = ("Closest existing help, still not enough"
+                     if p["label"] == "Open gap" else "Partly helping already")
+        same = [q for q in digital
+                if q["marker"] == p["marker"] and q["id"] != p["id"]][:6]
+        same_html = "".join(
+            f'<article class="seo-item"><div class="seo-meta">Digital · '
+            f'{esc(q["marker"])} · {esc(q["label"])}</div>'
+            f'<h3><a href="/digital/problem/{esc(q["slug"])}/">'
+            f'{esc(q["title"])}</a></h3><p>{esc(q["desc"])}</p></article>'
+            for q in same)
+        vote_p = {"id": p["id"], "title": p["title"], "country": "Digital",
+                  "category": p["marker"]}
+        jsonld = {
+            "@context": "https://schema.org", "@type": "WebPage",
+            "name": title, "description": description, "url": BASE + path,
+            "isPartOf": {"@type": "WebSite", "name": "StillProblem",
+                         "url": BASE + "/"},
+            "about": {"@type": "Thing", "name": p["title"]},
+            "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "StillProblem",
+                 "item": BASE + "/"},
+                {"@type": "ListItem", "position": 2, "name": "Digital",
+                 "item": BASE + "/digital/"},
+                {"@type": "ListItem", "position": 3, "name": p["title"],
+                 "item": BASE + path}]},
+        }
+        body = f"""
+<p class="seo-crumb"><a href="/">StillProblem</a> ›
+<a href="/digital/">Digital universe</a> › {esc(p['marker'])} › {esc(p['title'])}</p>
+<main>
+<section class="seo-hero">
+ <div class="kicker">Digital · {esc(p['marker'])} · same in every country</div>
+ <h1>{esc(p['title'])}</h1>
+ <div class="seo-badges"><span class="seo-badge {'amber' if p['label']=='Open gap' else 'yellow'}">{esc(p['label'])}</span><span class="seo-badge green">{esc(p['source_kind'])}</span></div>
+ <p class="seo-meta">Solved only with verified evidence the problem is gone ·
+ Partially solved = a real service helps, not yet proven finished ·
+ Open gap = nothing yet does the job.</p>
+ <p class="seo-lede">{esc(p['desc'])}</p>
+ {self.vote_box(vote_p)}
+ <div class="seo-cta">
+  <a href="/digital/#submit">Submit your problem</a>
+  <a class="ghost" href="/digital/#open-gaps">Digital open gaps</a>
+  <a class="ghost" href="/">Everyday globe</a>
+ </div>
+ <p class="seo-meta">It's my problem, then submit yours.</p>
+ {self.share_box(p['title'] + " — Digital", path, "No votes yet — be the first",
+                 card={"country": "Digital", "problem": p['title'],
+                       "label": p['label']})}
+</section>
+<section class="seo-panel news-panel"><h2>Source</h2>
+<p>{esc(p['source_label'])}:
+<a class="news-source-link" href="{esc(p['source_url'])}" target="_blank" rel="noopener">Read the source ↗</a></p>
+<p>Digital sources are labelled by kind and never blurred together: verified
+news or research, a verified post from an account with over a million
+followers, a forum thread other members have legitimated, or an official
+source. Written up in our own words, checked one by one, and kept out if it
+would stir polarisation, conflict, or SARA offence.</p></section>
+<section class="seo-panel"><h2>{esc(p['label'])} — {help_lead.lower()}</h2>
+<p><a href="{esc(p['service_url'])}" target="_blank" rel="noopener"><strong>{esc(p['service'])}</strong> ↗</a></p>
+<p class="seo-meta">A mapped service does not mean the problem is solved.
+Being listed is not an endorsement.</p></section>
+<section class="seo-panel biz"><h2>Business opportunity — the supply gap</h2>
+{self.feasibility_grid(feas_p)}
+<p class="seo-meta">No market size claimed. Filter digital problems by these
+labels on the <a href="/digital/#board">digital board</a>.</p></section>
+<section class="seo-panel"><h2>More {esc(p['marker'].lower())} problems</h2>
+<div class="seo-list">{same_html}</div>
+<div class="seo-links">
+ <a href="/digital/">Digital universe</a>
+ <a href="/digital/#open-gaps">Digital open gaps</a>
+ <a href="/opportunities/">Everyday open gaps</a>
+ <a href="/">Everyday globe</a>
+</div></section>
 </main>"""
         self.write_page(path, title, description, body, "0.8", jsonld,
                         '<script src="/assets/vote-popup.js"></script>'
@@ -831,7 +938,7 @@ Around the world · partially solved where a service is mapped · open gaps wher
 
     # ---------- sitemap, board links, homepage browse section ----------
     def sitemap(self):
-        existing = [("/", "1.0"), ("/graf.html", "0.8"), ("/about.html", "0.5"),
+        existing = [("/", "1.0"), ("/digital/", "0.9"), ("/graf.html", "0.8"), ("/about.html", "0.5"),
                     ("/privacy.html", "0.5"), ("/contact.html", "0.5")]
         rows = []
         for path, priority in existing + self.urls:
@@ -867,7 +974,7 @@ Around the world · partially solved where a service is mapped · open gaps wher
         section = f"""<!-- seo-browse:start -->
 <section class="notice browse-seo" id="browse">
 <h2>Browse the atlas</h2>
-<p>Start from a <a href="/problem/">problem</a>, <a href="/country/">country</a>, <a href="/category/">category</a>, the <a href="/opportunities/">open gaps</a>, or <a href="/solutions/">mapped services</a>.</p>
+<p>Start from a <a href="/problem/">problem</a>, <a href="/country/">country</a>, <a href="/category/">category</a>, the <a href="/opportunities/">open gaps</a>, <a href="/solutions/">mapped services</a>, or the <a href="/digital/">digital universe</a> — digital problems by kind, same in every country.</p>
 <h3>Problems by country</h3><div class="seo-links">{countries}</div>
 <h3>Problems by category</h3><div class="seo-links">{categories}</div>
 </section>
@@ -896,6 +1003,7 @@ Around the world · partially solved where a service is mapped · open gaps wher
             self.hub_page(kind)
         self.opportunities_page()
         self.solutions_page()
+        self.digital_pages()
         self.seo_links_js()
         self.homepage_browse()
         total_urls = self.sitemap()

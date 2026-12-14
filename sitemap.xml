@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://stillproblem.my.id/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+<url><loc>https://stillproblem.my.id/digital/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://stillproblem.my.id/graf.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://stillproblem.my.id/about.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://stillproblem.my.id/privacy.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -95,4 +96,34 @@
 <url><loc>https://stillproblem.my.id/category/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://stillproblem.my.id/opportunities/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://stillproblem.my.id/solutions/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-is-my-file-rejected-for-being-too-large-to-send/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-does-my-pdf-fall-apart-when-converted-to-word/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/where-is-the-file-i-saved-yesterday/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-is-a-short-video-still-too-large-to-send/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-is-my-phone-storage-always-full-after-deleting-photos/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/can-a-small-blurry-photo-be-made-sharp-enough-to-print/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-is-removing-a-product-photo-background-still-messy/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-does-the-same-photo-appear-again-and-again-eating-space/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-do-i-keep-forgetting-passwords-and-feel-buried-by-them/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-can-one-locked-account-cut-off-email-photos-payments-and-work/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-did-an-app-update-move-or-remove-the-buttons-i-use-daily/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-does-my-printer-say-offline-when-the-wi-fi-works/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-is-wi-fi-strong-in-one-room-and-dead-in-another/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-does-my-battery-drain-so-fast-after-an-update/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-do-scam-messages-look-like-they-came-from-my-bank-or-courier/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-do-i-keep-paying-for-subscriptions-i-forgot-i-had/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-cant-i-see-a-menu-without-scanning-a-qr-code/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-does-a-long-online-form-erase-everything-when-the-session-expires/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-wont-this-heic-photo-open-on-my-computer-or-website/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-cant-my-phone-open-this-rar-or-password-protected-zip/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-is-my-inbox-full-of-marketing-email-i-never-read/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-do-spam-and-scam-calls-keep-reaching-my-phone/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/what-if-i-lose-the-phone-with-my-two-factor-codes/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-did-deleting-a-cloud-photo-delete-it-everywhere/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-is-cancelling-a-subscription-harder-than-joining/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-did-everyone-join-the-meeting-at-a-different-hour/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/which-final-file-is-actually-the-final-one/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/does-this-photo-reveal-where-i-live/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-do-i-never-get-around-to-backing-up/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://stillproblem.my.id/digital/problem/why-is-phone-text-still-too-small-to-read/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
