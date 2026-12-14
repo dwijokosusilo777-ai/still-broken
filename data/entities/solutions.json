@@ -357,5 +357,77 @@
   "handler": "government",
   "status": "proven",
   "by": "Land Transport Authority"
+ },
+ {
+  "id": "sol-p41-00",
+  "problem": "prb-th-weather-flooding-001",
+  "problem_alias": "p41",
+  "text": "Copy Malaysia's Public InfoBanjir model: public river-level and rainfall stations translated into simple Normal / alert / danger levels residents and drivers can check before water rises.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Modelled on Public InfoBanjir (Malaysia), daily catalogue 2026-12-13"
+ },
+ {
+  "id": "sol-p42-00",
+  "problem": "prb-vn-weather-flooding-001",
+  "problem_alias": "p42",
+  "text": "Copy the Philippines' PAGASA model of authoritative national warnings, repackaged by locality and language with clear flood and landslide actions.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Modelled on PAGASA (Philippines), daily catalogue 2026-12-13"
+ },
+ {
+  "id": "sol-p43-00",
+  "problem": "prb-pk-weather-flooding-001",
+  "problem_alias": "p43",
+  "text": "Copy India's SACHET national disaster alert portal: one location-based alert channel linking flood, cyclone, heatwave and fire warnings from many agencies.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Modelled on SACHET - National Disaster Alert Portal (India), daily catalogue 2026-12-13"
+ },
+ {
+  "id": "sol-p44-00",
+  "problem": "prb-lk-weather-flooding-001",
+  "problem_alias": "p44",
+  "text": "Copy Nepal's BIPAD portal: one integrated public system linking incidents, losses, real-time hazards, relief and local-government data.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Modelled on BIPAD Portal (Nepal), daily catalogue 2026-12-13"
+ },
+ {
+  "id": "sol-p45-00",
+  "problem": "prb-ng-documents-queues-and-appointments-001",
+  "problem_alias": "p45",
+  "text": "Copy Kenya's eCitizen passport flow: apply and pay online, then receive live SMS and email updates on application progress before biometric capture.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Modelled on eCitizen Immigration Services (Kenya passport) (Kenya), daily catalogue 2026-12-13"
+ },
+ {
+  "id": "sol-p46-00",
+  "problem": "prb-ca-school-childcare-001",
+  "problem_alias": "p46",
+  "text": "Copy Australia's StartingBlocks register: compare approved services by quality ratings, fees, vacancies and inclusions, with an out-of-pocket subsidy estimate.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Modelled on StartingBlocks.gov.au (Australia), daily catalogue 2026-12-13"
+ },
+ {
+  "id": "sol-p47-00",
+  "problem": "prb-kr-school-school-fees-001",
+  "problem_alias": "p47",
+  "text": "Copy Malaysia's DELIMa model: one free school-account gateway to digital textbooks, classroom tools and learning resources, replacing paid purchases.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Modelled on DELIMa (Digital Educational Learning Initiative Malaysia) (Malaysia), daily catalogue 2026-12-13"
+ },
+ {
+  "id": "sol-p48-00",
+  "problem": "prb-ke-school-school-fees-001",
+  "problem_alias": "p48",
+  "text": "Publish a dated fee sheet per school each term, and copy Bangladesh's 10 Minute School free batches so exam preparation does not depend on paid coaching.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Modelled on 10 Minute School free batches (Bangladesh), daily catalogue 2026-12-13"
  }
 ]

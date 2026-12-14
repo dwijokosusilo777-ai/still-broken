@@ -110,5 +110,69 @@
   "gap": "No trusted, plain-language service tells Jakarta drivers and riders the real cost and time of each option before they leave, and no local business yet packages congestion-charge / busway know-how for other Indonesian cities.",
   "customer": "Commuters and motorcycle-taxi/delivery fleets who lose paid hours in traffic; city governments that need the policy packaged and explained.",
   "monetisation": "B2B subscription for fleets (route + cost alerts), government contract for policy communication, and ads from transport services. The charge itself is government revenue, not the business's."
+ },
+ {
+  "id": "opp-p41",
+  "problem": "prb-th-weather-flooding-001",
+  "problem_alias": "p41",
+  "gap": "Warnings say rain is coming, but residents still lack a street-by-street, station-by-station view of river levels and passable roads in plain alert levels.",
+  "customer": "Residents, drivers and hospitals in flood-prone districts",
+  "monetisation": "To be proven locally: public or donor funding for the alert/register layer, or paid services for institutions; no market size claimed."
+ },
+ {
+  "id": "opp-p42",
+  "problem": "prb-vn-weather-flooding-001",
+  "problem_alias": "p42",
+  "gap": "National bulletins do not always arrive as locality- and language-specific flood and landslide actions a household can follow hour by hour.",
+  "customer": "Coastal and riverside households",
+  "monetisation": "To be proven locally: public or donor funding for the alert/register layer, or paid services for institutions; no market size claimed."
+ },
+ {
+  "id": "opp-p43",
+  "problem": "prb-pk-weather-flooding-001",
+  "problem_alias": "p43",
+  "gap": "Fragmented agency warnings leave residents without one common-alerting portal they can check by location before and during an emergency.",
+  "customer": "Households in flood-prone districts",
+  "monetisation": "To be proven locally: public or donor funding for the alert/register layer, or paid services for institutions; no market size claimed."
+ },
+ {
+  "id": "opp-p44",
+  "problem": "prb-lk-weather-flooding-001",
+  "problem_alias": "p44",
+  "gap": "Incident, damage, risk and relief data scattered across agencies makes it hard for residents and officials to see one shared picture of who is affected and where help is going.",
+  "customer": "Affected households and local officials",
+  "monetisation": "To be proven locally: public or donor funding for the alert/register layer, or paid services for institutions; no market size claimed."
+ },
+ {
+  "id": "opp-p45",
+  "problem": "prb-ng-documents-queues-and-appointments-001",
+  "problem_alias": "p45",
+  "gap": "Applicants still need one official online flow for application, payment and live status tracking so queues, touting and unofficial charges have nowhere to hide.",
+  "customer": "Passport applicants",
+  "monetisation": "To be proven locally: public or donor funding for the alert/register layer, or paid services for institutions; no market size claimed."
+ },
+ {
+  "id": "opp-p46",
+  "problem": "prb-ca-school-childcare-001",
+  "problem_alias": "p46",
+  "gap": "Parents cannot see vacancies, fees, quality ratings and subsidy estimates for every approved service in one live register, so they call centres blindly.",
+  "customer": "Parents of children under five",
+  "monetisation": "To be proven locally: public or donor funding for the alert/register layer, or paid services for institutions; no market size claimed."
+ },
+ {
+  "id": "opp-p47",
+  "problem": "prb-kr-school-school-fees-001",
+  "problem_alias": "p47",
+  "gap": "Families pay rising private fees because a free national gateway to digital textbooks, classroom tools and learning resources is not the default for every pupil.",
+  "customer": "Parents of school-age children",
+  "monetisation": "To be proven locally: public or donor funding for the alert/register layer, or paid services for institutions; no market size claimed."
+ },
+ {
+  "id": "opp-p48",
+  "problem": "prb-ke-school-school-fees-001",
+  "problem_alias": "p48",
+  "gap": "Parents still lack one dated, per-school fee sheet they can plan against, so rumour fills the gap before reopening.",
+  "customer": "Parents of day-secondary pupils",
+  "monetisation": "To be proven locally: public or donor funding for the alert/register layer, or paid services for institutions; no market size claimed."
  }
 ]

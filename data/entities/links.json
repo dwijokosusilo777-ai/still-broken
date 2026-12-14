@@ -710,5 +710,129 @@
   "problem": "prb-sg-transport-congestion-001",
   "related_problem": "prb-gb-transport-congestion-001",
   "related_alias": "p38"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-th-weather-flooding-001",
+  "source": "src-cnn-2025-11-25-p41"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-th-weather-flooding-001",
+  "related_problem": "prb-id-weather-flooding-001",
+  "related_alias": "p11"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-th-weather-flooding-001",
+  "related_problem": "prb-bd-weather-drains-before-rain-001",
+  "related_alias": "p20"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-vn-weather-flooding-001",
+  "source": "src-phys-org-afp-2025-10-03-p42"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-vn-weather-flooding-001",
+  "related_problem": "prb-id-weather-flooding-001",
+  "related_alias": "p11"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-vn-weather-flooding-001",
+  "related_problem": "prb-bd-weather-drains-before-rain-001",
+  "related_alias": "p20"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-pk-weather-flooding-001",
+  "source": "src-phys-org-afp-2025-06-29-p43"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-pk-weather-flooding-001",
+  "related_problem": "prb-id-weather-flooding-001",
+  "related_alias": "p11"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-pk-weather-flooding-001",
+  "related_problem": "prb-bd-weather-drains-before-rain-001",
+  "related_alias": "p20"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-lk-weather-flooding-001",
+  "source": "src-the-hindu-businessline-2025-12-03-p44"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-lk-weather-flooding-001",
+  "related_problem": "prb-id-weather-flooding-001",
+  "related_alias": "p11"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-lk-weather-flooding-001",
+  "related_problem": "prb-bd-weather-drains-before-rain-001",
+  "related_alias": "p20"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-ng-documents-queues-and-appointments-001",
+  "source": "src-businessday-ng-2026-11-20-p45"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ng-documents-queues-and-appointments-001",
+  "related_problem": "prb-id-documents-queues-and-appointments-001",
+  "related_alias": "p07"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ng-documents-queues-and-appointments-001",
+  "related_problem": "prb-ph-documents-lost-documents-001",
+  "related_alias": "p28"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-ca-school-childcare-001",
+  "source": "src-capital-current-2025-12-05-p46"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ca-school-childcare-001",
+  "related_problem": "prb-us-school-childcare-001",
+  "related_alias": "p25"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-kr-school-school-fees-001",
+  "source": "src-aju-press-2026-11-29-p47"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-kr-school-school-fees-001",
+  "related_problem": "prb-ng-school-school-fees-001",
+  "related_alias": "p10"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-kr-school-school-fees-001",
+  "related_problem": "prb-ca-school-homework-help-001",
+  "related_alias": "p35"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-ke-school-school-fees-001",
+  "source": "src-people-daily-2026-01-04-p48"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ke-school-school-fees-001",
+  "related_problem": "prb-ng-school-school-fees-001",
+  "related_alias": "p10"
  }
 ]

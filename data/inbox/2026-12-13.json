@@ -1365,7 +1365,9 @@
    ],
    "catalogue_category": "Documents & permits: ID, passport queue, licences, lost documents, municipal permits",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "used_as_model_for": "p45",
+  "publish_note": "Service screened in the daily catalogue; used as the copy-model for new verified-news problem p45 (Nigeria). The service does not operate in Nigeria, so the problem is Open gap and this entry stays screened."
  },
  {
   "inbox_id": "inb-2026-12-13-aedc9070",
@@ -2637,7 +2639,9 @@
    ],
    "catalogue_category": "School & childcare: childcare places, school fees, closures, free homework help",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "used_as_model_for": "p46",
+  "publish_note": "Service screened in the daily catalogue; used as the copy-model for new verified-news problem p46 (Canada). The service does not operate in Canada, so the problem is Open gap and this entry stays screened."
  },
  {
   "inbox_id": "inb-2026-12-13-c6dad70d",
@@ -2779,7 +2783,9 @@
     ]
    }
   ],
-  "rescreened": "2026-12-14"
+  "rescreened": "2026-12-14",
+  "used_as_model_for": "p47",
+  "publish_note": "Service screened in the daily catalogue; used as the copy-model for new verified-news problem p47 (South Korea). The service does not operate in South Korea, so the problem is Open gap and this entry stays screened."
  },
  {
   "inbox_id": "inb-2026-12-13-4ed258d4",
@@ -2899,7 +2905,9 @@
    ],
    "catalogue_category": "School & childcare: childcare places, school fees, closures, free homework help",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "used_as_model_for": "p48",
+  "publish_note": "Service screened in the daily catalogue; used as the copy-model for new verified-news problem p48 (Kenya). The service does not operate in Kenya, so the problem is Open gap and this entry stays screened."
  },
  {
   "inbox_id": "inb-2026-12-13-476bc15b",
@@ -3532,7 +3540,9 @@
     ]
    }
   ],
-  "rescreened": "2026-12-14"
+  "rescreened": "2026-12-14",
+  "used_as_model_for": "p41",
+  "publish_note": "Service screened in the daily catalogue; used as the copy-model for new verified-news problem p41 (Thailand). The service does not operate in Thailand, so the problem is Open gap and this entry stays screened."
  },
  {
   "inbox_id": "inb-2026-12-13-6dbb6bd4",
@@ -3572,7 +3582,9 @@
    ],
    "catalogue_category": "Safety & disaster: flood/fire/heat alerts, emergency info, cool rooms, missing persons",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "used_as_model_for": "p42",
+  "publish_note": "Service screened in the daily catalogue; used as the copy-model for new verified-news problem p42 (Vietnam). The service does not operate in Vietnam, so the problem is Open gap and this entry stays screened."
  },
  {
   "inbox_id": "inb-2026-12-13-0d0f6e35",
@@ -3612,7 +3624,9 @@
    ],
    "catalogue_category": "Safety & disaster: flood/fire/heat alerts, emergency info, cool rooms, missing persons",
    "catalogue_date": "2026-12-13"
-  }
+  },
+  "used_as_model_for": "p43",
+  "publish_note": "Service screened in the daily catalogue; used as the copy-model for new verified-news problem p43 (Pakistan). The service does not operate in Pakistan, so the problem is Open gap and this entry stays screened."
  },
  {
   "inbox_id": "inb-2026-12-13-af11e901",
@@ -3703,7 +3717,9 @@
     ]
    }
   ],
-  "rescreened": "2026-12-14"
+  "rescreened": "2026-12-14",
+  "used_as_model_for": "p44",
+  "publish_note": "Service screened in the daily catalogue; used as the copy-model for new verified-news problem p44 (Sri Lanka). The service does not operate in Sri Lanka, so the problem is Open gap and this entry stays screened."
  },
  {
   "inbox_id": "inb-2026-12-13-ed1d99fb",

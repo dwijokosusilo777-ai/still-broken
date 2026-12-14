@@ -138,5 +138,85 @@
   "date": "2026-12-07",
   "url": "https://sbr.com.sg/transport-logistics/news/erp-2-rollout-enters-mandatory-phase-in-2027",
   "tier": 2
+ },
+ {
+  "id": "src-cnn-2025-11-25-p41",
+  "problem": "prb-th-weather-flooding-001",
+  "problem_alias": "p41",
+  "outlet": "CNN",
+  "title": "‘Once-in-300-years’ rain leaves Thai city flooded and maternity ward stranded",
+  "date": "2025-11-25",
+  "url": "https://www.cnn.com/2025/11/25/asia/thailand-hat-yai-floods-rain-intl-hnk?cid=external-feeds_iluminar_meta",
+  "tier": 1
+ },
+ {
+  "id": "src-phys-org-afp-2025-10-03-p42",
+  "problem": "prb-vn-weather-flooding-001",
+  "problem_alias": "p42",
+  "outlet": "Phys.org / AFP",
+  "title": "Typhoon Bualoi death toll in Vietnam tops 50",
+  "date": "2025-10-03",
+  "url": "https://phys.org/news/2025-10-typhoon-bualoi-death-toll-vietnam.pdf",
+  "tier": 1
+ },
+ {
+  "id": "src-phys-org-afp-2025-06-29-p43",
+  "problem": "prb-pk-weather-flooding-001",
+  "problem_alias": "p43",
+  "outlet": "Phys.org / AFP",
+  "title": "Pakistan flash floods, heavy rain kill 45 in just days",
+  "date": "2025-06-29",
+  "url": "https://phys.org/news/2025-06-pakistan-heavy-days.pdf",
+  "tier": 1
+ },
+ {
+  "id": "src-the-hindu-businessline-2025-12-03-p44",
+  "problem": "prb-lk-weather-flooding-001",
+  "problem_alias": "p44",
+  "outlet": "The Hindu BusinessLine",
+  "title": "Cyclone Ditwah devastation to cost Sri Lanka up to $7 billion: official",
+  "date": "2025-12-03",
+  "url": "https://www.thehindubusinessline.com/news/world/cyclone-ditwah-devastation-to-cost-sri-lanka-up-to-7-billion-official/article70352404.ece",
+  "tier": 1
+ },
+ {
+  "id": "src-businessday-ng-2026-11-20-p45",
+  "problem": "prb-ng-documents-queues-and-appointments-001",
+  "problem_alias": "p45",
+  "outlet": "BusinessDay NG",
+  "title": "FG unveils $70m passport production centre to tackle touting, delays",
+  "date": "2026-11-20",
+  "url": "https://businessday.ng/news/article/fg-unveils-70m-passport-production-centre-to-tackle-touting-delays/",
+  "tier": 1
+ },
+ {
+  "id": "src-capital-current-2025-12-05-p46",
+  "problem": "prb-ca-school-childcare-001",
+  "problem_alias": "p46",
+  "outlet": "Capital Current",
+  "title": "Families on standby as child care costs plummet, while waitlists hit record levels",
+  "date": "2025-12-05",
+  "url": "https://capitalcurrent.ca/child-care-costs-drop-33-but-waitlists-hit-record-levels/",
+  "tier": 2
+ },
+ {
+  "id": "src-aju-press-2026-11-29-p47",
+  "problem": "prb-kr-school-school-fees-001",
+  "problem_alias": "p47",
+  "outlet": "Aju Press",
+  "title": "S. Korean families spend more on cram schools despite falling income",
+  "date": "2026-11-29",
+  "url": "https://m.ajupress.com/view/20261129123956554",
+  "tier": 2
+ },
+ {
+  "id": "src-people-daily-2026-01-04-p48",
+  "problem": "prb-ke-school-school-fees-001",
+  "problem_alias": "p48",
+  "outlet": "People Daily",
+  "title": "Ruto allays school fees increase fears ahead of reopening",
+  "date": "2026-01-04",
+  "url": "https://peopledaily.digital/news/ruto-allays-school-fees-increase-fears-ahead-of-reopening",
+  "tier": 2
  }
 ]

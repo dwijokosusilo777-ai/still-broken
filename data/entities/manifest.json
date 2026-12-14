@@ -2,14 +2,14 @@
  "generated_from": "data/problems.json (published board view, unchanged)",
  "updated": "2026-12-14",
  "counts": {
-  "countries": 23,
+  "countries": 25,
   "categories": 12,
-  "problems": 40,
+  "problems": 48,
   "services": 53,
-  "solutions": 39,
-  "sources": 14,
-  "opportunities": 14,
-  "links": 113
+  "solutions": 47,
+  "sources": 22,
+  "opportunities": 22,
+  "links": 135
  },
  "alias_to_id": {
   "p01": "prb-au-waste-which-bin-001",
@@ -51,7 +51,15 @@
   "p37": "prb-id-transport-congestion-001",
   "p38": "prb-gb-transport-congestion-001",
   "p39": "prb-co-transport-congestion-001",
-  "p40": "prb-sg-transport-congestion-001"
+  "p40": "prb-sg-transport-congestion-001",
+  "p41": "prb-th-weather-flooding-001",
+  "p42": "prb-vn-weather-flooding-001",
+  "p43": "prb-pk-weather-flooding-001",
+  "p44": "prb-lk-weather-flooding-001",
+  "p45": "prb-ng-documents-queues-and-appointments-001",
+  "p46": "prb-ca-school-childcare-001",
+  "p47": "prb-kr-school-school-fees-001",
+  "p48": "prb-ke-school-school-fees-001"
  },
  "note": "Old aliases p01..p40 never change; entity ids are stable. Regenerate with: python3 tools/inbox.py migrate"
 }
