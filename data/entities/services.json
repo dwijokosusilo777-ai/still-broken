@@ -44,6 +44,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-citymapper",
+  "name": "Citymapper",
+  "url": "https://citymapper.com/",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Live multi-modal journey planner across bus, rail and walking.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
+  "id": "svc-where-is-my-train",
+  "name": "Where is my Train",
+  "url": "https://whereismytrain.in/",
+  "handler": "private",
+  "home_country": "IN",
+  "coverage_note": "India",
+  "note": "Live train running status that works with patchy connectivity.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
+  "id": "svc-onebusaway",
+  "name": "OneBusAway",
+  "url": "https://onebusaway.org/",
+  "handler": "community",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Open-source real-time bus arrival information.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
   "id": "svc-manila-water-service-advisories",
   "name": "Manila Water — Service Advisories",
   "url": "https://www.manilawater.com/customers/service-advisories",
@@ -52,6 +85,17 @@
   "coverage_note": "Philippines (East Zone, Metro Manila/Rizal)",
   "note": "Scheduled and emergency water service advisories, with flushing instructions after supply returns. Partial: not a daily safe-to-drink verdict for the whole country.",
   "checked": "2026-12-12",
+  "status": "proven"
+ },
+ {
+  "id": "svc-pub-singapore",
+  "name": "PUB Singapore",
+  "url": "https://www.pub.gov.sg/",
+  "handler": "government",
+  "home_country": "SG",
+  "coverage_note": "Singapore",
+  "note": "National water agency publishing water-quality and supply information.",
+  "checked": "2026-12-13",
   "status": "proven"
  },
  {
@@ -66,6 +110,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-eskom",
+  "name": "Eskom",
+  "url": "https://www.eskom.co.za/",
+  "handler": "government",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "National electricity utility; per Eskom 11 Dec 2026 national load-shedding has been suspended since 16 May 2025, but localised load reduction still affects some customers, so area status/schedules still matter.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
+  "id": "svc-kenya-power",
+  "name": "Kenya Power",
+  "url": "https://kplc.co.ke/",
+  "handler": "government",
+  "home_country": "KE",
+  "coverage_note": "Kenya",
+  "note": "Electricity distributor with planned-outage notices.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
+  "id": "svc-m-kopa",
+  "name": "M-KOPA",
+  "url": "https://m-kopa.com/",
+  "handler": "private",
+  "home_country": "KE",
+  "coverage_note": "Kenya",
+  "note": "Pay-as-you-go solar and smartphones.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
   "id": "svc-m-paspor-ditjen-imigrasi",
   "name": "M-Paspor (Ditjen Imigrasi)",
   "url": "https://kediri.imigrasi.go.id/m-paspor/",
@@ -74,6 +151,17 @@
   "coverage_note": "Indonesia",
   "note": "Online queue booking for passport applications at all immigration offices, with rescheduling. Partial: passports only, not every document.",
   "checked": "2026-12-12",
+  "status": "proven"
+ },
+ {
+  "id": "svc-singpass",
+  "name": "Singpass",
+  "url": "https://www.singpass.gov.sg/",
+  "handler": "government",
+  "home_country": "SG",
+  "coverage_note": "Singapore",
+  "note": "National digital identity for government and private services.",
+  "checked": "2026-12-13",
   "status": "proven"
  },
  {
@@ -88,6 +176,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-rightmove",
+  "name": "Rightmove",
+  "url": "https://www.rightmove.co.uk/",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Property portal with searchable rental listings.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
   "id": "svc-esanjeevani-national-telemedicine-service",
   "name": "eSanjeevani — National Telemedicine Service",
   "url": "https://esanjeevani.mohfw.gov.in/#/",
@@ -96,6 +195,17 @@
   "coverage_note": "India",
   "note": "Free Ministry of Health telemedicine: video consultation with a doctor from home. Partial: it solves reaching a doctor, not whether a physical clinic roster is filled today.",
   "checked": "2026-12-12",
+  "status": "proven"
+ },
+ {
+  "id": "svc-practo",
+  "name": "Practo",
+  "url": "https://www.practo.com/",
+  "handler": "private",
+  "home_country": "IN",
+  "coverage_note": "India",
+  "note": "Doctor discovery and appointment booking.",
+  "checked": "2026-12-13",
   "status": "proven"
  },
  {
@@ -110,6 +220,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-windy",
+  "name": "Windy",
+  "url": "https://www.windy.com/",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Weather visualisation and forecasts.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
   "id": "svc-vezeeta-doctors-and-pharmacy",
   "name": "Vezeeta – Doctors & Pharmacy",
   "url": "https://play.google.com/store/apps/details?id=com.ionicframework.vezeetapatientsmobile694843",
@@ -121,6 +242,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-chefaa",
+  "name": "Chefaa",
+  "url": "https://chefaa.com/",
+  "handler": "private",
+  "home_country": "EG",
+  "coverage_note": "Egypt",
+  "note": "Pharmacy marketplace and medicine delivery.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
   "id": "svc-fixmystreet",
   "name": "FixMyStreet",
   "url": "https://www.fixmystreet.com/faq",
@@ -129,6 +261,17 @@
   "coverage_note": "United Kingdom",
   "note": "Citizens pin a broken street light on a map; the report is sent to the right council and published. A model to copy.",
   "checked": "2026-12-12",
+  "status": "proven"
+ },
+ {
+  "id": "svc-seeclickfix",
+  "name": "SeeClickFix",
+  "url": "https://seeclickfix.com/",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Report non-emergency local issues to the responsible authority.",
+  "checked": "2026-12-13",
   "status": "proven"
  },
  {
@@ -198,6 +341,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-bureau-of-meteorology-australia",
+  "name": "Bureau of Meteorology Australia",
+  "url": "https://www.bom.gov.au/",
+  "handler": "government",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "National weather, flood and heatwave warnings.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
   "id": "svc-child-care-aware-of-america-start-your-child-care-search",
   "name": "Child Care Aware of America — Start Your Child Care Search",
   "url": "https://www.childcareaware.org/start-your-child-care-search/",
@@ -206,6 +360,28 @@
   "coverage_note": "United States",
   "note": "Connects parents to local Child Care Resource & Referral agencies that list providers nearby. Partial: not a live view of open slots.",
   "checked": "2026-12-12",
+  "status": "proven"
+ },
+ {
+  "id": "svc-care-com",
+  "name": "Care.com",
+  "url": "https://www.care.com/",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Caregiver marketplace.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
+  "id": "svc-childcare-gov",
+  "name": "ChildCare.gov",
+  "url": "https://childcare.gov/",
+  "handler": "government",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Official childcare finder and guidance.",
+  "checked": "2026-12-13",
   "status": "proven"
  },
  {
@@ -275,6 +451,28 @@
   "status": "proven"
  },
  {
+  "id": "svc-sydney-water",
+  "name": "Sydney Water",
+  "url": "https://www.sydneywater.com.au/",
+  "handler": "government",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Water utility with water-quality and outage information.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
+  "id": "svc-thames-water",
+  "name": "Thames Water",
+  "url": "https://www.thameswater.co.uk/",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Water utility help pages for discoloured water and leaks.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
   "id": "svc-tvo-learn-mathify",
   "name": "TVO Learn Mathify",
   "url": "https://mathify.tvolearn.com/",
@@ -316,6 +514,39 @@
   "coverage_note": "Indonesia (Jakarta)",
   "note": "Official route directory for busway corridors, feeder, Mikrotrans and Transjabodetabek — the lanes that bypass the jam. Partial: a route directory, not live fastest-route advice.",
   "checked": "2026-12-12",
+  "status": "proven"
+ },
+ {
+  "id": "svc-gojek",
+  "name": "Gojek",
+  "url": "https://www.gojek.com/",
+  "handler": "private",
+  "home_country": "ID",
+  "coverage_note": "Indonesia",
+  "note": "Ride-hailing and on-demand services super-app.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
+  "id": "svc-grab",
+  "name": "Grab",
+  "url": "https://www.grab.com/",
+  "handler": "private",
+  "home_country": "SG",
+  "coverage_note": "Singapore",
+  "note": "Ride-hailing, food and payments super-app in Southeast Asia.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
+  "id": "svc-rapido",
+  "name": "Rapido",
+  "url": "https://rapido.bike/",
+  "handler": "private",
+  "home_country": "IN",
+  "coverage_note": "India",
+  "note": "Bike-taxi and auto-rickshaw booking.",
+  "checked": "2026-12-13",
   "status": "proven"
  },
  {
