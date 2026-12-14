@@ -177,6 +177,9 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding-top:18px;line-he
 .sol.existing{background:rgba(53,217,154,.06)}
 .src-label{display:inline-block;font-size:.78em;font-weight:700;border:1px solid rgba(53,217,154,.5);border-radius:999px;padding:2px 9px;margin:4px 0;background:rgba(53,217,154,.12);color:#a9f0d2}
 .src-label.unverified{background:rgba(244,197,66,.12);border-color:rgba(244,197,66,.5);color:#ffd968}
+a.src-label.news-link{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;line-height:1.45;text-decoration:underline;text-underline-offset:3px}
+a.src-label.news-link:hover,a.src-label.news-link:focus-visible{background:rgba(53,217,154,.22);outline:2px solid var(--yellow);outline-offset:2px}
+.news-source-link{font-weight:700;text-decoration:underline;text-underline-offset:3px}
 
 /* IBM Plex Mono is wider: keep controls and cards readable on phones. */
 button,input,select,textarea{font-family:inherit}
@@ -227,6 +230,11 @@ button,input,select,textarea{font-family:inherit}
 .seo-badge.green{color:var(--green);border-color:rgba(53,217,154,.5)}
 .seo-badge.amber{color:var(--amber);border-color:rgba(244,197,66,.55)}
 .seo-badge.yellow{color:#f5d76e;border-color:rgba(245,215,110,.55)}
+a.seo-badge.news-badge{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;line-height:1.45;text-decoration:underline;text-underline-offset:3px}
+a.seo-badge.news-badge:hover,a.seo-badge.news-badge:focus-visible{background:rgba(53,217,154,.16);outline:2px solid var(--yellow);outline-offset:2px}
+.news-panel{margin-top:16px;border-color:rgba(53,217,154,.45)}
+.seo-news{font-size:13px;font-weight:700;line-height:1.55;margin:8px 0 0}
+.seo-news.unverified{color:#ffd968}
 .seo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:16px}
 .seo-panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 14px 34px #0009}
 .seo-panel h2{font-size:20px;margin:0 0 10px;letter-spacing:-.02em}

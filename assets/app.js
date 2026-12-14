@@ -76,10 +76,10 @@ function openVoteIssue(id){const prob=byId(id),choice=myVotes()[id];
  const body=`Vote: ${agree?'I feel this problem too (agree).':'I do not feel this problem (disagree).'}\n\nProblem: ${prob.title} (${locPath(prob)}) [${prob.id}]\nCategory: ${catPath(prob)}\nChoice: ${choice}\n\nMaintainer: add +1 to "${agree?'votes_agree':'votes_disagree'}" for ${prob.id} in data/problems.json when counting public votes${agree?' (keep legacy "votes" equal to votes_agree)':''}. One vote per person per problem — please check for duplicates and changed votes.`;
  window.open(REPO+'/issues/new?title='+encodeURIComponent('Vote ('+choice+'): '+prob.title)+'&body='+encodeURIComponent(body),'_blank','noopener');return false}
 function sourceLabel(p){const m=p.source_media;
- if(m&&m.url)return `<span class="src-label">✓ Verified news (Tier ${esc(m.tier||2)}) · according to ${esc(m.outlet)}, ${esc(m.date)}</span>`;
+ if(m&&m.url)return `<a class="src-label news-link" href="${esc(m.url)}" target="_blank" rel="noopener" title="${esc(m.title)}" aria-label="Read the verified news: ${esc(m.title)}">✓ Verified news (Tier ${esc(m.tier||2)}) · ${esc(m.outlet)}, ${esc(m.date)} · <strong>Read the news ↗</strong></a>`;
  return `<span class="src-label unverified">Not yet news-verified</span>`}
 function sourceDetail(p){const m=p.source_media;
- if(m&&m.url)return `<h3>News source</h3><p>According to <strong>${esc(m.outlet)}</strong>, ${esc(m.date)}: <a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.title)}</a>. This board states only what that report said, with attribution; it adds no accusation of its own. Anyone mentioned may pin a reply or solution on this notice.</p>`;
+ if(m&&m.url)return `<h3>News source</h3><p>According to <strong>${esc(m.outlet)}</strong>, ${esc(m.date)}: <a class="news-source-link" href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.title)} ↗</a>. This board states only what that report said, with attribution; it adds no accusation of its own. Anyone mentioned may pin a reply or solution on this notice.</p>`;
  return `<h3>News source</h3><p><strong>Not yet news-verified</strong> — this pilot entry came from observation, not verified news. It is kept honestly and must not contain accusations against any named party. Found a verified news report about it? Propose it with the link so it can be verified.</p>`}
 function handlerClass(h){return h==='Government'?'gov':h==='Private'?'priv':'comm'}
 function existingList(p){return p.existing_solutions||[]}
