@@ -249,3 +249,26 @@ button,input,select,textarea{font-family:inherit}
 .seo-cta a.ghost:hover{color:var(--yellow);border-color:rgba(247,231,161,.65)}
 .browse-seo{margin-top:34px}
 @media(max-width:640px){.seo-hero{padding:20px}.seo-panel{padding:17px}.seo-cta a{flex:1 1 150px;text-align:center}}
+
+/* Folded long sections + three clear doors (vote / submit / see the globe). */
+.fold{margin-top:26px;border:1px solid var(--line);border-radius:18px;background:var(--panel);padding:6px 18px}
+.fold>summary{cursor:pointer;font-weight:700;padding:14px 2px;list-style:none}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary::after{content:" ▾";color:var(--yellow)}
+.fold[open]>summary::after{content:" ▴"}
+.fold .notice{margin-top:12px}
+.fold-form{margin-top:0;padding:2px 14px}
+.cta-trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:20px 0 4px}
+.cta-trio a{display:block;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#20242a,#111318);padding:18px;text-decoration:none;color:var(--ink)}
+.cta-trio a:hover{border-color:rgba(247,231,161,.65)}
+.cta-trio b{display:block;font-size:19px;color:var(--yellow);margin-bottom:4px}
+.cta-trio span{font-size:13.5px;color:#d5d9e0;line-height:1.6}
+/* Graph on phones: the picture first, the picker list after it. */
+@media(max-width:720px){
+ .simple-shell{display:flex;flex-direction:column}
+ .simple-shell .graph-stage{order:-1;width:100%}
+ .simple-shell .problem-picker{width:100%}
+ .simple-shell #panel{width:100%}
+ #graph{height:min(62svh,560px);min-height:380px}
+ .graph-nav{border-radius:24px}
+}

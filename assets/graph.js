@@ -45,22 +45,23 @@ function layout(){
   var p=byId[currentId]; if(!p)return;
   var W=canvas._w||800,H=canvas._h||600;
   var cx=W/2,cy=H/2;
-  var rIn=Math.max(120,Math.min(W,H)*0.27);
+  var cardW=W<520?132:168;
+  var rIn=Math.max(W<520?96:120,Math.min(W,H)*0.27);
   var rOut=Math.max(rIn+95,Math.min(W,H)*0.44);
   cards=[];
-  cards.push({kind:'centre',problem:p,x:cx,y:cy,w:Math.min(230,W*0.42),h:96});
+  cards.push({kind:'centre',problem:p,x:cx,y:cy,w:Math.min(230,W*(W<520?0.52:0.42)),h:96});
   var sols=p.solutions||[];
   sols.forEach(function(s,i){
     var a=-Math.PI/2+(sols.length===1?0.6:i*(2*Math.PI/sols.length));
     cards.push({kind:'solution',problem:p,solution:s,index:i,
-      x:cx+Math.cos(a)*rIn,y:cy+Math.sin(a)*rIn*0.92,w:168,h:62});
+      x:cx+Math.cos(a)*rIn,y:cy+Math.sin(a)*rIn*0.92,w:cardW,h:62});
   });
   if(showRelated){
     var rel=relatedOf(p);
     rel.forEach(function(r,i){
       var a=-Math.PI/2+0.55+(rel.length===1?0:i*(2*Math.PI/rel.length));
       cards.push({kind:'related',problem:r,
-        x:cx+Math.cos(a)*rOut,y:cy+Math.sin(a)*rOut*0.92,w:168,h:58});
+        x:cx+Math.cos(a)*rOut,y:cy+Math.sin(a)*rOut*0.92,w:cardW,h:58});
     });
   }
   // keep every card fully on the paper
@@ -119,7 +120,7 @@ function drawCard(c,t){
     ctx.font='700 9.5px "IBM Plex Mono",ui-monospace,monospace';
     ctx.fillText((HANDLER_WORD[s.handler]||s.handler).toUpperCase()+' · '+s.status.toUpperCase(),c.x,y+8);
     ctx.font='600 11px "IBM Plex Mono",ui-monospace,monospace';
-    wrap(s.text,26,2).forEach(function(line,i){ctx.fillText(line,c.x,y+25+i*15)});
+    wrap(s.text,Math.max(14,Math.floor(w/6.6)),2).forEach(function(line,i){ctx.fillText(line,c.x,y+25+i*15)});
     if(c.index===pickedSolution){
       ctx.strokeStyle=COL.ink;ctx.lineWidth=2;ctx.setLineDash([4,4]);
       roundRect(x-5,y-5,w+10,h+10,10);ctx.stroke();ctx.setLineDash([]);
@@ -129,7 +130,7 @@ function drawCard(c,t){
   // problem cards: centre and outer ring share one look
   ctx.fillStyle=onDark?'#171717':COL.ink;
   ctx.font=(isCentre?'700 13.5px':'700 10px')+' "IBM Plex Mono",ui-monospace,monospace';
-  var titleLines=wrap(p.title,isCentre?24:25,isCentre?3:2);
+  var titleLines=wrap(p.title,Math.max(14,Math.floor(w/(isCentre?8.4:6.2))),isCentre?3:2);
   var ty=c.y-(titleLines.length*(isCentre?18:15))/2-(needs?9:0);
   titleLines.forEach(function(line,i){ctx.fillText(line,c.x,ty+i*(isCentre?18:15))});
   ctx.font='700 9.5px "IBM Plex Mono",ui-monospace,monospace';
@@ -187,7 +188,7 @@ function draw(t){
   }
   if(showRelated&&relatedOf(p).length){
     ctx.fillStyle=COL.soft;
-    ctx.fillText('Outer ring: the same problem in other countries — click one to move it to the middle.',
+    ctx.fillText(canvas._w<520?'Outer ring: same problem, other countries.':'Outer ring: the same problem in other countries — click one to move it to the middle.',
       centre.x,8);
   }
   cards.slice(1).forEach(function(c){drawCard(c,t)});

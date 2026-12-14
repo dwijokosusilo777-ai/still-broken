@@ -23,6 +23,7 @@ import json
 import re
 import shutil
 import unicodedata
+from urllib.parse import quote
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -140,12 +141,12 @@ class Site:
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">{ld}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css"></head><body>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/share.css"></head><body>
 <div class="wrap seo-wrap">
 <nav class="graph-nav seo-nav" aria-label="StillProblem">
 <a href="/#globe-home">Globe</a><a href="/#noticeboard">Board</a><a href="/graf.html">Graph</a>
-<a href="/problem/">Problems</a><a href="/country/">Countries</a><a href="/category/">Categories</a>
-<a href="/opportunities/">Open gaps</a></nav>
+<a href="/opportunities/">Open gaps</a><a href="/about.html">About</a></nav>
 """
 
     def foot(self, extra_script=""):
@@ -156,7 +157,7 @@ services already solving it — or the open gap nobody has filled yet. Verified 
 with clear attribution. Open source, MIT licence.
 <a href="/about.html">About</a> · <a href="/privacy.html">Privacy policy</a> ·
 <a href="/contact.html">Contact</a></footer>
-</div>{extra_script}</body></html>
+</div><script src="/assets/share.js"></script>{extra_script}</body></html>
 """
 
     def write_page(self, path, title, description, body, priority, jsonld=None,
@@ -217,6 +218,25 @@ with clear attribution. Open source, MIT licence.
  <a class="ghost" href="/#globe-home">See the globe</a>
 </div>
 <p class="seo-meta">It's my problem, then submit yours.</p>"""
+
+    def share_box(self, title, path, vote=""):
+        """Share row: WhatsApp / X / Facebook / Telegram / copy link.
+        Text = title + vote percentage + tagline + page link."""
+        url = BASE + path
+        text = "\n".join(x for x in [title, vote,
+                                     "It's my problem, then submit yours.", url] if x)
+        t, u = quote(text), quote(url)
+        tg = quote("\n".join(x for x in [title, vote,
+                                          "It's my problem, then submit yours."] if x))
+        links = [("WhatsApp", f"https://wa.me/?text={t}"),
+                 ("X", f"https://twitter.com/intent/tweet?text={t}"),
+                 ("Facebook", f"https://www.facebook.com/sharer/sharer.php?u={u}"),
+                 ("Telegram", f"https://t.me/share/url?url={u}&text={tg}")]
+        a = "".join(f'<a href="{esc(href)}" target="_blank" rel="noopener">{name}</a>'
+                    for name, href in links)
+        return (f'<div class="share-row" aria-label="Share this page">'
+                f'<span class="share-label">Share</span>{a}'
+                f'<button type="button" data-share-copy="{esc(text)}">Copy link</button></div>')
 
     def problem_item(self, p, show_country=True):
         agree, disagree, total, agree_pct, _ = vote_numbers(p)
@@ -363,6 +383,9 @@ can be verified.</p>"""
  <p class="seo-lede">{esc(p['gap'])}</p>
  {self.vote_box(p)}
  {self.cta_row(p)}
+ {self.share_box(p['title'] + " — " + place_of(p), path,
+                 (lambda a, d, t, ap, dp: f"{ap}% agree · {dp}% disagree ({t} voters shown)"
+                  if t else "No votes yet — be the first")(*vote_numbers(p)))}
 </section>
 <div class="seo-grid">
  <section class="seo-panel"><h2>Who feels it</h2>
@@ -460,6 +483,7 @@ can be verified.</p>"""
  <p class="seo-lede">{esc(lede)}</p>
  {self.stats_row(problems)}
  {self.cta_row()}
+ {self.share_box(title.split(' | ')[0], path)}
 </section>
 {block("Open gaps — nobody mapped yet", gaps)}
 {block("Already solving this", mapped)}
@@ -584,6 +608,8 @@ can be verified.</p>"""
      f'<a href="{self.country_url(c)}">{esc(c)} ({n} open)</a>'
      for c, n in sorted(by_country.items()))}</div>
  {self.cta_row()}
+ {self.share_box("Unsolved everyday problems — open gaps worldwide", path,
+                 f"{len(self.gaps)} open gaps, no service mapped yet")}
 </section>
 <section class="seo-panel"><h2>Open gaps ({len(self.gaps)})</h2>
  <div class="seo-list">{cards}</div>
@@ -626,9 +652,14 @@ can be verified.</p>"""
  Check what must change locally before copying.</p>
  {self.stats_row(self.mapped)}
  {self.cta_row()}
+ {self.share_box("Already solving this — services to copy", path,
+                 f"{links} verified services already solving everyday problems")}
 </section>
 <section class="seo-panel"><h2>Mapped services ({links})</h2>
- <div class="seo-list">{cards}</div>
+ <div class="list-filter"><input type="search" data-list-filter="#solutions-list"
+  placeholder="Search services, countries, problems…" aria-label="Search mapped services">
+  <div class="list-count" data-list-count>{links} of {links} shown</div></div>
+ <div class="seo-list" id="solutions-list">{cards}</div>
  {self.cta_row()}
 </section>
 </main>"""

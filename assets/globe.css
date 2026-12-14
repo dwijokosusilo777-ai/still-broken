@@ -21,6 +21,8 @@
 #globe-zoom{right:18px;bottom:20px;flex-direction:column;border-radius:22px}
 #globe-corner{left:18px;bottom:20px}
 #globe-hint{position:absolute;z-index:15;left:50%;bottom:82px;transform:translateX(-50%);font-size:11px;line-height:1.5;color:#ffffff99;white-space:nowrap;text-align:center}
+#globe-intro{position:absolute;z-index:15;left:18px;top:72px;max-width:300px;margin:0;padding:10px 14px;background:#17191dcc;border:1px solid #ffffff24;border-radius:16px;backdrop-filter:blur(14px);font-size:12.5px;line-height:1.6;color:#e8ebf0}
+#globe-intro b{color:#f7e7a1}
 .globe-card.selected{border-color:#f4c542;box-shadow:0 0 0 2px #f4c542,0 14px 34px #000c}
 #globe-preview{position:absolute;z-index:999;width:min(340px,calc(100vw - 32px));background:#17191df8;border:1px solid #ffffff2b;border-radius:18px;padding:18px;box-shadow:0 24px 60px #000c;opacity:0;pointer-events:none;transform:translateY(8px);transition:.18s}
 #globe-preview .close{position:absolute;top:8px;right:8px;width:34px;height:34px;border-radius:50%;border:1px solid #ffffff2b;background:#ffffff14;color:#fff;font-size:17px;line-height:1;cursor:pointer}
@@ -43,11 +45,13 @@
 #globe-fallback{position:absolute;inset:auto 18px 110px 18px;z-index:12;text-align:center;color:#d5d9e0;display:none}
 #globe-fallback a{color:#f7e7a1;font-weight:750}
 @media(max-width:760px){
- .globe-card{width:106px;height:70px;padding:8px}
- .globe-card b{font-size:10.5px}
- .globe-card span{font-size:8.5px}
- #globe-toggle{display:none}
- #globe-hint{bottom:86px;font-size:11px;white-space:normal;width:92vw}
+ .globe-card{width:88px;height:58px;padding:7px 8px;border-radius:9px}
+ .globe-card b{font-size:10px}
+ .globe-card span{font-size:8px;margin-top:2px}
+ #globe-intro{left:10px;top:58px;max-width:min(250px,72vw);font-size:11.5px;padding:8px 11px}
+ #globe-toggle{top:auto;bottom:150px;padding:4px;max-width:94vw}
+ #globe-toggle button{font-size:10.5px;padding:7px 8px;white-space:nowrap}
+ #globe-hint{bottom:86px;font-size:11px;white-space:nowrap;width:auto;max-width:94vw;overflow:hidden;text-overflow:ellipsis}
  .globe-pill button{padding:8px 8px}
  #globe-dock button{font-size:11px}
  #globe-logo{left:10px;top:10px;font-size:12px;padding:8px 11px}
@@ -62,3 +66,24 @@
 #globe-preview .open-board{display:inline-block;padding:10px 4px}
 }
 @media(prefers-reduced-motion:reduce){#globe-preview{transition:none}}
+
+/* Clean continent globe (replaces the mosaic cards): canvas land dots,
+   glowing country markers, legend, country preview problem list. */
+#globe-canvas{position:absolute;inset:0;display:block;touch-action:none;cursor:grab}
+#globe-canvas:active{cursor:grabbing}
+#globe-legend{left:18px;bottom:76px;padding:8px 13px;font-size:11px;color:#d5d9e0}
+#globe-legend .sw{width:9px;height:9px;border-radius:50%;display:inline-block}
+#globe-legend .green{background:#58d68d}#globe-legend .amber{background:#f0ad4e}#globe-legend .yellow{background:#f5d76e}
+#globe-preview{max-height:min(78svh,720px);overflow:auto}
+.globe-problem{border-top:1px solid #ffffff1f;padding:10px 0}
+.globe-problem a{color:#fff;text-decoration:none}
+.globe-problem a:hover{color:#f7e7a1}
+.globe-problem b{display:block;font-size:13.5px;line-height:1.5;padding-right:104px}
+.globe-problem>span{display:block;font-size:11.5px;color:#c9ced6;margin-top:2px}
+.globe-problem .status{float:right;font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:999px}
+.globe-problem .status.solved{color:#07130c;background:#58d68d}
+.globe-problem .status.gap{color:#171006;background:#f0ad4e}
+@media(max-width:760px){
+ #globe-legend{left:10px;bottom:196px;font-size:10px;padding:7px 10px}
+ #globe-preview{bottom:104px;max-height:52svh}
+}
