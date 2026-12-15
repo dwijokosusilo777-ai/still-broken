@@ -1,15 +1,15 @@
 {
  "generated_from": "data/problems.json (published board view, unchanged)",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "counts": {
-  "countries": 30,
+  "countries": 32,
   "categories": 12,
-  "problems": 58,
-  "services": 78,
-  "solutions": 57,
-  "sources": 32,
-  "opportunities": 58,
-  "links": 184
+  "problems": 68,
+  "services": 163,
+  "solutions": 67,
+  "sources": 42,
+  "opportunities": 68,
+  "links": 321
  },
  "alias_to_id": {
   "p01": "prb-au-waste-which-bin-001",
@@ -69,7 +69,17 @@
   "p55": "prb-ug-waste-collection-missed-001",
   "p56": "prb-zm-water-and-power-water-supply-001",
   "p57": "prb-pl-health-clinics-and-doctors-001",
-  "p58": "prb-lk-transport-public-transport-times-001"
+  "p58": "prb-lk-transport-public-transport-times-001",
+  "p59": "prb-ke-water-and-power-water-supply-001",
+  "p60": "prb-af-water-and-power-drinking-water-001",
+  "p61": "prb-pk-food-and-prices-food-access-001",
+  "p62": "prb-gb-health-hospital-queues-001",
+  "p63": "prb-us-food-and-prices-market-prices-001",
+  "p64": "prb-ca-safety-scams-001",
+  "p65": "prb-pt-weather-flooding-001",
+  "p66": "prb-ng-food-and-prices-cooking-fuel-001",
+  "p67": "prb-th-safety-street-lighting-001",
+  "p68": "prb-gb-health-elderly-care-001"
  },
  "note": "Old aliases p01..p40 never change; entity ids are stable. Regenerate with: python3 tools/inbox.py migrate"
 }

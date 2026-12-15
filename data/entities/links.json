@@ -22,6 +22,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-victoria-how-to-sort-waste-and-recycling-at-home",
+  "problem": "prb-au-waste-which-bin-001",
+  "problem_alias": "p01",
+  "note": "Victorian government search tool and guide showing which household bin an item belongs in, or where to recycle or dispose of it safely if it cannot go in a bin. Many cities in the gap countries have no single official which-bin lookup for residents."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-pihps-nasional-bank-indonesia",
   "problem": "prb-id-food-and-prices-market-prices-001",
   "problem_alias": "p02",
@@ -40,6 +47,13 @@
   "problem": "prb-id-food-and-prices-market-prices-001",
   "problem_alias": "p02",
   "note": "Panel Harga Pangan is Indonesia's National Food Agency dashboard of daily retail staple prices by province. Official daily consumer food price panels are missing in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-numbeo",
+  "problem": "prb-id-food-and-prices-market-prices-001",
+  "problem_alias": "p02",
+  "note": "Crowdsourced cost-of-living database publishing market food prices by city and country, including rice and other staples, so shoppers can check a fair price."
  },
  {
   "type": "service-solves-problem",
@@ -78,6 +92,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-damri",
+  "problem": "prb-id-transport-public-transport-times-001",
+  "problem_alias": "p03",
+  "note": "State bus operator with online schedule search and ticket booking for intercity, airport and city routes across Indonesia; riders in Thailand and the Philippines often have no single official timetable and booking site."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-yo-waste",
+  "problem": "prb-ke-waste-collection-missed-001",
+  "problem_alias": "p04",
+  "note": "Kampala app to book weekly, monthly or one-time garbage pickup from home, schedule it and pay invoices, working with partner waste collectors. On-demand booked pickup is a thinner supply where collection is irregular in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-manila-water-service-advisories",
   "problem": "prb-ph-water-and-power-drinking-water-001",
   "problem_alias": "p05",
@@ -89,6 +117,20 @@
   "problem": "prb-ph-water-and-power-drinking-water-001",
   "problem_alias": "p05",
   "note": "National water agency publishing water-quality and supply information."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-community-water-and-sanitation-agency-cwsa-ghana",
+  "problem": "prb-ph-water-and-power-drinking-water-001",
+  "problem_alias": "p05",
+  "note": "Ghanaian public agency mandated to facilitate safe drinking water and sanitation for rural communities and small towns, supporting district assemblies and community-managed systems. Rural safe-water facilitation at this scale is thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-safe-water-network-ghana",
+  "problem": "prb-ph-water-and-power-drinking-water-001",
+  "problem_alias": "p05",
+  "note": "Builds community safe-water enterprises and piped connections to households, schools and clinics in Ghana, with local operators and digital payments. Community-run treated-water stations are thinner in the gap countries."
  },
  {
   "type": "service-solves-problem",
@@ -120,6 +162,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-city-power-johannesburg-outages",
+  "problem": "prb-za-water-and-power-power-cuts-001",
+  "problem_alias": "p06",
+  "note": "Johannesburg municipal electricity distributor's outages page with loadshedding status, fault logging and call-centre and escalation numbers. A single municipal outage and fault-logging channel is thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ausgrid-outages-list",
+  "problem": "prb-za-water-and-power-power-cuts-001",
+  "problem_alias": "p06",
+  "note": "Live list of planned and unplanned outages by suburb with start and estimated finish times and customers affected, plus outage reporting. Suburb-level restoration estimates are thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-m-paspor-ditjen-imigrasi",
   "problem": "prb-id-documents-queues-and-appointments-001",
   "problem_alias": "p07",
@@ -131,6 +187,20 @@
   "problem": "prb-id-documents-queues-and-appointments-001",
   "problem_alias": "p07",
   "note": "National digital identity for government and private services."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-qminder",
+  "problem": "prb-id-documents-queues-and-appointments-001",
+  "problem_alias": "p07",
+  "note": "Virtual queuing, remote sign-in and SMS turn alerts for government and service counters, so people need not stand in a physical line."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-skiplino",
+  "problem": "prb-id-documents-queues-and-appointments-001",
+  "problem_alias": "p07",
+  "note": "Cloud queue and appointment platform for banks, hospitals and government offices, with remote tickets and live position tracking."
  },
  {
   "type": "service-solves-problem",
@@ -148,6 +218,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-zap-imoveis",
+  "problem": "prb-br-housing-rent-listings-001",
+  "problem_alias": "p08",
+  "note": "Brazilian property portal with rental listings, price analysis and advertiser contact, helping renters compare real asking prices."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-esanjeevani-national-telemedicine-service",
   "problem": "prb-in-health-clinics-and-doctors-001",
   "problem_alias": "p09",
@@ -162,10 +239,45 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-apollo-24-7",
+  "problem": "prb-in-health-clinics-and-doctors-001",
+  "problem_alias": "p09",
+  "note": "Indian platform for booking doctor consultations online or in person, with pharmacy and lab booking in the same account, so patients check availability before travelling."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-znanylekarz",
+  "problem": "prb-in-health-clinics-and-doctors-001",
+  "problem_alias": "p09",
+  "note": "Polish doctor-search and appointment-booking platform showing specialists, patient reviews and available visit times before booking."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-amwell",
+  "problem": "prb-in-health-clinics-and-doctors-001",
+  "problem_alias": "p09",
+  "note": "US telehealth platform for booking online doctor visits from home by phone, tablet or computer without a waiting room."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-flywire",
   "problem": "prb-ng-school-school-fees-001",
   "problem_alias": "p10",
   "note": "Flywire lets students and families pay education fees in local currencies across many countries, with real-time tracking and posting to the student record. Local schools in the gap countries rarely offer such transparent cross-border fee payment with tracking for families."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-edusko",
+  "problem": "prb-ng-school-school-fees-001",
+  "problem_alias": "p10",
+  "note": "Nigerian education-finance platform where parents apply online for tuition finance paid directly to the child's school and repay over time."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-schoolpay",
+  "problem": "prb-ng-school-school-fees-001",
+  "problem_alias": "p10",
+  "note": "Ugandan platform for paying school fees by mobile phone without bank queues, with a school system showing payments in real time."
  },
  {
   "type": "service-solves-problem",
@@ -183,6 +295,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-bmkg-daily-rainfall-early-warning",
+  "problem": "prb-id-weather-flooding-001",
+  "problem_alias": "p11",
+  "note": "Indonesia's meteorology agency publishes daily heavy-rain early warnings down to sub-district level for the next seven days, with caution, standby and alert status by province. Sub-district rainfall warnings are thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-thaiwater-flood-monitoring-map",
+  "problem": "prb-id-weather-flooding-001",
+  "problem_alias": "p11",
+  "note": "Thailand's integrated flood system combining 24-hour flash-flood warning, seven-day river-basin flood forecasting and real-time Bangkok flood and road monitoring. Street-level flood monitoring is thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-vezeeta-doctors-and-pharmacy",
   "problem": "prb-eg-health-medicine-stock-001",
   "problem_alias": "p12",
@@ -194,6 +320,41 @@
   "problem": "prb-eg-health-medicine-stock-001",
   "problem_alias": "p12",
   "note": "Pharmacy marketplace and medicine delivery."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-yodawy",
+  "problem": "prb-eg-health-medicine-stock-001",
+  "problem_alias": "p12",
+  "note": "Egyptian digital pharmacy network linking patients to partner pharmacies for prescription ordering and delivery, reducing trips to pharmacies that are out of stock."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-pharmeasy",
+  "problem": "prb-eg-health-medicine-stock-001",
+  "problem_alias": "p12",
+  "note": "Indian online pharmacy connecting orders to registered retail pharmacies with home delivery and refill reminders."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-clockify",
+  "problem": "prb-pk-work-wages-and-hours-001",
+  "problem_alias": "p13",
+  "note": "Time tracker and timesheets that record hours and overtime and export reports for payroll, giving workers proof of hours."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-deputy-employee-time-clock",
+  "problem": "prb-pk-work-wages-and-hours-001",
+  "problem_alias": "p13",
+  "note": "Clock-in app that creates automatic time cards with total hours and breaks and exports timesheets to payroll."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-acas-checking-your-wages",
+  "problem": "prb-pk-work-wages-and-hours-001",
+  "problem_alias": "p13",
+  "note": "Official guidance on checking owed wages, payslips and hours, raising unpaid pay, and tribunal time limits."
  },
  {
   "type": "service-solves-problem",
@@ -211,10 +372,24 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-chi311-street-light-outage-reporting",
+  "problem": "prb-mx-safety-street-lighting-001",
+  "problem_alias": "p14",
+  "note": "Chicago residents report a street light out through 311 online, by app or phone and get a tracking number routed to electrical crews; Mexican and Brazilian residents often cannot tell which office owns a broken light or track the repair."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-pradhan-mantri-ujjwala-yojana",
   "problem": "prb-bd-food-and-prices-cooking-fuel-001",
   "problem_alias": "p15",
   "note": "Pradhan Mantri Ujjwala Yojana is India's government scheme giving deposit-free LPG connections to women in poor households. National clean-cooking connection programmes of this scale are a gap in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-atec",
+  "problem": "prb-bd-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p15",
+  "note": "Supplies biodigesters that turn cattle manure into biogas for cooking in rural Bangladesh, with subsidised units and microfinance loans to cut refill dependence."
  },
  {
   "type": "service-solves-problem",
@@ -239,6 +414,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-vbb-bus-and-bahn",
+  "problem": "prb-de-transport-public-transport-times-001",
+  "problem_alias": "p16",
+  "note": "Berlin-Brandenburg transport association app with real-time route planning, delay display and mobile tickets for over 1,000 lines; cross-operator real-time delay information is patchier in Austria and Poland."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-calibee-plumbing",
   "problem": "prb-vn-housing-finding-tradespeople-001",
   "problem_alias": "p17",
@@ -253,10 +435,59 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-btaskee",
+  "problem": "prb-vn-housing-finding-tradespeople-001",
+  "problem_alias": "p17",
+  "note": "Vietnamese home-services app booking vetted taskers for air-conditioner, washing-machine and water-heater work as well as cleaning, with prices shown in the app."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-massar-service",
+  "problem": "prb-ma-school-dates-and-closures-001",
+  "problem_alias": "p18",
+  "note": "Morocco Ministry of National Education portal where students and parents check school information, timetables, exam dates and results."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-service-public-fr-school-holiday-calendar",
+  "problem": "prb-ma-school-dates-and-closures-001",
+  "problem_alias": "p18",
+  "note": "French government page publishing official school holiday and return dates by zone for 2026-2027 and 2027-2028."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-airtel-money-kenya",
+  "problem": "prb-ke-money-mobile-money-001",
+  "problem_alias": "p19",
+  "note": "Mobile money for sending across networks, paying paybills and tills, and utility bills, via USSD and app."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-mtn-momo-ghana",
+  "problem": "prb-ke-money-mobile-money-001",
+  "problem_alias": "p19",
+  "note": "Mobile money wallet on a Ghanaian MTN number for sending and receiving money, cash-out at vendors, bill payment, loans and savings."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-telebirr-ethio-telecom",
+  "problem": "prb-ke-money-mobile-money-001",
+  "problem_alias": "p19",
+  "note": "State telecom mobile money service for utility, tax, passport-fee and other bill payments by app or USSD."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-fixmystreet",
   "problem": "prb-bd-weather-drains-before-rain-001",
   "problem_alias": "p20",
   "note": "Blocked drains are reported on a map and sent to the responsible council, with public progress. A model to copy; no verified official online service was found in Bangladesh."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-city-of-cape-town-service-requests-c3-blocked-stormwater-drains",
+  "problem": "prb-bd-weather-drains-before-rain-001",
+  "problem_alias": "p20",
+  "note": "City service-request system where residents report blocked stormwater drains online, by phone or email and receive a reference number to follow up. Trackable blocked-drain reporting is thinner in the gap countries."
  },
  {
   "type": "service-solves-problem",
@@ -274,6 +505,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-linea-1-del-metro-de-lima",
+  "problem": "prb-pe-transport-stops-and-routes-001",
+  "problem_alias": "p21",
+  "note": "Official site for Lima's metro line 1 with passenger guide, station and service information for its elevated route across the city; clear official stop and route information is missing for many Ecuadorian and Bolivian bus corridors."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-mohprompt",
   "problem": "prb-th-health-hospital-queues-001",
   "problem_alias": "p22",
@@ -281,10 +519,38 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-queq",
+  "problem": "prb-th-health-hospital-queues-001",
+  "problem_alias": "p22",
+  "note": "Thai virtual-queue app that lets people reserve a queue place remotely and get notified instead of waiting in a physical line."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-qmatic",
+  "problem": "prb-th-health-hospital-queues-001",
+  "problem_alias": "p22",
+  "note": "Queue and patient-flow software for clinics and laboratories, with mobile tickets, wait-time displays and notifications when a patient's turn nears."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-report-fraud-police",
   "problem": "prb-gb-safety-scams-001",
   "problem_alias": "p23",
   "note": "Official guidance on callers pretending to be the bank or police, the 159 call-back number, and reporting scam numbers by text to 7726."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-take-five-to-stop-fraud",
+  "problem": "prb-gb-safety-scams-001",
+  "problem_alias": "p23",
+  "note": "UK Finance campaign teaching people to stop, challenge and protect themselves when asked for money or information by impersonators; a single memorable anti-impersonation routine is less established in Ireland and Canada."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-fraudsmart",
+  "problem": "prb-gb-safety-scams-001",
+  "problem_alias": "p23",
+  "note": "Banking and Payments Federation Ireland initiative with scam alerts, advice and a link checker to help consumers spot financial fraud; real-time bank-led scam alerts are less unified in the United Kingdom and Canada."
  },
  {
   "type": "service-solves-problem",
@@ -299,6 +565,20 @@
   "problem": "prb-au-weather-heat-001",
   "problem_alias": "p24",
   "note": "National weather, flood and heatwave warnings."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-city-of-west-torrens-preparing-for-a-heatwave",
+  "problem": "prb-au-weather-heat-001",
+  "problem_alias": "p24",
+  "note": "Council heatwave page listing air-conditioned public cool spaces through AdaptWest, including the local library, plus preparation steps and support for vulnerable residents. Mapped public cool spaces are thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-heat-gov",
+  "problem": "prb-au-weather-heat-001",
+  "problem_alias": "p24",
+  "note": "United States interagency extreme-heat hub with heat forecasts, staying-safe guidance including cooling centers, and who is most at risk. A one-stop national heat hub is thinner in the gap countries."
  },
  {
   "type": "service-solves-problem",
@@ -330,10 +610,52 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-winnie",
+  "problem": "prb-us-school-childcare-001",
+  "problem_alias": "p25",
+  "note": "US childcare search marketplace filtering nearby daycares and preschools by age, schedule and availability, including open spaces."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-lillio-formerly-himama",
+  "problem": "prb-us-school-childcare-001",
+  "problem_alias": "p25",
+  "note": "Childcare management software for centres covering waitlist management, attendance, billing and parent messaging, so openings are tracked in one place."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-urbansitter",
+  "problem": "prb-us-school-childcare-001",
+  "problem_alias": "p25",
+  "note": "US marketplace to search licensed childcare centres and in-home programs, compare live openings and book tours."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-delhi-jal-board-schedule-of-water-tankers",
   "problem": "prb-in-water-and-power-water-supply-001",
   "problem_alias": "p26",
   "note": "Official page on tanker supply to water-short areas from emergency centres and fixed points. Partial: no proven live arrival time per street."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-dhaka-wasa",
+  "problem": "prb-in-water-and-power-water-supply-001",
+  "problem_alias": "p26",
+  "note": "Dhaka's public water supply and sewerage authority, responsible for water treatment, distribution and sewerage services in the capital. A clearly accountable city water authority channel is thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-bengaluru-water-supply-and-sewerage-board-bwssb",
+  "problem": "prb-in-water-and-power-water-supply-001",
+  "problem_alias": "p26",
+  "note": "Karnataka government board responsible for water supply and sewerage disposal in Bengaluru, with consumer services for connections and complaints. City water boards with online consumer services are thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-lusaka-water-supply-and-sanitation-company-lwsc",
+  "problem": "prb-in-water-and-power-water-supply-001",
+  "problem_alias": "p26",
+  "note": "Zambia's largest water supply and sanitation utility, owned by Lusaka Province local authorities and serving Lusaka city and surrounding districts. Accountable city-scale water utilities are thinner in parts of the gap countries."
  },
  {
   "type": "service-solves-problem",
@@ -344,10 +666,45 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-national-association-of-street-vendors-of-india-nasvi",
+  "problem": "prb-id-work-market-stalls-001",
+  "problem_alias": "p27",
+  "note": "Vendor association explaining street-vending law, surveys, registration and loan and insurance schemes to market and street vendors."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nmtf-national-market-traders-federation",
+  "problem": "prb-id-work-market-stalls-001",
+  "problem_alias": "p27",
+  "note": "Market traders' association offering liability cover for any number of stalls, operator-dispute help and a markets database."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-egovph",
   "problem": "prb-ph-documents-lost-documents-001",
   "problem_alias": "p28",
   "note": "One government platform for public services, including the Digital National ID. Partial: lost passports and licences are still replaced by their issuing agencies."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-canada-lost-or-stolen-passport-service-ircc",
+  "problem": "prb-ph-documents-lost-documents-001",
+  "problem_alias": "p28",
+  "note": "Official steps to report a lost or stolen Canadian passport, file declaration PPTC 203 and pay the replacement fee."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-citizens-information-replacing-a-lost-irish-passport",
+  "problem": "prb-ph-documents-lost-documents-001",
+  "problem_alias": "p28",
+  "note": "Explains reporting a lost Irish passport, online replacement, police reporting abroad and current renewal fees."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ica-singapore-loss-or-damage-of-singapore-passport",
+  "problem": "prb-ph-documents-lost-documents-001",
+  "problem_alias": "p28",
+  "note": "Online and counter reporting for a lost Singapore passport, with replacement fees and processing times stated."
  },
  {
   "type": "service-solves-problem",
@@ -358,10 +715,38 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-old-mutual-funeral-cover",
+  "problem": "prb-za-money-funeral-costs-001",
+  "problem_alias": "p30",
+  "note": "Funeral policies for direct and extended family with stated maximum cover amounts and monthly premiums."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-pure-cremation",
+  "problem": "prb-za-money-funeral-costs-001",
+  "problem_alias": "p30",
+  "note": "Direct cremation with a published fixed at-need price and a clear list of what is included and what costs extra."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-japan-post-mimamori-service",
   "problem": "prb-jp-health-elderly-care-001",
   "problem_alias": "p31",
   "note": "Daily automated check-in phone call at a chosen time, results emailed to family, plus optional monthly post-office visits."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-benesse-style-care",
+  "problem": "prb-jp-health-elderly-care-001",
+  "problem_alias": "p31",
+  "note": "Japanese operator of senior residences and home-care services, giving families a searchable route to daily support for elderly parents."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-independent-age",
+  "problem": "prb-jp-health-elderly-care-001",
+  "problem_alias": "p31",
+  "note": "UK charity with a free helpline and guides on care costs, benefits and support for older people and their families."
  },
  {
   "type": "service-solves-problem",
@@ -376,6 +761,20 @@
   "problem": "prb-id-health-mobility-aids-001",
   "problem_alias": "p32",
   "note": "Wheelmap is a community map from Germany where anyone can find and rate wheelchair-accessible places and toilets with a simple traffic-light system. Coverage outside well-mapped areas is still thin, so many cities lack reliable accessibility data for everyday trips."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-free-wheelchair-mission",
+  "problem": "prb-id-health-mobility-aids-001",
+  "problem_alias": "p32",
+  "note": "Nonprofit that designs low-cost wheelchairs and distributes them through partners in developing countries for people who cannot afford one."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-whizz-kidz",
+  "problem": "prb-id-health-mobility-aids-001",
+  "problem_alias": "p32",
+  "note": "UK charity providing wheelchairs, mobility equipment and skills support to young wheelchair users up to age 25."
  },
  {
   "type": "service-solves-problem",
@@ -400,6 +799,27 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-severn-trent-water-my-water-looks-unusual",
+  "problem": "prb-gb-water-and-power-brown-water-001",
+  "problem_alias": "p33",
+  "note": "Water company guide explaining yellow, brown or cloudy tap water after bursts or pipe work, the 20-minute gentle-run fix, refunds for mains clearing and when to get in touch. Plain discoloured-water guidance from the supplier is thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-royal-borough-of-greenwich-street-trading-licence",
+  "problem": "prb-th-work-permits-and-pitches-001",
+  "problem_alias": "p34",
+  "note": "Online street-trading licence application listing exactly which documents, insurance and food certificates are required."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-fehd-vacant-fixed-hawker-pitches-hong-kong",
+  "problem": "prb-th-work-permits-and-pitches-001",
+  "problem_alias": "p34",
+  "note": "Publishes vacant fixed hawker pitches by district, who may apply, ballot process and annual licence fees by pitch area."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-tvo-learn-mathify",
   "problem": "prb-ca-school-homework-help-001",
   "problem_alias": "p35",
@@ -421,10 +841,31 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-alloprof",
+  "problem": "prb-ca-school-homework-help-001",
+  "problem_alias": "p35",
+  "note": "Quebec charity offering free homework help from teachers by chat, phone and text, plus concept sheets, videos and exercises in French and English."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-openstax",
+  "problem": "prb-ca-school-homework-help-001",
+  "problem_alias": "p35",
+  "note": "Rice University nonprofit publishing free peer-reviewed textbooks students can read online or download as PDF for homework and study."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-city-of-marion-bin-collection-days",
   "problem": "prb-au-waste-bin-day-and-schedule-001",
   "problem_alias": "p36",
   "note": "Address search for your next collection day, with the holiday rule stated plainly. Bin schedules are per council."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-city-of-melbourne-bins-and-collections",
+  "problem": "prb-au-waste-bin-day-and-schedule-001",
+  "problem_alias": "p36",
+  "note": "Address lookup for bin collection days, 2026-27 collection calendars, public-holiday rules and missed-bin reporting for City of Melbourne residents. Address-level bin-day calendars are uncommon in the gap countries."
  },
  {
   "type": "service-solves-problem",
@@ -463,6 +904,27 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-lta-datamall",
+  "problem": "prb-id-transport-congestion-001",
+  "problem_alias": "p37",
+  "note": "Singapore Land Transport Authority open-data portal publishing traffic counts, bus locations and transport datasets developers can build congestion tools on; comparable open traffic data is scarce in Indonesia and Malaysia."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-jaklingko",
+  "problem": "prb-id-transport-congestion-001",
+  "problem_alias": "p37",
+  "note": "Jakarta's integrated public-transport payment and Mobility-as-a-Service platform linking MRT, LRT, Transjakarta and commuter rail so switching modes is easier than driving; Philippine and Vietnamese megacities lack one integrated fare platform."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nexco-central-drivers-site",
+  "problem": "prb-id-transport-congestion-001",
+  "problem_alias": "p37",
+  "note": "Central Japan expressway operator publishes congestion forecasts and travel guides so drivers can pick less congested roads and times; forecast-led departure planning is rare for Indonesian toll-road users."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-transport-for-london-congestion-charge",
   "problem": "prb-gb-transport-congestion-001",
   "problem_alias": "p38",
@@ -470,10 +932,24 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-dart-charge",
+  "problem": "prb-gb-transport-congestion-001",
+  "problem_alias": "p38",
+  "note": "Barrier-free charge for the Dartford Crossing paid online, by account or in shops, keeping a busy Thames crossing flowing without toll booths; many Irish and French crossings still rely on slower booth payment."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-transmilenio",
   "problem": "prb-co-transport-congestion-001",
   "problem_alias": "p39",
   "note": "Official site of Bogotá's bus rapid transit system, with trunk corridors in exclusive lanes and the TransMi app."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-metro-de-medellin",
+  "problem": "prb-co-transport-congestion-001",
+  "problem_alias": "p39",
+  "note": "Integrated metro, cable, tram and bus system with published fares and schedules giving Medellín commuters an alternative to congested roads; similar integrated networks are still missing in many Peruvian and Ecuadorian cities."
  },
  {
   "type": "service-solves-problem",
@@ -491,6 +967,76 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-lta-datamall",
+  "problem": "prb-sg-transport-congestion-001",
+  "problem_alias": "p40",
+  "note": "Singapore Land Transport Authority open-data portal publishing traffic counts, bus locations and transport datasets developers can build congestion tools on; comparable open traffic data is scarce in Indonesia and Malaysia."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-bmkg-daily-rainfall-early-warning",
+  "problem": "prb-th-weather-flooding-001",
+  "problem_alias": "p41",
+  "note": "Indonesia's meteorology agency publishes daily heavy-rain early warnings down to sub-district level for the next seven days, with caution, standby and alert status by province. Sub-district rainfall warnings are thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-thaiwater-flood-monitoring-map",
+  "problem": "prb-th-weather-flooding-001",
+  "problem_alias": "p41",
+  "note": "Thailand's integrated flood system combining 24-hour flash-flood warning, seven-day river-basin flood forecasting and real-time Bangkok flood and road monitoring. Street-level flood monitoring is thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-national-center-for-hydro-meteorological-forecasting-nchmf-vietnam",
+  "problem": "prb-th-weather-flooding-001",
+  "problem_alias": "p41",
+  "note": "Vietnam's national forecasting centre publishing dangerous-weather bulletins for typhoons, floods, flash floods and landslides. One authoritative national flood and typhoon bulletin channel is thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-thaiwater-flood-monitoring-map",
+  "problem": "prb-vn-weather-flooding-001",
+  "problem_alias": "p42",
+  "note": "Thailand's integrated flood system combining 24-hour flash-flood warning, seven-day river-basin flood forecasting and real-time Bangkok flood and road monitoring. Street-level flood monitoring is thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-national-center-for-hydro-meteorological-forecasting-nchmf-vietnam",
+  "problem": "prb-vn-weather-flooding-001",
+  "problem_alias": "p42",
+  "note": "Vietnam's national forecasting centre publishing dangerous-weather bulletins for typhoons, floods, flash floods and landslides. One authoritative national flood and typhoon bulletin channel is thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-flood-forecasting-division-pakistan-meteorological-department",
+  "problem": "prb-pk-weather-flooding-001",
+  "problem_alias": "p43",
+  "note": "Real-time river flows, flood bulletins and early warnings for Pakistan's major rivers from the meteorological department's specialist flood division. Live river-gauge flood bulletins are thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-disaster-management-centre-sri-lanka",
+  "problem": "prb-pk-weather-flooding-001",
+  "problem_alias": "p43",
+  "note": "Sri Lanka's leading disaster agency publishing situation and weather reports, early warnings and a 117 call centre for emergency coordination. A single national situation-report and relief-coordination channel is thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-flood-forecasting-division-pakistan-meteorological-department",
+  "problem": "prb-lk-weather-flooding-001",
+  "problem_alias": "p44",
+  "note": "Real-time river flows, flood bulletins and early warnings for Pakistan's major rivers from the meteorological department's specialist flood division. Live river-gauge flood bulletins are thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-disaster-management-centre-sri-lanka",
+  "problem": "prb-lk-weather-flooding-001",
+  "problem_alias": "p44",
+  "note": "Sri Lanka's leading disaster agency publishing situation and weather reports, early warnings and a 117 call centre for emergency coordination. A single national situation-report and relief-coordination channel is thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-home-affairs-south-africa",
   "problem": "prb-ng-documents-queues-and-appointments-001",
   "problem_alias": "p45",
@@ -498,10 +1044,52 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-qminder",
+  "problem": "prb-ng-documents-queues-and-appointments-001",
+  "problem_alias": "p45",
+  "note": "Virtual queuing, remote sign-in and SMS turn alerts for government and service counters, so people need not stand in a physical line."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-winnie",
+  "problem": "prb-ca-school-childcare-001",
+  "problem_alias": "p46",
+  "note": "US childcare search marketplace filtering nearby daycares and preschools by age, schedule and availability, including open spaces."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-lillio-formerly-himama",
+  "problem": "prb-ca-school-childcare-001",
+  "problem_alias": "p46",
+  "note": "Childcare management software for centres covering waitlist management, attendance, billing and parent messaging, so openings are tracked in one place."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-urbansitter",
+  "problem": "prb-ca-school-childcare-001",
+  "problem_alias": "p46",
+  "note": "US marketplace to search licensed childcare centres and in-home programs, compare live openings and book tours."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-edstart",
   "problem": "prb-ke-school-school-fees-001",
   "problem_alias": "p48",
   "note": "School-fee payment plans."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-edusko",
+  "problem": "prb-ke-school-school-fees-001",
+  "problem_alias": "p48",
+  "note": "Nigerian education-finance platform where parents apply online for tuition finance paid directly to the child's school and repay over time."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-schoolpay",
+  "problem": "prb-ke-school-school-fees-001",
+  "problem_alias": "p48",
+  "note": "Ugandan platform for paying school fees by mobile phone without bank queues, with a school system showing payments in real time."
  },
  {
   "type": "service-solves-problem",
@@ -526,6 +1114,27 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-return-and-earn-nsw",
+  "problem": "prb-gb-waste-recycling-drop-off-001",
+  "problem_alias": "p49",
+  "note": "New South Wales container deposit scheme paying 10 cents per eligible bottle, can or carton returned to a return point, with a network the site lists at 661 return points. Deposit-return drop-off networks are thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-london-recycles",
+  "problem": "prb-gb-waste-recycling-drop-off-001",
+  "problem_alias": "p49",
+  "note": "London-wide guide by borough to local recycling services, recycling banks near you and an A-Z search for how to recycle an item. A single city-wide recycling-bank finder is missing in many places in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-the-battery-network-drop-off-locator",
+  "problem": "prb-gb-waste-recycling-drop-off-001",
+  "problem_alias": "p49",
+  "note": "ZIP-code locator for thousands of household battery drop-off sites, showing what each site accepts and how to prepare lithium batteries safely. Dedicated battery drop-off locators are thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-safeboda",
   "problem": "prb-ke-safety-road-safety-001",
   "problem_alias": "p50",
@@ -537,6 +1146,48 @@
   "problem": "prb-ke-safety-road-safety-001",
   "problem_alias": "p50",
   "note": "UK charity campaigning for safer streets, running Road Safety Week and supporting road crash victims and bereaved families; dedicated victim support and national campaigns are missing in many countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-national-transport-and-safety-authority-ntsa",
+  "problem": "prb-ke-safety-road-safety-001",
+  "problem_alias": "p50",
+  "note": "Kenya's road transport and safety authority runs licensing, vehicle inspection and the Usalama Barabarani national road safety campaign; dedicated road-safety authorities with public campaigns are weaker in Uganda and Tanzania."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-irap-international-road-assessment-programme",
+  "problem": "prb-ke-safety-road-safety-001",
+  "problem_alias": "p50",
+  "note": "Charity providing free road-safety star-rating methodology and tools used in 140 countries to find and fix high-risk roads; systematic safety rating of everyday highways is still missing across much of Kenya and Nigeria."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-community-water-and-sanitation-agency-cwsa-ghana",
+  "problem": "prb-gh-water-and-power-drinking-water-001",
+  "problem_alias": "p51",
+  "note": "Ghanaian public agency mandated to facilitate safe drinking water and sanitation for rural communities and small towns, supporting district assemblies and community-managed systems. Rural safe-water facilitation at this scale is thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-safe-water-network-ghana",
+  "problem": "prb-gh-water-and-power-drinking-water-001",
+  "problem_alias": "p51",
+  "note": "Builds community safe-water enterprises and piped connections to households, schools and clinics in Ghana, with local operators and digital payments. Community-run treated-water stations are thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-national-association-of-street-vendors-of-india-nasvi",
+  "problem": "prb-kg-work-market-stalls-001",
+  "problem_alias": "p52",
+  "note": "Vendor association explaining street-vending law, surveys, registration and loan and insurance schemes to market and street vendors."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nmtf-national-market-traders-federation",
+  "problem": "prb-kg-work-market-stalls-001",
+  "problem_alias": "p52",
+  "note": "Market traders' association offering liability cover for any number of stalls, operator-dispute help and a markets database."
  },
  {
   "type": "service-solves-problem",
@@ -561,10 +1212,143 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-parkwhiz",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "note": "Marketplace to find, compare and pre-book hourly or monthly parking spaces with a mobile pass instead of circling for a spot; pre-bookable off-street parking is far less available in Canadian and Mexican cities."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-tymebank-south-africa",
   "problem": "prb-za-money-fees-and-charges-001",
   "problem_alias": "p54",
   "note": "Digital bank."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-moneyhelper-compare-bank-account-fees-and-charges",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "problem_alias": "p54",
+  "note": "Free government-backed tool to compare bank account fees, features, access and charges across hundreds of banks."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-yo-waste",
+  "problem": "prb-ug-waste-collection-missed-001",
+  "problem_alias": "p55",
+  "note": "Kampala app to book weekly, monthly or one-time garbage pickup from home, schedule it and pay invoices, working with partner waste collectors. On-demand booked pickup is a thinner supply where collection is irregular in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-dhaka-wasa",
+  "problem": "prb-zm-water-and-power-water-supply-001",
+  "problem_alias": "p56",
+  "note": "Dhaka's public water supply and sewerage authority, responsible for water treatment, distribution and sewerage services in the capital. A clearly accountable city water authority channel is thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-bengaluru-water-supply-and-sewerage-board-bwssb",
+  "problem": "prb-zm-water-and-power-water-supply-001",
+  "problem_alias": "p56",
+  "note": "Karnataka government board responsible for water supply and sewerage disposal in Bengaluru, with consumer services for connections and complaints. City water boards with online consumer services are thinner in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-lusaka-water-supply-and-sanitation-company-lwsc",
+  "problem": "prb-zm-water-and-power-water-supply-001",
+  "problem_alias": "p56",
+  "note": "Zambia's largest water supply and sanitation utility, owned by Lusaka Province local authorities and serving Lusaka city and surrounding districts. Accountable city-scale water utilities are thinner in parts of the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-apollo-24-7",
+  "problem": "prb-pl-health-clinics-and-doctors-001",
+  "problem_alias": "p57",
+  "note": "Indian platform for booking doctor consultations online or in person, with pharmacy and lab booking in the same account, so patients check availability before travelling."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-znanylekarz",
+  "problem": "prb-pl-health-clinics-and-doctors-001",
+  "problem_alias": "p57",
+  "note": "Polish doctor-search and appointment-booking platform showing specialists, patient reviews and available visit times before booking."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-amwell",
+  "problem": "prb-pl-health-clinics-and-doctors-001",
+  "problem_alias": "p57",
+  "note": "US telehealth platform for booking online doctor visits from home by phone, tablet or computer without a waiting room."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-pravesha-slr-smart-ticketing",
+  "problem": "prb-lk-transport-public-transport-times-001",
+  "problem_alias": "p58",
+  "note": "Sri Lanka Railways smart ticketing site to search trains and book e-tickets and season tickets in advance instead of queueing at the station; advance rail booking is harder for many Bangladeshi and Nepali passengers."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ftc-reportfraud",
+  "problem": "prb-ca-safety-scams-001",
+  "problem_alias": "p64",
+  "note": "Federal Trade Commission fraud reporting."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-canadian-anti-fraud-centre",
+  "problem": "prb-ca-safety-scams-001",
+  "problem_alias": "p64",
+  "note": "Canada's national police service gathering fraud intelligence and helping citizens and businesses report fraud; victims elsewhere often face scattered local reporting with no national picture."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-take-five-to-stop-fraud",
+  "problem": "prb-ca-safety-scams-001",
+  "problem_alias": "p64",
+  "note": "UK Finance campaign teaching people to stop, challenge and protect themselves when asked for money or information by impersonators; a single memorable anti-impersonation routine is less established in Ireland and Canada."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-fraudsmart",
+  "problem": "prb-ca-safety-scams-001",
+  "problem_alias": "p64",
+  "note": "Banking and Payments Federation Ireland initiative with scam alerts, advice and a link checker to help consumers spot financial fraud; real-time bank-led scam alerts are less unified in the United Kingdom and Canada."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-solar-sister",
+  "problem": "prb-ng-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p66",
+  "note": "Non-profit training women entrepreneurs in sub-Saharan Africa to sell affordable clean-cooking and solar products to off-grid households."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-meals-on-wheels-america",
+  "problem": "prb-gb-health-elderly-care-001",
+  "problem_alias": "p68",
+  "note": "Home-delivered meals plus wellbeing check for older adults."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-age-uk",
+  "problem": "prb-gb-health-elderly-care-001",
+  "problem_alias": "p68",
+  "note": "Charity supporting older people."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-the-silver-line",
+  "problem": "prb-gb-health-elderly-care-001",
+  "problem_alias": "p68",
+  "note": "24-hour helpline for older people."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-independent-age",
+  "problem": "prb-gb-health-elderly-care-001",
+  "problem_alias": "p68",
+  "note": "UK charity with a free helpline and guides on care costs, benefits and support for older people and their families."
  },
  {
   "type": "solution-based-on",
@@ -1143,5 +1927,145 @@
   "problem": "prb-lk-transport-public-transport-times-001",
   "related_problem": "prb-pe-transport-stops-and-routes-001",
   "related_alias": "p21"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-ke-water-and-power-water-supply-001",
+  "source": "src-people-daily-2026-12-12-p59"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ke-water-and-power-water-supply-001",
+  "related_problem": "prb-in-water-and-power-water-supply-001",
+  "related_alias": "p26"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ke-water-and-power-water-supply-001",
+  "related_problem": "prb-gh-water-and-power-drinking-water-001",
+  "related_alias": "p51"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-af-water-and-power-drinking-water-001",
+  "source": "src-cnn-2026-10-06-p60"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-af-water-and-power-drinking-water-001",
+  "related_problem": "prb-ph-water-and-power-drinking-water-001",
+  "related_alias": "p05"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-af-water-and-power-drinking-water-001",
+  "related_problem": "prb-gh-water-and-power-drinking-water-001",
+  "related_alias": "p51"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-pk-food-and-prices-food-access-001",
+  "source": "src-reliefweb-fao-wfp-2026-12-15-p61"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-pk-food-and-prices-food-access-001",
+  "related_problem": "prb-id-food-and-prices-market-prices-001",
+  "related_alias": "p02"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-gb-health-hospital-queues-001",
+  "source": "src-scotland-press-press-association-2026-12-15-p62"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-gb-health-hospital-queues-001",
+  "related_problem": "prb-th-health-hospital-queues-001",
+  "related_alias": "p22"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-gb-health-hospital-queues-001",
+  "related_problem": "prb-in-health-clinics-and-doctors-001",
+  "related_alias": "p09"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-us-food-and-prices-market-prices-001",
+  "source": "src-food-dive-2026-12-15-p63"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-us-food-and-prices-market-prices-001",
+  "related_problem": "prb-id-food-and-prices-market-prices-001",
+  "related_alias": "p02"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-ca-safety-scams-001",
+  "source": "src-the-northern-current-2026-12-03-p64"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ca-safety-scams-001",
+  "related_problem": "prb-gb-safety-scams-001",
+  "related_alias": "p23"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-pt-weather-flooding-001",
+  "source": "src-travel-tomorrow-2026-12-07-p65"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-pt-weather-flooding-001",
+  "related_problem": "prb-th-weather-flooding-001",
+  "related_alias": "p41"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-pt-weather-flooding-001",
+  "related_problem": "prb-id-weather-flooding-001",
+  "related_alias": "p11"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-ng-food-and-prices-cooking-fuel-001",
+  "source": "src-gopexly-2026-12-02-p66"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ng-food-and-prices-cooking-fuel-001",
+  "related_problem": "prb-bd-food-and-prices-cooking-fuel-001",
+  "related_alias": "p15"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-th-safety-street-lighting-001",
+  "source": "src-lanta-news-khaosod-2026-12-04-p67"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-th-safety-street-lighting-001",
+  "related_problem": "prb-mx-safety-street-lighting-001",
+  "related_alias": "p14"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-th-safety-street-lighting-001",
+  "related_problem": "prb-ke-safety-road-safety-001",
+  "related_alias": "p50"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-gb-health-elderly-care-001",
+  "source": "src-hits-radio-suffolk-2026-12-15-p68"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-gb-health-elderly-care-001",
+  "related_problem": "prb-jp-health-elderly-care-001",
+  "related_alias": "p31"
  }
 ]

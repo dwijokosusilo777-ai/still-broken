@@ -318,5 +318,105 @@
   "date": "2026-11-26",
   "url": "https://newslanka.lk/en/news/samimale-guardmore-bus-risks",
   "tier": 2
+ },
+ {
+  "id": "src-people-daily-2026-12-12-p59",
+  "problem": "prb-ke-water-and-power-water-supply-001",
+  "problem_alias": "p59",
+  "outlet": "People Daily",
+  "title": "Nairobi water crisis: How dry taps are draining household budgets as April 2027 shortage looms",
+  "date": "2026-12-12",
+  "url": "https://peopledaily.digital/business/nairobi-water-crisis-how-dry-taps-are-draining-household-budgets-as-april-2027-shortage-looms",
+  "tier": 2
+ },
+ {
+  "id": "src-cnn-2026-10-06-p60",
+  "problem": "prb-af-water-and-power-drinking-water-001",
+  "problem_alias": "p60",
+  "outlet": "CNN",
+  "title": "This city is on track to run out of water by 2030. For many residents, that day is already here",
+  "date": "2026-10-06",
+  "url": "https://www.cnn.com/2026/10/06/climate/water-crisis-city-day-zero-kabul-afghanistan?cid=external-feeds_iluminar_meta",
+  "tier": 1
+ },
+ {
+  "id": "src-reliefweb-fao-wfp-2026-12-15-p61",
+  "problem": "prb-pk-food-and-prices-food-access-001",
+  "problem_alias": "p61",
+  "outlet": "ReliefWeb (FAO/WFP)",
+  "title": "Food insecurity remains a major concern in Pakistan, FAO and WFP warn",
+  "date": "2026-12-15",
+  "url": "https://reliefweb.int/report/pakistan/food-insecurity-remains-major-concern-pakistan-fao-and-wfp-warn",
+  "tier": 2
+ },
+ {
+  "id": "src-scotland-press-press-association-2026-12-15-p62",
+  "problem": "prb-gb-health-hospital-queues-001",
+  "problem_alias": "p62",
+  "outlet": "Scotland Press (Press Association)",
+  "title": "NHS ‘on life support’ as A&E waiting times performance hits new low, say Tories",
+  "date": "2026-12-15",
+  "url": "https://scotlandpress.co.uk/news/nhs-on-life-support-as-a-e-waiting-times-performance-hits-new-low-say-tories",
+  "tier": 2
+ },
+ {
+  "id": "src-food-dive-2026-12-15-p63",
+  "problem": "prb-us-food-and-prices-market-prices-001",
+  "problem_alias": "p63",
+  "outlet": "Food Dive",
+  "title": "Grocery inflation spikes as tomato prices soar",
+  "date": "2026-12-15",
+  "url": "https://www.fooddive.com/news/grocery-inflation-spikes-as-tomato-prices-soar/877283/",
+  "tier": 2
+ },
+ {
+  "id": "src-the-northern-current-2026-12-03-p64",
+  "problem": "prb-ca-safety-scams-001",
+  "problem_alias": "p64",
+  "outlet": "The Northern Current",
+  "title": "Toronto police warn of bank card scam targeting seniors",
+  "date": "2026-12-03",
+  "url": "https://www.thenortherncurrent.com/toronto-police-warn-of-bank-card-scam-targeting-seniors-a56f39e8",
+  "tier": 2
+ },
+ {
+  "id": "src-travel-tomorrow-2026-12-07-p65",
+  "problem": "prb-pt-weather-flooding-001",
+  "problem_alias": "p65",
+  "outlet": "Travel Tomorrow",
+  "title": "Flash floods in Portugal’s Azores leave nearly 100 displaced and cause millions in damage",
+  "date": "2026-12-07",
+  "url": "https://traveltomorrow.com/flash-floods-in-portugals-azores-leave-nearly-100-displaced-and-cause-millions-in-damage/",
+  "tier": 2
+ },
+ {
+  "id": "src-gopexly-2026-12-02-p66",
+  "problem": "prb-ng-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p66",
+  "outlet": "Gopexly",
+  "title": "Cooking Gas Price Today: 12.5kg Refill Cost, December 2026",
+  "date": "2026-12-02",
+  "url": "https://www.gopexly.com/trending/cooking-gas-price-nigeria-today-12-5kg-december-2026",
+  "tier": 2
+ },
+ {
+  "id": "src-lanta-news-khaosod-2026-12-04-p67",
+  "problem": "prb-th-safety-street-lighting-001",
+  "problem_alias": "p67",
+  "outlet": "Lanta News (Khaosod)",
+  "title": "Motorcycle Strikes Two Students at Dark Crosswalk in Samut Prakan",
+  "date": "2026-12-04",
+  "url": "https://lanta.news/articles/motorcycle-strikes-two-students-at-dark-crosswalk-in-samut-prakan",
+  "tier": 2
+ },
+ {
+  "id": "src-hits-radio-suffolk-2026-12-15-p68",
+  "problem": "prb-gb-health-elderly-care-001",
+  "problem_alias": "p68",
+  "outlet": "Hits Radio Suffolk",
+  "title": "Suffolk care provider warns people are going without support until ‘crisis point'",
+  "date": "2026-12-15",
+  "url": "https://www.hellorayo.co.uk/hits-radio/suffolk/news/suffolk-care-provider-warns-people-going-without-suppor-till-crisis-point",
+  "tier": 2
  }
 ]

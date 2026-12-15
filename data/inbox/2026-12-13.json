@@ -5473,7 +5473,7 @@
   "inbox_id": "inb-2026-12-13-9016a30f",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -5490,7 +5490,12 @@
     "United Kingdom"
    ],
    "note": "Home-delivered meals plus wellbeing check for older adults. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-16",
+  "published_to": [
+   "p68"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-cf9ec048",
@@ -6284,7 +6289,7 @@
   "inbox_id": "inb-2026-12-13-8b84c503",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6301,7 +6306,12 @@
     "Australia"
    ],
    "note": "Federal Trade Commission fraud reporting. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-16",
+  "published_to": [
+   "p64"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-02202617",
@@ -6754,7 +6764,7 @@
   "inbox_id": "inb-2026-12-13-4789fe56",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6771,7 +6781,12 @@
     "Canada"
    ],
    "note": "Charity supporting older people. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-16",
+  "published_to": [
+   "p68"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-2a7c89e9",
@@ -7230,7 +7245,7 @@
   "inbox_id": "inb-2026-12-13-691cc766",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -7247,7 +7262,12 @@
     "United States"
    ],
    "note": "24-hour helpline for older people. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-16",
+  "published_to": [
+   "p68"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-a6e2b513",

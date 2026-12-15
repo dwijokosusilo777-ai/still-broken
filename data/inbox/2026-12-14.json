@@ -906,7 +906,7 @@
   "inbox_id": "inb-2026-12-14-c3a7904e",
   "received": "2026-12-14",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -923,7 +923,12 @@
     "Mexico"
    ],
    "note": "Canada's national police service gathering fraud intelligence and helping citizens and businesses report fraud; victims elsewhere often face scattered local reporting with no national picture. Official URL verified live 2026-12-15."
-  }
+  },
+  "published_date": "2026-12-16",
+  "published_to": [
+   "p64"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-14-4f7b89b6",

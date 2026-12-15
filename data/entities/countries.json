@@ -1,5 +1,9 @@
 [
  {
+  "id": "AF",
+  "name": "Afghanistan"
+ },
+ {
   "id": "AU",
   "name": "Australia"
  },
@@ -78,6 +82,10 @@
  {
   "id": "PL",
   "name": "Poland"
+ },
+ {
+  "id": "PT",
+  "name": "Portugal"
  },
  {
   "id": "SG",

@@ -7,12 +7,12 @@
  ],
  "rule": "AI publishes what passes screening, gradually and strictly; no monthly moderation queue. Problems still need a verified news source; rejected entries keep their written reason; nothing is lost.",
  "counts": {
-  "screened": 273,
-  "published": 46,
+  "screened": 297,
+  "published": 131,
   "rejected": 2
  },
- "total_received": 321,
+ "total_received": 430,
  "by_source": {
-  "daily-catalogue": 321
+  "daily-catalogue": 430
  }
 }

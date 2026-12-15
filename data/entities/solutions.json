@@ -519,5 +519,95 @@
   "handler": "private",
   "status": "proposed",
   "by": "Daily catalogue 2026-12-15, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p59-00",
+  "problem": "prb-ke-water-and-power-water-supply-001",
+  "problem_alias": "p59",
+  "text": "A neighbourhood water board showing each estate's rationing window, reported dry taps, and nearby verified vendor prices per 20 litres so families can plan storage and spending.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-16, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p60-00",
+  "problem": "prb-af-water-and-power-drinking-water-001",
+  "problem_alias": "p60",
+  "text": "A community water-point map with working-pump status, queue reports, tanker price ranges and basic safety notes, updated by neighbourhood volunteers.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-16, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p61-00",
+  "problem": "prb-pk-food-and-prices-food-access-001",
+  "problem_alias": "p61",
+  "text": "A district food-access board listing verified aid distributions, staple prices at nearby markets, and seasonal work openings in plain local language.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-16, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p62-00",
+  "problem": "prb-gb-health-hospital-queues-001",
+  "problem_alias": "p62",
+  "text": "A live care-options page showing reported A&E waits, nearest minor injury and out-of-hours services, and what each can treat, so people choose the right door first.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-16, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p63-00",
+  "problem": "prb-us-food-and-prices-market-prices-001",
+  "problem_alias": "p63",
+  "text": "A grocery price-watch that flags the fastest-rising staples each week and suggests cheaper seasonal substitutes with local store price ranges.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-16, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p64-00",
+  "problem": "prb-ca-safety-scams-001",
+  "problem_alias": "p64",
+  "text": "A family scam-check card and phone line: pause, hang up, call the number on the card, and alert a named family contact before any card or code is shared.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-16, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p65-00",
+  "problem": "prb-pt-weather-flooding-001",
+  "problem_alias": "p65",
+  "text": "An island flood board with resident-reported flooded streets, open shelters, road closures and a help-request list for vulnerable neighbours, verified by civil protection.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-16, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p66-00",
+  "problem": "prb-ng-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p66",
+  "text": "A refill price board by neighbourhood showing per-kilogramme price, last-checked date and whether the outlet weighs the cylinder in front of the customer.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-16, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p67-00",
+  "problem": "prb-th-safety-street-lighting-001",
+  "problem_alias": "p67",
+  "text": "A dark-crossing register mapping broken lights at crossings, report dates, responsible authority and repair status, escalated publicly when deadlines pass.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-16, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p68-00",
+  "problem": "prb-gb-health-elderly-care-001",
+  "problem_alias": "p68",
+  "text": "A local care-navigation service showing assessment wait times, vetted home-care prices, respite options and benefits checks in one plain-language place.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-16, modelled on services catalogued the same day"
  }
 ]

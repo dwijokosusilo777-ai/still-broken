@@ -462,5 +462,85 @@
   "gap": "No dependable published timetable or capacity guarantee, so commuters must board overcrowded buses or miss school and clinic trips.",
   "customer": "Samimale and Guardmore commuters; the Hatton bus depot.",
   "monetisation": "Depot or provincial fee; passenger board stays free."
+ },
+ {
+  "id": "opp-p59",
+  "problem": "prb-ke-water-and-power-water-supply-001",
+  "problem_alias": "p59",
+  "gap": "Households cannot easily see their exact supply window, likely jerrycan prices nearby, or whether a dry tap is rationing or a local fault.",
+  "customer": "Nairobi households planning storage; the water utility publishing windows.",
+  "monetisation": "Utility contract for the board; household view stays free."
+ },
+ {
+  "id": "opp-p60",
+  "problem": "prb-af-water-and-power-drinking-water-001",
+  "problem_alias": "p60",
+  "gap": "Families have no trusted daily guide to which pumps still work, queue lengths, tanker prices, or which sources are safe to drink.",
+  "customer": "Kabul families queuing for water; aid groups maintaining pumps.",
+  "monetisation": "Aid-agency contract per district; family map stays free."
+ },
+ {
+  "id": "opp-p61",
+  "problem": "prb-pk-food-and-prices-food-access-001",
+  "problem_alias": "p61",
+  "gap": "Families cannot easily find where food assistance, subsidised staples or local work is actually available in their district this week.",
+  "customer": "Rural Pakistani families; district aid and market offices.",
+  "monetisation": "Agency/NGO contract; family board stays free."
+ },
+ {
+  "id": "opp-p62",
+  "problem": "prb-gb-health-hospital-queues-001",
+  "problem_alias": "p62",
+  "gap": "Patients cannot see current waits by hospital or know whether a minor injury unit or out-of-hours service could treat them sooner.",
+  "customer": "Scottish patients choosing where to go; health boards publishing waits.",
+  "monetisation": "Health-board contract; patient page stays free."
+ },
+ {
+  "id": "opp-p63",
+  "problem": "prb-us-food-and-prices-market-prices-001",
+  "problem_alias": "p63",
+  "gap": "Shoppers cannot quickly see which fresh items spiked, what a fair substitute costs nearby, or when prices are likely to ease.",
+  "customer": "US households on tight grocery budgets; local stores listing prices.",
+  "monetisation": "Household subscription for alerts; weekly list stays free."
+ },
+ {
+  "id": "opp-p64",
+  "problem": "prb-ca-safety-scams-001",
+  "problem_alias": "p64",
+  "gap": "Older adults and their families have no simple, shared checklist at the moment of the call to verify the caller before sharing details or handing over a card.",
+  "customer": "Older adults and their families; banks and police prevention teams.",
+  "monetisation": "Bank/police prevention sponsorship; card stays free."
+ },
+ {
+  "id": "opp-p65",
+  "problem": "prb-pt-weather-flooding-001",
+  "problem_alias": "p65",
+  "gap": "Residents lack one plain, street-level feed for flooded roads, evacuation points and help for bedridden neighbours when warnings understate the rain.",
+  "customer": "São Miguel residents; civil protection and island councils.",
+  "monetisation": "Civil-protection contract; resident board stays free."
+ },
+ {
+  "id": "opp-p66",
+  "problem": "prb-ng-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p66",
+  "gap": "Households cannot compare today's per-kilogramme refill price and full-weight guarantee across nearby outlets before travelling with an empty cylinder.",
+  "customer": "Nigerian households refilling cylinders; outlets wanting footfall.",
+  "monetisation": "Outlet listing fee; household price board stays free."
+ },
+ {
+  "id": "opp-p67",
+  "problem": "prb-th-safety-street-lighting-001",
+  "problem_alias": "p67",
+  "gap": "There is no public repair record showing who owns the lights, when they were reported, or a deadline to fix a known dark crossing.",
+  "customer": "Samut Prakan pedestrians and students; the road authority.",
+  "monetisation": "Road-authority contract; public register stays free."
+ },
+ {
+  "id": "opp-p68",
+  "problem": "prb-gb-health-elderly-care-001",
+  "problem_alias": "p68",
+  "gap": "Families cannot easily see assessment queues, realistic care costs, or affordable interim help before a crisis forces hospital admission.",
+  "customer": "Suffolk families arranging home care; councils and care providers.",
+  "monetisation": "Provider listing fee plus council contract; family view stays free."
  }
 ]
