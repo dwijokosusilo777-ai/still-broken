@@ -335,7 +335,7 @@ function render(){
  const mappedCount=DATA.filter(p=>existingList(p).length).length;
  const countEl=$('#count');
  const solvedCount=DATA.filter(p=>labelOf(p)==='Solved').length;
- countEl.dataset.baseSummary='Everyday problems around the world · verified news where available · solved only when nationwide and proven · partially solved where a service is mapped · open gaps where none is yet';
+ countEl.dataset.baseSummary='Everyday problems, challenged to AI · verified news where available · solved only when nationwide and proven · partially solved where a service is mapped · open gaps where none is yet · can AI solve it?';
  countEl.dataset.voteSummary=voteTotals.total+' voters across the board ('+voteTotals.agree+' agree · '+voteTotals.disagree+' disagree)';
  countEl.textContent=countEl.dataset.baseSummary+' · '+countEl.dataset.voteSummary;
  $('#empty').style.display=list.length?'none':'block';

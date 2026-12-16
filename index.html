@@ -1,19 +1,19 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>StillProblem — Everyday Problems Atlas</title><meta name="description" content="Everyday problems around the world, one open globe. Solved only when nationwide + proven. Verified news only.">
+<title>StillProblem — Can AI Solve It?</title><meta name="description" content="Real everyday problems, verified by news, each challenged to AI: how AI could solve it, the data it needs, and its honest limits. It's my problem, then submit yours.">
 <link rel="canonical" href="https://stillproblem.my.id/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="StillProblem">
-<meta property="og:title" content="StillProblem — Everyday Problems Atlas">
-<meta property="og:description" content="Everyday problems around the world, one open globe. Solved only when nationwide + proven. Verified news only.">
+<meta property="og:title" content="StillProblem — Can AI Solve It?">
+<meta property="og:description" content="Real everyday problems, verified by news, each challenged to AI: how AI could solve it, the data it needs, and its honest limits. It's my problem, then submit yours.">
 <meta property="og:url" content="https://stillproblem.my.id/">
 <meta property="og:image" content="https://stillproblem.my.id/assets/stillproblem-share-globe.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="StillProblem globe atlas — everyday problems from around the world on one turning globe">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="StillProblem — Everyday Problems Atlas">
-<meta name="twitter:description" content="Everyday problems around the world, one open globe. Solved only when nationwide + proven. Verified news only.">
+<meta property="og:image:alt" content="StillProblem — everyday problems challenged to AI on one turning globe">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="StillProblem — Can AI Solve It?">
+<meta name="twitter:description" content="Real everyday problems, verified by news, each challenged to AI: how AI could solve it, the data it needs, and its honest limits. It's my problem, then submit yours.">
 <meta name="twitter:image" content="https://stillproblem.my.id/assets/stillproblem-share-globe.png">
-<meta name="twitter:image:alt" content="StillProblem globe atlas — everyday problems from around the world on one turning globe">
+<meta name="twitter:image:alt" content="StillProblem — everyday problems challenged to AI on one turning globe">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"StillProblem — Everyday Problems Atlas","url":"https://stillproblem.my.id/","description":"Everyday problems worldwide, mapped to text solutions and open gaps. Verified news only.","license":"https://opensource.org/licenses/MIT"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"StillProblem — Can AI Solve It?","url":"https://stillproblem.my.id/","description":"Real everyday problems, verified by news, each challenged to AI: how AI could solve it, the data it needs, and its honest limits. It's my problem, then submit yours.","license":"https://opensource.org/licenses/MIT"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/globe.css"><link rel="stylesheet" href="assets/share.css"><style>
 .report-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin-top:12px}
@@ -27,7 +27,7 @@
 <div class="globe-pill" id="globe-toggle" role="group" aria-label="Filter problems"><button type="button" class="on" data-f="all">All problems</button><button type="button" data-f="has">Partially solved</button><button type="button" data-f="open">Open gap</button></div>
 <div class="globe-pill" id="globe-tools"><button type="button" id="globe-search-btn">Search</button><button type="button" id="globe-filter-btn">Filters</button></div>
 <div id="globe-searchbox"><input id="globe-q" type="search" placeholder="Search a country or problem…" aria-label="Search a country or problem"></div>
-<p id="globe-intro"><button type="button" class="intro-summary" aria-expanded="false">Everyday problems from around the world <span class="intro-chevron" aria-hidden="true">▾</span></button><span class="intro-more">: <b>partially solved</b> where a service is mapped, <b>open gap</b> where none is yet. Tap a glowing country, vote, or submit yours.</span><span class="globe-cta"><a href="#noticeboard">Vote ↓</a><a href="#report">Submit yours ↓</a><a href="opportunities/">Open gaps →</a><a href="digital/">Digital world →</a></span></p>
+<p id="globe-intro"><button type="button" class="intro-summary" aria-expanded="false">Everyday problems, challenged to AI <span class="intro-chevron" aria-hidden="true">▾</span></button><span class="intro-more">: <b>partially solved</b> where a service is mapped, <b>open gap</b> where none is yet. Every problem asks <b>can AI solve this — and where does AI stop?</b> Tap a glowing country, vote, or submit yours.</span><span class="globe-cta"><a href="#noticeboard">Vote ↓</a><a href="#report">Submit yours ↓</a><a href="opportunities/">Open gaps →</a><a href="digital/">Digital world →</a></span></p>
 <div class="globe-pill" id="globe-legend" title="Solved = nationwide + proven results. Partially solved = service exists, not yet nationwide/proven. Open gap = no service mapped yet."><span class="sw green"></span> solved <span class="sw yellow"></span> partially solved <span class="sw amber"></span> open gap</div>
 <div id="globe-hint">Drag to rotate · Tap a country</div>
 <div class="globe-pill" id="globe-corner"><button type="button" id="globe-pause" title="Pause rotation" aria-label="Pause rotation">Ⅱ</button><button type="button" id="globe-full" title="Fullscreen" aria-label="Fullscreen">⛶</button></div>
@@ -37,19 +37,19 @@
 <p id="globe-fallback">The globe could not load its data. <a href="#noticeboard">Open the board ↓</a></p>
 </section>
 <div class="wrap" id="noticeboard">
-<div class="topbar"><span>Vol. 1 · Pilot edition</span><span>Everyday problems, worldwide</span><span>Open source · MIT</span></div>
-<header class="mast"><div class="kicker">The everyday problems atlas</div><h1>Still<span class="red">Problem</span></h1>
-<p class="standfirst">Not billion-dollar problems — the daily ones: waste, transport, queues, water, groceries. <strong>Citizens</strong> pin them; <strong>business, government and community</strong> propose text fixes. No fix yet? That is an open opportunity.</p>
-<div class="stamps"><span class="stamp">Open source</span><span class="stamp teal">Everyday problems worldwide</span><span class="stamp blue">Solutions proposed by people</span><span class="stamp">Partially solved · Open gaps · Solved only when proven</span></div></header>
+<div class="topbar"><span>Vol. 1 · Pilot edition</span><span>Everyday problems, challenged to AI</span><span>Open source · MIT</span></div>
+<header class="mast"><div class="kicker">The AI challenge board · everyday problems</div><h1>Still<span class="red">Problem</span></h1>
+<p class="standfirst">Not billion-dollar problems — the daily ones: waste, transport, queues, water, groceries. <strong>Citizens</strong> pin them, verified by news; then each problem is <strong>challenged to AI</strong> — how AI could solve it, the data it needs, and where AI honestly stops. No fix yet? That is an open opportunity.</p>
+<div class="stamps"><span class="stamp">Open source</span><span class="stamp teal">Everyday problems worldwide</span><span class="stamp blue">Challenging AI, honestly</span><span class="stamp">Partially solved · Open gaps · Solved only when proven</span></div></header>
 <nav class="graph-nav"><a href="#globe-home">Globe</a><a href="digital/">Digital</a><a class="on" href="#noticeboard">Board</a><a href="graf.html">Graph</a><a href="opportunities/">Open gaps</a><a href="about.html">About</a></nav>
 <div class="cta-trio">
 <a href="#board"><b>Vote</b><span>“I feel this too” — or not</span></a>
 <a href="#report"><b>Submit yours</b><span>It's my problem, then submit yours</span></a>
-<a href="#globe-home"><b>See the globe</b><span>Spin the atlas of everyday problems</span></a>
+<a href="opportunities/"><b>Can AI solve it?</b><span>Read the AI challenge on each open gap</span></a>
 </div>
 <section class="notice intro-video"><h2>New here? Watch 40 seconds</h2>
 <video controls playsinline preload="none" poster="assets/stillproblem-intro-poster.jpg" src="assets/stillproblem-intro.mp4" style="width:100%;max-width:560px;aspect-ratio:1;border-radius:16px;background:#000;display:block"></video>
-<p>Tap a country, read the label, vote, spot the open gap — or submit yours.</p></section>
+<p>Tap a country, read the label, vote, spot the open gap — then ask: can AI solve it?</p></section>
 <div class="rule"></div>
 <div class="filter-dock" id="filter-dock"><button type="button" class="filter-toggle" id="board-filter-toggle" aria-expanded="false" aria-controls="board-filters"><span>Filters</span><span class="filter-active" id="filter-active" hidden></span><span class="filter-chevron" aria-hidden="true">▾</span></button>
 <section class="controls" id="board-filters" aria-label="Board filters" hidden><div class="controls-head"><strong>Filter the board</strong><button type="button" class="filter-close" id="board-filter-close">Close ×</button></div>
@@ -64,6 +64,8 @@
 <section class="notice" id="rules"><h2>Verified news only</h2>
 <p>We state only what <strong>verified news</strong> reported — <em>according to [outlet], [date]</em> — with a checkable link. No accusations of our own; nobody is named at fault unless the news named them. A complaint with no news source cannot be pinned. Older pilot entries without one are marked <strong>“Not yet news-verified.”</strong></p>
 <p><strong>Which media pass?</strong> A real newsroom: legal entity, named reporter and editor, date, corrections / right of reply. <strong>Tier 1</strong> (Reuters, AP, AFP, BBC, national papers with editorial standards) passes directly; <strong>Tier 2</strong> local newsrooms pass, labelled as-is. Blogs, social media and copy-paste do not. No campaigning, no party or candidate names. Anyone mentioned may reply on the same notice.</p></section>
+<section class="notice" id="ai-challenge"><h2>The AI challenge</h2>
+<p>Every problem carries one question: <strong>how could AI solve this?</strong> The panel names AI's role, the data it needs, its honest limits, and a readiness label — <strong>Ready now</strong>, <strong>Ready with official data</strong>, or <strong>Not yet</strong>. It is our assessment, never a promise that AI will succeed. Where AI stops, people, services and government still have to do the work.</p></section>
 <section class="notice" id="stay-small"><h2>Small on purpose</h2>
 <p><strong>Country is the main filter</strong> — city and area go inside each problem. <strong>No moderation queue:</strong> submissions are screened strictly (live official link, no duplicates, official country/category lists, verified news for problems) and the AI publishes what passes, gradually. Rejected entries keep their written reason. <strong>Votes are a signal, never proof</strong> of a claim.</p></section>
 <section class="notice" id="existing-services"><h2>How to read the labels</h2>
@@ -71,7 +73,7 @@
 <p>Know a service that already exists? Add its name, official link and who runs it in either form below — same screening, same gradual publishing.</p></section>
 <section class="how">
 <div class="step"><b>1</b><h3>Read &amp; vote</h3><p>Tap <strong>“I feel this too”</strong> or <strong>“I don't feel this.”</strong> Percentages show how widely a problem is felt.</p></div>
-<div class="step"><b>2</b><h3>Propose a fix — text only</h3><p>Plain words, no uploads. Say who should handle it: <strong>Government</strong>, <strong>Private</strong> or <strong>Community</strong>.</p></div>
+<div class="step"><b>2</b><h3>Challenge AI — or propose a fix</h3><p>Read how AI could help and where it stops. Plain words, no uploads. Say who should handle the rest: <strong>Government</strong>, <strong>Private</strong> or <strong>Community</strong>.</p></div>
 <div class="step"><b>3</b><h3>Send it in</h3><p>One tap opens a prefilled form. What passes screening is published gradually; what fails keeps its reason.</p></div>
 </section>
 </details>
@@ -115,5 +117,5 @@
 <h3>Problems by category</h3><div class="seo-links"><a href="/category/documents/">Documents (3)</a><a href="/category/food-and-prices/">Food &amp; Prices (5)</a><a href="/category/health/">Health (8)</a><a href="/category/housing/">Housing (2)</a><a href="/category/money/">Money (3)</a><a href="/category/safety/">Safety (5)</a><a href="/category/school/">School (7)</a><a href="/category/transport/">Transport (10)</a><a href="/category/waste/">Waste (5)</a><a href="/category/water-and-power/">Water &amp; Power (8)</a><a href="/category/weather/">Weather (8)</a><a href="/category/work/">Work (4)</a></div>
 </section>
 <!-- seo-browse:end -->
-<footer><strong>StillProblem — Everyday Problems Atlas.</strong> Honest about evidence; no verified figure, no claim. MIT licence — copy it for your town. <a href="about.html">About</a> · <a href="privacy.html">Privacy</a> · <a href="contact.html">Contact</a></footer>
+<footer><strong>StillProblem — the AI challenge board for everyday problems.</strong> Honest about evidence; no verified figure, no claim. MIT licence — copy it for your town. <a href="about.html">About</a> · <a href="privacy.html">Privacy</a> · <a href="contact.html">Contact</a></footer>
 </div><script src="assets/seo-links.js"></script><script src="assets/vote-popup.js"></script><script src="assets/app.js"></script><script src="assets/share.js"></script><script src="assets/globe.js"></script></body></html>

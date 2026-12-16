@@ -289,11 +289,11 @@ function build(problems) {
   });
   var intro = document.getElementById('globe-intro');
   if (intro) intro.innerHTML = '<button type="button" class="intro-summary" aria-expanded="false">' +
-    'Everyday problems from around the world' +
+    'Everyday problems, challenged to AI' +
     ' <span class="intro-chevron" aria-hidden="true">\u25be</span></button>' +
     '<span class="intro-more">: <b>partially solved</b> where a service is mapped ' +
-    '(not yet nationwide or proven), <b>open gap</b> where none is. Tap a glowing country, vote, or submit yours.</span>' +
-    '<span class="globe-cta"><a href="#noticeboard">Vote \u2193</a><a href="#report">Submit yours \u2193</a><a href="opportunities/">Open gaps \u2192</a></span>';
+    '(not yet nationwide or proven), <b>open gap</b> where none is. Every problem asks <b>can AI solve this — and where does AI stop?</b> Tap a glowing country, vote, or submit yours.</span>' +
+    '<span class="globe-cta"><a href="#noticeboard">Vote \u2193</a><a href="#report">Submit yours \u2193</a><a href="opportunities/">Open gaps \u2192</a><a href="digital/">Digital world \u2192</a></span>';
 }
 /* Phones: the intro card starts folded to one summary line so it never
    covers the globe; tapping the line opens the explanation. Desktop

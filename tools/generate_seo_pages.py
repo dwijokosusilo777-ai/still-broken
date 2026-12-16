@@ -197,7 +197,7 @@ class Site:
 
     def foot(self, extra_script=""):
         return f"""
-<footer><strong>StillProblem — Everyday Problems Atlas.</strong>
+<footer><strong>StillProblem — the AI challenge board for everyday problems.</strong>
 Everyday problems from around the world, each mapped to the
 services mapped to it — partially solved, or the open gap nobody has filled yet.
 Solved is only claimed with nationwide coverage and proven results.
@@ -396,8 +396,9 @@ Verified news only, with clear attribution. Open source, MIT licence.
         mapped = bool(p.get("existing_solutions"))
         description = clip(
             f"{p['gap']} Who feels it: {p['who']}. "
-            + (f"Labelled {label_of(p).lower()}: services are mapped on this page."
-               if mapped else "No existing service is mapped yet — an open gap."))
+            + (f"Labelled {label_of(p).lower()}: services are mapped on this page. "
+               if mapped else "No existing service is mapped yet — an open gap. ")
+            + "Can AI solve it? See how AI could help, and its honest limits.")
         related = [self.by_id[r] for r in p.get("related_problems") or []
                    if r in self.by_id and r != p["id"]]
         same_category = [q for q in self.by_category[p["category"]]
@@ -573,7 +574,8 @@ no accusations. Found a verified report? Submit the link.</p>"""
         title = f"{p['title']} — Digital | StillProblem"
         description = clip(
             f"{p['desc']} Labelled {p['label'].lower()} in the StillProblem "
-            f"digital universe. Source: {p['source_label']}.")
+            f"digital universe. Can AI solve it? See how AI could help, "
+            f"and its honest limits. Source: {p['source_label']}.")
         feas = p.get("feasibility") or {}
         feas_p = {"feasibility": {
             "capital": feas.get("capital"), "technical": feas.get("technical"),
@@ -668,8 +670,8 @@ labels on the <a href="/digital/#board">digital board</a>.</p></section>
             description = clip(
                 f"Everyday problems pinned in {name}: partially solved where "
                 f"a service is mapped (not yet nationwide or proven), open "
-                f"gaps where none is yet. Vote, submit a problem, or take "
-                f"a solution.")
+                f"gaps where none is yet. Each problem is challenged to AI: "
+                f"can AI solve it, and where does AI stop?")
             lede = (f"Everyday problems people in {name} keep complaining about, "
                     f"pinned with verified news where available. Some are "
                     f"partially solved — a government, private, or community "
@@ -688,7 +690,7 @@ labels on the <a href="/digital/#board">digital board</a>.</p></section>
                 f"{name} problems around the world: partially solved where "
                 f"a service is mapped (not yet nationwide or proven), open "
                 f"gaps where none is yet. See what one country built that "
-                f"another can copy.")
+                f"another can copy. Each problem is challenged to AI.")
             lede = (f"{name} problems pinned around the world. Some are "
                     f"partially solved — a service is mapped somewhere, not "
                     f"yet nationwide or proven; others are open gaps where "
@@ -753,8 +755,8 @@ labels on the <a href="/digital/#board">digital board</a>.</p></section>
             description = clip(
                 "All everyday problems pinned on StillProblem, from around "
                 "the world, each labelled solved, partially solved, or "
-                "open gap.")
-            lede = "Every problem, one page each: the news, the services, the gap."
+                "open gap, each challenged to AI: can AI solve it?")
+            lede = "Every problem, one page each: the news, the services, the gap — and the AI challenge."
             items = "".join(self.problem_item(p) for p in self.problems)
             listing = f'<div class="seo-list">{items}</div>'
             problems = self.problems
@@ -762,7 +764,8 @@ labels on the <a href="/digital/#board">digital board</a>.</p></section>
             path, title = "/country/", "Everyday problems by country | StillProblem"
             description = clip(
                 "Everyday problems by country, from around the world — what "
-                "is solved or partially solved, and where the open gaps are.")
+                "is solved or partially solved, where the open gaps are, and "
+                "how AI is challenged on each problem.")
             lede = "Pick a country: partially solved, or open gap?"
             listing = '<div class="seo-list">' + "".join(
                 f"""<article class="seo-item"><div class="seo-meta">
@@ -776,7 +779,8 @@ Partially solved where a service is mapped · open gaps where none is yet</div>
             description = clip(
                 "Categories of everyday problems — "
                 f"{', '.join(c.lower() for c in self.categories[:5])} and more — "
-                "partially solved where a service is mapped, open gap where none is.")
+                "partially solved where a service is mapped, open gap where none is — "
+                "each challenged to AI.")
             lede = ("Problems grouped by the part of daily life they break. A "
                     "service mapped in one country is a template another can copy; "
                     "it only counts as solved with nationwide coverage and proven "
@@ -792,7 +796,7 @@ Around the world · partially solved where a service is mapped · open gaps wher
 <p class="seo-crumb"><a href="/">StillProblem</a> › {esc(title.split(' | ')[0])}</p>
 <main>
 <section class="seo-hero">
- <div class="kicker">StillProblem atlas</div>
+ <div class="kicker">StillProblem — the AI challenge board</div>
  <h1>{esc(title.split(' | ')[0])}</h1>
  <p class="seo-lede">{esc(lede)}</p>
  {self.stats_row(problems)}
@@ -810,12 +814,13 @@ Around the world · partially solved where a service is mapped · open gaps wher
 
     def opportunities_page(self):
         path = "/opportunities/"
-        title = "Unsolved everyday problems — open gaps | StillProblem"
+        title = "Unsolved everyday problems — open gaps & AI challenges | StillProblem"
         description = clip(
             "Everyday problems with no existing service mapped yet, from "
             "around the world: the supply gap, who would pay, and "
             "feasibility labels to filter by capital, technical "
-            "difficulty, payer, regulatory risk, and AI readiness.")
+            "difficulty, payer, regulatory risk, and AI readiness. "
+            "Can AI solve them?")
         cards = ""
         for p in self.gaps:
             business = p.get("business_idea") or {}
@@ -949,12 +954,13 @@ Around the world · partially solved where a service is mapped · open gaps wher
 
     def solutions_page(self):
         path = "/solutions/"
-        title = "Partially solved — services mapped, to copy | StillProblem"
+        title = "Partially solved — services mapped, AI challenged | StillProblem"
         links = sum(len(p.get("existing_solutions") or []) for p in self.mapped)
         description = clip(
             "Verified government, private, and community services mapped "
             "to everyday problems, all partially solved — none yet "
-            "nationwide with proven results.")
+            "nationwide with proven results. Each problem is also "
+            "challenged to AI.")
         cards = ""
         for p in self.mapped:
             for x in p.get("existing_solutions") or []:

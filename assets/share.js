@@ -12,10 +12,12 @@
   "use strict";
   var TAGLINE = "It's my problem, then submit yours.";
   var CHALLENGE = "Can AI solve this problem?";
+  var BRAND = "StillProblem — the AI challenge board";
 
   function shareText(title, vote, url, challenge) {
     var parts = [title, challenge || CHALLENGE];
     if (vote) parts.push(vote);
+    parts.push(BRAND);
     parts.push(TAGLINE);
     parts.push(url);
     return parts.join("\n");
@@ -29,7 +31,7 @@
       ["X", "https://twitter.com/intent/tweet?text=" + t],
       ["Facebook", "https://www.facebook.com/sharer/sharer.php?u=" + u],
       ["Telegram", "https://t.me/share/url?url=" + u + "&text=" +
-        encodeURIComponent(title + "\n" + (challenge || CHALLENGE) + (vote ? "\n" + vote : "") + "\n" + TAGLINE)]
+        encodeURIComponent(title + "\n" + (challenge || CHALLENGE) + (vote ? "\n" + vote : "") + "\n" + BRAND + "\n" + TAGLINE)]
     ];
   }
   function esc(s) {
@@ -169,6 +171,8 @@
     /* AI challenge — the curiosity hook */
     var challenge = (card.challenge || CHALLENGE).trim();
     if (challenge) {
+      x.fillStyle = "#c9ced6"; x.font = "600 26px " + mono;
+      x.fillText("THE AI CHALLENGE", M, S - 150 - (wrap(x, challenge, W).slice(0, 3).length + 1) * 50 + 14);
       x.fillStyle = "#f7e7a1"; x.font = "700 40px " + mono;
       var clines = wrap(x, challenge, W).slice(0, 3);
       clines.forEach(function (l, i) {
@@ -181,7 +185,7 @@
       x.fillText(l, M, S - 150 + i * 48);
     });
     x.fillStyle = "#c9ced6"; x.font = "600 30px " + mono;
-    x.fillText("stillproblem.my.id", M, S - 56);
+    x.fillText("stillproblem.my.id · the AI challenge board", M, S - 56);
     return c;
   }
   function slug(s) {

@@ -1,9 +1,12 @@
-# StillProblem — Everyday Problems Atlas
+# StillProblem — Can AI Solve It?
 
 **Live site: https://stillproblem.my.id/** (graph: https://stillproblem.my.id/graf.html)
 
-An open-source community noticeboard that connects everyday problems with
-text-only solutions: waste collection, public transport, queues, water, and the cost of groceries.
+The AI challenge board for everyday problems. An open-source board that
+challenges AI with real, news-verified everyday problems — waste collection,
+public transport, queues, water, the cost of groceries — each asking how AI
+could solve it, what data AI needs, and where AI honestly stops. It's my
+problem, then submit yours.
 
 Not billion-dollar problems. Daily ones. The board has two sides:
 **citizens** pin the problems they keep complaining about, and
