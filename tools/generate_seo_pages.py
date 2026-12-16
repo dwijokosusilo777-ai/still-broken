@@ -395,10 +395,9 @@ Verified news only, with clear attribution. Open source, MIT licence.
         title = f"{p['title']} — {place_of(p)} | StillProblem"
         mapped = bool(p.get("existing_solutions"))
         description = clip(
-            f"{p['gap']} Who feels it: {p['who']}. "
-            + (f"Labelled {label_of(p).lower()}: services are mapped on this page. "
-               if mapped else "No existing service is mapped yet — an open gap. ")
-            + "Can AI solve it? See how AI could help, and its honest limits.")
+            f"Can AI solve it? {p['gap']} Who feels it: {p['who']}. "
+            + (f"Labelled {label_of(p).lower()}: services are mapped on this page."
+               if mapped else "No existing service is mapped yet — an open gap."))
         related = [self.by_id[r] for r in p.get("related_problems") or []
                    if r in self.by_id and r != p["id"]]
         same_category = [q for q in self.by_category[p["category"]]
@@ -573,9 +572,9 @@ no accusations. Found a verified report? Submit the link.</p>"""
         path = f"/digital/problem/{p['slug']}/"
         title = f"{p['title']} — Digital | StillProblem"
         description = clip(
-            f"{p['desc']} Labelled {p['label'].lower()} in the StillProblem "
-            f"digital universe. Can AI solve it? See how AI could help, "
-            f"and its honest limits. Source: {p['source_label']}.")
+            f"Can AI solve it? {p['desc']} Labelled {p['label'].lower()} "
+            f"in the StillProblem digital universe. "
+            f"Source: {p['source_label']}.")
         feas = p.get("feasibility") or {}
         feas_p = {"feasibility": {
             "capital": feas.get("capital"), "technical": feas.get("technical"),
