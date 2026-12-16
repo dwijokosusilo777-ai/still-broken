@@ -4944,7 +4944,7 @@
   "inbox_id": "inb-2026-12-13-7197a107",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -4961,7 +4961,12 @@
     "Vietnam"
    ],
    "note": "Manila electricity distributor with maintenance schedules. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-17",
+  "published_to": [
+   "p71"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-73764adb",

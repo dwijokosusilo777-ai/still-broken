@@ -436,7 +436,7 @@
   "inbox_id": "inb-2026-12-14-7a0ec7fd",
   "received": "2026-12-14",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -453,7 +453,12 @@
     "Greece"
    ],
    "note": "Municipal network of over 500 climate shelters in libraries, community centres, museums and shaded parks, mapped so most residents are within a ten-minute walk; most hot cities have no organised public cool-space network. Official URL verified live 2026-12-15."
-  }
+  },
+  "published_date": "2026-12-17",
+  "published_to": [
+   "p70"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-14-72f2db85",
@@ -883,7 +888,7 @@
   "inbox_id": "inb-2026-12-14-7c2d87fc",
   "received": "2026-12-14",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -900,7 +905,12 @@
     "Malaysia"
    ],
    "note": "Australian government scam reporting form feeding the National Anti-Scam Centre to disrupt scam sites, calls and ads; many countries have no single national scam intelligence intake. Official URL verified live 2026-12-15."
-  }
+  },
+  "published_date": "2026-12-17",
+  "published_to": [
+   "p74"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-14-c3a7904e",

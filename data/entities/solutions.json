@@ -609,5 +609,95 @@
   "handler": "private",
   "status": "proposed",
   "by": "Daily catalogue 2026-12-16, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p69-00",
+  "problem": "prb-zw-water-and-power-water-supply-001",
+  "problem_alias": "p69",
+  "text": "A suburb-level water-return tracker: residents report 'water back / still dry' by suburb, mapped against the shedding schedule, with tanker locations and borehole queues added by community reporters.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-17, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p70-00",
+  "problem": "prb-es-weather-heat-001",
+  "problem_alias": "p70",
+  "text": "A same-day cool-place finder: libraries, civic centres and other public refuges with opening hours, distance and whether entry is free, pushed out on heatwave days.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-17, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p71-00",
+  "problem": "prb-ph-water-and-power-power-cuts-001",
+  "problem_alias": "p71",
+  "text": "A plain-language alert translator: each grid alert turned into 'what this means for your town tonight', with past alerts scored against whether cuts actually happened.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-17, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p72-00",
+  "problem": "prb-ie-school-school-fees-001",
+  "problem_alias": "p72",
+  "text": "A per-school true-cost sheet: parents anonymously report each item their school charges, building a full-year cost per school before enrolment or term starts.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-17, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p73-00",
+  "problem": "prb-gb-health-medicine-stock-001",
+  "problem_alias": "p73",
+  "text": "A shortage checker for patients: enter the medicine, see if it is under an official supply notification, what the pharmacist is allowed to do, and which nearby pharmacies report stock.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-17, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p74-00",
+  "problem": "prb-my-safety-scams-001",
+  "problem_alias": "p74",
+  "text": "A first-hour scam checklist and case tracker: the exact call order, details to have ready, and a plain status view from report to blocked, seized or returned.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-17, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p75-00",
+  "problem": "prb-in-transport-parking-001",
+  "problem_alias": "p75",
+  "text": "A parking charge checker: pick the site and vehicle type, see today's official hourly rate, the electric-vehicle rebate, and what a receipt should show.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-17, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p76-00",
+  "problem": "prb-kh-work-wages-and-hours-001",
+  "problem_alias": "p76",
+  "text": "A pay-packet checker in Khmer: enter attendance, seniority and overtime, see the itemised amount that should appear, and save a record month by month.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-17, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p77-00",
+  "problem": "prb-lk-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p77",
+  "text": "A refill price checker by district and cylinder size, showing the current price, the last change date, and a simple 'report a different price' button.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-17, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p78-00",
+  "problem": "prb-ke-safety-street-lighting-001",
+  "problem_alias": "p78",
+  "text": "A dark-street tracker: residents report unlit stretches with photos, each report shows the responsible office, days dark, and any official repair date, escalating automatically as days pass.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-17, modelled on services catalogued the same day"
  }
 ]

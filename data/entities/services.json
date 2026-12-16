@@ -44,6 +44,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-city-of-sydney-recycle-household-items",
+  "name": "City of Sydney — Recycle household items",
+  "url": "https://www.cityofsydney.nsw.gov.au/waste-recycling-services/recycle-household-items",
+  "handler": "government",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "The City of Sydney explains what belongs in its yellow-lid recycling and green-lid bins and points residents to item searches and drop-off options; similar which-bin confusion is common in the United Kingdom and New Zealand where rules differ by council.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-pihps-nasional-bank-indonesia",
   "name": "PIHPS Nasional — Bank Indonesia",
   "url": "https://www.bi.go.id/hargapangan",
@@ -85,6 +96,50 @@
   "coverage_note": "Global",
   "note": "Crowdsourced cost-of-living database publishing market food prices by city and country, including rice and other staples, so shoppers can check a fair price.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-jaki-jakarta-kini-harga-pangan",
+  "name": "JAKI (Jakarta Kini) — Harga Pangan",
+  "url": "https://jaki.jakarta.go.id/",
+  "handler": "government",
+  "home_country": "ID",
+  "coverage_note": "Indonesia",
+  "note": "Jakarta provincial government super-app whose Harga Pangan feature lets residents check essential food commodity prices at markets across the capital; shoppers in the Philippines and Malaysia still lack a similarly clear daily fair-price reference.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-usda-my-market-news",
+  "name": "USDA My Market News",
+  "url": "https://mymarketnews.ams.usda.gov/",
+  "handler": "government",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "United States Department of Agriculture Market News service publishing free market information on hundreds of agricultural commodities to improve price transparency; shoppers in Indonesia and Mexico still cannot easily see why produce prices jump week to week.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-fao-food-price-monitoring-and-analysis-fpma",
+  "name": "FAO Food Price Monitoring and Analysis (FPMA)",
+  "url": "https://www.fao.org/prices/home/food-price-monitoring---analysis-(fpma)/",
+  "handler": "government",
+  "home_country": null,
+  "coverage_note": "Global",
+  "note": "FAO GIEWS tool giving quick access to up-to-date consumer food price data in over 90 countries plus about 90 international price series; households in Indonesia and the United States still need a clear daily fair price for staples like rice and chillies.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-pakistan-bureau-of-statistics-sensitive-price-indicator",
+  "name": "Pakistan Bureau of Statistics — Sensitive Price Indicator",
+  "url": "https://www.pbs.gov.pk",
+  "handler": "government",
+  "home_country": "PK",
+  "coverage_note": "Pakistan",
+  "note": "Pakistan's national statistics office publishes a weekly Sensitive Price Indicator tracking essential items, most recently for the week ended 10 December 2026; shoppers in Indonesia and the United States still lack an equally visible weekly staple-price check.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -154,6 +209,61 @@
   "status": "proven"
  },
  {
+  "id": "svc-jaki-public-transport-feature",
+  "name": "JAKI Public Transport feature",
+  "url": "https://smartcity.jakarta.go.id/en/blog/jaklingko-jaki-cek-jadwal-tj-mrt-lrt-jakarta/",
+  "handler": "government",
+  "home_country": "ID",
+  "coverage_note": "Indonesia",
+  "note": "Jakarta's JAKI app feature shows routes, fares, schedules and estimated bus arrivals for MRT, LRT and Transjakarta in one place, a single check that riders in Germany and Sri Lanka still often have to piece together operator by operator.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-hvv-line-timetable",
+  "name": "hvv line timetable",
+  "url": "https://www.hvv.de/en/timetables/line-timetable",
+  "handler": "government",
+  "home_country": "DE",
+  "coverage_note": "Germany",
+  "note": "Hamburg's hvv site lets riders search a line for its route, stops and timetable and plan connections across the city network, the kind of one-stop departure check that is patchier for many riders in Indonesia and Sri Lanka.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-sri-lanka-railways",
+  "name": "Sri Lanka Railways",
+  "url": "https://railway.gov.lk/web/index.php?option=com_content&view=article&id=573%3A-railway-time-table-revision&Itemid=211&lang=en",
+  "handler": "government",
+  "home_country": "LK",
+  "coverage_note": "Sri Lanka",
+  "note": "Sri Lanka Railways publishes timetable revisions and links to its train schedule and seat reservation services, giving crowded-bus riders a rail alternative to check, while comparable official timetable pages remain hard to find for many routes in Indonesia and Germany.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-smrt-service-announcements",
+  "name": "SMRT service announcements",
+  "url": "https://www.smrt.com.sg/news-publications/newsroom/service-announcements/",
+  "handler": "private",
+  "home_country": "SG",
+  "coverage_note": "Singapore",
+  "note": "Singapore operator SMRT posts dated service announcements for last bus and train timings, diversions and added stops, the advance warning of changed times that riders in Indonesia, Germany and Sri Lanka often only discover at the stop.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-irish-rail-train-timetables-by-station",
+  "name": "Irish Rail train timetables by station",
+  "url": "https://www.irishrail.ie/en-ie/train-timetables/timetables-by-station",
+  "handler": "government",
+  "home_country": "IE",
+  "coverage_note": "Ireland",
+  "note": "Irish Rail lists timetables station by station and points riders to its journey planner and app for the latest times, a station-first check that remains inconsistent for many travellers in Germany and Indonesia.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-yo-waste",
   "name": "Yo-Waste",
   "url": "https://yowasteapp.com/",
@@ -162,6 +272,28 @@
   "coverage_note": "Uganda",
   "note": "Kampala app to book weekly, monthly or one-time garbage pickup from home, schedule it and pay invoices, working with partner waste collectors. On-demand booked pickup is a thinner supply where collection is irregular in the gap countries.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-nairobi-city-county-green-nairobi-solid-waste-services",
+  "name": "Nairobi City County Green Nairobi solid waste services",
+  "url": "https://nairobi.go.ke/services",
+  "handler": "government",
+  "home_country": "KE",
+  "coverage_note": "Kenya",
+  "note": "Nairobi City County lists Green Nairobi and solid waste management among its county services, giving residents an official place to start when garbage is not collected; missed collections with no clear contact are also a problem in Uganda and Tanzania.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-kampala-capital-city-authority-waste-management",
+  "name": "Kampala Capital City Authority — Waste Management",
+  "url": "https://www.kcca.go.ug/waste-management",
+  "handler": "government",
+  "home_country": "UG",
+  "coverage_note": "Uganda",
+  "note": "Kampala's city authority describes solid waste collection as a core service delivered with contracted private collectors; residents in Kenya and Rwanda likewise often cannot tell when a truck will actually come.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -206,6 +338,17 @@
   "coverage_note": "Ghana",
   "note": "Builds community safe-water enterprises and piped connections to households, schools and clinics in Ghana, with local operators and digital payments. Community-run treated-water stations are thinner in the gap countries.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-local-water-utilities-administration-lwua-philippines",
+  "name": "Local Water Utilities Administration (LWUA) Philippines",
+  "url": "https://open.gov.ph/lwua",
+  "handler": "government",
+  "home_country": "PH",
+  "coverage_note": "Philippines",
+  "note": "LWUA is the Philippine government corporation that promotes and oversees water supply systems and local water districts outside Metro Manila, with a finder for the nearest district; households in Indonesia and Vietnam face the same uncertainty about who guarantees their drinking water.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -275,6 +418,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-city-of-cape-town-load-shedding-schedules",
+  "name": "City of Cape Town — Load-shedding schedules",
+  "url": "https://www.capetown.gov.za/work-and-business/commercial-utility-services/commercial-electricity-services/load-shedding-and-outages/",
+  "handler": "government",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "Cape Town publishes load-shedding stages, area maps and schedules, and tells residents how to report an outage that is not scheduled; households in Nigeria and Zambia often cannot tell a planned cut from a fault.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-m-paspor-ditjen-imigrasi",
   "name": "M-Paspor (Ditjen Imigrasi)",
   "url": "https://kediri.imigrasi.go.id/m-paspor/",
@@ -319,6 +473,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-signal-samsat-digital-nasional",
+  "name": "SIGNAL Samsat Digital Nasional",
+  "url": "https://samsatdigital.id/tutorial.php",
+  "handler": "government",
+  "home_country": "ID",
+  "coverage_note": "Indonesia",
+  "note": "Indonesia's SIGNAL app handles annual vehicle registration validation and vehicle tax payment digitally, a counter-free model still missing for many routine document queues in Nigeria and the Philippines.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-nigeria-immigration-service-passport-portal",
+  "name": "Nigeria Immigration Service passport portal",
+  "url": "https://passport.immigration.gov.ng/",
+  "handler": "government",
+  "home_country": "NG",
+  "coverage_note": "Nigeria",
+  "note": "Nigeria's official passport portal lets citizens apply, renew, book appointments, check centre availability and track application status in one place, while applicants in Indonesia and Ghana still face opaque queues for similar documents.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-jabatan-pendaftaran-negara-malaysia",
+  "name": "Jabatan Pendaftaran Negara Malaysia",
+  "url": "https://www.jpn.gov.my/",
+  "handler": "government",
+  "home_country": "MY",
+  "coverage_note": "Malaysia",
+  "note": "Malaysia's National Registration Department portal publishes service information, e-services and office closure notices for identity documents, while queue and closure information is still scattered in Indonesia and Nigeria.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-quintoandar",
   "name": "QuintoAndar",
   "url": "https://www.quintoandar.com.br/alugar/imovel/vila-aurora-sao-paulo-sp-brasil/de-500-a-2000-aluguel",
@@ -349,6 +536,72 @@
   "coverage_note": "Brazil",
   "note": "Brazilian property portal with rental listings, price analysis and advertiser contact, helping renters compare real asking prices.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-viva-real",
+  "name": "Viva Real",
+  "url": "https://www.vivareal.com.br",
+  "handler": "private",
+  "home_country": "BR",
+  "coverage_note": "Brazil",
+  "note": "Brazilian property portal listing homes for sale and rent across thousands of cities, letting renters compare advertised prices in one place; renters in Indonesia and Mexico still face listings with unclear or negotiable-only prices.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-imovelweb",
+  "name": "Imovelweb",
+  "url": "https://www.imovelweb.com.br",
+  "handler": "private",
+  "home_country": "BR",
+  "coverage_note": "Brazil",
+  "note": "Brazilian listings site for houses and apartments to buy or rent in cities across the country, with searchable rental offers; the same no-real-price listing problem remains common for renters in Argentina and Peru.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-apartments-com",
+  "name": "Apartments.com",
+  "url": "https://www.apartments.com",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Large United States rental marketplace listing over a million apartments, houses, condos and townhomes with prices by state and city; renters in Brazil and Canada still struggle with listings that hide the real price.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-openrent",
+  "name": "OpenRent",
+  "url": "https://www.openrent.co.uk/faq",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "United Kingdom letting platform connecting tenants directly with landlords, with no tenant admin fees and online referencing, contracts and deposits; renters in Brazil and Ireland still face opaque pricing and extra fees.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-domain",
+  "name": "Domain",
+  "url": "https://www.domain.com.au",
+  "handler": "private",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Australian real estate portal with homes for sale and rent, searchable by suburb and price; renters in Brazil and New Zealand still deal with listings that do not show a clear real price.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-magicbricks",
+  "name": "Magicbricks",
+  "url": "https://www.magicbricks.com",
+  "handler": "private",
+  "home_country": "IN",
+  "coverage_note": "India",
+  "note": "Indian property portal with buy and rent listings across major cities, including rental prices and locality search; renters in Brazil and Pakistan still face listings without a trustworthy stated price.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -407,6 +660,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-portea-medical",
+  "name": "Portea Medical",
+  "url": "https://www.portea.com/about-us/",
+  "handler": "private",
+  "home_country": "IN",
+  "coverage_note": "India",
+  "note": "Portea brings doctors, nurses and elder care into patients' homes across many Indian cities, so families need not gamble on whether a clinic doctor is present. Similar home-visit cover is still thin in Poland and Indonesia, where a wasted trip to a clinic is common.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-lux-med",
+  "name": "LUX MED",
+  "url": "http://www.luxmed.pl",
+  "handler": "private",
+  "home_country": "PL",
+  "coverage_note": "Poland",
+  "note": "LUX MED is a Polish private medical network whose site lists its doctors and specialists, giving patients a bookable alternative when county clinics lose staff. Rural families in India and Romania face the same shrinking local doctor cover with fewer bookable alternatives.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-internetowe-konto-pacjenta-ikp",
+  "name": "Internetowe Konto Pacjenta (IKP)",
+  "url": "https://www.gov.pl/web/gov/skorzystaj-z-internetowego-konta-pacjenta-ikp",
+  "handler": "government",
+  "home_country": "PL",
+  "coverage_note": "Poland",
+  "note": "Poland's government patient account holds e-prescriptions, e-referrals and visit history, and lets people change their primary-care doctor online. Patients in India and Indonesia rarely have one official account to move doctors when a local clinic empties.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-flywire",
   "name": "Flywire",
   "url": "https://www.flywire.com/industries/education/solution/accept-pay",
@@ -437,6 +723,28 @@
   "coverage_note": "Uganda",
   "note": "Ugandan platform for paying school fees by mobile phone without bank queues, with a school system showing payments in real time.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-edupay",
+  "name": "EduPay",
+  "url": "https://edupay.com.ng/",
+  "handler": "private",
+  "home_country": "NG",
+  "coverage_note": "Nigeria",
+  "note": "EduPay gives each Nigerian student a dedicated virtual account so parents pay school fees by bank transfer and get instant receipts, with the school tracking who has paid in real time. Parents in Kenya and Ghana face the same unclear amounts and paper receipts at the school gate.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-megastudy",
+  "name": "Megastudy",
+  "url": "http://www.megastudy.net",
+  "handler": "private",
+  "home_country": "KR",
+  "coverage_note": "South Korea",
+  "note": "Megastudy sells online entrance-exam lectures in South Korea with course prices, discounts and refund offers shown upfront on its site, part of the cram-school economy families must budget for. In Nigeria and Kenya, extra-lesson costs are likewise rising while clear upfront pricing is rare.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -484,6 +792,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-inarisk-bnpb-disaster-risk-map",
+  "name": "InaRISK BNPB disaster risk map",
+  "url": "http://inarisk.bnpb.go.id",
+  "handler": "government",
+  "home_country": "ID",
+  "coverage_note": "Indonesia",
+  "note": "InaRISK is Indonesia's national disaster agency risk portal, mapping hazard levels including flooding with exposed population and facilities; street-level flood risk information is just as hard to find in Malaysia and the Philippines.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-vezeeta-doctors-and-pharmacy",
   "name": "Vezeeta – Doctors & Pharmacy",
   "url": "https://play.google.com/store/apps/details?id=com.ionicframework.vezeetapatientsmobile694843",
@@ -528,6 +847,28 @@
   "status": "proven"
  },
  {
+  "id": "svc-el-ezaby-pharmacy",
+  "name": "El Ezaby Pharmacy",
+  "url": "http://www.elezabypharmacy.com/en/home/",
+  "handler": "private",
+  "home_country": "EG",
+  "coverage_note": "Egypt",
+  "note": "El Ezaby is an Egyptian pharmacy chain that runs central warehousing and logistics to keep branch stock accurate, alongside in-pharmacy clinic services. In Indonesia and Nigeria, patients still often travel branch to branch because stock information is not joined up.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-egyptian-drug-authority",
+  "name": "Egyptian Drug Authority",
+  "url": "https://www.edaegypt.gov.eg/",
+  "handler": "government",
+  "home_country": "EG",
+  "coverage_note": "Egypt",
+  "note": "Egypt's drug regulator publishes official information on registered medicines, which helps patients check a product is legitimate even though it is not a live branch-stock checker. Nigeria and Kenya have the same need for a trusted register when pharmacy shelves and substitutes are unclear.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-clockify",
   "name": "Clockify",
   "url": "https://clockify.me/onpay-time-tracking",
@@ -558,6 +899,39 @@
   "coverage_note": "United Kingdom",
   "note": "Official guidance on checking owed wages, payslips and hours, raising unpaid pay, and tribunal time limits.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-employees-old-age-benefits-institution-pakistan",
+  "name": "Employees' Old-Age Benefits Institution Pakistan",
+  "url": "https://www.eobi.gov.pk",
+  "handler": "government",
+  "home_country": "PK",
+  "coverage_note": "Pakistan",
+  "note": "Pakistan's EOBI records insured employment for old-age, invalidity and survivor pensions, a contribution record workers can point to that is still missing for many in Bangladesh and Nepal.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-punjab-employees-social-security-institution-pakistan",
+  "name": "Punjab Employees Social Security Institution Pakistan",
+  "url": "https://pessi.punjab.gov.pk/",
+  "handler": "government",
+  "home_country": "PK",
+  "coverage_note": "Pakistan",
+  "note": "Punjab's social security institution registers workers for medical care and cash benefits funded through employers, a formal worker record still absent for many low-wage workers in Bangladesh and India.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-workers-welfare-fund-pakistan",
+  "name": "Workers Welfare Fund Pakistan",
+  "url": "https://wwf.gov.pk/Detail/MWI3MjA4MDQtZTI0My00ODM0LWFhNjItZjU4Njc3MDZlODhm",
+  "handler": "government",
+  "home_country": "PK",
+  "coverage_note": "Pakistan",
+  "note": "Pakistan's Workers Welfare Fund explains eligibility and benefits such as housing, education, marriage and death grants for registered industrial workers, support tied to proof of employment that workers in Nepal and Bangladesh often lack.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -594,6 +968,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-0311-locatel-mexico-city",
+  "name": "*0311 Locatel (Mexico City)",
+  "url": "https://311locatel.cdmx.gob.mx",
+  "handler": "government",
+  "home_country": "MX",
+  "coverage_note": "Mexico",
+  "note": "Mexico City's *0311 Locatel is the city contact centre residents use to report urban service problems such as broken streetlights and get them routed to the responsible borough or agency, a single front door that residents in Thailand and the United States often have to hunt for office by office.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-traffy-fondue-bangkok",
+  "name": "Traffy Fondue (Bangkok)",
+  "url": "https://expat.bangkok.go.th/expat/traffy-fondue",
+  "handler": "government",
+  "home_country": "TH",
+  "coverage_note": "Thailand",
+  "note": "Bangkok residents report dark or damaged street lights through Traffy Fondue on LINE or the web with a photo and location, then track the report with the responsible agency, a visible paper trail that dark crossings in Mexico and the United States frequently lack.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-myla311",
+  "name": "MyLA311",
+  "url": "https://myla311.lacity.gov/s/",
+  "handler": "government",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Los Angeles residents submit city service requests through MyLA311, including streetlight repair for damaged or non-operating lights, instead of guessing which bureau owns the pole, the same guesswork residents in Mexico and Thailand face with dark streets.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-pradhan-mantri-ujjwala-yojana",
   "name": "Pradhan Mantri Ujjwala Yojana",
   "url": "https://www.pmuy.gov.in/",
@@ -613,6 +1020,50 @@
   "coverage_note": "Bangladesh",
   "note": "Supplies biodigesters that turn cattle manure into biogas for cooking in rural Bangladesh, with subsidised units and microfinance loans to cut refill dependence.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-bangladesh-energy-regulatory-commission-berc",
+  "name": "Bangladesh Energy Regulatory Commission (BERC)",
+  "url": "https://berc.org.bd/",
+  "handler": "government",
+  "home_country": "BD",
+  "coverage_note": "Bangladesh",
+  "note": "Bangladesh energy regulator that issues orders and notices on fuel and LPG pricing, giving households an official reference for cooking gas costs; households in Nigeria and Pakistan still struggle to know the fair refill price and availability.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-omera-lpg",
+  "name": "Omera LPG",
+  "url": "https://omeralpg.com/",
+  "handler": "private",
+  "home_country": "BD",
+  "coverage_note": "Bangladesh",
+  "note": "Bangladeshi LPG operator supplying households through a nationwide retail distribution network, with bottling plants, a hotline and an online shop; households in Nigeria and Nepal still face uncertain cooking gas refill prices and availability.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-ardova-plc-ardogas",
+  "name": "Ardova Plc (Ardogas)",
+  "url": "https://www.ardovaplc.com/products/",
+  "handler": "private",
+  "home_country": "NG",
+  "coverage_note": "Nigeria",
+  "note": "Nigerian energy company selling Ardogas cooking gas in 6 kg, 12.5 kg and 50 kg cylinders through a network of over 700 retail outlets; households in Bangladesh and Ghana still cannot easily find the cheapest nearby refill.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-paygas",
+  "name": "PayGas",
+  "url": "https://paygas.africa/",
+  "handler": "private",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "South African pay-as-you-go LPG service letting families refill a cylinder from about USD 0.50 with precise metering instead of paying for a full cylinder; households in Nigeria and Bangladesh still face high upfront refill costs.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -682,6 +1133,61 @@
   "status": "proven"
  },
  {
+  "id": "svc-tho-viet",
+  "name": "Thợ Việt",
+  "url": "https://thoviet.com.vn/",
+  "handler": "private",
+  "home_country": "VN",
+  "coverage_note": "Vietnam",
+  "note": "Vietnamese home-repair service for plumbing, electrical and air-conditioning work, with technicians matched by trade, transparent quotes and free survey and quotation; households in Indonesia and Thailand still struggle to find a trustworthy nearby plumber.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-jupviec",
+  "name": "JupViec",
+  "url": "https://jupviec.vn/en",
+  "handler": "private",
+  "home_country": "VN",
+  "coverage_note": "Vietnam",
+  "note": "Vietnamese home-services app operating in ten provinces and cities, booking vetted cleaners plus air-conditioning and appliance technicians rather than plumbers specifically; finding trusted home tradespeople remains a gap in Indonesia and Malaysia.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-recommend-my",
+  "name": "Recommend.my",
+  "url": "https://www.recommend.my",
+  "handler": "private",
+  "home_country": "MY",
+  "coverage_note": "Malaysia",
+  "note": "Malaysian marketplace where users request plumbers, electricians and handymen, receive contact from local pros, and pay online with warranty and insurance protection; households in Vietnam and Indonesia still lack an equally trusted way to hire a nearby plumber.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-sejasa",
+  "name": "Sejasa",
+  "url": "https://www.sejasa.com",
+  "handler": "private",
+  "home_country": "ID",
+  "coverage_note": "Indonesia",
+  "note": "Indonesian home-services platform connecting customers in over 100 cities with verified providers for repairs, handyman work and renovation, with up to three quotes to compare; households in Vietnam and the Philippines still struggle to find a trustworthy plumber nearby.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-bark",
+  "name": "Bark",
+  "url": "https://www.bark.com/en/gb/plumbers/",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "United Kingdom marketplace where users describe a plumbing job, receive free quotes, and compare local plumber profiles and reviews before hiring; households in Vietnam and Ireland still face the same difficulty finding a trustworthy plumber nearby.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-massar-service",
   "name": "Massar Service",
   "url": "https://massarservice.men.gov.ma",
@@ -701,6 +1207,17 @@
   "coverage_note": "France",
   "note": "French government page publishing official school holiday and return dates by zone for 2026-2027 and 2027-2028.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-royal-borough-of-kensington-and-chelsea-school-term-dates",
+  "name": "Royal Borough of Kensington and Chelsea school term dates",
+  "url": "https://www.rbkc.gov.uk/children-and-education/school-admissions/school-term-and-holiday-dates",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "This London council publishes determined school term and holiday dates years ahead, so parents can plan around confirmed closures. Families in Morocco and Egypt still struggle to get one confirmed calendar for exam dates and closures.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -737,6 +1254,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-t-kash-wallet-telkom-kenya",
+  "name": "T-kash Wallet Telkom Kenya",
+  "url": "https://telkom.co.ke/t-kash/t-kash-personal/t-kash-wallet/",
+  "handler": "private",
+  "home_country": "KE",
+  "coverage_note": "Kenya",
+  "note": "Telkom Kenya's T-kash wallet lets customers deposit, send across networks, pay bills and withdraw through authorised agents or ATM codes, giving an alternative when one agent network has no float, a gap also felt in Uganda and Tanzania.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-pesalink-instant-transfers-kenya",
+  "name": "Pesalink instant transfers Kenya",
+  "url": "https://pesalink.co.ke/our-products",
+  "handler": "private",
+  "home_country": "KE",
+  "coverage_note": "Kenya",
+  "note": "Pesalink moves money instantly account-to-account through banking apps and USSD around the clock, reducing dependence on an agent's cash float, which remains a problem in Uganda and Ghana.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-equity-bank-kenya-mobile-banking",
+  "name": "Equity Bank Kenya mobile banking",
+  "url": "https://equitygroupholdings.com/ke",
+  "handler": "private",
+  "home_country": "KE",
+  "coverage_note": "Kenya",
+  "note": "Equity Bank Kenya's digital banking channels give customers a bank-account route alongside mobile money agents, an alternative still limited when agents run out of float in Tanzania and Uganda.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-city-of-cape-town-service-requests-c3-blocked-stormwater-drains",
   "name": "City of Cape Town service requests (C3) — blocked stormwater drains",
   "url": "https://www.capetown.gov.za/city-connect/report/municipal-services-and-maintenance/submit-a-service-request-c3/",
@@ -745,6 +1295,17 @@
   "coverage_note": "South Africa",
   "note": "City service-request system where residents report blocked stormwater drains online, by phone or email and receive a reference number to follow up. Trackable blocked-drain reporting is thinner in the gap countries.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-dhaka-north-city-corporation-dncc",
+  "name": "Dhaka North City Corporation (DNCC)",
+  "url": "http://www.dncc.gov.bd",
+  "handler": "government",
+  "home_country": "BD",
+  "coverage_note": "Bangladesh",
+  "note": "Dhaka North City Corporation is the city authority responsible for civic services in northern Dhaka, including its engineering and waste departments that keep drains and canals working before monsoon rain; blocked drains before the rains are the same problem in India and Pakistan.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -781,6 +1342,28 @@
   "status": "proven"
  },
  {
+  "id": "svc-metropolitano-lima",
+  "name": "Metropolitano (Lima)",
+  "url": "https://www.gob.pe/institucion/atu/noticias/1473892-mtc-atu-informa-sobre-servicios-del-metropolitano-y-corredores-complementarios-que-operaran-toda-la-noche-y-madrugada-por-misa-del-papa",
+  "handler": "government",
+  "home_country": "PE",
+  "coverage_note": "Peru",
+  "note": "Peru's urban transport authority publishes Metropolitano service notices naming terminals, stations and stopping patterns for Lima's bus rapid transit, a clarity about which stop a bus actually serves that riders in Colombia and Indonesia often lack at unsigned stops.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-ttc-next-vehicle-arrival-system",
+  "name": "TTC Next Vehicle Arrival System",
+  "url": "https://pw.ttc.ca/riding-the-ttc/stay-informed",
+  "handler": "government",
+  "home_country": "CA",
+  "coverage_note": "Canada",
+  "note": "Toronto's TTC gives real-time next bus and streetcar arrivals for a specific stop online and by texting the stop number, turning an unmarked stop into a timed one, which riders at unsigned stops in Peru and Indonesia still cannot do.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-mohprompt",
   "name": "MohPrompt (หมอพร้อม)",
   "url": "https://play.google.com/store/apps/details?id=com.mor.promplus&ref=apkbog.com",
@@ -814,6 +1397,28 @@
   "status": "proven"
  },
  {
+  "id": "svc-bumrungrad-international-hospital",
+  "name": "Bumrungrad International Hospital",
+  "url": "https://www.bumrungrad.com/en/centers/diabetes-care-center-treatment-bangkok-thailand",
+  "handler": "private",
+  "home_country": "TH",
+  "coverage_note": "Thailand",
+  "note": "This Bangkok hospital pushes booked appointments and tele-consultation, with round-the-clock contact, so patients can avoid arriving blind into a queue. Public-hospital patients in the United Kingdom and Indonesia still get little live warning of how long they will wait.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-my-planned-care",
+  "name": "My Planned Care",
+  "url": "https://www.myplannedcare.nhs.uk/",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "The NHS My Planned Care site publishes hospital waiting-time information, updated weekly, so patients can compare average waits before choosing where to go. Thailand and Canada lack an equally plain public waiting-time comparison for ordinary patients.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-report-fraud-police",
   "name": "Report Fraud (police)",
   "url": "https://www.reportfraud.police.uk/vishing/",
@@ -844,6 +1449,50 @@
   "coverage_note": "Ireland",
   "note": "Banking and Payments Federation Ireland initiative with scam alerts, advice and a link checker to help consumers spot financial fraud; real-time bank-led scam alerts are less unified in the United Kingdom and Canada.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-fca-protect-yourself-from-scams",
+  "name": "FCA — Protect yourself from scams",
+  "url": "https://www.fca.org.uk/scamsmart",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "The UK Financial Conduct Authority explains scam warning signs, including unexpected calls and pressure to act, and links to its Firm Checker so people can verify who is really contacting them, a check callers impersonating banks in Canada and Indonesia hope victims will skip.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-get-cyber-safe-a-fraudsters-toolbox",
+  "name": "Get Cyber Safe — A fraudster's toolbox",
+  "url": "https://www.getcybersafe.gc.ca/en/resources/fraudsters-toolbox",
+  "handler": "government",
+  "home_country": "CA",
+  "coverage_note": "Canada",
+  "note": "Canada's Get Cyber Safe campaign breaks down spoofing, urgency and impersonation tactics and advises hanging up and calling the organisation's official number, practical caller checks that people targeted in the United Kingdom and Indonesia also need.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-cekrekening-id",
+  "name": "CekRekening.id",
+  "url": "https://cekrekening.id/",
+  "handler": "government",
+  "home_country": "ID",
+  "coverage_note": "Indonesia",
+  "note": "Indonesia's communications ministry runs CekRekening.id so people can check and report bank or e-wallet accounts linked to suspected fraud before transferring money, a pre-transfer account check that scam targets in the United Kingdom and Canada do not have in one official place.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-scameter-cyberdefender",
+  "name": "Scameter (CyberDefender)",
+  "url": "https://cyberdefender.hk/en-us/scameter/",
+  "handler": "government",
+  "home_country": "HK",
+  "coverage_note": "Hong Kong",
+  "note": "Hong Kong Police's Scameter lets the public enter a suspicious phone number, payment account, email or URL and get a colour-coded fraud risk rating, an instant caller check that people in Canada and the United Kingdom are left to improvise.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -888,6 +1537,17 @@
   "coverage_note": "United States",
   "note": "United States interagency extreme-heat hub with heat forecasts, staying-safe guidance including cooling centers, and who is most at risk. A one-stop national heat hub is thinner in the gap countries.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-nsw-ambulance-heatwave-warnings",
+  "name": "NSW Ambulance — Heatwave Warnings",
+  "url": "https://www.ambulance.nsw.gov.au/in-the-community/warnings",
+  "handler": "government",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "NSW Ambulance publishes current heatwave warning levels by weather district with actions to take, including seeking cool places and checking on vulnerable people; heat-exposed households in India and the United States face the same search for a cool refuge.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -968,6 +1628,61 @@
   "status": "proven"
  },
  {
+  "id": "svc-ontario-find-and-pay-for-child-care",
+  "name": "Ontario Find and Pay for Child Care",
+  "url": "https://www.ontario.ca/page/find-and-pay-child-care",
+  "handler": "government",
+  "home_country": "CA",
+  "coverage_note": "Canada",
+  "note": "Ontario's government page helps parents search for child care near home, check safety records and understand subsidies. Parents in the United States and United Kingdom face the same waitlists without one official search-and-subsidy starting point.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-british-columbia-child-care-map",
+  "name": "British Columbia Child Care Map",
+  "url": "http://maps.gov.bc.ca/ess/hm/ccf/",
+  "handler": "government",
+  "home_country": "CA",
+  "coverage_note": "Canada",
+  "note": "British Columbia's government map shows licensed child care facilities so parents can see what actually exists near home before joining waitlists. Families in the United States and Australia face the same hunt for a real opening near home.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-kids-and-company",
+  "name": "Kids & Company",
+  "url": "https://kidsandcompany.com/hello/",
+  "handler": "private",
+  "home_country": "CA",
+  "coverage_note": "Canada",
+  "note": "Kids & Company runs over a hundred early-education and child care locations across Canada with online registration for families. In the United States and United Kingdom, parents likewise queue for places with few large networks taking direct registration.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-sittercity",
+  "name": "Sittercity",
+  "url": "https://www.sittercity.com/child-care-jobs",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Sittercity connects families in the United States with local babysitters and nannies when centre-based places are full. Parents in Canada and the United Kingdom face the same shortage of openings near home.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-upwards",
+  "name": "Upwards",
+  "url": "https://upwards.com/daycares/sc/newport?map_view=1",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Upwards is a network of vetted daycare and child care programs across the United States that matches families with providers, shows each provider's rates and helps set up tours. Canada and Australia have the same need for vetted openings with prices shown before applying.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-delhi-jal-board-schedule-of-water-tankers",
   "name": "Delhi Jal Board — Schedule of water tankers",
   "url": "https://delhijalboard.delhi.gov.in/jalboard/schedule-water-tankers",
@@ -1012,6 +1727,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-chennai-metropolitan-water-supply-and-sewerage-board-cmwssb",
+  "name": "Chennai Metropolitan Water Supply and Sewerage Board (CMWSSB)",
+  "url": "https://cmwssb.tn.gov.in",
+  "handler": "government",
+  "home_country": "IN",
+  "coverage_note": "India",
+  "note": "Chennai's water board lets residents book a water tanker through its Dial for Water service, register complaints and check lake storage; tanker-dependent households in Pakistan and Bangladesh face the same will-it-come-today uncertainty.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-perumda-pasar-jaya",
   "name": "Perumda Pasar Jaya",
   "url": "https://www.jakarta.go.id/perumda-pasar-jaya",
@@ -1042,6 +1768,28 @@
   "coverage_note": "United Kingdom",
   "note": "Market traders' association offering liability cover for any number of stalls, operator-dispute help and a markets database.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-pd-pasar-surya-surabaya",
+  "name": "PD Pasar Surya Surabaya",
+  "url": "https://pasarsurya.surabaya.go.id/",
+  "handler": "government",
+  "home_country": "ID",
+  "coverage_note": "Indonesia",
+  "note": "Surabaya's city market company publishes its markets, head office contact and online shopping branches, a named accountable market manager traders still struggle to identify in Kyrgyzstan and the Philippines.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-dordoi-association-market-kyrgyzstan",
+  "name": "Dordoi Association market Kyrgyzstan",
+  "url": "http://www.dordoi.kg/",
+  "handler": "private",
+  "home_country": "KG",
+  "coverage_note": "Kyrgyzstan",
+  "note": "The Dordoi Association site lists the Dordoi bazaar and related market companies in Bishkek, a single named market operator for stallholders, while fee accountability is still murky in Indonesia and Kazakhstan.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -1089,6 +1837,50 @@
   "status": "proven"
  },
  {
+  "id": "svc-frsc-nigeria-drivers-licence-portal",
+  "name": "FRSC Nigeria Driver's Licence portal",
+  "url": "https://nigeriadriverslicence.frsc.gov.ng/",
+  "handler": "government",
+  "home_country": "NG",
+  "coverage_note": "Nigeria",
+  "note": "Nigeria's licence portal sets out new, renewal and reissue routes, including police extract and affidavit steps for a lost licence, an ordered first-step guide still hard to find in the Philippines and Indonesia.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-dfa-online-passport-appointment-system-philippines",
+  "name": "DFA Online Passport Appointment System Philippines",
+  "url": "https://passport.gov.ph/appointment",
+  "handler": "government",
+  "home_country": "PH",
+  "coverage_note": "Philippines",
+  "note": "The Philippines foreign affairs passport appointment system is the official booking route applicants use, including when replacing a passport, while clear official booking routes remain a gap in Indonesia and Nigeria.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-lto-ltms-online-portal-philippines",
+  "name": "LTO LTMS Online Portal Philippines",
+  "url": "https://portal.lto.gov.ph",
+  "handler": "government",
+  "home_country": "PH",
+  "coverage_note": "Philippines",
+  "note": "The Philippines Land Transportation Management System portal is the online front door for driver licensing transactions, a single account-based route still uneven for lost licences in Malaysia and Indonesia.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-philsys-national-id-registration-centres-philippines",
+  "name": "PhilSys National ID registration centres Philippines",
+  "url": "https://philsys.gov.ph/registration-center/",
+  "handler": "government",
+  "home_country": "PH",
+  "coverage_note": "Philippines",
+  "note": "The Philippine Identification System publishes a dated list of registration centres with locations and hours, a concrete where-to-go list people replacing identity documents still lack in parts of Nigeria and Indonesia.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-road-information-provision-system-mlit",
   "name": "Road Information Provision System — MLIT",
   "url": "https://www.road-info-prvs.mlit.go.jp/roadinfo/pcen/pcTukokisei_81_1.html",
@@ -1097,6 +1889,17 @@
   "coverage_note": "Japan",
   "note": "Official map of closures and restrictions from roadworks, disasters and weather. Partial: national and some prefectural roads, not every city street.",
   "checked": "2026-12-12",
+  "status": "proven"
+ },
+ {
+  "id": "svc-nexco-east-expressway-traffic-tools",
+  "name": "NEXCO East expressway traffic tools",
+  "url": "https://www.e-nexco.co.jp/en/activity/services/",
+  "handler": "private",
+  "home_country": "JP",
+  "coverage_note": "Japan",
+  "note": "NEXCO East gathers real-time expressway congestion, closures, restrictions and construction-regulation information, including its DraTra traffic service, so drivers can check roadworks before leaving, a pre-trip check that is far less unified in Indonesia and the United Kingdom.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -1119,6 +1922,39 @@
   "coverage_note": "United Kingdom",
   "note": "Direct cremation with a published fixed at-need price and a clear list of what is included and what costs extra.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-avbob-funeral-cover-south-africa",
+  "name": "AVBOB funeral cover South Africa",
+  "url": "https://www.avbob.co.za/blog/the-financial-power-of-being-an-avbob-member",
+  "handler": "private",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "AVBOB publishes family funeral cover amounts and member funeral benefits in South Africa, itemised cover information families still struggle to compare in Kenya and Zimbabwe.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-sanlam-funeral-plans-south-africa",
+  "name": "Sanlam funeral plans South Africa",
+  "url": "https://www.sanlamonline.co.za/personal/insurance/funeral-plans",
+  "handler": "private",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "Sanlam explains funeral plan cover for spouses, children and extended family, claim timing and typical funeral cost ranges, transparent comparisons still scarce in Zambia and Kenya.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-clientele-funeral-plans-south-africa",
+  "name": "Clientèle funeral plans South Africa",
+  "url": "https://clientelemobi.co.za/products/funeral/",
+  "handler": "private",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "Clientèle lists two funeral plans with monthly prices, payout ranges, family cover limits and claim documents, the kind of itemised pricing still hard to find in Zimbabwe and Zambia.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -1152,6 +1988,39 @@
   "coverage_note": "United Kingdom",
   "note": "UK charity with a free helpline and guides on care costs, benefits and support for older people and their families.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-sompo-care",
+  "name": "Sompo Care",
+  "url": "https://www.sompo-hd.com/en/group/care/sompocare/",
+  "handler": "private",
+  "home_country": "JP",
+  "coverage_note": "Japan",
+  "note": "Sompo Care supports older people in Japan who need nursing care to keep living where they choose, backed by a large insurance group. Families in the United Kingdom and South Korea face the same worry of a parent alone with no daily check-in.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-home-instead",
+  "name": "Home Instead",
+  "url": "https://www.homeinstead.co.uk/local-care/london/home-help/",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Home Instead sends trained carers into older people's homes in the UK for hourly help, respite, overnight or live-in care, arranged before a crisis forces it. Japan and Canada have the same gap between family care and a hospital emergency.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-carers-uk",
+  "name": "Carers UK",
+  "url": "https://www.carersuk.org/",
+  "handler": "community",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Carers UK is a charity community giving unpaid carers advice, a telephone helpline and connection with other carers. Family carers in Japan and Australia often carry the same load without one national place to ask for help early.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -1199,6 +2068,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-puspadi-bali",
+  "name": "PUSPADI Bali",
+  "url": "https://www.puspadibali.org/how-we-work/",
+  "handler": "community",
+  "home_country": "ID",
+  "coverage_note": "Indonesia",
+  "note": "PUSPADI Bali is an NGO workshop making and fitting prosthetics, orthotics and adaptive wheelchairs for people in Bali and eastern Indonesia. In the Philippines and Vietnam, a correctly sized wheelchair near home is likewise hard to find outside big cities.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-drinking-water-inspectorate-discoloured-water",
   "name": "Drinking Water Inspectorate — Discoloured water",
   "url": "https://www.dwi.gov.uk/consumers/learn-more-about-your-water/discoloured-water/",
@@ -1243,6 +2123,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-anglian-water-discoloured-water",
+  "name": "Anglian Water — Discoloured Water",
+  "url": "https://www.anglianwater.co.uk/help-and-advice/drinking-water-advice/discoloured-water",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Anglian Water explains that brown or orange tap water is usually iron sediment stirred up by mains work, what to do at home, and when to call if it lasts over 24 hours; households in Ireland and Australia get the same scare after pipe work.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-royal-borough-of-greenwich-street-trading-licence",
   "name": "Royal Borough of Greenwich street trading licence",
   "url": "https://www.royalgreenwich.gov.uk/business-and-licences/licences-permits/market-street-trading/street-trading/apply",
@@ -1262,6 +2153,28 @@
   "coverage_note": "Hong Kong",
   "note": "Publishes vacant fixed hawker pitches by district, who may apply, ballot process and annual licence fees by pitch area.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-biz-portal-thailand",
+  "name": "Biz Portal Thailand",
+  "url": "https://bizportal.go.th",
+  "handler": "government",
+  "home_country": "TH",
+  "coverage_note": "Thailand",
+  "note": "Thailand's Biz Portal is a one-stop government service to find business requirements, apply for licences online, track status and receive permits, a legal route still fragmented for small traders in Indonesia and the Philippines.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-department-of-business-development-thailand",
+  "name": "Department of Business Development Thailand",
+  "url": "https://www.dbd.go.th/",
+  "handler": "government",
+  "home_country": "TH",
+  "coverage_note": "Thailand",
+  "note": "Thailand's Department of Business Development links digital juristic registration, e-filing and e-services from one official page, a clear formalisation path still hard for small pitch traders in Malaysia and Vietnam.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -1320,6 +2233,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-paper",
+  "name": "Paper",
+  "url": "https://paper.co/faqs",
+  "handler": "private",
+  "home_country": "CA",
+  "coverage_note": "Canada",
+  "note": "Paper provides round-the-clock one-to-one chat tutoring in multiple languages for school subjects, free to families through school and district partnerships. Newcomer families in the United States and United Kingdom need the same free homework help in their own language.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-gradely",
+  "name": "Gradely",
+  "url": "https://www.gradely.co",
+  "handler": "private",
+  "home_country": "NG",
+  "coverage_note": "Nigeria",
+  "note": "Gradely offers Nigerian families personalised online tutoring, adaptive practice and video lessons at a published monthly family price. Families in Canada and Kenya face the same homework struggle when parents cannot help in the school language.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-m-shule",
+  "name": "M-Shule",
+  "url": "https://www.mshule.com/",
+  "handler": "private",
+  "home_country": "KE",
+  "coverage_note": "Kenya",
+  "note": "M-Shule delivers short learning quizzes and recaps in Kenya over WhatsApp, Telegram, SMS and web, working on low-end phones without heavy data. Families in Canada and South Africa need the same low-bandwidth homework support in a familiar language.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-city-of-marion-bin-collection-days",
   "name": "City of Marion — Bin collection days",
   "url": "https://www.marion.sa.gov.au/resident-information/waste-and-recycling/bin-collection-days",
@@ -1339,6 +2285,17 @@
   "coverage_note": "Australia",
   "note": "Address lookup for bin collection days, 2026-27 collection calendars, public-holiday rules and missed-bin reporting for City of Melbourne residents. Address-level bin-day calendars are uncommon in the gap countries.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-brisbane-city-council-bin-collections",
+  "name": "Brisbane City Council bin collections",
+  "url": "https://www.brisbane.qld.gov.au/bins-waste-and-recycling/waste-and-recycling-bins/bin-collections",
+  "handler": "government",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Brisbane residents can search their address for collection days, download a yearly red/yellow/green bin calendar, and report a missed bin; households in New Zealand and the United Kingdom face the same holiday-schedule confusion without one address-level answer everywhere.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -1430,6 +2387,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-bpjt-cek-tarif-tol",
+  "name": "BPJT Cek Tarif Tol",
+  "url": "https://bpjt.pu.go.id/cek-tarif-tol",
+  "handler": "government",
+  "home_country": "ID",
+  "coverage_note": "Indonesia",
+  "note": "Indonesia's toll road regulator lets drivers check the toll fare by road section, entry and exit gate and vehicle class before choosing a tolled route across town, while drivers facing congestion charges and restrictions in the United Kingdom, Colombia and Singapore need similarly clear pre-trip cost checks.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-clean-air-zones-gov-uk",
+  "name": "Clean Air Zones (GOV.UK)",
+  "url": "https://www.gov.uk/guidance/driving-in-a-clean-air-zone",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "The UK government page lists Clean Air Zone cities and lets drivers check and pay a charge before driving in, a deliberate price on centre driving that cities in Indonesia and Singapore are still debating how to make equally legible.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-secretaria-distrital-de-movilidad-de-bogota-pico-y-placa",
+  "name": "Secretaría Distrital de Movilidad de Bogotá — Pico y Placa",
+  "url": "https://www.movilidadbogota.gov.co/noticias/bogota-refuerza-la-gestion-en-para-facilitar-la-movilidad-durante-la-navidad",
+  "handler": "government",
+  "home_country": "CO",
+  "coverage_note": "Colombia",
+  "note": "Bogotá's mobility secretariat publishes its Pico y Placa plate restrictions and public transport operating hours so drivers can plan around congestion rules, information that drivers in Indonesia and the United Kingdom also need when restrictions change by day or season.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-transport-for-london-congestion-charge",
   "name": "Transport for London — Congestion Charge",
   "url": "https://tfl.gov.uk/modes/driving/congestion-charge/paying-the-congestion-charge",
@@ -1496,6 +2486,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-thailand-department-of-disaster-prevention-and-mitigation-ddpm",
+  "name": "Thailand Department of Disaster Prevention and Mitigation (DDPM)",
+  "url": "https://www.disaster.go.th/",
+  "handler": "government",
+  "home_country": "TH",
+  "coverage_note": "Thailand",
+  "note": "Thailand's national disaster department runs the official 1784 disaster hotline and public warning channels for floods and other hazards; residents in Vietnam and Cambodia face the same question of which streets stay passable as water rises.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-flood-forecasting-division-pakistan-meteorological-department",
   "name": "Flood Forecasting Division, Pakistan Meteorological Department",
   "url": "https://ffd.pmd.gov.pk/home?redirected=true",
@@ -1515,6 +2516,28 @@
   "coverage_note": "Sri Lanka",
   "note": "Sri Lanka's leading disaster agency publishing situation and weather reports, early warnings and a 117 call centre for emergency coordination. A single national situation-report and relief-coordination channel is thinner in the gap countries.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-national-disaster-management-authority-pakistan-early-warning-application",
+  "name": "National Disaster Management Authority Pakistan — Early Warning Application",
+  "url": "https://www.ndma.gov.pk/global-disaster-early-warning-application",
+  "handler": "government",
+  "home_country": "PK",
+  "coverage_note": "Pakistan",
+  "note": "Pakistan's NDMA offers an early warning application sending alerts and safety guidance for floods, cyclones and heatwaves with real-time updates; people in Bangladesh and Nepal likewise need one alert channel they actually check.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-department-of-meteorology-sri-lanka",
+  "name": "Department of Meteorology Sri Lanka",
+  "url": "http://www.meteo.gov.lk/",
+  "handler": "government",
+  "home_country": "LK",
+  "coverage_note": "Sri Lanka",
+  "note": "Sri Lanka's Department of Meteorology is the official weather and climate service issuing forecasts and severe weather warnings; coastal communities in India and Bangladesh face the same post-cyclone information gap.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -1606,6 +2629,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-leeds-city-council-where-to-take-your-waste-and-recycling",
+  "name": "Leeds City Council — Where to take your waste and recycling",
+  "url": "https://www.leeds.gov.uk/residents/bins-and-recycling/recycling-sites",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Leeds lists its household waste recycling centres across the city plus local recycling banks, so residents can find an alternative site when one is closed; the same hunt for an open drop-off happens in Ireland and Australia.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-city-of-cape-town-recycling-services",
+  "name": "City of Cape Town — Recycling services",
+  "url": "https://www.capetown.gov.za/family-and-home/greener-living/recycling-at-home/recycling-services/",
+  "handler": "government",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "Cape Town lists recycling drop-off sites, buy-back centres and door-to-door collection options for residents; people in the United Kingdom and Namibia face the same gap when their usual centre is shut or far away.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-b-cycle-battery-recycling-drop-off",
+  "name": "B-cycle battery recycling drop-off",
+  "url": "https://bcycle.com.au/resources/faqs/",
+  "handler": "community",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "B-cycle is Australia's official battery recycling scheme, run by the not-for-profit Battery Stewardship Council, with thousands of free household drop-off points; battery drop-off is far patchier for households in the United Kingdom and New Zealand.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-safeboda",
   "name": "SafeBoda",
   "url": "https://www.safeboda.com/",
@@ -1647,6 +2703,50 @@
   "coverage_note": "Global",
   "note": "Charity providing free road-safety star-rating methodology and tools used in 140 countries to find and fix high-risk roads; systematic safety rating of everyday highways is still missing across much of Kenya and Nigeria.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-kenha-kenya-national-highways-authority",
+  "name": "KeNHA — Kenya National Highways Authority",
+  "url": "https://www.kenha.co.ke",
+  "handler": "government",
+  "home_country": "KE",
+  "coverage_note": "Kenya",
+  "note": "Kenya's national highways authority site covers maintenance projects and offers a Report an Incident route for problems on national trunk roads, a named owner for highway hazards that drivers facing potholes in Indonesia and Thailand often cannot identify.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-nz-transport-agency-waka-kotahi-safety-interventions",
+  "name": "NZ Transport Agency Waka Kotahi safety interventions",
+  "url": "https://nzta.govt.nz/safety/partners/road-safety-resources/safety-interventions",
+  "handler": "government",
+  "home_country": "NZ",
+  "coverage_note": "New Zealand",
+  "note": "Waka Kotahi explains proven road safety interventions such as barriers, rumble strips, signs and safer speeds on high-risk roads, published engineering fixes that highway users in Kenya and Australia rarely see set out for their own dangerous stretches.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-tac-victorian-road-safety-strategy",
+  "name": "TAC Victorian Road Safety Strategy",
+  "url": "https://www.tac.vic.gov.au/road-safety/victorian-road-safety-strategy",
+  "handler": "government",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Victoria's Transport Accident Commission sets out the state's Safe System road safety strategy with its partners, aiming for no deaths or serious injuries, a public accountability framework that road users in Kenya and New Zealand still press their agencies to match.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-scottish-water-water-quality",
+  "name": "Scottish Water — Water Quality",
+  "url": "https://www.scottishwater.co.uk/Your-Home/Your-Water/Water-Quality",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Scottish Water explains how it treats and regularly tests drinking water at treatment works and customers' taps against legal standards; communities in Ghana and Afghanistan lack that same assured, monitored supply when sources dry up.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -1694,6 +2794,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-sfmta-garage-parking-reservations",
+  "name": "SFMTA garage parking reservations",
+  "url": "https://www.sfmta.com/blog/reserve-parking-city-owned-garage-sfmta-makes-parking-easier-everyone",
+  "handler": "government",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "San Francisco's SFMTA lets drivers reserve a space in most city-owned garages online and enter with a QR code instead of circling for street parking, a guaranteed-space option shoppers in the United Kingdom and Indonesia rarely get from their city.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-tymebank-south-africa",
   "name": "TymeBank South Africa",
   "url": "https://www.tymebank.co.za/",
@@ -1716,6 +2827,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-bank-zero-rates-and-pricing-south-africa",
+  "name": "Bank Zero rates and pricing South Africa",
+  "url": "https://www.bankzero.co.za/rates-and-pricing/",
+  "handler": "private",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "Bank Zero publishes zero monthly, EFT, debit order and card fees alongside its cash charges, a clear fee table that helps budgeting and is still uncommon in Kenya and Nigeria.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-standard-bank-mymo-account-south-africa",
+  "name": "Standard Bank MyMo account South Africa",
+  "url": "https://www.standardbank.co.za/southafrica/personal/products-and-services/bank-with-us/bank-accounts/our-accounts/mymo-account",
+  "handler": "private",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "Standard Bank's MyMo account states a R7.50 monthly fee, no income requirement and free card swipes, predictable low-cost banking still harder to find for daily budgeting in Ghana and Kenya.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-nkana-water-supply-and-sanitation-company",
+  "name": "Nkana Water Supply and Sanitation Company",
+  "url": "https://nwsc.com.zm/",
+  "handler": "government",
+  "home_country": "ZM",
+  "coverage_note": "Zambia",
+  "note": "Nkana Water, owned by Kitwe and Kalulushi councils, abstracts, treats and delivers water to homes across Kitwe, Kalulushi and Lufwanyama and publishes water quality reporting; neighbourhoods in Zimbabwe and Malawi face the same short tap supply.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
   "id": "svc-pravesha-slr-smart-ticketing",
   "name": "Pravesha (SLR Smart Ticketing)",
   "url": "https://pravesha.lk/en",
@@ -1724,6 +2868,61 @@
   "coverage_note": "Sri Lanka",
   "note": "Sri Lanka Railways smart ticketing site to search trains and book e-tickets and season tickets in advance instead of queueing at the station; advance rail booking is harder for many Bangladeshi and Nepali passengers.",
   "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-nairobi-city-water-and-sewerage-company-faqs",
+  "name": "Nairobi City Water and Sewerage Company — FAQs",
+  "url": "https://www.nairobiwater.co.ke/faqs/",
+  "handler": "government",
+  "home_country": "KE",
+  "coverage_note": "Kenya",
+  "note": "Nairobi's water company explains its equitable distribution schedule so residents can know which days their area is supplied, and how to report burst pipes; households in Uganda and Tanzania wait on the same unpredictable tap days.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-urban-water-supply-and-sewerage-state-owned-corporation-uwass",
+  "name": "Urban Water Supply and Sewerage State-Owned Corporation (UWASS)",
+  "url": "https://uwass.gov.af/donwloadfile/2146",
+  "handler": "government",
+  "home_country": "AF",
+  "coverage_note": "Afghanistan",
+  "note": "UWASS is Afghanistan's state corporation managing urban and semi-urban water supply, with a stated mission to produce, treat and distribute safe drinking water; families in Pakistan and Tajikistan face the same daily search for affordable safe water.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-rizq",
+  "name": "Rizq",
+  "url": "https://rizq.org/",
+  "handler": "community",
+  "home_country": "PK",
+  "coverage_note": "Pakistan",
+  "note": "Pakistani non-profit working on food access and nutrition, relief and redistribution of excess food, reporting over 20 million meals fed; families in Bangladesh and Nepal still struggle to afford enough food each month.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-saylani-welfare-saylani-dastarkhwan",
+  "name": "Saylani Welfare — Saylani Dastarkhwan",
+  "url": "https://saylaniwelfare.com/services/food/saylani-dastarkhwan",
+  "handler": "community",
+  "home_country": "PK",
+  "coverage_note": "Pakistan",
+  "note": "Pakistani welfare trust serving free nutritious meals daily through Dastarkhwan distribution centres for workers, travellers and underprivileged families; families in Bangladesh and India still face the same monthly food affordability gap.",
+  "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-trussell",
+  "name": "Trussell",
+  "url": "https://www.trussell.org.uk/our-work",
+  "handler": "community",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "United Kingdom anti-poverty charity and community of about 1,400 food bank locations providing emergency food and practical support; families in Pakistan and Ireland still struggle to afford enough food for the month.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -1746,6 +2945,17 @@
   "coverage_note": "Canada",
   "note": "Canada's national police service gathering fraud intelligence and helping citizens and businesses report fraud; victims elsewhere often face scattered local reporting with no national picture.",
   "checked": "2026-12-14",
+  "status": "proven"
+ },
+ {
+  "id": "svc-ipma-weather-warnings-timeline",
+  "name": "IPMA weather warnings timeline",
+  "url": "https://www.ipma.pt/en/otempo/prev-sam/timeline.jsp?p=thunderstorm",
+  "handler": "government",
+  "home_country": "PT",
+  "coverage_note": "Portugal",
+  "note": "Portugal's IPMA publishes district-by-district weather warning timelines for mainland Portugal, Madeira and the Azores, updated through the day; residents in Spain and France face the same need to know where heavy rain will hit tonight.",
+  "checked": "2026-12-16",
   "status": "proven"
  },
  {
@@ -1790,6 +3000,50 @@
   "coverage_note": "United Kingdom",
   "note": "24-hour helpline for older people.",
   "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
+  "id": "svc-barcelona-climate-shelter-network",
+  "name": "Barcelona Climate Shelter Network",
+  "url": "https://www.barcelona.cat/",
+  "handler": "government",
+  "home_country": "ES",
+  "coverage_note": "Spain",
+  "note": "Municipal network of over 500 climate shelters in libraries, community centres, museums and shaded parks, mapped so most residents are within a ten-minute walk; most hot cities have no organised public cool-space network.",
+  "checked": "2026-12-14",
+  "status": "proven"
+ },
+ {
+  "id": "svc-meralco",
+  "name": "Meralco",
+  "url": "https://company.meralco.com.ph/",
+  "handler": "private",
+  "home_country": "PH",
+  "coverage_note": "Philippines",
+  "note": "Manila electricity distributor with maintenance schedules.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
+  "id": "svc-student-finance-england",
+  "name": "Student Finance England",
+  "url": "https://www.gov.uk/apply-online-for-student-finance",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Official online application for tuition-fee and maintenance loans for students normally living in England.",
+  "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-scamwatch",
+  "name": "Scamwatch",
+  "url": "https://www.scamwatch.gov.au/report-a-scam",
+  "handler": "government",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Australian government scam reporting form feeding the National Anti-Scam Centre to disrupt scam sites, calls and ads; many countries have no single national scam intelligence intake.",
+  "checked": "2026-12-14",
   "status": "proven"
  }
 ]

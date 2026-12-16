@@ -418,5 +418,105 @@
   "date": "2026-12-15",
   "url": "https://www.hellorayo.co.uk/hits-radio/suffolk/news/suffolk-care-provider-warns-people-going-without-suppor-till-crisis-point",
   "tier": 2
+ },
+ {
+  "id": "src-the-granite-post-zimbabwe-2026-11-29-p69",
+  "problem": "prb-zw-water-and-power-water-supply-001",
+  "problem_alias": "p69",
+  "outlet": "The Granite Post Zimbabwe",
+  "title": "Bulawayo water cuts: Why taps are still running dry",
+  "date": "2026-11-29",
+  "url": "https://www.thegranite.co.zw/articles/why-bulawayo-water-cuts-continue",
+  "tier": 2
+ },
+ {
+  "id": "src-reuters-2026-09-09-p70",
+  "problem": "prb-es-weather-heat-001",
+  "problem_alias": "p70",
+  "outlet": "Reuters",
+  "title": "Spain records 61 heatwave days in 2026, highest on record",
+  "date": "2026-09-09",
+  "url": "https://www.reuters.com/business/environment/spain-records-61-heatwave-days-2026-highest-record-2026-09-09/",
+  "tier": 2
+ },
+ {
+  "id": "src-philippine-news-agency-2026-12-03-p71",
+  "problem": "prb-ph-water-and-power-power-cuts-001",
+  "problem_alias": "p71",
+  "outlet": "Philippine News Agency",
+  "title": "Tight supply triggers yellow alert over Visayas grid",
+  "date": "2026-12-03",
+  "url": "https://www.pna.gov.ph/article/tight-supply-triggers-yellow-alert-over-visayas-grid",
+  "tier": 2
+ },
+ {
+  "id": "src-irish-league-of-credit-unions-2026-07-14-p72",
+  "problem": "prb-ie-school-school-fees-001",
+  "problem_alias": "p72",
+  "outlet": "Irish League of Credit Unions",
+  "title": "School Costs in 2026 Weighing on Families across Primary and Secondary",
+  "date": "2026-07-14",
+  "url": "https://www.creditunion.ie/news/latest-news/school-costs-in-2026-weighing-on-families-across-p/",
+  "tier": 2
+ },
+ {
+  "id": "src-the-pharmaceutical-journal-2026-11-17-p73",
+  "problem": "prb-gb-health-medicine-stock-001",
+  "problem_alias": "p73",
+  "outlet": "The Pharmaceutical Journal",
+  "title": "NPA urges government action on medicines shortages and pharmacist flexibilities",
+  "date": "2026-11-17",
+  "url": "https://pharmaceutical-journal.com/article/news/npa-urges-government-action-on-medicines-shortages-and-pharmacist-flexibilities",
+  "tier": 2
+ },
+ {
+  "id": "src-business-today-malaysia-2026-12-16-p74",
+  "problem": "prb-my-safety-scams-001",
+  "problem_alias": "p74",
+  "outlet": "Business Today Malaysia",
+  "title": "More Than RM15 Million Returned To Online Scam Victims",
+  "date": "2026-12-16",
+  "url": "https://www.businesstoday.com.my/2026/12/16/more-than-rm15-million-returned-to-online-scam-victims/",
+  "tier": 2
+ },
+ {
+  "id": "src-mirror-now-2026-10-29-p75",
+  "problem": "prb-in-transport-parking-001",
+  "problem_alias": "p75",
+  "outlet": "Mirror Now",
+  "title": "NDMC Doubles Parking Fees for Non-Electric Vehicles in Lutyens’ Delhi to Combat Winter Pollution",
+  "date": "2026-10-29",
+  "url": "https://www.mirrornow.in/delhi-news/ndmc-doubles-parking-fees-lutyens-delhi-winter-pollution-plan-article-156424316",
+  "tier": 2
+ },
+ {
+  "id": "src-akp-2026-09-30-p76",
+  "problem": "prb-kh-work-wages-and-hours-001",
+  "problem_alias": "p76",
+  "outlet": "AKP",
+  "title": "Cambodia Sets 2027 Minimum Wage for Garment Workers at US$212",
+  "date": "2026-09-30",
+  "url": "https://akp.gov.kh/post/detail/382551",
+  "tier": 2
+ },
+ {
+  "id": "src-lankatalks-2026-11-18-p77",
+  "problem": "prb-lk-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p77",
+  "outlet": "LankaTalks",
+  "title": "LAUGFS cuts gas prices",
+  "date": "2026-11-18",
+  "url": "https://lankatalks.com/post/laugfs-cuts-gas-prices",
+  "tier": 2
+ },
+ {
+  "id": "src-the-eastleigh-voice-2026-12-07-p78",
+  "problem": "prb-ke-safety-street-lighting-001",
+  "problem_alias": "p78",
+  "outlet": "The Eastleigh Voice",
+  "title": "Eastleigh traders, pedestrians call for lighting repairs as General Wariungi Street remains dark",
+  "date": "2026-12-07",
+  "url": "https://eastleighvoice.co.ke/headlines/432385/eastleigh-traders-pedestrians-call-for-lighting-repairs-as-general-wariungi-street-remains-dark",
+  "tier": 2
  }
 ]

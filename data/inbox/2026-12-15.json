@@ -1651,7 +1651,7 @@
   "inbox_id": "inb-2026-12-15-942915c9",
   "received": "2026-12-15",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -1668,7 +1668,12 @@
    "problem_title": "Tuition fees due before term starts",
    "subcategory": "School fees",
    "url": "https://www.gov.uk/apply-online-for-student-finance"
-  }
+  },
+  "published_date": "2026-12-17",
+  "published_to": [
+   "p72"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-15-09956057",

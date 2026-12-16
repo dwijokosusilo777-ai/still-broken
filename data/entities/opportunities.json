@@ -542,5 +542,85 @@
   "gap": "Families cannot easily see assessment queues, realistic care costs, or affordable interim help before a crisis forces hospital admission.",
   "customer": "Suffolk families arranging home care; councils and care providers.",
   "monetisation": "Provider listing fee plus council contract; family view stays free."
+ },
+ {
+  "id": "opp-p69",
+  "problem": "prb-zw-water-and-power-water-supply-001",
+  "problem_alias": "p69",
+  "gap": "Residents cannot tell whether a dry tap after the scheduled return is a delayed reservoir refill, low pressure on higher ground, or a new fault — and there is no confirmed suburb-by-suburb restoration timetable.",
+  "customer": "Bulawayo households planning storage, laundry and borehole trips around cuts",
+  "monetisation": "Free for residents; small fees from water-delivery sellers and tank suppliers for verified listings, or a council/NGO sponsorship."
+ },
+ {
+  "id": "opp-p70",
+  "problem": "prb-es-weather-heat-001",
+  "problem_alias": "p70",
+  "gap": "Warnings say how hot it will be, but a resident still has to hunt across municipal pages to find which nearby public building is open, air-conditioned and free today.",
+  "customer": "Residents without home cooling, carers checking on older relatives, and municipalities wanting their refuges used",
+  "monetisation": "Free for residents; municipalities or regional health services pay for verified listings and heat-day alerts."
+ },
+ {
+  "id": "opp-p71",
+  "problem": "prb-ph-water-and-power-power-cuts-001",
+  "problem_alias": "p71",
+  "gap": "An alert says reserves are thin, but a household cannot tell whether its own area faces a rotating brownout, for how long, or whether the alert passed with no cut at all.",
+  "customer": "Visayas households, sari-sari stores and clinics planning around evening cuts",
+  "monetisation": "Free alerts; sponsorship from generator, battery and solar sellers, or paid alerts for businesses."
+ },
+ {
+  "id": "opp-p72",
+  "problem": "prb-ie-school-school-fees-001",
+  "problem_alias": "p72",
+  "gap": "Averages do not tell a family what its own school will ask for: crested uniforms, branded PE kits, voluntary contributions, trips and devices arrive as separate surprises.",
+  "customer": "Parents budgeting for the school year and credit unions advising them",
+  "monetisation": "Free for parents; credit unions or parent associations sponsor verified school cost sheets."
+ },
+ {
+  "id": "opp-p73",
+  "problem": "prb-gb-health-medicine-stock-001",
+  "problem_alias": "p73",
+  "gap": "A patient told 'out of stock' does not know whether a nearby pharmacy has it, whether a substitution is allowed, or whether a new GP prescription is the only route.",
+  "customer": "Patients on repeat prescriptions and community pharmacies fielding the same questions",
+  "monetisation": "Free for patients; pharmacy groups or health services pay for verified stock and guidance pages."
+ },
+ {
+  "id": "opp-p74",
+  "problem": "prb-my-safety-scams-001",
+  "problem_alias": "p74",
+  "gap": "A victim in panic does not know the exact first steps, what details the centre and bank need, or how to track whether their money was blocked, seized or is still being traced.",
+  "customer": "Scam victims and their families; banks wanting complete first reports",
+  "monetisation": "Free for victims; banks or insurers sponsor the checklist and tracker as fraud-loss prevention."
+ },
+ {
+  "id": "opp-p75",
+  "problem": "prb-in-transport-parking-001",
+  "problem_alias": "p75",
+  "gap": "Rates change by season, vehicle type and which council runs the site, so a driver cannot easily know the correct charge before parking or check an attendant's demand.",
+  "customer": "Drivers in central Delhi and the council wanting fewer rate disputes",
+  "monetisation": "Free for drivers; parking operators or the council pay for verified site listings."
+ },
+ {
+  "id": "opp-p76",
+  "problem": "prb-kh-work-wages-and-hours-001",
+  "problem_alias": "p76",
+  "gap": "The headline minimum is not the pay packet: a worker cannot easily check whether each bonus she earned was included, or what the new rate means for her own seniority and attendance.",
+  "customer": "Garment workers checking pay, and unions or worker groups advising them",
+  "monetisation": "Free for workers; unions, brands or labour groups sponsor verified wage tables."
+ },
+ {
+  "id": "opp-p77",
+  "problem": "prb-lk-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p77",
+  "gap": "When prices rise and partly fall within days and differ by district, a household cannot tell at the shop whether the refill price asked is the current official one.",
+  "customer": "Households buying LPG refills and consumer groups tracking price changes",
+  "monetisation": "Free for households; gas distributors or consumer bodies sponsor verified district price pages."
+ },
+ {
+  "id": "opp-p78",
+  "problem": "prb-ke-safety-street-lighting-001",
+  "problem_alias": "p78",
+  "gap": "Nobody has told traders and pedestrians what caused the outage, who owns the repair, or when the lights will return, so each evening is planned around darkness.",
+  "customer": "Evening traders, pedestrians and county teams prioritising repairs",
+  "monetisation": "Free for residents; counties or trader associations sponsor verified repair-status pages."
  }
 ]
