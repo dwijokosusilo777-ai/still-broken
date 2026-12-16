@@ -11,16 +11,17 @@
 (function () {
   "use strict";
   var TAGLINE = "It's my problem, then submit yours.";
+  var CHALLENGE = "Can AI solve this problem?";
 
-  function shareText(title, vote, url) {
-    var parts = [title];
+  function shareText(title, vote, url, challenge) {
+    var parts = [title, challenge || CHALLENGE];
     if (vote) parts.push(vote);
     parts.push(TAGLINE);
     parts.push(url);
     return parts.join("\n");
   }
-  function links(title, vote, url) {
-    var text = shareText(title, vote, url);
+  function links(title, vote, url, challenge) {
+    var text = shareText(title, vote, url, challenge);
     var t = encodeURIComponent(text);
     var u = encodeURIComponent(url);
     return [
@@ -28,7 +29,7 @@
       ["X", "https://twitter.com/intent/tweet?text=" + t],
       ["Facebook", "https://www.facebook.com/sharer/sharer.php?u=" + u],
       ["Telegram", "https://t.me/share/url?url=" + u + "&text=" +
-        encodeURIComponent(title + (vote ? "\n" + vote : "") + "\n" + TAGLINE)]
+        encodeURIComponent(title + "\n" + (challenge || CHALLENGE) + (vote ? "\n" + vote : "") + "\n" + TAGLINE)]
     ];
   }
   function esc(s) {
@@ -44,11 +45,12 @@
       ' data-card-problem="' + esc(card.problem || "") + '"' +
       ' data-card-label="' + esc(card.label || "") + '"' +
       ' data-card-vote="' + esc(card.vote || "") + '"' +
+      ' data-card-challenge="' + esc(card.challenge || CHALLENGE) + '"' +
       ' data-card-url="' + esc(card.url || "") + '"';
   }
   /* Row HTML for the globe preview (title, vote line, absolute url, card). */
   function row(title, vote, url, card) {
-    var a = links(title, vote, url).map(function (x) {
+    var a = links(title, vote, url, card && card.challenge).map(function (x) {
       return '<a href="' + esc(x[1]) + '" target="_blank" rel="noopener">' + x[0] + "</a>";
     }).join("");
     card = card || {};
@@ -57,7 +59,7 @@
     if (!card.url) card.url = url;
     return '<div class="share-row" aria-label="Share this problem">' +
       '<span class="share-label">Share</span>' + a +
-      '<button type="button" data-share-copy="' + esc(shareText(title, vote, url)) +
+      '<button type="button" data-share-copy="' + esc(shareText(title, vote, url, card.challenge)) +
       '">Copy link</button>' +
       '<button type="button" class="share-image-btn"' + cardAttrs(card) +
       '>Tell others</button></div>';
@@ -164,6 +166,15 @@
         x.fillRect(M + W * pct / 100, y, W * (100 - pct) / 100, 18);
       }
     }
+    /* AI challenge — the curiosity hook */
+    var challenge = (card.challenge || CHALLENGE).trim();
+    if (challenge) {
+      x.fillStyle = "#f7e7a1"; x.font = "700 40px " + mono;
+      var clines = wrap(x, challenge, W).slice(0, 3);
+      clines.forEach(function (l, i) {
+        x.fillText(l, M, S - 150 - (clines.length - i) * 50);
+      });
+    }
     /* footer */
     x.fillStyle = "#f7e7a1"; x.font = "700 38px " + mono;
     wrap(x, TAGLINE, W).forEach(function (l, i) {
@@ -194,7 +205,7 @@
           slug(card.problem) + ".png";
         var file = null;
         try { file = new File([blob], name, { type: "image/png" }); } catch (e) {}
-        var text = shareText(card.problem, card.vote, card.url);
+        var text = shareText(card.problem, card.vote, card.url, card.challenge);
         if (file && navigator.share && navigator.canShare &&
             navigator.canShare({ files: [file] })) {
           navigator.share({ files: [file], title: card.problem, text: text })
@@ -222,6 +233,7 @@
         problem: img.getAttribute("data-card-problem"),
         label: img.getAttribute("data-card-label"),
         vote: img.getAttribute("data-card-vote"),
+        challenge: img.getAttribute("data-card-challenge"),
         url: img.getAttribute("data-card-url")
       }, img);
       return;

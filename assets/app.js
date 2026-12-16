@@ -126,12 +126,22 @@ function relatedHtml(p){
  return `<h3>Same problem, other places</h3><p class="related">`+rel.map(r=>`<a href="#notice-${r.id}">${esc(r.title)}</a> <span>(${esc(locPath(r))} · ${esc(catPath(r))})</span>`).join('<br>')+'</p>';
 }
 
+function aiHtml(p){
+ const ai=p.ai_solution;if(!ai)return '';
+ return `<div class="ai-panel"><h3>How AI could solve this</h3>
+ <p class="ai-challenge">${esc(ai.challenge||'Can AI solve this problem?')}</p>
+ <p><span class="ai-readiness">${esc(ai.readiness)}</span> <span>AI readiness — our assessment</span></p>
+ <p><strong>AI's role:</strong> ${esc(ai.role)}</p>
+ <p><strong>Data it needs:</strong> ${esc(ai.data)}</p>
+ <p><strong>Honest limits:</strong> ${esc(ai.limits)}</p>
+ <p>Readiness is our assessment — not a promise AI will succeed, and not a claim the problem is solved.</p></div>`;
+}
 function businessHtml(p){
- const b=p.business_idea;if(!b)return '';
+ const b=p.business_idea;if(!b)return aiHtml(p);
  return `<div class="biz"><h3>Business idea — the supply gap</h3>
  <p><strong>What is scarce / not built yet:</strong> ${esc(b.gap)}</p>
  <p><strong>Who would pay:</strong> ${esc(b.customer)}</p>
- <p><strong>How it makes money:</strong> ${esc(b.monetisation)}</p></div>`;
+ <p><strong>How it makes money:</strong> ${esc(b.monetisation)}</p>${aiHtml(p)}</div>`;
 }
 function solutionsHtml(p){
  if(!solCount(p))return `<h3>Solutions pinned so far</h3><p class="nosol">None yet. This notice is waiting for its first fix — yours could be it, in plain text.</p>`;

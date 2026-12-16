@@ -322,6 +322,7 @@
       <label class="f"><span>Capital to build</span><select id="fCapital"></select></label>
       <label class="f"><span>Difficulty</span><select id="fDifficulty"></select></label>
       <label class="f"><span>Who pays</span><select id="fPays"></select></label>
+      <label class="f"><span>AI readiness</span><select id="fAi"></select></label>
     </div>
     <div class="filter-foot">
       <p class="filter-note" id="filterNote">Showing every problem on the board.</p>
@@ -603,7 +604,8 @@ var els = {
   label: document.getElementById("fLabel"),
   capital: document.getElementById("fCapital"),
   difficulty: document.getElementById("fDifficulty"),
-  pays: document.getElementById("fPays")
+  pays: document.getElementById("fPays"),
+  ai: document.getElementById("fAi")
 };
 
 function fillSelect(sel, values, allLabel){
@@ -624,6 +626,13 @@ fillSelect(els.marker, MARKERS, "All markers");
 fillSelect(els.capital, uniq("capital"), "Any capital");
 fillSelect(els.difficulty, uniq("difficulty"), "Any difficulty");
 fillSelect(els.pays, uniq("pays"), "Anyone pays");
+fillSelect(els.ai, ["Ready now","Ready with official data","Not yet"], "Any AI readiness");
+/* AI column lives in data/digital-problems.json; merge it in, then re-render. */
+fetch("../data/digital-problems.json").then(function(r){return r.json();}).then(function(d){
+  var byId={}; (d.problems||[]).forEach(function(x){byId[x.id]=x.ai_solution;});
+  PROBLEMS.forEach(function(p){ if(byId[p.id]) p.ai=byId[p.id]; });
+  render();
+}).catch(function(){});
 
 var sMarker = document.getElementById("sMarker");
 MARKERS.forEach(function(m){
@@ -657,6 +666,14 @@ function cardHTML(p){
       '<div><dt>Who pays</dt><dd>' + esc(p.pays) + '</dd></div>' +
       '<div><dt>Risk</dt><dd>' + esc(p.risk) + '</dd></div>' +
     '</dl></div>' +
+    (p.ai ? '<div class="feas" style="border:1px solid rgba(247,231,161,.55);border-radius:14px;padding:12px;margin-top:12px">' +
+      '<p class="cap" style="color:#f7e7a1">How AI could solve this</p>' +
+      '<p style="font-weight:700;margin:0 0 8px">' + esc(p.ai.challenge || "Can AI solve this problem?") + '</p>' +
+      '<p style="margin:0 0 8px"><span class="chip">' + esc(p.ai.readiness) + '</span> AI readiness — our assessment</p>' +
+      '<p style="margin:0 0 6px"><strong>AI\'s role:</strong> ' + esc(p.ai.role) + '</p>' +
+      '<p style="margin:0 0 6px"><strong>Data it needs:</strong> ' + esc(p.ai.data) + '</p>' +
+      '<p style="margin:0 0 6px"><strong>Honest limits:</strong> ' + esc(p.ai.limits) + '</p>' +
+      '<p style="margin:0;color:#8b919c;font-size:12.5px">Our assessment — not a promise AI will succeed.</p></div>' : '') +
     '<div class="vote">' +
       '<button type="button" data-vote="agree" data-id="' + p.id + '" aria-pressed="false">I feel this too</button>' +
       '<button type="button" data-vote="disagree" data-id="' + p.id + '" aria-pressed="false">I don’t feel this</button>' +
@@ -670,7 +687,7 @@ function currentFilter(){
   return {
     q: els.search.value.trim().toLowerCase(),
     marker: els.marker.value, label: els.label.value,
-    capital: els.capital.value, difficulty: els.difficulty.value, pays: els.pays.value
+    capital: els.capital.value, difficulty: els.difficulty.value, pays: els.pays.value, ai: els.ai.value
   };
 }
 function matches(p, f){
@@ -679,6 +696,7 @@ function matches(p, f){
   if(f.capital !== "all" && p.capital !== f.capital) return false;
   if(f.difficulty !== "all" && p.difficulty !== f.difficulty) return false;
   if(f.pays !== "all" && p.pays !== f.pays) return false;
+  if(f.ai !== "all" && (!p.ai || p.ai.readiness !== f.ai)) return false;
   if(f.q){
     var hay = (p.title + " " + p.desc + " " + p.marker + " " + p.service).toLowerCase();
     if(hay.indexOf(f.q) === -1) return false;
@@ -696,6 +714,7 @@ function render(){
   if(f.capital !== "all") active.push("capital: " + f.capital.toLowerCase());
   if(f.difficulty !== "all") active.push(f.difficulty.toLowerCase());
   if(f.pays !== "all") active.push("pays: " + f.pays.toLowerCase());
+  if(f.ai !== "all") active.push("AI readiness: " + f.ai.toLowerCase());
   if(f.q) active.push("“" + f.q + "”");
   els.note.textContent = active.length
     ? "Showing problems matching " + active.join(" · ") + "."
@@ -709,13 +728,13 @@ function render(){
   });
   if(typeof paintVotes === "function") paintVotes();
 }
-[els.search, els.marker, els.label, els.capital, els.difficulty, els.pays].forEach(function(el){
+[els.search, els.marker, els.label, els.capital, els.difficulty, els.pays, els.ai].forEach(function(el){
   el.addEventListener("input", render);
   el.addEventListener("change", render);
 });
 function clearFilters(){
   els.search.value = "";
-  [els.marker, els.label, els.capital, els.difficulty, els.pays].forEach(function(s){ s.value = "all"; });
+  [els.marker, els.label, els.capital, els.difficulty, els.pays, els.ai].forEach(function(s){ s.value = "all"; });
   render();
 }
 document.getElementById("clearFilters").addEventListener("click", clearFilters);

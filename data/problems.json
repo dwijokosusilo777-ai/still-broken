@@ -109,6 +109,13 @@
     "regulatory_risk": "Low",
     "regulatory_note": "Cite the official council guide and checked date; never dress up as the council.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can match a photo or name of an item to the correct bin for that suburb and explain any preparation step in plain language at the moment of disposal.",
+    "data": "It needs each council's current item-by-item rules, collection area boundaries, and the date those rules were last checked.",
+    "limits": "AI cannot settle an item the council has not ruled on, and councils must publish and correct the rules when they change. The household still has to sort and present the bin correctly.",
+    "challenge": "Can AI give the right bin answer for an awkward item in a specific suburb and show the council source behind it?"
    }
   },
   {
@@ -217,6 +224,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Publish observed ranges with date and market; never coordinate prices or present one fake exact price.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI turn messy stall photos into a price table a shopper trusts before leaving home?",
+    "data": "It needs dated photos or reports from each market, with the variety, unit and stall location stated clearly.",
+    "limits": "AI cannot see a price nobody reported, and bargaining at the stall still happens between people. Reporters and market managers must keep the daily reporting going.",
+    "readiness": "Ready now",
+    "role": "AI can read stall-board photos and voice reports from market reporters, normalise rice and chilli varieties and units, and publish a same-day price table per market. It can also flag a price that looks far out of line with neighbouring stalls so a person checks it before shoppers rely on it."
    }
   },
   {
@@ -330,6 +344,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Needs operator and city permission; driver location is personal data and must be minimised.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI give smaller-city riders a trustworthy next-bus time without pretending an unreported bus is on its way?",
+    "data": "It needs route lists, first and last departures, and live or regularly updated vehicle positions from operators or the city transport office.",
+    "limits": "AI cannot invent a timetable where operators run informally or change routes without reporting it. Drivers, operators and the city still have to supply the feed, keep buses running and maintain any printed stop cards.",
+    "readiness": "Ready with official data",
+    "role": "AI could turn driver-shared locations and route landmarks into a plain departure board that estimates when the next bus reaches each stop. It could also flag when a bus has stopped reporting so riders are not shown a false arrival."
    }
   },
   {
@@ -411,6 +432,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Backup collection and dumping rules need local permission and a contractor who must answer reports.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can turn residents' dated photos and street reports into a missed-collection map, group duplicate reports, and flag streets skipped repeatedly.",
+    "data": "It needs collection routes and days, contractor or ward responsibility for each street, and a way for the responsible office to confirm clearance.",
+    "limits": "AI cannot collect the rubbish or force a contractor to return, so ward staff and collection crews still have to act on the map. Reports also need checks against old photos and wrong locations.",
+    "challenge": "Can AI show which streets were missed today and who is responsible, without turning rumour into a public accusation?"
    }
   },
   {
@@ -494,6 +522,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "Never declare water safe without recognised testing; health claims carry real liability.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI give every barangay one clear, dated answer on whether today's water is safe to drink?",
+    "data": "It needs dated, place-specific test results and advisories released by the water district or health office.",
+    "limits": "AI cannot test the water itself, so sampling and lab work stay with the district and health staff. If no test was done that day, the honest answer must say so rather than guess.",
+    "readiness": "Ready with official data",
+    "role": "AI can translate water-district test results into one plain daily status per barangay and send it by SMS or chat in the language households use. It can also answer follow-up questions about boiling or storage using only the district's published guidance."
    }
   },
   {
@@ -612,6 +647,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Utility data terms apply; wrong cut information affects cooking, work, and medical devices.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI tell a street whether tonight's cut is planned, a fault, or still unknown, with the update time shown?",
+    "data": "It needs the official planned-cut schedule, area boundaries and current fault reports from the electricity provider or municipality.",
+    "limits": "AI cannot diagnose a neighbourhood fault or restore power from a chat window. Utility crews still have to find and repair faults, and the provider must publish changes promptly.",
+    "readiness": "Ready with official data",
+    "role": "AI could match a household address to the planned load-shedding schedule and separate that from a reported local fault in one plain explanation. It could summarise schedule changes and show when the information was last updated."
    }
   },
   {
@@ -706,6 +748,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Official requirements change; never handle personal documents or charge unofficial fees.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can build a personal checklist for a named service and office, check photos of documents for obvious missing pages, and warn people before they travel.",
+    "data": "It needs the official document list, fee, counter, and opening arrangements for each service at each office, kept current when requirements change.",
+    "limits": "AI cannot approve an application or waive a missing document, and office staff still make the final decision at the counter. A checklist is only as trustworthy as the office information behind it.",
+    "challenge": "Can AI tell a resident exactly what to bring to a specific office so one queue is enough?"
    }
   },
   {
@@ -774,6 +823,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Tenancy and advertising rules apply; avoid holding deposits unless licensed to do so.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI make every rental listing show its true total cost before anyone travels to view it?",
+    "data": "It needs the listing text and photos landlords already publish, plus renters reporting the real total they were quoted.",
+    "limits": "AI cannot force a landlord to disclose hidden charges or verify that a home matches its photos. The listing board or a regulator still has to enforce the standard and handle disputes.",
+    "readiness": "Ready now",
+    "role": "AI can read rental listings, pull out rent, fees and deposit wherever they are buried, and show one comparable monthly total. Where a cost is missing, it can mark the listing incomplete instead of letting renters discover it on a viewing trip."
    }
   },
   {
@@ -860,6 +916,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "Health-service accuracy and patient privacy; a wrong roster sends sick people on wasted trips.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI publish a same-day clinic roster early enough that patients do not travel to an empty consulting room?",
+    "data": "It needs a same-day roster confirmed by each clinic, clinic locations and opening hours, and a simple way for staff to report leave or transfer.",
+    "limits": "AI cannot make a doctor attend, cover a vacant post, or judge whether a roster entry is honest. Clinic managers and health authorities still have to staff clinics and act on repeated absence.",
+    "readiness": "Ready with official data",
+    "role": "AI could collect each clinic's morning roster, publish who is expected today, and point patients to the nearest clinic reporting a doctor present. It could also make repeated absence visible to district health offices without naming patients."
    }
   },
   {
@@ -928,6 +991,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Fee figures must be the school's own and dated; collect no student data.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can gather a school's separate levies into one dated term total, highlight changes from the previous sheet, and answer parents' questions from that sheet.",
+    "data": "It needs each school's approved fee items for the term, who must pay them, due dates, and an archived copy of earlier sheets.",
+    "limits": "AI cannot set or reduce fees, and school management must approve and publish the figures parents are asked to trust. Disputes about charges still need a human at the school to resolve them.",
+    "challenge": "Can AI show a parent the full dated cost for the term before the gate, with every levy accounted for?"
    }
   },
   {
@@ -1028,6 +1098,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Safety-critical: timestamp every report, expire it, and never present old photos as now.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI tell a rider, street by street, whether the flood ahead is passable right now?",
+    "data": "It needs fresh, located photos or depth reports from residents and riders, refreshed as water rises or falls.",
+    "limits": "AI cannot judge a street nobody has reported, and deep or fast water remains a judgement call for the rider on the spot. City crews still have to clear drains and close dangerous roads.",
+    "readiness": "Ready now",
+    "role": "AI can read residents' flood photos and depth reports, place them on the right street segment, and mark it passable or not with a timestamp. It can expire stale reports automatically and warn riders when reports on the same street disagree."
    }
   },
   {
@@ -1105,6 +1182,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "Medicine and prescription rules apply; stock claims must not mislead a patient in need.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI find the nearest pharmacy that truly has the medicine today instead of sending families shop to shop?",
+    "data": "It needs pharmacies to share current stock for common medicines, their location and hours, and a way to confirm a reservation.",
+    "limits": "AI cannot guarantee a box is still on the shelf or replace a pharmacist's check on suitability and prescription rules. Pharmacies still have to update stock and hand over medicine safely in person.",
+    "readiness": "Ready now",
+    "role": "AI could read pharmacy stock messages, match medicine names and strengths despite spelling variations, and show which nearby pharmacy reports having it. It could hold a reservation request and warn when a stock report is stale."
    }
   },
   {
@@ -1173,6 +1257,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Wage records are sensitive personal data; proof of hours is not legal advice.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can prompt worker and employer to confirm hours each day by chat, total the agreed record, and produce a clear export when pay is late or short.",
+    "data": "It needs daily start and finish times confirmed by both sides, the agreed rate, and records of payments already made.",
+    "limits": "AI cannot make an employer pay or prove hours that neither side recorded, and labour officials, unions, or courts may still be needed to enforce a claim. Both sides must be protected from pressure to confirm false hours.",
+    "challenge": "Can AI create an hours record both worker and employer accept before a wage dispute starts?"
    }
   },
   {
@@ -1258,6 +1349,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Electrical repairs belong to licensed crews; the board routes, it does not fix live poles.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI send every broken-streetlight report straight to the office that actually owns that pole?",
+    "data": "It needs a pole-by-pole ownership register from the city, utility and developers, with repair history attached.",
+    "limits": "AI cannot repair the light or settle ownership disputes between offices. Licensed electricians still climb the pole, and the responsible office still pays for the fix.",
+    "readiness": "Ready with official data",
+    "role": "AI can match a photo or pole number to the office that owns that light and route the report to the right place first time. It can also track repeat failures on the same pole so chronic dark spots stop being treated as new reports."
    }
   },
   {
@@ -1319,6 +1417,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "LPG is a safety product; publish observed prices only and never coordinate dealer pricing.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI keep a dated, photo-checked refill price board current without becoming a way for dealers to coordinate prices?",
+    "data": "It needs dated dealer prices and availability, dealer locations, and photo or message updates that can be verified.",
+    "limits": "AI cannot set a fair gas price, stop a dealer changing it at the counter, or deliver a cylinder. Dealers and regulators still carry responsibility for honest pricing, safe handling and supply.",
+    "readiness": "Ready now",
+    "role": "AI could read photos of dealer price boards, extract the refill price and date, and build a dated local comparison for households. It could flag a price that looks out of line so a person checks it before publication."
    }
   },
   {
@@ -1413,6 +1518,13 @@
     "regulatory_risk": "Low",
     "regulatory_note": "Use rail data under its licence; do not present estimates as the operator's word.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can translate operator disruption messages into plain language for a rider's station and line, explaining the likely knock-on and sensible alternatives.",
+    "data": "It needs live train positions or delay feeds, the operator's stated cause, planned works, and station-level departure information.",
+    "limits": "AI cannot know a cause the operator has not released or make a delayed train arrive sooner. Station staff and the operator remain responsible for accurate announcements and replacement transport.",
+    "challenge": "Can AI tell riders at a small station how late their train really is and what to do next?"
    }
   },
   {
@@ -1481,6 +1593,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Trades licensing, consumer guarantees, and review defamation risk.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI help a household find a plumber their own neighbours already trust, at a known price?",
+    "data": "It needs plumber profiles, completed-job records with prices paid, and reviews tied to real jobs on the street.",
+    "limits": "AI cannot guarantee workmanship or fix the pipe itself, and fake reviews still need human moderation. The plumbing, and responsibility for a bad job, stay with people.",
+    "readiness": "Ready now",
+    "role": "AI can match a described leak or blockage to nearby plumbers, summarise neighbour reviews by job type, and show prices others paid for similar work. It can also help both sides agree the job, price and time in writing before anyone travels."
    }
   },
   {
@@ -1540,6 +1659,13 @@
     "regulatory_risk": "Low",
     "regulatory_note": "Publish only confirmed official notices, dated, so the board never spreads the rumour it fights.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI make the confirmed school notice reach parents faster than the rumour?",
+    "data": "It needs official notices from schools or district offices, the schools each notice covers, and the time each notice was issued or changed.",
+    "limits": "AI cannot decide exam dates or close a school, and it must not present a forwarded message as official. Education authorities still have to issue clear notices early enough for families to plan.",
+    "readiness": "Ready with official data",
+    "role": "AI could turn district notices into one timestamped board for exam dates and closures, and send parents only the changes affecting their school. It could also label rumours as unconfirmed until an official notice appears."
    }
   },
   {
@@ -1608,6 +1734,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "Mobile-money and agent rules apply; float data is commercially and physically sensitive.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can use agents' cash-available updates to direct customers to a nearby agent likely to pay out and warn agents when their float is running low.",
+    "data": "It needs timely float status from agents, their locations and opening hours, and the size of withdrawal the customer needs.",
+    "limits": "AI cannot create cash float, and agents or their network must move money to where it is needed. Stale or dishonest status updates would send customers on wasted trips.",
+    "challenge": "Can AI point a customer to an agent who actually has cash before they travel?"
    }
   },
   {
@@ -1677,6 +1810,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Crew safety and ward permission; a cleared claim needs a dated photo.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI prove, drain by drain, that clearing happened before the monsoon instead of after the flood?",
+    "data": "It needs a ward drain map plus dated, located photos of each drain before the season starts.",
+    "limits": "AI cannot lift silt or rubbish out of a drain, and a photo can be staged or taken from a flattering angle. Clearing crews and ward officers still do and sign off the physical work.",
+    "readiness": "Ready now",
+    "role": "AI can check ward drain photos against a pre-monsoon checklist, record which drains show cleared channels and which still look blocked, and chase the missing ones before the rains. It can compare before-and-after photos so a claimed clearing has to be visible."
    }
   },
   {
@@ -1756,6 +1896,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Signs need permission; route and first/last-bus facts must be checked with operators.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI turn local knowledge of informal stops into a sign a new resident can find and trust?",
+    "data": "It needs rider and operator reports of where buses actually stop, which routes serve each point, and first and last bus times where they exist.",
+    "limits": "AI cannot create a safe waiting place, shade, a sign or a bus that stops on request. The city and operators still have to approve stops, install signs and run the service.",
+    "readiness": "Ready now",
+    "role": "AI could clean up community-mapped stop locations, merge duplicate pins for the same corner, and draft a pole card with routes and first and last buses. It could ask local riders to confirm a stop when reports disagree."
    }
   },
   {
@@ -1824,6 +1971,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "Patient privacy and queue fairness; a wait estimate must never become a paid queue jump.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can turn a department's current queue position and recent pace into an honest waiting estimate and tell patients when to leave home.",
+    "data": "It needs live queue numbers by department, how many counters or clinicians are serving, and typical handling times for that clinic session.",
+    "limits": "AI cannot shorten the queue or judge medical urgency, and hospital staff must triage emergencies ahead of the ordinary line. Estimates will shift when urgent cases arrive.",
+    "challenge": "Can AI give a patient a waiting estimate honest enough to plan the trip around?"
    }
   },
   {
@@ -1898,6 +2052,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Describe the script to defeat it without teaching it; never impersonate a bank or police.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI publish the scammers' current script fast enough that people recognise it during the call?",
+    "data": "It needs fresh reports of scam scripts from banks, police and the public, stripped of personal details.",
+    "limits": "AI cannot stop the calls arriving or recover money already sent, and banks must never ask customers to trust a warning channel scammers can imitate. Banks and police still own blocking numbers and investigating.",
+    "readiness": "Ready now",
+    "role": "AI can collect reported scam calls, extract the exact phrases callers are using this week, and rewrite them as a plain-language warning people can recognise mid-call. It can also practise the script with older residents so the real call feels familiar and easier to hang up on."
    }
   },
   {
@@ -1996,6 +2157,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Heat-health wording must follow official guidance; a closed refuge listed open is dangerous.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI show an older resident the nearest cool room that is actually open today, in one tap?",
+    "data": "It needs council or venue-confirmed refuge locations, today's hours, accessibility details and current heat warnings.",
+    "limits": "AI cannot cool a home, open a hall, or judge whether someone needs medical help. Councils and venues still have to staff refuges, and people with heat illness need human care.",
+    "readiness": "Ready with official data",
+    "role": "AI could combine today's heat warnings with opening hours to show the nearest open air-conditioned public place and how to reach it. It could recheck hours each morning and remove places that are closed or full."
    }
   },
   {
@@ -2106,6 +2274,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "Childcare licensing and child safeguarding; collect the minimum family data.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can match families to centres reporting real openings by age, location, hours, and start date, and alert parents when a suitable place appears.",
+    "data": "It needs centres to keep vacancies, age groups, fees, and waitlist status current, plus each family's location and care needs.",
+    "limits": "AI cannot create childcare places or check quality in person, and parents and regulators still have to judge whether a centre is safe and suitable. A listing is useless if centres stop updating it.",
+    "challenge": "Can AI show parents a real opening near home instead of another blind round of phone calls?"
    }
   },
   {
@@ -2183,6 +2358,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Water quality and tanker permits; never promise a delivery time the owner cannot keep.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI replace tanker rumours with a route and time window each street can plan around?",
+    "data": "It needs the day's routes, load status and time windows from the water authority or tanker operators.",
+    "limits": "AI cannot create water or drive the tanker, and a published window is only as honest as the operator updating it. Drivers and the water authority still deliver and answer for missed streets.",
+    "readiness": "Ready with official data",
+    "role": "AI can turn tanker routes into a street-by-street board of today's time windows and alert households when their street is next. It can also match streets still waiting with tankers that have capacity left on a return trip."
    }
   },
   {
@@ -2269,6 +2451,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Fee disputes are sensitive; publish the official tariff and dated receipts, not accusations.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI let a new trader check the real stall fee before signing, receipt in hand?",
+    "data": "It needs the official tariff per market, what each fee covers, and dated receipts or fee notices traders are willing to share.",
+    "limits": "AI cannot set stall rents, collect fees fairly, or settle a dispute with market management. Market authorities and trader associations still have to publish the tariff and enforce it.",
+    "readiness": "Ready with official data",
+    "role": "AI could publish each market's stall tariff in plain language and match receipt photos to the charge a trader was asked to pay. It could highlight where a receipt differs from the published tariff for the association to query."
    }
   },
   {
@@ -2356,6 +2545,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Identity-document fraud risk: guide the steps, never collect documents or official fees.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can turn a lost document into an ordered checklist of steps, offices, fees, and required supporting papers, and track which steps are done.",
+    "data": "It needs the current replacement process for each document type, including where each step happens and what proof each office accepts.",
+    "limits": "AI cannot reissue identity documents or handle official fees, and government offices must verify identity and approve replacements. Wrong step order still costs people extra trips.",
+    "challenge": "Can AI give someone who lost a document the first step, in order, without sending them to the wrong office?"
    }
   },
   {
@@ -2406,6 +2602,13 @@
     "regulatory_risk": "Low",
     "regulatory_note": "Dates and responsibility must come from the office or utility doing the work.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI show residents next week's roadworks on their route before the barriers appear?",
+    "data": "It needs permit and schedule data from the responsible offices, updated when digging dates slip.",
+    "limits": "AI cannot know about unpermitted or emergency digging nobody reported, and it cannot shorten the works. The ward and contractors still own the schedule and the road surface afterwards.",
+    "readiness": "Ready with official data",
+    "role": "AI can merge roadworks notices from the ward, utilities and contractors into one map showing street, dates, who is digging and why. It can warn a shop or driver only about works on their own route that week, in plain language."
    }
   },
   {
@@ -2465,6 +2668,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "Families are vulnerable and pre-paid plans are regulated; itemise everything, pressure nothing.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI make funeral quotes comparable item by item when families are least able to negotiate?",
+    "data": "It needs itemised, dated prices from funeral parlours and a clear note of what each package includes or excludes.",
+    "limits": "AI cannot negotiate for a grieving family, verify the quality of care, or replace consumer protection on prepaid plans. Parlours still have to honour quotes and handle the funeral itself with dignity.",
+    "readiness": "Ready now",
+    "role": "AI could break each parlour's quote into comparable items such as coffin, transport, storage and service fees, with the date quoted. It could explain unfamiliar charges in plain language before a family commits."
    }
   },
   {
@@ -2556,6 +2766,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "Elderly safeguarding and privacy; state plainly it is not an emergency service.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can watch for a simple morning 'I'm okay' signal, send a gentle reminder if it is missing, and alert a named contact only when the agreed time passes.",
+    "data": "It needs the parent's usual signal time, preferred low-tech channel, and who should be contacted, and in what order, if no signal arrives.",
+    "limits": "AI is not an emergency service and cannot tell a missed signal from a fall, so family, neighbours, or care workers still have to check in person. The parent must consent to being monitored this way.",
+    "challenge": "Can AI notice a missing morning signal early enough to help, without alarming the family over a flat phone battery?"
    }
   },
   {
@@ -2650,6 +2867,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Mobility-aid safety and hygiene; fit guidance must not replace professional assessment.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI find a second-hand wheelchair in the right size nearby, with its condition honestly shown?",
+    "data": "It needs listings with real measurements and clear condition photos from sellers, renters and lending charities.",
+    "limits": "AI cannot judge whether a chair fits a particular body safely, and a photo cannot reveal a cracked frame. A person still needs to sit in it, and repair workshops still fix what is worn.",
+    "readiness": "Ready now",
+    "role": "AI can search local listings by seat width, chair type and distance instead of price alone, and check condition photos for missing footrests, worn tyres or torn seats. It can ask sellers the measurement questions families forget to ask, before anyone travels."
    }
   },
   {
@@ -2727,6 +2951,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "Drinking-safety wording belongs to the utility or regulator, never the board alone.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI give one street a clear flush-until-when notice instead of generic brown-water advice?",
+    "data": "It needs the water company's repair location, affected streets, expected clear time and its approved drinking-safety wording.",
+    "limits": "AI must not declare water safe to drink on its own judgement. The utility still has to test and repair the supply, and its safety guidance overrides any summary.",
+    "readiness": "Ready with official data",
+    "role": "AI could turn pipe-work notices into a street-level message saying why water is brown, whether to flush, and when it is expected to clear. It could update that message when the repair overruns instead of leaving generic advice in place."
    }
   },
   {
@@ -2788,6 +3019,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Pitch allocation must stay fair and official; never sell places or take unofficial fees.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can explain the legal route to a pitch in plain language, match sellers to dated vacancies, and check an application against the published requirements.",
+    "data": "It needs the market's official process, fees, pitch vacancies, waiting-list position, and rules for what may be sold where.",
+    "limits": "AI cannot allocate pitches or stop unofficial payments, and market managers or city officials must run a fair queue and enforce it. Sellers still need the permits and equipment the rules require.",
+    "challenge": "Can AI show a newcomer the legal way to a night-market pitch, with the fee and waiting list in the open?"
    }
   },
   {
@@ -2874,6 +3112,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Child safeguarding and tutor vetting before any session is listed.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI show newcomer families free homework help in their language, on the evening they need it?",
+    "data": "It needs current session listings from libraries, schools and community groups, with languages and subjects stated.",
+    "limits": "AI is not a vetted tutor and must not replace safeguarding checks on adults working with children. Libraries and schools still host, vet and supervise the real sessions.",
+    "readiness": "Ready now",
+    "role": "AI can keep one board of free homework help by language, subject, evening and place, and match a family to a session they can actually reach. Between sessions it can explain homework in the child's home language while pointing back to the human tutor for checking."
    }
   },
   {
@@ -2950,6 +3195,13 @@
     "regulatory_risk": "Low",
     "regulatory_note": "Use the council's own changed dates; a wrong reminder means a missed collection.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI get the changed holiday bin day onto the fridge door before the truck comes?",
+    "data": "It needs the council's collection calendar by street or area, holiday changes and which bin is collected on each date.",
+    "limits": "AI cannot collect a missed bin or fix a calendar the council has not published. Councils still have to announce changes early and run catch-up collections when needed.",
+    "readiness": "Ready with official data",
+    "role": "AI could turn a council holiday calendar into a street-level reminder and a printable one-page year view for the fridge door. It could warn only households whose usual bin day actually changes."
    }
   },
   {
@@ -3096,6 +3348,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "Policy, enforcement, and equity decide success; ojol and exemptions must be designed locally.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Not yet",
+    "role": "AI can compare route, departure time, toll or charge, and bus options for a trip, and model how a peak-hour charge might shift traffic before a city commits to it.",
+    "data": "It needs live road and bus speeds, fare and charge rules, and honest data on how much spare capacity buses and trains actually have at peak hours.",
+    "limits": "AI cannot build bus lanes, add buses, or decide a congestion charge, so city government must make and fund those choices. Advice to switch modes fails if the bus sits in the same jam.",
+    "challenge": "Can AI find a genuinely faster way across town when every mode is stuck in the same traffic?"
    }
   },
   {
@@ -3172,6 +3431,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "A charge without alternatives or fair exemptions fails politically and socially.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI help a city design a congestion charge its own residents judge fair?",
+    "data": "It needs traffic, income and public-transport data from the city, plus the exemption rules politicians are willing to defend.",
+    "limits": "AI cannot decide who should be exempt or make a charge politically legitimate, and cameras, enforcement and better buses are physical and governmental work. The decision, and answering for it, stays with elected officials.",
+    "readiness": "Not yet",
+    "role": "AI can model how different boundaries, prices and exemptions would shift traffic and who would pay, using a city's own travel patterns. It can also explain the charge and exemptions to each driver in plain language once a scheme exists."
    }
   },
   {
@@ -3242,6 +3508,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "Land, safety, and fare integration; crowding and coverage must be planned, not wished away.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI help a city copy separated bus lanes well enough that peak crowding falls, not just move to the feeders?",
+    "data": "It needs corridor travel demand, road widths, current bus speeds, land constraints and operating costs from the city and operators.",
+    "limits": "AI cannot build lanes, stations or level boarding, buy buses, or enforce a lane against cars. Those are public finance, construction and policing decisions that take years of human work.",
+    "readiness": "Not yet",
+    "role": "AI could help planners model separated bus lanes, station spacing, feeder routes and crowding before a city commits to building. It could also explain a reference design in local terms for officials and operators."
    }
   },
   {
@@ -3327,6 +3600,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "Privacy and fairness limits must be designed in before the first charge.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Not yet",
+    "role": "AI can forecast how a time-varying road price would affect different drivers and help fleets plan entries around the busiest, priciest periods.",
+    "data": "It needs traffic volumes by time and entry point, the pricing rules, public-transport capacity, and privacy safeguards for vehicle movement data.",
+    "limits": "AI cannot install charging hardware, set a fair price, or provide the bus alternative that makes pricing acceptable, so government must do all three. Privacy and fairness objections cannot be modelled away.",
+    "challenge": "Can AI help price busy roads fairly without tracking every driver's movements or punishing people with no alternative?"
    }
   },
   {
@@ -3412,6 +3692,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "Life-safety alerts: official levels only, timestamped, never paywall the basics.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI turn station readings into street-level flood warnings people can act on in time?",
+    "data": "It needs live river and rainfall readings from official stations, plus street-level flood reports to ground-truth them.",
+    "limits": "AI cannot measure a river without gauges or guarantee a street is passable between reports. Disaster offices still issue the official warning and order evacuations.",
+    "readiness": "Ready with official data",
+    "role": "AI can translate river-level and rainfall station readings into simple normal, alert and danger levels for each district, and combine them with reported flooded streets. It can send the warning in the form residents act on, rather than raw station numbers."
    }
   },
   {
@@ -3488,6 +3775,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "Never issue a warning that differs from the official one; translation errors can kill.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI turn a national typhoon bulletin into clear actions for one street, in its own language, without changing the warning?",
+    "data": "It needs authoritative national warnings, local flood and landslide risk areas, evacuation points and updates as the storm moves.",
+    "limits": "AI must never issue its own competing warning or guess which house will flood. Disaster offices still decide evacuations, and rescue, shelter and road clearing remain physical human work.",
+    "readiness": "Ready with official data",
+    "role": "AI could repackage an official typhoon bulletin into locality and language-specific actions for flood and landslide risk, hour by hour. It could keep the official warning level unchanged while making the next step for each street plain."
    }
   },
   {
@@ -3564,6 +3858,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "Common-alerting standards and agency authority; a missed alert is a safety failure.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can merge warnings from separate agencies into one location-based alert, translate it into plain local language, and repeat only what has changed.",
+    "data": "It needs timely flood warnings tied to place from the responsible agencies, river or rainfall readings they trust, and evacuation or shelter information.",
+    "limits": "AI cannot issue an official warning, move people to safety, or hold back floodwater, so agencies, local officials, and rescue services remain essential. A late or wrong alert can do real harm.",
+    "challenge": "Can AI turn scattered agency warnings into one alert a family checks and trusts before the water arrives?"
    }
   },
   {
@@ -3640,6 +3941,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "Affected people's data is sensitive; share the picture, never sell the people.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI give officials and residents one shared picture of cyclone damage and relief?",
+    "data": "It needs agencies and relief groups to share incident, loss and delivery records in a common format.",
+    "limits": "AI cannot reach cut-off villages, verify damage on the ground, or decide who gets scarce relief first. Local officials and relief workers still assess, deliver and answer for fairness.",
+    "readiness": "Ready with official data",
+    "role": "AI can merge incident, damage and relief records from separate agencies into one shared picture of who is affected and where help has actually gone. It can flag affected areas with no relief recorded and duplicate deliveries to the same place."
    }
   },
   {
@@ -3716,6 +4024,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "Identity, passport, and payment security; no unofficial charges or paid queue places.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI show every applicant exactly where their passport file is, leaving touts nothing to sell?",
+    "data": "It needs the passport service's own application, payment and live status system, plus appointment and biometric-capture information.",
+    "limits": "AI cannot approve a passport, capture biometrics, or remove touts by itself. The passport service still has to run a secure system, staff capture centres and act on corruption reports.",
+    "readiness": "Ready with official data",
+    "role": "AI could guide an applicant through one official online flow, check documents before submission, and explain each status update in plain language. It could flag where an unofficial charge is being demanded so the applicant can report it."
    }
   },
   {
@@ -3800,6 +4115,13 @@
     "regulatory_risk": "High",
     "regulatory_note": "Childcare licensing, subsidy rules, and child data; ratings must be the regulator's own.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can search approved childcare services by vacancy, fee, quality rating, and subsidy estimate, then alert parents when a matching opening appears.",
+    "data": "It needs a live register of approved services with vacancies, fees, ratings, inclusions, and the subsidy rules for each family.",
+    "limits": "AI cannot create places or verify care quality from a register alone, and provinces and centres must keep the data honest and current. Parents still need to visit and judge a centre themselves.",
+    "challenge": "Can AI show a parent every real opening near home with its fee, rating, and likely subsidy in one view?"
    }
   },
   {
@@ -3857,6 +4179,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Child data, curriculum approval, and resource copyright; core learning stays free.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI make free school-based learning good enough that families stop needing cram school?",
+    "data": "It needs licensed curriculum materials and textbooks the education authorities allow every pupil to use free.",
+    "limits": "AI tutoring alone cannot remove the exam competition that drives families to cram school, and it cannot replace teachers who know the child. Government and schools still fund the gateway and set the exams.",
+    "readiness": "Not yet",
+    "role": "AI can tutor pupils through the school curriculum, mark practice work instantly and show parents exactly where a child is stuck. A free gateway of digital textbooks and tools would give that tutoring something solid to work from."
    }
   },
   {
@@ -3941,6 +4270,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Publish the school's own figures with dates; an alleged rise must never be stated as confirmed.",
     "basis": "StillProblem assessment, 2026-12-14 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI give parents one dated fee sheet per school before reopening, so rumour stops setting the price?",
+    "data": "It needs each school's official dated fees, what they cover, payment deadlines and any approved extra charges.",
+    "limits": "AI cannot set school fees, fund a place, or stop an unlisted charge being demanded at the gate. Schools and education offices still have to publish honest fees and answer for extra demands.",
+    "readiness": "Ready with official data",
+    "role": "AI could publish a dated fee sheet per school in a format parents can compare before reopening, and highlight what changed from last term. It could also point learners to free exam-preparation material so coaching is not the only option."
    }
   },
   {
@@ -4053,6 +4389,13 @@
     "regulatory_risk": "Low",
     "regulatory_note": "Publish only council-confirmed status and dates.",
     "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can direct residents to the nearest open centre that accepts their items, show booking slots, and warn them before they load a car for a closed site.",
+    "data": "It needs each centre's open or closed status, booking availability, accepted items, and any reopening date the council has confirmed.",
+    "limits": "AI cannot reopen a centre, add capacity, or carry the recycling there, so the council must staff sites and residents still face the longer trip. Unconfirmed reopening dates must not be presented as fact.",
+    "challenge": "Can AI send residents to a centre that is actually open, takes their items, and has a slot today?"
    }
   },
   {
@@ -4146,6 +4489,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Reports must be dated and located; no blame claims beyond the source.",
     "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI map a highway's worst potholes well enough for drivers to avoid them and press for repairs?",
+    "data": "It needs located, dated road photos or reports from drivers and transport operators along the corridor.",
+    "limits": "AI cannot fill a pothole or force a repair date, and unreported stretches stay invisible. The highways authority and its crews still own the resurfacing.",
+    "readiness": "Ready now",
+    "role": "AI can spot potholes in drivers' dashcam or phone photos, map the worst stretches by location and date, and warn drivers before a damaging section. It can also track whether a reported pothole disappears from later photos, showing if repair really happened."
    }
   },
   {
@@ -4222,6 +4572,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Water quality must not be claimed without testing.",
     "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI show households a trusted nearby water point and its price today, while the dam is still dry?",
+    "data": "It needs community reports on which taps work, tanker seller locations and prices, and public updates on the dam rehabilitation timeline.",
+    "limits": "AI cannot refill a dam, test tanker water, or make an unaffordable price affordable. The assembly and water utility still have to restore supply and vets sellers for safety.",
+    "readiness": "Ready now",
+    "role": "AI could maintain a board of working public taps and vetted tanker sellers, with price per container and last-checked time. It could send an alert when a public supply point is refilled so households do not pay tanker prices unnecessarily."
    }
   },
   {
@@ -4298,6 +4655,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Fees shown must be the market's own written schedule.",
     "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can calculate a trader's total stall cost from the published charges, show how a fee rise changes that total, and list legal transfer options.",
+    "data": "It needs the market's written fee schedule by container or stall type, payment receipts, and the rules for renting or transferring a stall.",
+    "limits": "AI cannot lower fees, guarantee a trader's income, or legalise an unofficial transfer, so the market administration must publish and honour the schedule. Traders still carry the risk if sales fall.",
+    "challenge": "Can AI show a trader exactly what a doubled fee does to their stall costs, from a schedule they can trust?"
    }
   },
   {
@@ -4389,6 +4753,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Permit rules and towing stay with the city; no vigilante reporting.",
     "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI tell residents which nearby block actually has parking before they start circling?",
+    "data": "It needs block-level occupancy reports or sensors, plus off-street owners willing to list spare spaces.",
+    "limits": "Without sensors or constant reporting, AI cannot know a space is free this minute, and it cannot create a resident permit scheme or tow abandoned cars. The city still decides permits and enforcement.",
+    "readiness": "Not yet",
+    "role": "AI can learn which blocks fill up at which hours from resident reports and predict where a space is likely, and it can match drivers to shared off-street spaces at churches and schools. It can also keep a visible record of long-parked vehicles so reports stop disappearing."
    }
   },
   {
@@ -4464,6 +4835,13 @@
     "regulatory_risk": "Low",
     "regulatory_note": "Fares dated per route; associations confirm changes.",
     "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI warn a commuter before a fare rise breaks the monthly budget, and show the cheapest combination?",
+    "data": "It needs current fares per route, the date each fare changed, and any weekly or monthly ticket options operators offer.",
+    "limits": "AI cannot hold fares down or guarantee a taxi will charge the listed price. Operators and regulators still set and enforce fares, and commuters need a way to report overcharging.",
+    "readiness": "Ready now",
+    "role": "AI could track bus and taxi fares per route with change dates and calculate a commuter's monthly cost across combinations. It could flag when a weekly or monthly option becomes cheaper than paying per trip."
    }
   },
   {
@@ -4530,6 +4908,13 @@
     "regulatory_risk": "Low",
     "regulatory_note": "Collector assignments and fees from the city authority.",
     "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can send each village its collection day and collector by message, take missed-pickup reports, and chase the collector until the report is closed.",
+    "data": "It needs which collector serves each village, collection days and fees, and confirmation from the collector when a missed pickup is cleared.",
+    "limits": "AI cannot drive the truck or clear a missed pile, so collectors and the city must do the physical work and answer for failures. Villages without reliable phone coverage need another way to report.",
+    "challenge": "Can AI tell a village when the truck will actually come and get a missed pickup cleared?"
    }
   },
   {
@@ -4614,6 +4999,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Supply data must come from the utility, not rumour.",
     "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI show a neighbourhood when water will come and whether its leaks are being fixed?",
+    "data": "It needs the utility's interruption schedule and repair status, matched to residents' located leak reports.",
+    "limits": "AI cannot produce more water or repair a main, and a status board is only honest if crews update it. The utility still fixes leaks and answers for shortages.",
+    "readiness": "Ready with official data",
+    "role": "AI can show each neighbourhood its planned supply interruptions, collect leak and faulty-meter reports with photos, and display repair progress street by street. It can cluster reports to show the utility where one broken main explains many dry taps."
    }
   },
   {
@@ -4699,6 +5091,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Staffing risk stated as reported, never as confirmed closure.",
     "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI warn small-town patients early enough to plan travel if their county clinic may lose its doctor?",
+    "data": "It needs hospitals and county authorities to publish clinic hours, staffing risks, planned closures and alternative specialist locations.",
+    "limits": "AI cannot recruit a doctor, keep a clinic open, or decide which services a county funds. Health authorities still have to staff clinics and give honest notice of closures.",
+    "readiness": "Ready with official data",
+    "role": "AI could maintain a county clinic watch page in plain language, showing staffing risks, clinic hours and the nearest alternative per specialty. It could alert patients early when their clinic's status changes so travel can be planned."
    }
   },
   {
@@ -4766,6 +5165,13 @@
     "regulatory_risk": "Low",
     "regulatory_note": "Fullness reports are passenger observations, labelled as such.",
     "basis": "StillProblem assessment, 2026-12-15 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Not yet",
+    "role": "AI can collect passenger reports of dangerously full buses, show which routes and times fail most often, and build the case for extra services.",
+    "data": "It needs dependable state and private bus timetables, passenger fullness reports by route and time, and depot records of buses actually run.",
+    "limits": "AI cannot add buses, drivers, or road capacity, so the depot and provincial authorities must fund and run extra services. Telling people to wait for the next bus does not help if that bus is full too.",
+    "challenge": "Can AI get a student or patient onto a safe bus when the only bus is already dangerously full?"
    }
   },
   {
@@ -4823,6 +5229,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Vendor prices dated; water safety never claimed without testing.",
     "basis": "StillProblem assessment, 2026-12-16 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI tell each household exactly when its tap water comes this week, and what to pay if it does not?",
+    "data": "It needs the utility's rationing schedule per estate, plus resident dry-tap reports and verified vendor prices.",
+    "limits": "AI cannot make water arrive outside the rationing window or set a fair vendor price. The utility still controls supply and repairs local faults.",
+    "readiness": "Ready with official data",
+    "role": "AI can show each estate its rationing window, collect dry-tap reports to tell rationing apart from a local fault, and compare nearby vendor prices per jerrycan. It can warn a household before its window so storage is filled in time."
    }
   },
   {
@@ -4880,6 +5293,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Safety notes labelled as reported, not tested.",
     "basis": "StillProblem assessment, 2026-12-16 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI guide a family to a working pump with a shorter queue today, without overstating water safety?",
+    "data": "It needs volunteer updates on pump status and queues, tanker prices, and basic safety notes from groups maintaining the water points.",
+    "limits": "AI cannot certify water as safe to drink, repair a pump, or shorten a queue. Aid groups and local authorities still have to test sources, maintain pumps and supply water.",
+    "readiness": "Ready now",
+    "role": "AI could combine neighbourhood volunteer reports into a map of working pumps, queue lengths and tanker price ranges. It could mark reports by freshness so families do not walk to a pump reported dry hours ago."
    }
   },
   {
@@ -4936,6 +5356,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Aid listings must be agency-confirmed and dated.",
     "basis": "StillProblem assessment, 2026-12-16 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can match a family to verified food assistance, subsidised staples, and seasonal work in their district this week, in plain local language.",
+    "data": "It needs dated aid distribution details, nearby staple prices, eligibility rules, and work openings confirmed by the organisations offering them.",
+    "limits": "AI cannot supply food, money, or jobs, and aid agencies, markets, and employers must deliver what the board promises. Stale listings would waste a hungry family's travel money.",
+    "challenge": "Can AI show a family where food help or work is genuinely available in their district this week?"
    }
   },
   {
@@ -4993,6 +5420,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Never triage advice; signpost only, waits labelled as reported.",
     "basis": "StillProblem assessment, 2026-12-16 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI help patients choose the service that will treat them soonest, before they travel?",
+    "data": "It needs live wait and capacity figures published by health boards, plus opening hours and treatment scope for alternatives.",
+    "limits": "AI cannot create beds or staff, and triage decisions belong to clinicians, not a web page. Health boards still run the departments and own the wait figures.",
+    "readiness": "Ready with official data",
+    "role": "AI can show current reported waits by hospital alongside the nearest minor injury and out-of-hours services and what each can treat. It can ask about symptoms in plain language and point people to the right door first, without diagnosing."
    }
   },
   {
@@ -5049,6 +5483,13 @@
     "regulatory_risk": "Low",
     "regulatory_note": "Prices dated per store; substitutes are suggestions, not health claims.",
     "basis": "StillProblem assessment, 2026-12-16 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI show shoppers which items spiked and what fair substitute to buy nearby this week?",
+    "data": "It needs dated local store prices for staples and substitutes, updated often enough that a weekly comparison stays honest.",
+    "limits": "AI cannot lower a shelf price, guarantee a substitute is in stock, or predict exactly when prices will ease. Stores still set prices, and supply problems remain outside an app's control.",
+    "readiness": "Ready now",
+    "role": "AI could flag which fresh items rose fastest this week and suggest cheaper seasonal substitutes with local store price ranges. It could explain a spike only where a verified reason is available, and say so when it is not."
    }
   },
   {
@@ -5142,6 +5583,13 @@
     "regulatory_risk": "Low",
     "regulatory_note": "Never ask for card details or codes; teach hang-up-and-call-back.",
     "basis": "StillProblem assessment, 2026-12-16 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can coach someone through a pause-and-verify routine during a suspicious call, prompt them to hang up and ring the number on their card, and alert a named family contact.",
+    "data": "It needs the family's agreed check routine, the bank's real contact route from the card or statement, and who to alert before any card or code is shared.",
+    "limits": "AI cannot prove who is really calling or stop a scammer trying again, and banks and police must handle fraud reports and blocked accounts. It must never ask for codes or card details itself.",
+    "challenge": "Can AI help someone pause and verify a caller claiming to be their bank before any detail is shared?"
    }
   },
   {
@@ -5199,6 +5647,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "Flood reports timestamped; official warnings stay authoritative.",
     "basis": "StillProblem assessment, 2026-12-16 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI give island residents one trusted feed of flooded streets, shelters and neighbours needing help?",
+    "data": "It needs located resident reports plus shelter and closure updates verified by civil protection and councils.",
+    "limits": "AI cannot rescue anyone or confirm a shelter has space and staff tonight. Civil protection still verifies warnings, opens shelters and carries out evacuations.",
+    "readiness": "Ready now",
+    "role": "AI can gather resident reports of flooded streets, place them on an island map with timestamps, and match help requests from bedridden neighbours to nearby volunteers. It can keep shelter and road-closure information in one plain feed as conditions change."
    }
   },
   {
@@ -5265,6 +5720,13 @@
     "regulatory_risk": "Low",
     "regulatory_note": "Prices per kilogramme with checked date; no safety claims about outlets.",
     "basis": "StillProblem assessment, 2026-12-16 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI show the cheapest honest refill near home today before a household travels with an empty cylinder?",
+    "data": "It needs dated outlet prices, locations, opening hours and customer reports on weighing practice.",
+    "limits": "AI cannot guarantee full weight, inspect a scale, or make an unsafe refill safe. Outlets and regulators still carry responsibility for honest measure and safe gas handling.",
+    "readiness": "Ready now",
+    "role": "AI could build a neighbourhood refill board showing per-kilogramme price, last-checked date and whether the outlet weighs the cylinder in front of the customer. It could flag stale prices so households do not travel on old information."
    }
   },
   {
@@ -5322,6 +5784,13 @@
     "regulatory_risk": "Low",
     "regulatory_note": "Name the responsible authority only from official records.",
     "basis": "StillProblem assessment, 2026-12-16 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can map reported dark crossings, group repeat reports, show how long each has waited, and escalate cases past their repair deadline.",
+    "data": "It needs which authority owns each light, report dates, inspection results, and repair status or deadline from that authority.",
+    "limits": "AI cannot repair street lights or make a crossing safe tonight, so the road authority must send crews and fund the work. Public pressure helps only if someone is accountable for the deadline.",
+    "challenge": "Can AI keep a dark crossing visible until the responsible authority actually fixes the lights?"
    }
   },
   {
@@ -5415,6 +5884,13 @@
     "regulatory_risk": "Medium",
     "regulatory_note": "No care-quality ratings without inspection data; prices dated.",
     "basis": "StillProblem assessment, 2026-12-16 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "challenge": "Can AI help families arrange care for a parent before a crisis forces hospital admission?",
+    "data": "It needs council assessment wait times, provider prices and availability, and current benefits rules.",
+    "limits": "AI cannot wash, lift or sit with an elderly parent, and care assessments and safeguarding are human professional judgements. Councils and care workers still assess and deliver the care.",
+    "readiness": "Ready with official data",
+    "role": "AI can pull assessment queues, vetted home-care prices, respite options and benefits rules into one plain-language plan for a family. It can flag when a wait is getting dangerous and suggest interim help instead of waiting for a crisis."
    }
   }
  ],

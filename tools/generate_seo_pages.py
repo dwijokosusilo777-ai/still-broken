@@ -98,6 +98,13 @@ FEASIBILITY_DISCLAIMER = (
     "Labels are <strong>our assessment</strong> — not facts, market size, "
     "or a promise of success. " + CAPITAL_BANDS)
 
+# "How AI could solve this" — StillProblem challenges AI on every real
+# problem: its role, the data it needs, its honest limits, and a readiness
+# label. Our assessment, never a promise AI will succeed.
+AI_READINESS = ["Ready now", "Ready with official data", "Not yet"]
+AI_DISCLAIMER = ("Readiness is <strong>our assessment</strong> — not a promise "
+                 "AI will succeed, and not a claim the problem is solved.")
+
 
 def _local_service(p):
     for x in p.get("existing_solutions") or []:
@@ -258,6 +265,31 @@ Verified news only, with clear attribution. Open source, MIT licence.
                 f'<div class="feas-grid">{cells}</div>'
                 f'<p class="seo-meta">{FEASIBILITY_DISCLAIMER}</p>')
 
+    def ai_panel(self, p):
+        """How AI could solve this: role, data, honest limits, readiness."""
+        ai = p.get("ai_solution") or {}
+        if not ai:
+            return ""
+        return f"""
+<div class="ai-panel">
+ <h3>How AI could solve this</h3>
+ <p class="ai-challenge">{esc(ai.get('challenge') or 'Can AI solve this problem?')}</p>
+ <p><span class="ai-readiness">{esc(ai.get('readiness'))}</span>
+ <span class="seo-meta">AI readiness — our assessment</span></p>
+ <p><strong>AI's role:</strong> {esc(ai.get('role'))}</p>
+ <p><strong>Data it needs:</strong> {esc(ai.get('data'))}</p>
+ <p><strong>Honest limits:</strong> {esc(ai.get('limits'))}</p>
+ <p class="seo-meta">{AI_DISCLAIMER}</p>
+</div>"""
+
+    def ai_chip(self, p):
+        ai = p.get("ai_solution") or {}
+        if not ai.get("readiness"):
+            return ""
+        return (f'<div class="feas-chips" aria-label="AI readiness assessment">'
+                f'<span class="feas-chip"><b>AI readiness:</b> '
+                f'{esc(ai["readiness"])}</span></div>')
+
     def vote_box(self, p):
         agree, disagree, total, agree_pct, disagree_pct = vote_numbers(p)
         meta = (f"{agree} agree · {disagree} disagree · {total} "
@@ -292,16 +324,17 @@ Verified news only, with clear attribution. Open source, MIT licence.
 </div>
 <p class="seo-meta">It's my problem, then submit yours.</p>"""
 
-    def share_box(self, title, path, vote="", card=None):
+    def share_box(self, title, path, vote="", card=None, challenge=""):
         """Share row: WhatsApp / X / Facebook / Telegram / copy link /
         share image (1080x1080 card drawn in the browser by share.js).
         Text = title + vote percentage + tagline + page link.
         card = {country, problem, label, vote} for the image."""
         url = BASE + path
-        text = "\n".join(x for x in [title, vote,
+        challenge = challenge or "Can AI solve this problem?"
+        text = "\n".join(x for x in [title, challenge, vote,
                                      "It's my problem, then submit yours.", url] if x)
         t, u = quote(text), quote(url)
-        tg = quote("\n".join(x for x in [title, vote,
+        tg = quote("\n".join(x for x in [title, challenge, vote,
                                           "It's my problem, then submit yours."] if x))
         links = [("WhatsApp", f"https://wa.me/?text={t}"),
                  ("X", f"https://twitter.com/intent/tweet?text={t}"),
@@ -313,7 +346,8 @@ Verified news only, with clear attribution. Open source, MIT licence.
         attrs = "".join(
             f' data-card-{k}="{esc(card.get(k) or d)}"'
             for k, d in [("country", "Worldwide"), ("problem", title),
-                         ("label", ""), ("vote", vote)])
+                         ("label", ""), ("vote", vote),
+                         ("challenge", challenge)])
         return (f'<div class="share-row" aria-label="Share this page">'
                 f'<span class="share-label">Share</span>{a}'
                 f'<button type="button" data-share-copy="{esc(text)}">Copy link</button>'
@@ -417,13 +451,14 @@ it, in plain text.</p>"""
 
         business = p.get("business_idea") or {}
         business_section = ""
-        if business or p.get("feasibility"):
+        if business or p.get("feasibility") or p.get("ai_solution"):
             business_section = f"""
 <section class="seo-panel biz"><h2>Business opportunity — the supply gap</h2>
 <p><strong>What is scarce / not built yet:</strong> {esc(business.get('gap'))}</p>
 <p><strong>Who would pay:</strong> {esc(business.get('customer'))}</p>
 <p><strong>How it makes money:</strong> {esc(business.get('monetisation'))}</p>
 {self.feasibility_grid(p)}
+{self.ai_panel(p)}
 <p class="seo-meta">No market size claimed. Filter by these labels on the
 <a href="/opportunities/">opportunities page</a>.</p></section>"""
 
@@ -484,7 +519,8 @@ no accusations. Found a verified report? Submit the link.</p>"""
                  (lambda a, d, t, ap, dp: f"{ap}% agree · {dp}% disagree ({t} voters)"
                   if t else "No votes yet — be the first")(*vote_numbers(p)),
                  card={"country": p['country'], "problem": p['title'],
-                       "label": label_of(p)})}
+                       "label": label_of(p)},
+                 challenge=(p.get("ai_solution") or {}).get("challenge"))}
 </section>
 <section class="seo-panel news-panel">{source_section}</section>
 <div class="seo-grid">
@@ -590,7 +626,8 @@ no accusations. Found a verified report? Submit the link.</p>"""
  <p class="seo-meta">It's my problem, then submit yours.</p>
  {self.share_box(p['title'] + " — Digital", path, "No votes yet — be the first",
                  card={"country": "Digital", "problem": p['title'],
-                       "label": p['label']})}
+                       "label": p['label']},
+                 challenge=(p.get("ai_solution") or {}).get("challenge"))}
 </section>
 <section class="seo-panel news-panel"><h2>Source</h2>
 <p>{esc(p['source_label'])}:
@@ -606,6 +643,7 @@ would stir polarisation, conflict, or SARA offence.</p></section>
 Being listed is not an endorsement.</p></section>
 <section class="seo-panel biz"><h2>Business opportunity — the supply gap</h2>
 {self.feasibility_grid(feas_p)}
+{self.ai_panel(p)}
 <p class="seo-meta">No market size claimed. Filter digital problems by these
 labels on the <a href="/digital/#board">digital board</a>.</p></section>
 <section class="seo-panel"><h2>More {esc(p['marker'].lower())} problems</h2>
@@ -777,7 +815,7 @@ Around the world · partially solved where a service is mapped · open gaps wher
             "Everyday problems with no existing service mapped yet, from "
             "around the world: the supply gap, who would pay, and "
             "feasibility labels to filter by capital, technical "
-            "difficulty, payer, and regulatory risk.")
+            "difficulty, payer, regulatory risk, and AI readiness.")
         cards = ""
         for p in self.gaps:
             business = p.get("business_idea") or {}
@@ -793,11 +831,14 @@ Around the world · partially solved where a service is mapped · open gaps wher
             attrs = "".join(
                 f' data-{key.replace("_", "-")}="{esc(slugify(feas.get(key) or ""))}"'
                 for key, _label in FEASIBILITY_FIELDS)
+            attrs += (f' data-ai-readiness="'
+                      f'{esc(slugify((p.get("ai_solution") or {}).get("readiness") or ""))}"')
             cards += f"""
 <article class="seo-item opp-card"{attrs}>
  <div class="seo-meta">{esc(place_of(p))} · {esc(cat_path(p))} · open gap · {esc(vote)}</div>
  <h3><a href="{self.problem_url(p)}">{esc(p['title'])}</a></h3>
  {self.feasibility_chips(p)}
+ {self.ai_chip(p)}
  <p><strong>The gap:</strong> {esc(business.get('gap') or p['gap'])}</p>
  <p><strong>Who feels it:</strong> {esc(p['who'])} — {esc(p['frequency'].lower())}.</p>
  <p><strong>A fix a local could build:</strong> {esc(p['idea'])}</p>
@@ -825,6 +866,15 @@ Around the world · partially solved where a service is mapped · open gaps wher
                         f'<select data-opp-filter="{esc(key.replace("_", "-"))}" '
                         f'aria-label="Filter by {esc(label.lower())}">{options}'
                         f'</select></label>')
+        ai_counts = Counter((p.get("ai_solution") or {}).get("readiness")
+                            for p in self.gaps)
+        ai_options = '<option value="">Any — AI readiness</option>' + "".join(
+            f'<option value="{esc(slugify(v))}">{esc(v)}</option>'
+            for v in AI_READINESS if ai_counts.get(v))
+        selects += ('<label class="opp-filter"><span>AI readiness</span>'
+                    '<select data-opp-filter="ai-readiness" '
+                    'aria-label="Filter by AI readiness">'
+                    f'{ai_options}</select></label>')
         by_country = Counter(p["country"] for p in self.gaps)
         body = f"""
 <p class="seo-crumb"><a href="/">StillProblem</a> › Open gaps</p>
@@ -835,7 +885,7 @@ Around the world · partially solved where a service is mapped · open gaps wher
  <p class="seo-lede">Problems with no service mapped yet —
  a real need, nobody verified serving it. Be first, or copy a fix that works
  elsewhere from the <a href="/solutions/">partially-solved map</a>. Filter by
- capital, difficulty, who pays, and risk.</p>
+ capital, difficulty, who pays, risk, and AI readiness.</p>
  {self.stats_row(self.gaps)}
  <div class="seo-links">{''.join(
      f'<a href="{self.country_url(c)}">{esc(c)}</a>'

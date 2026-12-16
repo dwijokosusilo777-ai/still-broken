@@ -319,3 +319,9 @@ a,code{overflow-wrap:anywhere}
  .graph-nav::-webkit-scrollbar{display:none}
  .graph-nav a{flex:none;padding:10px 9px;font-size:12px;white-space:nowrap}
 }
+
+/* How AI could solve this panel (business opportunity, every problem). */
+.ai-panel{border:1px solid rgba(247,231,161,.55);background:rgba(247,231,161,.05);border-radius:16px;padding:16px;margin:16px 0}
+.ai-panel h3{margin-top:0;color:var(--yellow)}
+.ai-challenge{font-size:17px;font-weight:700;color:var(--ink)}
+.ai-readiness{display:inline-block;border:1px solid rgba(247,231,161,.65);background:rgba(247,231,161,.12);color:var(--yellow);border-radius:999px;padding:4px 12px;font-size:12px;font-weight:700}
