@@ -1,0 +1,45 @@
+# StillProblem — Can AI Solve It?
+
+> StillProblem is the AI challenge board for everyday problems: an open-source board of real, news-verified everyday problems from around the world — waste collection, public transport, queues, water, the cost of groceries — each asking how AI could solve it, what data AI needs, and where AI honestly stops. Citizens pin the problems they keep complaining about; businesses, government desks, and the community take the solutions. A problem with no solution mapped yet is an open opportunity. It's my problem, then submit yours.
+
+## How to read this board
+
+- Problems are filed by country (the main filter) and category, with city or area detail inside each problem's description. Similar problems are linked across countries, and a solution copied from a fix proven elsewhere links back to its example.
+- Every problem carries a business idea (the supply gap, who would pay, how it makes money) and feasibility labels (capital to start, technical difficulty, who pays, regulatory risk). These labels are StillProblem's own assessment, not facts, not a market size, and not a promise a startup will succeed.
+- Votes ("I feel this too") are a signal of how widely a problem is felt, never proof that a claim is true.
+
+## Labels
+
+- **Solved** = nationwide coverage **and** proven to work, with evidence the problem decreased. A mapped service alone never proves a problem solved.
+- **Partially solved** = a service is mapped in that problem's country (or globally), but it is not yet nationwide or not yet proven to work. A model service from another country does not make a problem partially solved.
+- **Open gap** = no service mapped yet; an open opportunity.
+
+## Verified news rule
+
+- Everyday problems are published only when based on verified news media, cited with outlet, article title, date, and a checkable link, and attributed as "according to [outlet], [date]". StillProblem adds no accusations of its own, names no wrongdoers beyond what the verified report states, runs no campaigning and no candidate or party names, and gives anyone mentioned a right of reply. Submissions are screened before anything appears; entries that pass strict screening are published gradually, and rejected entries keep their written reason.
+- Digital-world problems may instead come from verified news or research, a verified post from an account with over a million followers, a forum thread other members have legitimated, or an official source — each labelled by kind, distinctly from verified news. No problem is published if it would stir polarisation, conflict, or SARA offence.
+
+## How AI could solve this
+
+- Every problem carries a **How AI could solve this** panel: the challenge question ("Can AI …?"), AI's role, the data it needs, its honest limits, and a readiness label — **Ready now**, **Ready with official data**, or **Not yet**.
+- The panel also names the physical robot that could help: what it would do, where it stops, and the estimated total cost of getting one — unit, shipping, installation, operator training, and first-year maintenance — as a US-dollar range grounded in published prices of similar robots. Where no robot makes sense, the panel says so honestly instead of inventing hardware.
+- AI readiness labels and robot costs are StillProblem's assessment, not a promise AI will succeed and not a quote.
+
+## Key pages
+
+- [Home — the everyday globe](https://stillproblem.my.id/): everyday problems challenged to AI, mapped by country on a turning globe.
+- [Board](https://stillproblem.my.id/#board): the problem board, with filters by country, category, and label.
+- [Opportunities](https://stillproblem.my.id/opportunities/): open gaps and AI challenges, filterable by capital, difficulty, who pays, regulatory risk, and AI readiness.
+- [Digital universe](https://stillproblem.my.id/digital/): digital problems challenged to AI, mapped by kind — files, photos, accounts, home tech, money and safety, access.
+- [About](https://stillproblem.my.id/about.html): what StillProblem is, the AI challenge, the verified-news rule, and what the labels mean.
+
+## Optional
+
+- [Solutions](https://stillproblem.my.id/solutions/): services mapped to problems, labelled by operator (Government, Private, Community) and coverage.
+- [Countries](https://stillproblem.my.id/country/): problems browsed by country.
+- [Categories](https://stillproblem.my.id/category/): problems browsed by category.
+- [Graph](https://stillproblem.my.id/graf.html): how problems and copied solutions connect across countries.
+- [Privacy](https://stillproblem.my.id/privacy.html): privacy policy.
+- [Contact](https://stillproblem.my.id/contact.html): contact and right of reply.
+- [Source code and data](https://github.com/dwijokosusilo777-ai/still-broken): MIT-licensed; copy the board for your own town.
+- [Sitemap](https://stillproblem.my.id/sitemap.xml): every indexable page.
