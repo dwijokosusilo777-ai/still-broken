@@ -26,7 +26,11 @@
     "data": "It needs the file itself and the size limit of the destination, plus any quality the sender cannot afford to lose.",
     "limits": "AI cannot shrink an already compressed file without some quality loss, and it should not quietly upload private documents to an unknown service. The sender still decides what quality loss is acceptable.",
     "readiness": "Ready now",
-    "role": "AI could inspect a file, choose compression that keeps text and images readable, and shrink it to fit the stated email or form limit. It could explain when splitting the file or sending a link is the better option instead."
+    "role": "AI could inspect a file, choose compression that keeps text and images readable, and shrink it to fit the stated email or form limit. It could explain when splitting the file or sending a link is the better option instead.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -52,7 +56,11 @@
     "role": "AI can rebuild headings, tables, columns, and form fields as editable Word structures and flag pages where the conversion looks uncertain.",
     "data": "It needs the original PDF, whether it contains selectable text or only scans, and the fonts or layout features the document depends on.",
     "limits": "AI cannot perfectly recover a complex layout or read a poor scan without errors, so a person still needs to check figures, tables, and signatures before relying on the result. Some documents are safer left as PDF.",
-    "challenge": "Can AI convert a messy PDF to Word without quietly shifting its tables, columns, and forms?"
+    "challenge": "Can AI convert a messy PDF to Word without quietly shifting its tables, columns, and forms?",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -78,7 +86,11 @@
     "data": "It needs permission to index the places files actually scatter across, not just one device or cloud.",
     "limits": "AI cannot find a file in an account it has no access to, and indexing everything raises privacy choices the owner must control. People still decide what stays private and what gets deleted.",
     "readiness": "Ready now",
-    "role": "AI can search across a person's laptop, phone, email, chat and clouds by meaning rather than exact filename, so 'the contract I saved yesterday' finds it. It can show where each copy lives and which one was edited last."
+    "role": "AI can search across a person's laptop, phone, email, chat and clouds by meaning rather than exact filename, so 'the contract I saved yesterday' finds it. It can show where each copy lives and which one was edited last.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -104,7 +116,11 @@
     "data": "It needs the original video, the chat or email size limit, and whether the recipient needs full quality or a quick preview.",
     "limits": "AI cannot keep full original quality inside a small limit, and heavy compression can blur detail that matters as evidence or memory. The sender still chooses between a smaller copy and a link to the original.",
     "readiness": "Ready now",
-    "role": "AI could re-encode a short phone video to a target size while protecting faces, speech and movement that matter. It could show the sender the quality trade-off before sending, rather than changing preview and quality silently."
+    "role": "AI could re-encode a short phone video to a target size while protecting faces, speech and movement that matter. It could show the sender the quality trade-off before sending, rather than changing preview and quality silently.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -130,7 +146,11 @@
     "role": "AI can find what is really filling the phone across photos, videos, apps, and chat copies, then suggest safe deletions in order of space recovered.",
     "data": "It needs an on-device breakdown of storage by app and file type, plus which photos and videos are already backed up.",
     "limits": "AI cannot decide which memories matter or recover files deleted without a backup, so the owner must approve anything personal before it goes. Some space only frees up when apps clear their own caches.",
-    "challenge": "Can AI show why storage is still full after deleting photos and what is safe to remove next?"
+    "challenge": "Can AI show why storage is still full after deleting photos and what is safe to remove next?",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -156,7 +176,11 @@
     "data": "It needs only the original photo, kept unchanged alongside any enhanced version.",
     "limits": "AI guesses missing detail, so faces and text can quietly change and must not be presented as evidence. A person still decides whether the result is honest enough for its use.",
     "readiness": "Ready now",
-    "role": "AI can upscale a small, blurry photo to printable size and clean up noise and compression damage. It can also mark which details were reconstructed rather than recorded, so a sharpened face or sign is not mistaken for the original."
+    "role": "AI can upscale a small, blurry photo to printable size and clean up noise and compression damage. It can also mark which details were reconstructed rather than recorded, so a sharpened face or sign is not mistaken for the original.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -182,7 +206,11 @@
     "data": "It needs the original product photo at good resolution and the marketplace's image rules for background and shadow.",
     "limits": "AI can still halo fine edges, invent detail behind glass, or remove part of a pale product. A seller still has to inspect the result so the listing does not misrepresent the item.",
     "readiness": "Ready now",
-    "role": "AI could cut a product from its background while preserving hair, glass, thin edges and natural shadow, then place it on a pure white main image. It could flag uncertain edges for a quick human check before listing."
+    "role": "AI could cut a product from its background while preserving hair, glass, thin edges and natural shadow, then place it on a pure white main image. It could flag uncertain edges for a quick human check before listing.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -208,7 +236,11 @@
     "role": "AI can spot exact and near-duplicate photos across camera, chat, downloads, and backups, and keep the sharpest or original version.",
     "data": "It needs access to the photo library and file details such as size, resolution, date, and whether each copy is backed up.",
     "limits": "AI cannot know which near-identical shot the owner loves most, and deleting the only backed-up copy would be a real loss. A person should confirm before similar, but not identical, photos are removed.",
-    "challenge": "Can AI clear repeated copies of the same photo without deleting the best version?"
+    "challenge": "Can AI clear repeated copies of the same photo without deleting the best version?",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -234,7 +266,11 @@
     "data": "It needs the account list from the person's own password manager, handled inside that manager rather than pasted into a chat.",
     "limits": "AI must never collect or store people's actual passwords, and some services still force weak recovery options. The person still approves each change and keeps their recovery method safe.",
     "readiness": "Ready now",
-    "role": "AI can guide a person into a password manager or passkeys, find reused passwords across accounts, and walk through changing the riskiest ones first. It can explain each step in plain language instead of leaving people alone with settings screens."
+    "role": "AI can guide a person into a password manager or passkeys, find reused passwords across accounts, and walk through changing the riskiest ones first. It can explain each step in plain language instead of leaving people alone with settings screens.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -260,7 +296,11 @@
     "data": "It needs the provider's recovery process and whatever identity evidence that provider accepts, which only the account holder should supply.",
     "limits": "AI cannot overturn a provider's block, prove identity on someone's behalf, or restore email, photos, payments and work tied to the account. The provider still decides, and a human review path must exist when automation is wrong.",
     "readiness": "Not yet",
-    "role": "AI could help a locked-out person gather recovery evidence, follow the provider's steps in order, and keep a record of what was tried. It could also warn beforehand which services depend on one account and prompt backup sign-in methods."
+    "role": "AI could help a locked-out person gather recovery evidence, follow the provider's steps in order, and keep a record of what was tried. It could also warn beforehand which services depend on one account and prompt backup sign-in methods.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -286,7 +326,11 @@
     "role": "AI can explain what moved in an update, guide the user to the new location of a familiar button, and suggest shortcuts that restore part of the old routine.",
     "data": "It needs the app's release notes or screenshots of the new layout, plus which actions the user performs every day.",
     "limits": "AI cannot bring back a removed button or old layout unless the app maker offers that choice, so developers still control whether users get a way back. Guidance helps, but it is not the workflow people learned.",
-    "challenge": "Can AI restore a daily workflow after an update moves or removes the buttons it depends on?"
+    "challenge": "Can AI restore a daily workflow after an update moves or removes the buttons it depends on?",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -312,7 +356,11 @@
     "data": "It needs permission to see basic network and printer status from the computer or phone doing the printing.",
     "limits": "AI cannot press the printer's buttons, replace ink or fix faulty hardware, and some routers block the checks it needs. A person still handles the physical machine and Wi-Fi password.",
     "readiness": "Ready now",
-    "role": "AI can check whether the printer is on the network, whether its address changed after a router restart, and whether the computer is looking for it in the wrong place. It can then give the one fix that matches the fault instead of a generic checklist."
+    "role": "AI can check whether the printer is on the network, whether its address changed after a router restart, and whether the computer is looking for it in the wrong place. It can then give the one fix that matches the fault instead of a generic checklist.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -338,7 +386,11 @@
     "data": "It needs signal readings from the rooms that matter, the home layout and wall materials, and the router model and current position.",
     "limits": "AI cannot push a signal through concrete and floors by software alone. Some homes still need the router moved, a cable run, or extra hardware installed by a person.",
     "readiness": "Not yet",
-    "role": "AI could guide a room-by-room signal check, map where Wi-Fi dies, and suggest router placement or mesh node positions before anything is bought. It could separate a weak-signal problem from a slow internet connection."
+    "role": "AI could guide a room-by-room signal check, map where Wi-Fi dies, and suggest router placement or mesh node positions before anything is bought. It could separate a weak-signal problem from a slow internet connection.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -364,7 +416,11 @@
     "role": "AI can compare battery use before and after an update, spot an app or background process draining power, and separate normal settling from a lasting problem.",
     "data": "It needs battery use by app over several days, screen-on time, update date, and any battery-health reading the phone provides.",
     "limits": "AI cannot repair a worn battery or prove a hardware fault from usage graphs alone, so a repair shop may still need to test or replace it. Advice must not blame the update when the battery was already failing.",
-    "challenge": "Can AI tell whether fast drain after an update is settling, a misbehaving app, or a worn battery?"
+    "challenge": "Can AI tell whether fast drain after an update is settling, a misbehaving app, or a worn battery?",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -390,7 +446,11 @@
     "data": "It needs the message itself and, ideally, banks' and couriers' real sender names and domains to compare against.",
     "limits": "AI cannot block every scam at the network or guarantee a message it passes is safe. Banks, couriers and carriers still own sender verification and fraud investigation.",
     "readiness": "Ready now",
-    "role": "AI can check a suspicious message for sender mismatches, lookalike links and pressure tactics, and explain in plain words why it looks fake. It can also rehearse common bank and courier scams so the real message is recognised before any tap."
+    "role": "AI can check a suspicious message for sender mismatches, lookalike links and pressure tactics, and explain in plain words why it looks fake. It can also rehearse common bank and courier scams so the real message is recognised before any tap.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -416,7 +476,11 @@
     "data": "It needs authorised access to transaction and app-store subscription records, with clear consent and a way to revoke that access.",
     "limits": "AI cannot cancel a contract the user still owes, or see charges on accounts it was never shown. Banks and app stores still control billing, and the user decides what to keep.",
     "readiness": "Ready with official data",
-    "role": "AI could scan bank, card and app-store records the user authorises, list recurring charges, and surface subscriptions not used or not recognised. It could remind the user before a renewal instead of after the money leaves."
+    "role": "AI could scan bank, card and app-store records the user authorises, list recurring charges, and surface subscriptions not used or not recognised. It could remind the user before a renewal instead of after the money leaves.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -442,7 +506,11 @@
     "role": "AI can turn a QR-linked menu into large, readable text, translate dishes, and flag ingredients a diner asks about before ordering.",
     "data": "It needs a clear image or link to the current menu and the diner's language, dietary needs, or allergy concerns.",
     "limits": "AI cannot help a diner with no phone, data, or battery, and restaurants still need to offer paper menus and keep prices current. Allergy answers must be confirmed with staff, not trusted from a scan alone.",
-    "challenge": "Can AI make a QR-only menu readable for everyone at the table, including people without a working phone?"
+    "challenge": "Can AI make a QR-only menu readable for everyone at the table, including people without a working phone?",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -468,7 +536,11 @@
     "data": "It needs the form owner to build in autosave and restore, since an outside tool cannot rescue data a site throws away.",
     "limits": "AI cannot override a site that deliberately wipes data on re-login, and saved drafts of sensitive forms need proper security. The organisation running the form still has to implement and protect the saving.",
     "readiness": "Ready now",
-    "role": "AI can autosave a long form as it is filled, restore every field after a session expires, and warn before a timeout while documents are being hunted down. It can also check answers for obvious errors before submission, not after rejection."
+    "role": "AI can autosave a long form as it is filled, restore every field after a session expires, and warn before a timeout while documents are being hunted down. It can also check answers for obvious errors before submission, not after rejection.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -494,7 +566,11 @@
     "data": "It needs the HEIC file and the format the receiving computer, website or upload form accepts.",
     "limits": "AI cannot make an old system support HEIC natively, and conversion can change file size or metadata. The user still decides whether location data travels with the converted photo.",
     "readiness": "Ready now",
-    "role": "AI could convert a HEIC photo to JPEG on the device or in the browser, keeping orientation, colour and the details the user wants. It could also warn before conversion strips location or other photo data."
+    "role": "AI could convert a HEIC photo to JPEG on the device or in the browser, keeping orientation, colour and the details the user wants. It could also warn before conversion strips location or other photo data.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -520,7 +596,11 @@
     "role": "AI can identify the archive type, walk the user through a suitable extraction app, and explain split or password-protected files in plain steps.",
     "data": "It needs the file name or type, whether all parts of a split archive are present, and the password from whoever sent the file.",
     "limits": "AI cannot crack or bypass an archive password, and the sender must provide it if the file is meant to be opened. Downloading random extractor apps also carries malware and privacy risks.",
-    "challenge": "Can AI get a RAR or protected ZIP open on a phone without unsafe apps or password guessing?"
+    "challenge": "Can AI get a RAR or protected ZIP open on a phone without unsafe apps or password guessing?",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -546,7 +626,11 @@
     "data": "It needs access to the inbox it is cleaning, with the owner's approval for each batch of unsubscribes.",
     "limits": "AI can misjudge a sender the person actually wants, and some senders ignore unsubscribe requests. The owner still reviews the list, and mailbox providers still enforce the rules on bulk senders.",
     "readiness": "Ready now",
-    "role": "AI can sort marketing mail by sender, show what is never opened, and unsubscribe from many senders in one reviewed pass. It can keep receipts, bills and real messages out of the sweep and show exactly what will be removed first."
+    "role": "AI can sort marketing mail by sender, show what is never opened, and unsubscribe from many senders in one reviewed pass. It can keep receipts, bills and real messages out of the sweep and show exactly what will be removed first.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -572,7 +656,11 @@
     "data": "It needs carrier or network signals that help verify a caller, plus user reports of spam numbers and call patterns.",
     "limits": "AI cannot stop spoofed numbers at the source or guarantee a flagged call was not a hospital, school or delivery driver. Carriers and regulators still have to enforce caller identity and shut down scam operations.",
     "readiness": "Ready with official data",
-    "role": "AI could score incoming calls for spam and scam patterns, silence likely automated dialling, and explain why a call was flagged. It could learn from user reports while letting genuine unknown callers through."
+    "role": "AI could score incoming calls for spam and scam patterns, silence likely automated dialling, and explain why a call was flagged. It could learn from user reports while letting genuine unknown callers through.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -598,7 +686,11 @@
     "role": "AI can guide someone to set up backup codes, a second authenticator, or a trusted recovery contact before a phone is lost, and list accounts at risk.",
     "data": "It needs an inventory of accounts using phone codes and each provider's recovery options, without ever collecting the codes themselves.",
     "limits": "AI cannot bypass two-factor checks or restore access after the only code device is gone, so each provider's identity process still decides recovery. Preparation works, but rescue after loss is often slow or impossible.",
-    "challenge": "Can AI keep someone from being locked out of email, banking, and work when their code phone is lost?"
+    "challenge": "Can AI keep someone from being locked out of email, banking, and work when their code phone is lost?",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -624,7 +716,11 @@
     "data": "It needs visibility of the synced library and any backups, so it can tell a sole copy from a spare.",
     "limits": "AI cannot recover a photo already deleted everywhere with no backup, and storage providers set the real retention rules. The owner still decides what is safe to erase.",
     "readiness": "Ready now",
-    "role": "AI can warn before a deletion syncs everywhere, show whether another copy exists outside the synced library, and keep a recoverable copy for a cooling-off period. It can also separate true duplicates from similar photos before any clean-up."
+    "role": "AI can warn before a deletion syncs everywhere, show whether another copy exists outside the synced library, and keep a recoverable copy for a cooling-off period. It can also separate true duplicates from similar photos before any clean-up.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -650,7 +746,11 @@
     "data": "It needs the user's authorised access to that subscription account and the provider's renewal and cancellation terms.",
     "limits": "AI cannot break a contract with a remaining term, force a refund, or cancel where the provider demands a phone call. Providers still control their cancel paths, and regulators set how hard cancelling may be.",
     "readiness": "Ready now",
-    "role": "AI could find the real cancel path inside an account, walk through retention screens, and confirm the end date and final charge in writing. It could keep proof of cancellation so a later charge can be disputed."
+    "role": "AI could find the real cancel path inside an account, walk through retention screens, and confirm the end date and final charge in writing. It could keep proof of cancellation so a later charge can be disputed.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -676,7 +776,11 @@
     "role": "AI can convert a meeting time across every participant's city, account for daylight saving and date-line changes, and state the local day as well as the hour.",
     "data": "It needs each participant's city or time zone, the meeting date, and whether the invitation uses a named zone rather than an ambiguous abbreviation.",
     "limits": "AI cannot fix an invitation that gives the wrong zone or force calendars to agree, so the organiser still needs to send one clear reference time. Abbreviations alone remain a trap.",
-    "challenge": "Can AI state a meeting time so clearly that nobody joins at a different hour or on the wrong day?"
+    "challenge": "Can AI state a meeting time so clearly that nobody joins at a different hour or on the wrong day?",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -702,7 +806,11 @@
     "data": "It needs access to the copies and their edit history, wherever the team keeps them.",
     "limits": "AI cannot know which version a boss or client approved in a conversation it never saw. A person still confirms the authoritative copy before it is sent.",
     "readiness": "Ready now",
-    "role": "AI can compare the near-identical copies, show what actually changed between them, and point to the one most recently edited or approved. It can suggest a clear name and archive the rest instead of leaving final-new and really-final side by side."
+    "role": "AI can compare the near-identical copies, show what actually changed between them, and point to the one most recently edited or approved. It can suggest a clear name and archive the rest instead of leaving final-new and really-final side by side.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -728,7 +836,11 @@
     "data": "It needs the photo file itself and where the user intends to share it, since some services remove location data and others do not.",
     "limits": "AI cannot remove clues visible in the image itself, such as a house number, landmark or school uniform. The person sharing still has to judge what the picture shows, not only what its data hides.",
     "readiness": "Ready now",
-    "role": "AI could inspect a photo's hidden data before sharing and warn if it carries place or time taken. It could strip that data from the shared copy while keeping the original untouched."
+    "role": "AI could inspect a photo's hidden data before sharing and warn if it carries place or time taken. It could strip that data from the shared copy while keeping the original untouched.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -754,7 +866,11 @@
     "role": "AI can set up automatic backups, check that they actually completed, and warn the owner when a device has quietly stopped backing up.",
     "data": "It needs which devices and folders matter, where backups are stored, and confirmation that a test restore works.",
     "limits": "AI cannot recover files that were never backed up or pay for storage, and the owner must keep the backup account and password safe. A backup that has never been tested may fail when needed.",
-    "challenge": "Can AI make backing up automatic and prove the backup can be restored before disaster strikes?"
+    "challenge": "Can AI make backing up automatic and prove the backup can be restored before disaster strikes?",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   },
   {
@@ -780,7 +896,11 @@
     "data": "It needs the person's display preferences and permission to adjust layout across the apps they use.",
     "limits": "AI cannot fix an app that ignores system text settings or hard-codes tiny low-contrast labels. App makers still have to respect accessibility settings, and eyesight itself needs proper care.",
     "readiness": "Ready now",
-    "role": "AI can learn a reader's comfortable text size and contrast, then reflow apps and web pages to match without breaking buttons or cutting off labels. It can also read aloud or summarise the parts that still refuse to enlarge."
+    "role": "AI can learn a reader's comfortable text size and contrast, then reflow apps and web pages to match without breaking buttons or cutting off labels. It can also read aloud or summarise the parts that still refuse to enlarge.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
    }
   }
  ]

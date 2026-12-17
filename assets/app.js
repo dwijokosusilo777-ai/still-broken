@@ -126,6 +126,14 @@ function relatedHtml(p){
  return `<h3>Same problem, other places</h3><p class="related">`+rel.map(r=>`<a href="#notice-${r.id}">${esc(r.title)}</a> <span>(${esc(locPath(r))} · ${esc(catPath(r))})</span>`).join('<br>')+'</p>';
 }
 
+function robotHtml(ai){
+ const r=ai.robot;if(!r)return '';
+ if(!r.relevant)return `<p><strong>The robot:</strong> ${esc(r.note)}</p>`;
+ return `<p><strong>The robot:</strong> ${esc(r.name)}. ${esc(r.role)}</p>
+ <p><strong>Robot limits:</strong> ${esc(r.limits)}</p>
+ <p><strong>Estimated total cost to get one:</strong> ${esc(r.cost_total_usd)} <span>${esc(r.cost_basis)}</span></p>
+ <p>Robot cost is our assessment — a range from published prices of similar robots, covering the unit, shipping, installation, operator training and first-year maintenance. Not a quote.</p>`;
+}
 function aiHtml(p){
  const ai=p.ai_solution;if(!ai)return '';
  return `<div class="ai-panel"><h3>How AI could solve this</h3>
@@ -134,6 +142,7 @@ function aiHtml(p){
  <p><strong>AI's role:</strong> ${esc(ai.role)}</p>
  <p><strong>Data it needs:</strong> ${esc(ai.data)}</p>
  <p><strong>Honest limits:</strong> ${esc(ai.limits)}</p>
+ ${robotHtml(ai)}
  <p>Readiness is our assessment — not a promise AI will succeed, and not a claim the problem is solved.</p></div>`;
 }
 function businessHtml(p){

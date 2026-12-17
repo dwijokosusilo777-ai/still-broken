@@ -101,9 +101,18 @@ FEASIBILITY_DISCLAIMER = (
 # "How AI could solve this" — StillProblem challenges AI on every real
 # problem: its role, the data it needs, its honest limits, and a readiness
 # label. Our assessment, never a promise AI will succeed.
+# ai_solution.robot (2026-12-17): the physical robot that could help, its
+# role and honest limits, and the estimated total cost of getting one
+# (unit + shipping + installation + training + first-year maintenance) as
+# a USD range grounded in published prices of similar robots. Problems
+# with no sensible robot say so: {"relevant": false, "note": "..."}.
 AI_READINESS = ["Ready now", "Ready with official data", "Not yet"]
 AI_DISCLAIMER = ("Readiness is <strong>our assessment</strong> — not a promise "
                  "AI will succeed, and not a claim the problem is solved.")
+ROBOT_DISCLAIMER = ("Robot cost is <strong>our assessment</strong> — a range "
+                    "from published prices of similar robots, covering the "
+                    "unit, shipping, installation, operator training and "
+                    "first-year maintenance. Not a quote.")
 
 
 def _local_service(p):
@@ -265,8 +274,24 @@ Verified news only, with clear attribution. Open source, MIT licence.
                 f'<div class="feas-grid">{cells}</div>'
                 f'<p class="seo-meta">{FEASIBILITY_DISCLAIMER}</p>')
 
+    def robot_html(self, ai):
+        """Physical robot + estimated total cost, or an honest none."""
+        r = (ai or {}).get("robot") or {}
+        if not r:
+            return ""
+        if not r.get("relevant"):
+            return (f'<p><strong>The robot:</strong> {esc(r.get("note"))}</p>')
+        return (f'<p><strong>The robot:</strong> {esc(r.get("name"))}. '
+                f'{esc(r.get("role"))}</p>'
+                f'<p><strong>Robot limits:</strong> {esc(r.get("limits"))}</p>'
+                f'<p><strong>Estimated total cost to get one:</strong> '
+                f'{esc(r.get("cost_total_usd"))} '
+                f'<span class="seo-meta">{esc(r.get("cost_basis"))}</span></p>'
+                f'<p class="seo-meta">{ROBOT_DISCLAIMER}</p>')
+
     def ai_panel(self, p):
-        """How AI could solve this: role, data, honest limits, readiness."""
+        """How AI could solve this: role, data, honest limits, readiness,
+        plus the physical robot and its estimated total cost."""
         ai = p.get("ai_solution") or {}
         if not ai:
             return ""
@@ -279,6 +304,7 @@ Verified news only, with clear attribution. Open source, MIT licence.
  <p><strong>AI's role:</strong> {esc(ai.get('role'))}</p>
  <p><strong>Data it needs:</strong> {esc(ai.get('data'))}</p>
  <p><strong>Honest limits:</strong> {esc(ai.get('limits'))}</p>
+ {self.robot_html(ai)}
  <p class="seo-meta">{AI_DISCLAIMER}</p>
 </div>"""
 
@@ -286,9 +312,18 @@ Verified news only, with clear attribution. Open source, MIT licence.
         ai = p.get("ai_solution") or {}
         if not ai.get("readiness"):
             return ""
+        r = ai.get("robot") or {}
+        robot_chip = ""
+        if r.get("relevant"):
+            robot_chip = (f'<span class="feas-chip"><b>Robot:</b> '
+                          f'{esc(r.get("name"))} · est. total '
+                          f'{esc(r.get("cost_total_usd"))}</span>')
+        elif r:
+            robot_chip = ('<span class="feas-chip"><b>Robot:</b> '
+                          'none sensible</span>')
         return (f'<div class="feas-chips" aria-label="AI readiness assessment">'
                 f'<span class="feas-chip"><b>AI readiness:</b> '
-                f'{esc(ai["readiness"])}</span></div>')
+                f'{esc(ai["readiness"])}</span>{robot_chip}</div>')
 
     def vote_box(self, p):
         agree, disagree, total, agree_pct, disagree_pct = vote_numbers(p)

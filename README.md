@@ -36,7 +36,16 @@ the [opportunities page](https://stillproblem.my.id/opportunities/), not
 facts, not a market size, and not a promise a startup will succeed. Capital
 bands: Near-zero = a phone, free tools, or a printed board; Small = one
 local pilot built part-time; Medium = a small team, integrations, or field
-operations; Large = infrastructure or national rollout. BinCheck AU (Australia, "Which bin does this go in?") is the
+operations; Large = infrastructure or national rollout. Every problem also
+carries a **How AI could solve this** panel (`ai_solution`): AI's role, the
+data it needs, its honest limits, a readiness label (Ready now / Ready with
+official data / Not yet), and the physical robot that could help
+(`ai_solution.robot`) — what it would do, where it stops, and the estimated
+total cost of getting one (unit + shipping + installation + operator training
++ first-year maintenance) as a US-dollar range grounded in published prices of
+similar robots. Where no robot makes sense, the field says so honestly
+(`"relevant": false` with a note) instead of inventing hardware. Robot costs
+are our assessment, not a quote. BinCheck AU (Australia, "Which bin does this go in?") is the
 worked example of a community solution already proven in part.
 
 ## Staying small on purpose (the operating model)

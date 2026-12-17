@@ -124,7 +124,15 @@
     "role": "AI can match a photo or name of an item to the correct bin for that suburb and explain any preparation step in plain language at the moment of disposal.",
     "data": "It needs each council's current item-by-item rules, collection area boundaries, and the date those rules were last checked.",
     "limits": "AI cannot settle an item the council has not ruled on, and councils must publish and correct the rules when they change. The household still has to sort and present the bin correctly.",
-    "challenge": "Can AI give the right bin answer for an awkward item in a specific suburb and show the council source behind it?"
+    "challenge": "Can AI give the right bin answer for an awkward item in a specific suburb and show the council source behind it?",
+    "robot": {
+     "relevant": true,
+     "name": "Robotic sorting arm (cobot) at the sorting plant",
+     "role": "A camera-guided robot arm can pick wrongly sorted items off the belt at the sorting plant, so contamination is caught before a whole load is rejected.",
+     "limits": "It works inside the plant, not at the kerb — households still have to sort, and the council still sets and publishes the rules.",
+     "cost_total_usd": "US$40,000–110,000",
+     "cost_basis": "Collaborative robot arms list around US$25,000–75,000; total adds cameras, integration, installation, training and first-year maintenance."
+    }
    }
   },
   {
@@ -275,7 +283,11 @@
     "data": "It needs dated photos or reports from each market, with the variety, unit and stall location stated clearly.",
     "limits": "AI cannot see a price nobody reported, and bargaining at the stall still happens between people. Reporters and market managers must keep the daily reporting going.",
     "readiness": "Ready now",
-    "role": "AI can read stall-board photos and voice reports from market reporters, normalise rice and chilli varieties and units, and publish a same-day price table per market. It can also flag a price that looks far out of line with neighbouring stalls so a person checks it before shoppers rely on it."
+    "role": "AI can read stall-board photos and voice reports from market reporters, normalise rice and chilli varieties and units, and publish a same-day price table per market. It can also flag a price that looks far out of line with neighbouring stalls so a person checks it before shoppers rely on it.",
+    "robot": {
+     "relevant": false,
+     "note": "Prices change at the stall — a robot cannot set a fair price; dated price reports can expose one."
+    }
    }
   },
   {
@@ -440,7 +452,11 @@
     "data": "It needs route lists, first and last departures, and live or regularly updated vehicle positions from operators or the city transport office.",
     "limits": "AI cannot invent a timetable where operators run informally or change routes without reporting it. Drivers, operators and the city still have to supply the feed, keep buses running and maintain any printed stop cards.",
     "readiness": "Ready with official data",
-    "role": "AI could turn driver-shared locations and route landmarks into a plain departure board that estimates when the next bus reaches each stop. It could also flag when a bus has stopped reporting so riders are not shown a false arrival."
+    "role": "AI could turn driver-shared locations and route landmarks into a plain departure board that estimates when the next bus reaches each stop. It could also flag when a bus has stopped reporting so riders are not shown a false arrival.",
+    "robot": {
+     "relevant": false,
+     "note": "Knowing when the bus comes is a data problem, not a hardware one — no robot makes an unreported bus appear."
+    }
    }
   },
   {
@@ -546,7 +562,15 @@
     "role": "AI can turn residents' dated photos and street reports into a missed-collection map, group duplicate reports, and flag streets skipped repeatedly.",
     "data": "It needs collection routes and days, contractor or ward responsibility for each street, and a way for the responsible office to confirm clearance.",
     "limits": "AI cannot collect the rubbish or force a contractor to return, so ward staff and collection crews still have to act on the map. Reports also need checks against old photos and wrong locations.",
-    "challenge": "Can AI show which streets were missed today and who is responsible, without turning rumour into a public accusation?"
+    "challenge": "Can AI show which streets were missed today and who is responsible, without turning rumour into a public accusation?",
+    "robot": {
+     "relevant": true,
+     "name": "Autonomous street-sweeping and refuse robot",
+     "role": "A slow street robot can patrol the missed streets, sweep and pick up bagged rubbish on a set route, and report every street it could not finish.",
+     "limits": "It handles light, bagged waste on flat routes only — heavy dumping, steep or broken streets, and the collection contract itself still need people and the city.",
+     "cost_total_usd": "US$50,000–110,000",
+     "cost_basis": "Autonomous outdoor sweeping robots list around US$32,000–74,000 per unit; total adds shipping, charging setup, training and first-year maintenance."
+    }
    }
   },
   {
@@ -645,7 +669,15 @@
     "data": "It needs dated, place-specific test results and advisories released by the water district or health office.",
     "limits": "AI cannot test the water itself, so sampling and lab work stay with the district and health staff. If no test was done that day, the honest answer must say so rather than guess.",
     "readiness": "Ready with official data",
-    "role": "AI can translate water-district test results into one plain daily status per barangay and send it by SMS or chat in the language households use. It can also answer follow-up questions about boiling or storage using only the district's published guidance."
+    "role": "AI can translate water-district test results into one plain daily status per barangay and send it by SMS or chat in the language households use. It can also answer follow-up questions about boiling or storage using only the district's published guidance.",
+    "robot": {
+     "relevant": true,
+     "name": "Pipe-inspection crawler robot",
+     "role": "A camera crawler can travel inside the supply pipes and film blockages, cracks and leaks, so crews dig at the right spot instead of guessing.",
+     "limits": "It only sees and reports — people still have to repair the pipe, and the crawler cannot enter collapsed or fully blocked sections.",
+     "cost_total_usd": "US$12,000–55,000",
+     "cost_basis": "Pipe crawlers list around US$7,200–35,000 per system; total adds shipping, setup, operator training and first-year maintenance."
+    }
    }
   },
   {
@@ -779,7 +811,15 @@
     "data": "It needs the official planned-cut schedule, area boundaries and current fault reports from the electricity provider or municipality.",
     "limits": "AI cannot diagnose a neighbourhood fault or restore power from a chat window. Utility crews still have to find and repair faults, and the provider must publish changes promptly.",
     "readiness": "Ready with official data",
-    "role": "AI could match a household address to the planned load-shedding schedule and separate that from a reported local fault in one plain explanation. It could summarise schedule changes and show when the information was last updated."
+    "role": "AI could match a household address to the planned load-shedding schedule and separate that from a reported local fault in one plain explanation. It could summarise schedule changes and show when the information was last updated.",
+    "robot": {
+     "relevant": true,
+     "name": "Inspection drone with camera",
+     "role": "A camera drone can survey the power lines from above and map exactly where the problem is, street by street, within hours.",
+     "limits": "It maps and warns, but it cannot fix anything on the ground; flights need a licensed operator, permission, and calm enough weather.",
+     "cost_total_usd": "US$8,000–28,000",
+     "cost_basis": "Compact thermal/inspection drones list around US$4,000–16,000; total adds spare batteries, shipping, training/licensing and first-year maintenance."
+    }
    }
   },
   {
@@ -907,7 +947,15 @@
     "role": "AI can build a personal checklist for a named service and office, check photos of documents for obvious missing pages, and warn people before they travel.",
     "data": "It needs the official document list, fee, counter, and opening arrangements for each service at each office, kept current when requirements change.",
     "limits": "AI cannot approve an application or waive a missing document, and office staff still make the final decision at the counter. A checklist is only as trustworthy as the office information behind it.",
-    "challenge": "Can AI tell a resident exactly what to bring to a specific office so one queue is enough?"
+    "challenge": "Can AI tell a resident exactly what to bring to a specific office so one queue is enough?",
+    "robot": {
+     "relevant": true,
+     "name": "Reception and queue-guidance robot",
+     "role": "A reception robot at the office entrance can check people in, print queue tickets, call numbers in local languages and point each person to the right counter.",
+     "limits": "It guides the queue, it cannot shorten it — counters, staff and the decision itself stay human, and it must never handle private documents alone.",
+     "cost_total_usd": "US$18,000–50,000",
+     "cost_basis": "Indoor service robots list around US$10,000–30,000; total adds shipping, installation, language setup, training and first-year maintenance."
+    }
    }
   },
   {
@@ -1036,7 +1084,11 @@
     "data": "It needs the listing text and photos landlords already publish, plus renters reporting the real total they were quoted.",
     "limits": "AI cannot force a landlord to disclose hidden charges or verify that a home matches its photos. The listing board or a regulator still has to enforce the standard and handle disputes.",
     "readiness": "Ready now",
-    "role": "AI can read rental listings, pull out rent, fees and deposit wherever they are buried, and show one comparable monthly total. Where a cost is missing, it can mark the listing incomplete instead of letting renters discover it on a viewing trip."
+    "role": "AI can read rental listings, pull out rent, fees and deposit wherever they are buried, and show one comparable monthly total. Where a cost is missing, it can mark the listing incomplete instead of letting renters discover it on a viewing trip.",
+    "robot": {
+     "relevant": false,
+     "note": "Fake rent prices are a listing and enforcement problem — no robot can make an advert honest."
+    }
    }
   },
   {
@@ -1156,7 +1208,15 @@
     "data": "It needs a same-day roster confirmed by each clinic, clinic locations and opening hours, and a simple way for staff to report leave or transfer.",
     "limits": "AI cannot make a doctor attend, cover a vacant post, or judge whether a roster entry is honest. Clinic managers and health authorities still have to staff clinics and act on repeated absence.",
     "readiness": "Ready with official data",
-    "role": "AI could collect each clinic's morning roster, publish who is expected today, and point patients to the nearest clinic reporting a doctor present. It could also make repeated absence visible to district health offices without naming patients."
+    "role": "AI could collect each clinic's morning roster, publish who is expected today, and point patients to the nearest clinic reporting a doctor present. It could also make repeated absence visible to district health offices without naming patients.",
+    "robot": {
+     "relevant": true,
+     "name": "Indoor delivery robot",
+     "role": "An indoor robot can carry files, samples and supplies between rooms and counters all day, freeing staff from walking the same corridor again and again.",
+     "limits": "It moves things, it does not decide — staff still check, hand over and handle every exception, and lifts and doors must be made robot-friendly first.",
+     "cost_total_usd": "US$18,000–50,000",
+     "cost_basis": "Indoor service/delivery robots list around US$10,000–30,000; total adds shipping, mapping/installation, training and first-year maintenance."
+    }
    }
   },
   {
@@ -1249,7 +1309,11 @@
     "role": "AI can gather a school's separate levies into one dated term total, highlight changes from the previous sheet, and answer parents' questions from that sheet.",
     "data": "It needs each school's approved fee items for the term, who must pay them, due dates, and an archived copy of earlier sheets.",
     "limits": "AI cannot set or reduce fees, and school management must approve and publish the figures parents are asked to trust. Disputes about charges still need a human at the school to resolve them.",
-    "challenge": "Can AI show a parent the full dated cost for the term before the gate, with every levy accounted for?"
+    "challenge": "Can AI show a parent the full dated cost for the term before the gate, with every levy accounted for?",
+    "robot": {
+     "relevant": false,
+     "note": "Fees are money and policy — no robot can lower a bill or make it clear; published prices can."
+    }
    }
   },
   {
@@ -1365,7 +1429,15 @@
     "data": "It needs fresh, located photos or depth reports from residents and riders, refreshed as water rises or falls.",
     "limits": "AI cannot judge a street nobody has reported, and deep or fast water remains a judgement call for the rider on the spot. City crews still have to clear drains and close dangerous roads.",
     "readiness": "Ready now",
-    "role": "AI can read residents' flood photos and depth reports, place them on the right street segment, and mark it passable or not with a timestamp. It can expire stale reports automatically and warn riders when reports on the same street disagree."
+    "role": "AI can read residents' flood photos and depth reports, place them on the right street segment, and mark it passable or not with a timestamp. It can expire stale reports automatically and warn riders when reports on the same street disagree.",
+    "robot": {
+     "relevant": true,
+     "name": "Inspection drone with camera",
+     "role": "A camera drone can survey the flooded streets from above and map exactly where the problem is, street by street, within hours.",
+     "limits": "It maps and warns, but it cannot fix anything on the ground; flights need a licensed operator, permission, and calm enough weather.",
+     "cost_total_usd": "US$8,000–28,000",
+     "cost_basis": "Compact thermal/inspection drones list around US$4,000–16,000; total adds spare batteries, shipping, training/licensing and first-year maintenance."
+    }
    }
   },
   {
@@ -1467,7 +1539,15 @@
     "data": "It needs pharmacies to share current stock for common medicines, their location and hours, and a way to confirm a reservation.",
     "limits": "AI cannot guarantee a box is still on the shelf or replace a pharmacist's check on suitability and prescription rules. Pharmacies still have to update stock and hand over medicine safely in person.",
     "readiness": "Ready now",
-    "role": "AI could read pharmacy stock messages, match medicine names and strengths despite spelling variations, and show which nearby pharmacy reports having it. It could hold a reservation request and warn when a stock report is stale."
+    "role": "AI could read pharmacy stock messages, match medicine names and strengths despite spelling variations, and show which nearby pharmacy reports having it. It could hold a reservation request and warn when a stock report is stale.",
+    "robot": {
+     "relevant": true,
+     "name": "Warehouse-style mobile robot (AMR)",
+     "role": "A mobile robot can move medicine boxes between shelves and counters on its own, so stock is where the system says it is.",
+     "limits": "It works inside one organised building — suppliers, pricing and the last trip to the customer still need people.",
+     "cost_total_usd": "US$40,000–120,000",
+     "cost_basis": "Warehouse mobile robots run about US$25,000–80,000 per unit; total adds shipping, mapping/integration, training and first-year maintenance."
+    }
    }
   },
   {
@@ -1569,7 +1649,11 @@
     "role": "AI can prompt worker and employer to confirm hours each day by chat, total the agreed record, and produce a clear export when pay is late or short.",
     "data": "It needs daily start and finish times confirmed by both sides, the agreed rate, and records of payments already made.",
     "limits": "AI cannot make an employer pay or prove hours that neither side recorded, and labour officials, unions, or courts may still be needed to enforce a claim. Both sides must be protected from pressure to confirm false hours.",
-    "challenge": "Can AI create an hours record both worker and employer accept before a wage dispute starts?"
+    "challenge": "Can AI create an hours record both worker and employer accept before a wage dispute starts?",
+    "robot": {
+     "relevant": false,
+     "note": "Pay and hours are records and enforcement — no robot can make an employer pay on time."
+    }
    }
   },
   {
@@ -1688,7 +1772,15 @@
     "data": "It needs a pole-by-pole ownership register from the city, utility and developers, with repair history attached.",
     "limits": "AI cannot repair the light or settle ownership disputes between offices. Licensed electricians still climb the pole, and the responsible office still pays for the fix.",
     "readiness": "Ready with official data",
-    "role": "AI can match a photo or pole number to the office that owns that light and route the report to the right place first time. It can also track repeat failures on the same pole so chronic dark spots stop being treated as new reports."
+    "role": "AI can match a photo or pole number to the office that owns that light and route the report to the right place first time. It can also track repeat failures on the same pole so chronic dark spots stop being treated as new reports.",
+    "robot": {
+     "relevant": true,
+     "name": "Self-cleaning solar street light",
+     "role": "A solar street light that cleans its own panel keeps shining at the dark crossing or street without grid power or a cleaning crew, and reports its own faults.",
+     "limits": "One light fixes one spot — poles, placement, theft protection and the repair crew for real damage still belong to the city.",
+     "cost_total_usd": "US$600–1,800 per light installed",
+     "cost_basis": "Self-cleaning solar street lights list around US$120–450 per unit; total per light adds pole, installation and first-year maintenance."
+    }
    }
   },
   {
@@ -1792,7 +1884,15 @@
     "data": "It needs dated dealer prices and availability, dealer locations, and photo or message updates that can be verified.",
     "limits": "AI cannot set a fair gas price, stop a dealer changing it at the counter, or deliver a cylinder. Dealers and regulators still carry responsibility for honest pricing, safe handling and supply.",
     "readiness": "Ready now",
-    "role": "AI could read photos of dealer price boards, extract the refill price and date, and build a dated local comparison for households. It could flag a price that looks out of line so a person checks it before publication."
+    "role": "AI could read photos of dealer price boards, extract the refill price and date, and build a dated local comparison for households. It could flag a price that looks out of line so a person checks it before publication.",
+    "robot": {
+     "relevant": true,
+     "name": "Sidewalk delivery robot",
+     "role": "A small delivery robot can carry small refill orders along pavements on short, repeated trips and prove each delivery with a photo and timestamp.",
+     "limits": "It carries small loads on mapped pavements only — permits, loading, theft risk and anything heavy or fragile still need people.",
+     "cost_total_usd": "US$15,000–45,000",
+     "cost_basis": "Sidewalk delivery robots cost roughly US$5,000–22,000 to build per unit and are usually operator-run; total adds shipping, a charging hub, permits, training and first-year maintenance."
+    }
    }
   },
   {
@@ -1938,7 +2038,11 @@
     "role": "AI can translate operator disruption messages into plain language for a rider's station and line, explaining the likely knock-on and sensible alternatives.",
     "data": "It needs live train positions or delay feeds, the operator's stated cause, planned works, and station-level departure information.",
     "limits": "AI cannot know a cause the operator has not released or make a delayed train arrive sooner. Station staff and the operator remain responsible for accurate announcements and replacement transport.",
-    "challenge": "Can AI tell riders at a small station how late their train really is and what to do next?"
+    "challenge": "Can AI tell riders at a small station how late their train really is and what to do next?",
+    "robot": {
+     "relevant": false,
+     "note": "Knowing when the bus comes is a data problem, not a hardware one — no robot makes an unreported bus appear."
+    }
    }
   },
   {
@@ -2058,7 +2162,11 @@
     "data": "It needs plumber profiles, completed-job records with prices paid, and reviews tied to real jobs on the street.",
     "limits": "AI cannot guarantee workmanship or fix the pipe itself, and fake reviews still need human moderation. The plumbing, and responsibility for a bad job, stay with people.",
     "readiness": "Ready now",
-    "role": "AI can match a described leak or blockage to nearby plumbers, summarise neighbour reviews by job type, and show prices others paid for similar work. It can also help both sides agree the job, price and time in writing before anyone travels."
+    "role": "AI can match a described leak or blockage to nearby plumbers, summarise neighbour reviews by job type, and show prices others paid for similar work. It can also help both sides agree the job, price and time in writing before anyone travels.",
+    "robot": {
+     "relevant": false,
+     "note": "Trust in a plumber comes from verified reviews and guarantees — a robot cannot vouch for anyone."
+    }
    }
   },
   {
@@ -2133,7 +2241,11 @@
     "data": "It needs official notices from schools or district offices, the schools each notice covers, and the time each notice was issued or changed.",
     "limits": "AI cannot decide exam dates or close a school, and it must not present a forwarded message as official. Education authorities still have to issue clear notices early enough for families to plan.",
     "readiness": "Ready with official data",
-    "role": "AI could turn district notices into one timestamped board for exam dates and closures, and send parents only the changes affecting their school. It could also label rumours as unconfirmed until an official notice appears."
+    "role": "AI could turn district notices into one timestamped board for exam dates and closures, and send parents only the changes affecting their school. It could also label rumours as unconfirmed until an official notice appears.",
+    "robot": {
+     "relevant": false,
+     "note": "Confirmed dates are an information problem — no robot needed, just one trusted calendar."
+    }
    }
   },
   {
@@ -2235,7 +2347,11 @@
     "role": "AI can use agents' cash-available updates to direct customers to a nearby agent likely to pay out and warn agents when their float is running low.",
     "data": "It needs timely float status from agents, their locations and opening hours, and the size of withdrawal the customer needs.",
     "limits": "AI cannot create cash float, and agents or their network must move money to where it is needed. Stale or dishonest status updates would send customers on wasted trips.",
-    "challenge": "Can AI point a customer to an agent who actually has cash before they travel?"
+    "challenge": "Can AI point a customer to an agent who actually has cash before they travel?",
+    "robot": {
+     "relevant": false,
+     "note": "An agent with no cash float is a liquidity problem — a robot cannot create cash."
+    }
    }
   },
   {
@@ -2320,7 +2436,15 @@
     "data": "It needs a ward drain map plus dated, located photos of each drain before the season starts.",
     "limits": "AI cannot lift silt or rubbish out of a drain, and a photo can be staged or taken from a flattering angle. Clearing crews and ward officers still do and sign off the physical work.",
     "readiness": "Ready now",
-    "role": "AI can check ward drain photos against a pre-monsoon checklist, record which drains show cleared channels and which still look blocked, and chase the missing ones before the rains. It can compare before-and-after photos so a claimed clearing has to be visible."
+    "role": "AI can check ward drain photos against a pre-monsoon checklist, record which drains show cleared channels and which still look blocked, and chase the missing ones before the rains. It can compare before-and-after photos so a claimed clearing has to be visible.",
+    "robot": {
+     "relevant": true,
+     "name": "Pipe-inspection crawler robot",
+     "role": "A camera crawler can travel inside the storm drains and film blockages, cracks and leaks, so crews dig at the right spot instead of guessing.",
+     "limits": "It only sees and reports — people still have to repair the pipe, and the crawler cannot enter collapsed or fully blocked sections.",
+     "cost_total_usd": "US$12,000–55,000",
+     "cost_basis": "Pipe crawlers list around US$7,200–35,000 per system; total adds shipping, setup, operator training and first-year maintenance."
+    }
    }
   },
   {
@@ -2424,7 +2548,15 @@
     "data": "It needs rider and operator reports of where buses actually stop, which routes serve each point, and first and last bus times where they exist.",
     "limits": "AI cannot create a safe waiting place, shade, a sign or a bus that stops on request. The city and operators still have to approve stops, install signs and run the service.",
     "readiness": "Ready now",
-    "role": "AI could clean up community-mapped stop locations, merge duplicate pins for the same corner, and draft a pole card with routes and first and last buses. It could ask local riders to confirm a stop when reports disagree."
+    "role": "AI could clean up community-mapped stop locations, merge duplicate pins for the same corner, and draft a pole card with routes and first and last buses. It could ask local riders to confirm a stop when reports disagree.",
+    "robot": {
+     "relevant": true,
+     "name": "Four-legged inspection robot",
+     "role": "A robot dog can walk the stops along the route where wheels cannot — stairs, rubble, mud — filming damage and reading gauges on a set route.",
+     "limits": "It inspects and reports only; repairs, permits and safety decisions stay with people, and rough ground eats batteries fast.",
+     "cost_total_usd": "US$4,000–110,000",
+     "cost_basis": "Small robot dogs list around US$1,600–4,500, industrial inspection models from about US$74,500; total adds shipping, payload, training and first-year maintenance."
+    }
    }
   },
   {
@@ -2517,7 +2649,15 @@
     "role": "AI can turn a department's current queue position and recent pace into an honest waiting estimate and tell patients when to leave home.",
     "data": "It needs live queue numbers by department, how many counters or clinicians are serving, and typical handling times for that clinic session.",
     "limits": "AI cannot shorten the queue or judge medical urgency, and hospital staff must triage emergencies ahead of the ordinary line. Estimates will shift when urgent cases arrive.",
-    "challenge": "Can AI give a patient a waiting estimate honest enough to plan the trip around?"
+    "challenge": "Can AI give a patient a waiting estimate honest enough to plan the trip around?",
+    "robot": {
+     "relevant": true,
+     "name": "Reception and queue-guidance robot",
+     "role": "A reception robot at the hospital entrance can check people in, print queue tickets, call numbers in local languages and point each person to the right counter.",
+     "limits": "It guides the queue, it cannot shorten it — counters, staff and the decision itself stay human, and it must never handle private documents alone.",
+     "cost_total_usd": "US$18,000–50,000",
+     "cost_basis": "Indoor service robots list around US$10,000–30,000; total adds shipping, installation, language setup, training and first-year maintenance."
+    }
    }
   },
   {
@@ -2634,7 +2774,11 @@
     "data": "It needs fresh reports of scam scripts from banks, police and the public, stripped of personal details.",
     "limits": "AI cannot stop the calls arriving or recover money already sent, and banks must never ask customers to trust a warning channel scammers can imitate. Banks and police still own blocking numbers and investigating.",
     "readiness": "Ready now",
-    "role": "AI can collect reported scam calls, extract the exact phrases callers are using this week, and rewrite them as a plain-language warning people can recognise mid-call. It can also practise the script with older residents so the real call feels familiar and easier to hang up on."
+    "role": "AI can collect reported scam calls, extract the exact phrases callers are using this week, and rewrite them as a plain-language warning people can recognise mid-call. It can also practise the script with older residents so the real call feels familiar and easier to hang up on.",
+    "robot": {
+     "relevant": false,
+     "note": "No robot can un-send money or judge a caller — that takes bank freezes, police and fast reporting, not hardware."
+    }
    }
   },
   {
@@ -2748,7 +2892,15 @@
     "data": "It needs council or venue-confirmed refuge locations, today's hours, accessibility details and current heat warnings.",
     "limits": "AI cannot cool a home, open a hall, or judge whether someone needs medical help. Councils and venues still have to staff refuges, and people with heat illness need human care.",
     "readiness": "Ready with official data",
-    "role": "AI could combine today's heat warnings with opening hours to show the nearest open air-conditioned public place and how to reach it. It could recheck hours each morning and remove places that are closed or full."
+    "role": "AI could combine today's heat warnings with opening hours to show the nearest open air-conditioned public place and how to reach it. It could recheck hours each morning and remove places that are closed or full.",
+    "robot": {
+     "relevant": true,
+     "name": "Inspection drone with camera",
+     "role": "A camera drone can survey the hottest streets and rooftops from above and map exactly where the problem is, street by street, within hours.",
+     "limits": "It maps and warns, but it cannot fix anything on the ground; flights need a licensed operator, permission, and calm enough weather.",
+     "cost_total_usd": "US$8,000–28,000",
+     "cost_basis": "Compact thermal/inspection drones list around US$4,000–16,000; total adds spare batteries, shipping, training/licensing and first-year maintenance."
+    }
    }
   },
   {
@@ -2910,7 +3062,11 @@
     "role": "AI can match families to centres reporting real openings by age, location, hours, and start date, and alert parents when a suitable place appears.",
     "data": "It needs centres to keep vacancies, age groups, fees, and waitlist status current, plus each family's location and care needs.",
     "limits": "AI cannot create childcare places or check quality in person, and parents and regulators still have to judge whether a centre is safe and suitable. A listing is useless if centres stop updating it.",
-    "challenge": "Can AI show parents a real opening near home instead of another blind round of phone calls?"
+    "challenge": "Can AI show parents a real opening near home instead of another blind round of phone calls?",
+    "robot": {
+     "relevant": false,
+     "note": "Childcare places are people, licences and trust — a robot is not a sensible answer for looking after children."
+    }
    }
   },
   {
@@ -3003,7 +3159,15 @@
     "data": "It needs the day's routes, load status and time windows from the water authority or tanker operators.",
     "limits": "AI cannot create water or drive the tanker, and a published window is only as honest as the operator updating it. Drivers and the water authority still deliver and answer for missed streets.",
     "readiness": "Ready with official data",
-    "role": "AI can turn tanker routes into a street-by-street board of today's time windows and alert households when their street is next. It can also match streets still waiting with tankers that have capacity left on a return trip."
+    "role": "AI can turn tanker routes into a street-by-street board of today's time windows and alert households when their street is next. It can also match streets still waiting with tankers that have capacity left on a return trip.",
+    "robot": {
+     "relevant": true,
+     "name": "Pipe-inspection crawler robot",
+     "role": "A camera crawler can travel inside the neighbourhood supply pipes and film blockages, cracks and leaks, so crews dig at the right spot instead of guessing.",
+     "limits": "It only sees and reports — people still have to repair the pipe, and the crawler cannot enter collapsed or fully blocked sections.",
+     "cost_total_usd": "US$12,000–55,000",
+     "cost_basis": "Pipe crawlers list around US$7,200–35,000 per system; total adds shipping, setup, operator training and first-year maintenance."
+    }
    }
   },
   {
@@ -3114,7 +3278,11 @@
     "data": "It needs the official tariff per market, what each fee covers, and dated receipts or fee notices traders are willing to share.",
     "limits": "AI cannot set stall rents, collect fees fairly, or settle a dispute with market management. Market authorities and trader associations still have to publish the tariff and enforce it.",
     "readiness": "Ready with official data",
-    "role": "AI could publish each market's stall tariff in plain language and match receipt photos to the charge a trader was asked to pay. It could highlight where a receipt differs from the published tariff for the association to query."
+    "role": "AI could publish each market's stall tariff in plain language and match receipt photos to the charge a trader was asked to pay. It could highlight where a receipt differs from the published tariff for the association to query.",
+    "robot": {
+     "relevant": false,
+     "note": "Stall fees are charges and who collects them — a robot cannot set or audit a fee."
+    }
    }
   },
   {
@@ -3244,7 +3412,11 @@
     "role": "AI can turn a lost document into an ordered checklist of steps, offices, fees, and required supporting papers, and track which steps are done.",
     "data": "It needs the current replacement process for each document type, including where each step happens and what proof each office accepts.",
     "limits": "AI cannot reissue identity documents or handle official fees, and government offices must verify identity and approve replacements. Wrong step order still costs people extra trips.",
-    "challenge": "Can AI give someone who lost a document the first step, in order, without sending them to the wrong office?"
+    "challenge": "Can AI give someone who lost a document the first step, in order, without sending them to the wrong office?",
+    "robot": {
+     "relevant": false,
+     "note": "Replacing documents is paperwork and identity checks — a robot cannot issue or approve them."
+    }
    }
   },
   {
@@ -3310,7 +3482,15 @@
     "data": "It needs permit and schedule data from the responsible offices, updated when digging dates slip.",
     "limits": "AI cannot know about unpermitted or emergency digging nobody reported, and it cannot shorten the works. The ward and contractors still own the schedule and the road surface afterwards.",
     "readiness": "Ready with official data",
-    "role": "AI can merge roadworks notices from the ward, utilities and contractors into one map showing street, dates, who is digging and why. It can warn a shop or driver only about works on their own route that week, in plain language."
+    "role": "AI can merge roadworks notices from the ward, utilities and contractors into one map showing street, dates, who is digging and why. It can warn a shop or driver only about works on their own route that week, in plain language.",
+    "robot": {
+     "relevant": true,
+     "name": "Four-legged inspection robot",
+     "role": "A robot dog can walk the roadworks site where wheels cannot — stairs, rubble, mud — filming damage and reading gauges on a set route.",
+     "limits": "It inspects and reports only; repairs, permits and safety decisions stay with people, and rough ground eats batteries fast.",
+     "cost_total_usd": "US$4,000–110,000",
+     "cost_basis": "Small robot dogs list around US$1,600–4,500, industrial inspection models from about US$74,500; total adds shipping, payload, training and first-year maintenance."
+    }
    }
   },
   {
@@ -3403,7 +3583,11 @@
     "data": "It needs itemised, dated prices from funeral parlours and a clear note of what each package includes or excludes.",
     "limits": "AI cannot negotiate for a grieving family, verify the quality of care, or replace consumer protection on prepaid plans. Parlours still have to honour quotes and handle the funeral itself with dignity.",
     "readiness": "Ready now",
-    "role": "AI could break each parlour's quote into comparable items such as coffin, transport, storage and service fees, with the date quoted. It could explain unfamiliar charges in plain language before a family commits."
+    "role": "AI could break each parlour's quote into comparable items such as coffin, transport, storage and service fees, with the date quoted. It could explain unfamiliar charges in plain language before a family commits.",
+    "robot": {
+     "relevant": false,
+     "note": "Funeral prices need itemised quotes and comparison — no robot makes them affordable."
+    }
    }
   },
   {
@@ -3528,7 +3712,15 @@
     "role": "AI can watch for a simple morning 'I'm okay' signal, send a gentle reminder if it is missing, and alert a named contact only when the agreed time passes.",
     "data": "It needs the parent's usual signal time, preferred low-tech channel, and who should be contacted, and in what order, if no signal arrives.",
     "limits": "AI is not an emergency service and cannot tell a missed signal from a fall, so family, neighbours, or care workers still have to check in person. The parent must consent to being monitored this way.",
-    "challenge": "Can AI notice a missing morning signal early enough to help, without alarming the family over a flat phone battery?"
+    "challenge": "Can AI notice a missing morning signal early enough to help, without alarming the family over a flat phone battery?",
+    "robot": {
+     "relevant": true,
+     "name": "Companion check-in robot",
+     "role": "A small companion robot at home can remind, video-call family, notice a missed morning routine and raise an alert when the older person does not respond.",
+     "limits": "It notices and calls — it cannot lift, wash, give medicine or replace family and carers, and it needs consent and a human who answers the alert.",
+     "cost_total_usd": "US$2,000–35,000",
+     "cost_basis": "Home companion robots range from about US$1,000 to US$20,000 for humanoid models; total adds shipping, setup, family training and first-year maintenance."
+    }
    }
   },
   {
@@ -3638,7 +3830,15 @@
     "data": "It needs listings with real measurements and clear condition photos from sellers, renters and lending charities.",
     "limits": "AI cannot judge whether a chair fits a particular body safely, and a photo cannot reveal a cracked frame. A person still needs to sit in it, and repair workshops still fix what is worn.",
     "readiness": "Ready now",
-    "role": "AI can search local listings by seat width, chair type and distance instead of price alone, and check condition photos for missing footrests, worn tyres or torn seats. It can ask sellers the measurement questions families forget to ask, before anyone travels."
+    "role": "AI can search local listings by seat width, chair type and distance instead of price alone, and check condition photos for missing footrests, worn tyres or torn seats. It can ask sellers the measurement questions families forget to ask, before anyone travels.",
+    "robot": {
+     "relevant": true,
+     "name": "Compact humanoid assistant robot",
+     "role": "A compact humanoid can fetch, carry and hand over light items at the home or rental depot, working the same simple route for hours.",
+     "limits": "Today's humanoids lift only a few kilograms per arm and fall over in clutter — supervision, charging and every judgement call stay human.",
+     "cost_total_usd": "US$25,000–70,000",
+     "cost_basis": "Compact humanoids list from about US$13,500–40,000; total adds shipping, setup, operator training and first-year maintenance."
+    }
    }
   },
   {
@@ -3731,7 +3931,15 @@
     "data": "It needs the water company's repair location, affected streets, expected clear time and its approved drinking-safety wording.",
     "limits": "AI must not declare water safe to drink on its own judgement. The utility still has to test and repair the supply, and its safety guidance overrides any summary.",
     "readiness": "Ready with official data",
-    "role": "AI could turn pipe-work notices into a street-level message saying why water is brown, whether to flush, and when it is expected to clear. It could update that message when the repair overruns instead of leaving generic advice in place."
+    "role": "AI could turn pipe-work notices into a street-level message saying why water is brown, whether to flush, and when it is expected to clear. It could update that message when the repair overruns instead of leaving generic advice in place.",
+    "robot": {
+     "relevant": true,
+     "name": "Pipe-inspection crawler robot",
+     "role": "A camera crawler can travel inside the disturbed pipes and film blockages, cracks and leaks, so crews dig at the right spot instead of guessing.",
+     "limits": "It only sees and reports — people still have to repair the pipe, and the crawler cannot enter collapsed or fully blocked sections.",
+     "cost_total_usd": "US$12,000–55,000",
+     "cost_basis": "Pipe crawlers list around US$7,200–35,000 per system; total adds shipping, setup, operator training and first-year maintenance."
+    }
    }
   },
   {
@@ -3817,7 +4025,11 @@
     "role": "AI can explain the legal route to a pitch in plain language, match sellers to dated vacancies, and check an application against the published requirements.",
     "data": "It needs the market's official process, fees, pitch vacancies, waiting-list position, and rules for what may be sold where.",
     "limits": "AI cannot allocate pitches or stop unofficial payments, and market managers or city officials must run a fair queue and enforce it. Sellers still need the permits and equipment the rules require.",
-    "challenge": "Can AI show a newcomer the legal way to a night-market pitch, with the fee and waiting list in the open?"
+    "challenge": "Can AI show a newcomer the legal way to a night-market pitch, with the fee and waiting list in the open?",
+    "robot": {
+     "relevant": false,
+     "note": "A legal pitch is a permit decision — a robot cannot grant one or make the queue fair."
+    }
    }
   },
   {
@@ -3937,7 +4149,11 @@
     "data": "It needs current session listings from libraries, schools and community groups, with languages and subjects stated.",
     "limits": "AI is not a vetted tutor and must not replace safeguarding checks on adults working with children. Libraries and schools still host, vet and supervise the real sessions.",
     "readiness": "Ready now",
-    "role": "AI can keep one board of free homework help by language, subject, evening and place, and match a family to a session they can actually reach. Between sessions it can explain homework in the child's home language while pointing back to the human tutor for checking."
+    "role": "AI can keep one board of free homework help by language, subject, evening and place, and match a family to a session they can actually reach. Between sessions it can explain homework in the child's home language while pointing back to the human tutor for checking.",
+    "robot": {
+     "relevant": false,
+     "note": "Homework help is teaching and language — software and people do this; a robot body adds cost, not learning."
+    }
    }
   },
   {
@@ -4029,7 +4245,11 @@
     "data": "It needs the council's collection calendar by street or area, holiday changes and which bin is collected on each date.",
     "limits": "AI cannot collect a missed bin or fix a calendar the council has not published. Councils still have to announce changes early and run catch-up collections when needed.",
     "readiness": "Ready with official data",
-    "role": "AI could turn a council holiday calendar into a street-level reminder and a printable one-page year view for the fridge door. It could warn only households whose usual bin day actually changes."
+    "role": "AI could turn a council holiday calendar into a street-level reminder and a printable one-page year view for the fridge door. It could warn only households whose usual bin day actually changes.",
+    "robot": {
+     "relevant": false,
+     "note": "This is a calendar and communication problem — a robot cannot tell a street which day the truck comes; a clear notice can."
+    }
    }
   },
   {
@@ -4209,7 +4429,15 @@
     "role": "AI can compare route, departure time, toll or charge, and bus options for a trip, and model how a peak-hour charge might shift traffic before a city commits to it.",
     "data": "It needs live road and bus speeds, fare and charge rules, and honest data on how much spare capacity buses and trains actually have at peak hours.",
     "limits": "AI cannot build bus lanes, add buses, or decide a congestion charge, so city government must make and fund those choices. Advice to switch modes fails if the bus sits in the same jam.",
-    "challenge": "Can AI find a genuinely faster way across town when every mode is stuck in the same traffic?"
+    "challenge": "Can AI find a genuinely faster way across town when every mode is stuck in the same traffic?",
+    "robot": {
+     "relevant": true,
+     "name": "Inspection drone with camera",
+     "role": "A camera drone can survey the jammed corridors from above and map exactly where the problem is, street by street, within hours.",
+     "limits": "It maps and warns, but it cannot fix anything on the ground; flights need a licensed operator, permission, and calm enough weather.",
+     "cost_total_usd": "US$8,000–28,000",
+     "cost_basis": "Compact thermal/inspection drones list around US$4,000–16,000; total adds spare batteries, shipping, training/licensing and first-year maintenance."
+    }
    }
   },
   {
@@ -4319,7 +4547,15 @@
     "data": "It needs traffic, income and public-transport data from the city, plus the exemption rules politicians are willing to defend.",
     "limits": "AI cannot decide who should be exempt or make a charge politically legitimate, and cameras, enforcement and better buses are physical and governmental work. The decision, and answering for it, stays with elected officials.",
     "readiness": "Not yet",
-    "role": "AI can model how different boundaries, prices and exemptions would shift traffic and who would pay, using a city's own travel patterns. It can also explain the charge and exemptions to each driver in plain language once a scheme exists."
+    "role": "AI can model how different boundaries, prices and exemptions would shift traffic and who would pay, using a city's own travel patterns. It can also explain the charge and exemptions to each driver in plain language once a scheme exists.",
+    "robot": {
+     "relevant": true,
+     "name": "Inspection drone with camera",
+     "role": "A camera drone can survey the jammed corridors from above and map exactly where the problem is, street by street, within hours.",
+     "limits": "It maps and warns, but it cannot fix anything on the ground; flights need a licensed operator, permission, and calm enough weather.",
+     "cost_total_usd": "US$8,000–28,000",
+     "cost_basis": "Compact thermal/inspection drones list around US$4,000–16,000; total adds spare batteries, shipping, training/licensing and first-year maintenance."
+    }
    }
   },
   {
@@ -4414,7 +4650,15 @@
     "data": "It needs corridor travel demand, road widths, current bus speeds, land constraints and operating costs from the city and operators.",
     "limits": "AI cannot build lanes, stations or level boarding, buy buses, or enforce a lane against cars. Those are public finance, construction and policing decisions that take years of human work.",
     "readiness": "Not yet",
-    "role": "AI could help planners model separated bus lanes, station spacing, feeder routes and crowding before a city commits to building. It could also explain a reference design in local terms for officials and operators."
+    "role": "AI could help planners model separated bus lanes, station spacing, feeder routes and crowding before a city commits to building. It could also explain a reference design in local terms for officials and operators.",
+    "robot": {
+     "relevant": true,
+     "name": "Inspection drone with camera",
+     "role": "A camera drone can survey the jammed corridors from above and map exactly where the problem is, street by street, within hours.",
+     "limits": "It maps and warns, but it cannot fix anything on the ground; flights need a licensed operator, permission, and calm enough weather.",
+     "cost_total_usd": "US$8,000–28,000",
+     "cost_basis": "Compact thermal/inspection drones list around US$4,000–16,000; total adds spare batteries, shipping, training/licensing and first-year maintenance."
+    }
    }
   },
   {
@@ -4524,7 +4768,15 @@
     "role": "AI can forecast how a time-varying road price would affect different drivers and help fleets plan entries around the busiest, priciest periods.",
     "data": "It needs traffic volumes by time and entry point, the pricing rules, public-transport capacity, and privacy safeguards for vehicle movement data.",
     "limits": "AI cannot install charging hardware, set a fair price, or provide the bus alternative that makes pricing acceptable, so government must do all three. Privacy and fairness objections cannot be modelled away.",
-    "challenge": "Can AI help price busy roads fairly without tracking every driver's movements or punishing people with no alternative?"
+    "challenge": "Can AI help price busy roads fairly without tracking every driver's movements or punishing people with no alternative?",
+    "robot": {
+     "relevant": true,
+     "name": "Inspection drone with camera",
+     "role": "A camera drone can survey the jammed corridors from above and map exactly where the problem is, street by street, within hours.",
+     "limits": "It maps and warns, but it cannot fix anything on the ground; flights need a licensed operator, permission, and calm enough weather.",
+     "cost_total_usd": "US$8,000–28,000",
+     "cost_basis": "Compact thermal/inspection drones list around US$4,000–16,000; total adds spare batteries, shipping, training/licensing and first-year maintenance."
+    }
    }
   },
   {
@@ -4625,7 +4877,15 @@
     "data": "It needs live river and rainfall readings from official stations, plus street-level flood reports to ground-truth them.",
     "limits": "AI cannot measure a river without gauges or guarantee a street is passable between reports. Disaster offices still issue the official warning and order evacuations.",
     "readiness": "Ready with official data",
-    "role": "AI can translate river-level and rainfall station readings into simple normal, alert and danger levels for each district, and combine them with reported flooded streets. It can send the warning in the form residents act on, rather than raw station numbers."
+    "role": "AI can translate river-level and rainfall station readings into simple normal, alert and danger levels for each district, and combine them with reported flooded streets. It can send the warning in the form residents act on, rather than raw station numbers.",
+    "robot": {
+     "relevant": true,
+     "name": "Inspection drone with camera",
+     "role": "A camera drone can survey the flooded streets from above and map exactly where the problem is, street by street, within hours.",
+     "limits": "It maps and warns, but it cannot fix anything on the ground; flights need a licensed operator, permission, and calm enough weather.",
+     "cost_total_usd": "US$8,000–28,000",
+     "cost_basis": "Compact thermal/inspection drones list around US$4,000–16,000; total adds spare batteries, shipping, training/licensing and first-year maintenance."
+    }
    }
   },
   {
@@ -4717,7 +4977,15 @@
     "data": "It needs authoritative national warnings, local flood and landslide risk areas, evacuation points and updates as the storm moves.",
     "limits": "AI must never issue its own competing warning or guess which house will flood. Disaster offices still decide evacuations, and rescue, shelter and road clearing remain physical human work.",
     "readiness": "Ready with official data",
-    "role": "AI could repackage an official typhoon bulletin into locality and language-specific actions for flood and landslide risk, hour by hour. It could keep the official warning level unchanged while making the next step for each street plain."
+    "role": "AI could repackage an official typhoon bulletin into locality and language-specific actions for flood and landslide risk, hour by hour. It could keep the official warning level unchanged while making the next step for each street plain.",
+    "robot": {
+     "relevant": true,
+     "name": "Inspection drone with camera",
+     "role": "A camera drone can survey the flooded streets from above and map exactly where the problem is, street by street, within hours.",
+     "limits": "It maps and warns, but it cannot fix anything on the ground; flights need a licensed operator, permission, and calm enough weather.",
+     "cost_total_usd": "US$8,000–28,000",
+     "cost_basis": "Compact thermal/inspection drones list around US$4,000–16,000; total adds spare batteries, shipping, training/licensing and first-year maintenance."
+    }
    }
   },
   {
@@ -4809,7 +5077,15 @@
     "role": "AI can merge warnings from separate agencies into one location-based alert, translate it into plain local language, and repeat only what has changed.",
     "data": "It needs timely flood warnings tied to place from the responsible agencies, river or rainfall readings they trust, and evacuation or shelter information.",
     "limits": "AI cannot issue an official warning, move people to safety, or hold back floodwater, so agencies, local officials, and rescue services remain essential. A late or wrong alert can do real harm.",
-    "challenge": "Can AI turn scattered agency warnings into one alert a family checks and trusts before the water arrives?"
+    "challenge": "Can AI turn scattered agency warnings into one alert a family checks and trusts before the water arrives?",
+    "robot": {
+     "relevant": true,
+     "name": "Inspection drone with camera",
+     "role": "A camera drone can survey the flooded streets from above and map exactly where the problem is, street by street, within hours.",
+     "limits": "It maps and warns, but it cannot fix anything on the ground; flights need a licensed operator, permission, and calm enough weather.",
+     "cost_total_usd": "US$8,000–28,000",
+     "cost_basis": "Compact thermal/inspection drones list around US$4,000–16,000; total adds spare batteries, shipping, training/licensing and first-year maintenance."
+    }
    }
   },
   {
@@ -4901,7 +5177,15 @@
     "data": "It needs agencies and relief groups to share incident, loss and delivery records in a common format.",
     "limits": "AI cannot reach cut-off villages, verify damage on the ground, or decide who gets scarce relief first. Local officials and relief workers still assess, deliver and answer for fairness.",
     "readiness": "Ready with official data",
-    "role": "AI can merge incident, damage and relief records from separate agencies into one shared picture of who is affected and where help has actually gone. It can flag affected areas with no relief recorded and duplicate deliveries to the same place."
+    "role": "AI can merge incident, damage and relief records from separate agencies into one shared picture of who is affected and where help has actually gone. It can flag affected areas with no relief recorded and duplicate deliveries to the same place.",
+    "robot": {
+     "relevant": true,
+     "name": "Inspection drone with camera",
+     "role": "A camera drone can survey the flooded streets from above and map exactly where the problem is, street by street, within hours.",
+     "limits": "It maps and warns, but it cannot fix anything on the ground; flights need a licensed operator, permission, and calm enough weather.",
+     "cost_total_usd": "US$8,000–28,000",
+     "cost_basis": "Compact thermal/inspection drones list around US$4,000–16,000; total adds spare batteries, shipping, training/licensing and first-year maintenance."
+    }
    }
   },
   {
@@ -5011,7 +5295,15 @@
     "data": "It needs the passport service's own application, payment and live status system, plus appointment and biometric-capture information.",
     "limits": "AI cannot approve a passport, capture biometrics, or remove touts by itself. The passport service still has to run a secure system, staff capture centres and act on corruption reports.",
     "readiness": "Ready with official data",
-    "role": "AI could guide an applicant through one official online flow, check documents before submission, and explain each status update in plain language. It could flag where an unofficial charge is being demanded so the applicant can report it."
+    "role": "AI could guide an applicant through one official online flow, check documents before submission, and explain each status update in plain language. It could flag where an unofficial charge is being demanded so the applicant can report it.",
+    "robot": {
+     "relevant": true,
+     "name": "Reception and queue-guidance robot",
+     "role": "A reception robot at the office entrance can check people in, print queue tickets, call numbers in local languages and point each person to the right counter.",
+     "limits": "It guides the queue, it cannot shorten it — counters, staff and the decision itself stay human, and it must never handle private documents alone.",
+     "cost_total_usd": "US$18,000–50,000",
+     "cost_basis": "Indoor service robots list around US$10,000–30,000; total adds shipping, installation, language setup, training and first-year maintenance."
+    }
    }
   },
   {
@@ -5147,7 +5439,11 @@
     "role": "AI can search approved childcare services by vacancy, fee, quality rating, and subsidy estimate, then alert parents when a matching opening appears.",
     "data": "It needs a live register of approved services with vacancies, fees, ratings, inclusions, and the subsidy rules for each family.",
     "limits": "AI cannot create places or verify care quality from a register alone, and provinces and centres must keep the data honest and current. Parents still need to visit and judge a centre themselves.",
-    "challenge": "Can AI show a parent every real opening near home with its fee, rating, and likely subsidy in one view?"
+    "challenge": "Can AI show a parent every real opening near home with its fee, rating, and likely subsidy in one view?",
+    "robot": {
+     "relevant": false,
+     "note": "Childcare places are people, licences and trust — a robot is not a sensible answer for looking after children."
+    }
    }
   },
   {
@@ -5221,7 +5517,11 @@
     "data": "It needs licensed curriculum materials and textbooks the education authorities allow every pupil to use free.",
     "limits": "AI tutoring alone cannot remove the exam competition that drives families to cram school, and it cannot replace teachers who know the child. Government and schools still fund the gateway and set the exams.",
     "readiness": "Not yet",
-    "role": "AI can tutor pupils through the school curriculum, mark practice work instantly and show parents exactly where a child is stuck. A free gateway of digital textbooks and tools would give that tutoring something solid to work from."
+    "role": "AI can tutor pupils through the school curriculum, mark practice work instantly and show parents exactly where a child is stuck. A free gateway of digital textbooks and tools would give that tutoring something solid to work from.",
+    "robot": {
+     "relevant": false,
+     "note": "Fees are money and policy — no robot can lower a bill or make it clear; published prices can."
+    }
    }
   },
   {
@@ -5330,7 +5630,11 @@
     "data": "It needs each school's official dated fees, what they cover, payment deadlines and any approved extra charges.",
     "limits": "AI cannot set school fees, fund a place, or stop an unlisted charge being demanded at the gate. Schools and education offices still have to publish honest fees and answer for extra demands.",
     "readiness": "Ready with official data",
-    "role": "AI could publish a dated fee sheet per school in a format parents can compare before reopening, and highlight what changed from last term. It could also point learners to free exam-preparation material so coaching is not the only option."
+    "role": "AI could publish a dated fee sheet per school in a format parents can compare before reopening, and highlight what changed from last term. It could also point learners to free exam-preparation material so coaching is not the only option.",
+    "robot": {
+     "relevant": false,
+     "note": "Fees are money and policy — no robot can lower a bill or make it clear; published prices can."
+    }
    }
   },
   {
@@ -5476,7 +5780,15 @@
     "role": "AI can direct residents to the nearest open centre that accepts their items, show booking slots, and warn them before they load a car for a closed site.",
     "data": "It needs each centre's open or closed status, booking availability, accepted items, and any reopening date the council has confirmed.",
     "limits": "AI cannot reopen a centre, add capacity, or carry the recycling there, so the council must staff sites and residents still face the longer trip. Unconfirmed reopening dates must not be presented as fact.",
-    "challenge": "Can AI send residents to a centre that is actually open, takes their items, and has a slot today?"
+    "challenge": "Can AI send residents to a centre that is actually open, takes their items, and has a slot today?",
+    "robot": {
+     "relevant": true,
+     "name": "Robotic sorting arm (cobot) at the sorting plant",
+     "role": "A camera-guided robot arm can pick wrongly sorted items off the belt at the drop-off centre, so contamination is caught before a whole load is rejected.",
+     "limits": "It works inside the plant, not at the kerb — households still have to sort, and the council still sets and publishes the rules.",
+     "cost_total_usd": "US$40,000–110,000",
+     "cost_basis": "Collaborative robot arms list around US$25,000–75,000; total adds cameras, integration, installation, training and first-year maintenance."
+    }
    }
   },
   {
@@ -5603,7 +5915,15 @@
     "data": "It needs located, dated road photos or reports from drivers and transport operators along the corridor.",
     "limits": "AI cannot fill a pothole or force a repair date, and unreported stretches stay invisible. The highways authority and its crews still own the resurfacing.",
     "readiness": "Ready now",
-    "role": "AI can spot potholes in drivers' dashcam or phone photos, map the worst stretches by location and date, and warn drivers before a damaging section. It can also track whether a reported pothole disappears from later photos, showing if repair really happened."
+    "role": "AI can spot potholes in drivers' dashcam or phone photos, map the worst stretches by location and date, and warn drivers before a damaging section. It can also track whether a reported pothole disappears from later photos, showing if repair really happened.",
+    "robot": {
+     "relevant": true,
+     "name": "Inspection drone with camera",
+     "role": "A camera drone can survey the damaged road sections from above and map exactly where the problem is, street by street, within hours.",
+     "limits": "It maps and warns, but it cannot fix anything on the ground; flights need a licensed operator, permission, and calm enough weather.",
+     "cost_total_usd": "US$8,000–28,000",
+     "cost_basis": "Compact thermal/inspection drones list around US$4,000–16,000; total adds spare batteries, shipping, training/licensing and first-year maintenance."
+    }
    }
   },
   {
@@ -5695,7 +6015,15 @@
     "data": "It needs community reports on which taps work, tanker seller locations and prices, and public updates on the dam rehabilitation timeline.",
     "limits": "AI cannot refill a dam, test tanker water, or make an unaffordable price affordable. The assembly and water utility still have to restore supply and vets sellers for safety.",
     "readiness": "Ready now",
-    "role": "AI could maintain a board of working public taps and vetted tanker sellers, with price per container and last-checked time. It could send an alert when a public supply point is refilled so households do not pay tanker prices unnecessarily."
+    "role": "AI could maintain a board of working public taps and vetted tanker sellers, with price per container and last-checked time. It could send an alert when a public supply point is refilled so households do not pay tanker prices unnecessarily.",
+    "robot": {
+     "relevant": true,
+     "name": "Pipe-inspection crawler robot",
+     "role": "A camera crawler can travel inside the supply pipes and film blockages, cracks and leaks, so crews dig at the right spot instead of guessing.",
+     "limits": "It only sees and reports — people still have to repair the pipe, and the crawler cannot enter collapsed or fully blocked sections.",
+     "cost_total_usd": "US$12,000–55,000",
+     "cost_basis": "Pipe crawlers list around US$7,200–35,000 per system; total adds shipping, setup, operator training and first-year maintenance."
+    }
    }
   },
   {
@@ -5796,7 +6124,11 @@
     "role": "AI can calculate a trader's total stall cost from the published charges, show how a fee rise changes that total, and list legal transfer options.",
     "data": "It needs the market's written fee schedule by container or stall type, payment receipts, and the rules for renting or transferring a stall.",
     "limits": "AI cannot lower fees, guarantee a trader's income, or legalise an unofficial transfer, so the market administration must publish and honour the schedule. Traders still carry the risk if sales fall.",
-    "challenge": "Can AI show a trader exactly what a doubled fee does to their stall costs, from a schedule they can trust?"
+    "challenge": "Can AI show a trader exactly what a doubled fee does to their stall costs, from a schedule they can trust?",
+    "robot": {
+     "relevant": false,
+     "note": "Stall fees are charges and who collects them — a robot cannot set or audit a fee."
+    }
    }
   },
   {
@@ -5903,7 +6235,15 @@
     "data": "It needs block-level occupancy reports or sensors, plus off-street owners willing to list spare spaces.",
     "limits": "Without sensors or constant reporting, AI cannot know a space is free this minute, and it cannot create a resident permit scheme or tow abandoned cars. The city still decides permits and enforcement.",
     "readiness": "Not yet",
-    "role": "AI can learn which blocks fill up at which hours from resident reports and predict where a space is likely, and it can match drivers to shared off-street spaces at churches and schools. It can also keep a visible record of long-parked vehicles so reports stop disappearing."
+    "role": "AI can learn which blocks fill up at which hours from resident reports and predict where a space is likely, and it can match drivers to shared off-street spaces at churches and schools. It can also keep a visible record of long-parked vehicles so reports stop disappearing.",
+    "robot": {
+     "relevant": true,
+     "name": "Inspection drone with camera",
+     "role": "A camera drone can survey the parking streets from above and map exactly where the problem is, street by street, within hours.",
+     "limits": "It maps and warns, but it cannot fix anything on the ground; flights need a licensed operator, permission, and calm enough weather.",
+     "cost_total_usd": "US$8,000–28,000",
+     "cost_basis": "Compact thermal/inspection drones list around US$4,000–16,000; total adds spare batteries, shipping, training/licensing and first-year maintenance."
+    }
    }
   },
   {
@@ -6003,7 +6343,11 @@
     "data": "It needs current fares per route, the date each fare changed, and any weekly or monthly ticket options operators offer.",
     "limits": "AI cannot hold fares down or guarantee a taxi will charge the listed price. Operators and regulators still set and enforce fares, and commuters need a way to report overcharging.",
     "readiness": "Ready now",
-    "role": "AI could track bus and taxi fares per route with change dates and calculate a commuter's monthly cost across combinations. It could flag when a weekly or monthly option becomes cheaper than paying per trip."
+    "role": "AI could track bus and taxi fares per route with change dates and calculate a commuter's monthly cost across combinations. It could flag when a weekly or monthly option becomes cheaper than paying per trip.",
+    "robot": {
+     "relevant": false,
+     "note": "Rising fares are pricing and budgeting — a robot cannot lower the fare."
+    }
    }
   },
   {
@@ -6094,7 +6438,15 @@
     "role": "AI can send each village its collection day and collector by message, take missed-pickup reports, and chase the collector until the report is closed.",
     "data": "It needs which collector serves each village, collection days and fees, and confirmation from the collector when a missed pickup is cleared.",
     "limits": "AI cannot drive the truck or clear a missed pile, so collectors and the city must do the physical work and answer for failures. Villages without reliable phone coverage need another way to report.",
-    "challenge": "Can AI tell a village when the truck will actually come and get a missed pickup cleared?"
+    "challenge": "Can AI tell a village when the truck will actually come and get a missed pickup cleared?",
+    "robot": {
+     "relevant": true,
+     "name": "Autonomous street-sweeping and refuse robot",
+     "role": "A slow street robot can patrol the missed streets, sweep and pick up bagged rubbish on a set route, and report every street it could not finish.",
+     "limits": "It handles light, bagged waste on flat routes only — heavy dumping, steep or broken streets, and the collection contract itself still need people and the city.",
+     "cost_total_usd": "US$50,000–110,000",
+     "cost_basis": "Autonomous outdoor sweeping robots list around US$32,000–74,000 per unit; total adds shipping, charging setup, training and first-year maintenance."
+    }
    }
   },
   {
@@ -6194,7 +6546,15 @@
     "data": "It needs the utility's interruption schedule and repair status, matched to residents' located leak reports.",
     "limits": "AI cannot produce more water or repair a main, and a status board is only honest if crews update it. The utility still fixes leaks and answers for shortages.",
     "readiness": "Ready with official data",
-    "role": "AI can show each neighbourhood its planned supply interruptions, collect leak and faulty-meter reports with photos, and display repair progress street by street. It can cluster reports to show the utility where one broken main explains many dry taps."
+    "role": "AI can show each neighbourhood its planned supply interruptions, collect leak and faulty-meter reports with photos, and display repair progress street by street. It can cluster reports to show the utility where one broken main explains many dry taps.",
+    "robot": {
+     "relevant": true,
+     "name": "Pipe-inspection crawler robot",
+     "role": "A camera crawler can travel inside the neighbourhood supply pipes and film blockages, cracks and leaks, so crews dig at the right spot instead of guessing.",
+     "limits": "It only sees and reports — people still have to repair the pipe, and the crawler cannot enter collapsed or fully blocked sections.",
+     "cost_total_usd": "US$12,000–55,000",
+     "cost_basis": "Pipe crawlers list around US$7,200–35,000 per system; total adds shipping, setup, operator training and first-year maintenance."
+    }
    }
   },
   {
@@ -6313,7 +6673,15 @@
     "data": "It needs hospitals and county authorities to publish clinic hours, staffing risks, planned closures and alternative specialist locations.",
     "limits": "AI cannot recruit a doctor, keep a clinic open, or decide which services a county funds. Health authorities still have to staff clinics and give honest notice of closures.",
     "readiness": "Ready with official data",
-    "role": "AI could maintain a county clinic watch page in plain language, showing staffing risks, clinic hours and the nearest alternative per specialty. It could alert patients early when their clinic's status changes so travel can be planned."
+    "role": "AI could maintain a county clinic watch page in plain language, showing staffing risks, clinic hours and the nearest alternative per specialty. It could alert patients early when their clinic's status changes so travel can be planned.",
+    "robot": {
+     "relevant": true,
+     "name": "Indoor delivery robot",
+     "role": "An indoor robot can carry files, samples and supplies between rooms and counters all day, freeing staff from walking the same corridor again and again.",
+     "limits": "It moves things, it does not decide — staff still check, hand over and handle every exception, and lifts and doors must be made robot-friendly first.",
+     "cost_total_usd": "US$18,000–50,000",
+     "cost_basis": "Indoor service/delivery robots list around US$10,000–30,000; total adds shipping, mapping/installation, training and first-year maintenance."
+    }
    }
   },
   {
@@ -6423,7 +6791,11 @@
     "role": "AI can collect passenger reports of dangerously full buses, show which routes and times fail most often, and build the case for extra services.",
     "data": "It needs dependable state and private bus timetables, passenger fullness reports by route and time, and depot records of buses actually run.",
     "limits": "AI cannot add buses, drivers, or road capacity, so the depot and provincial authorities must fund and run extra services. Telling people to wait for the next bus does not help if that bus is full too.",
-    "challenge": "Can AI get a student or patient onto a safe bus when the only bus is already dangerously full?"
+    "challenge": "Can AI get a student or patient onto a safe bus when the only bus is already dangerously full?",
+    "robot": {
+     "relevant": false,
+     "note": "Knowing when the bus comes is a data problem, not a hardware one — no robot makes an unreported bus appear."
+    }
    }
   },
   {
@@ -6497,7 +6869,15 @@
     "data": "It needs the utility's rationing schedule per estate, plus resident dry-tap reports and verified vendor prices.",
     "limits": "AI cannot make water arrive outside the rationing window or set a fair vendor price. The utility still controls supply and repairs local faults.",
     "readiness": "Ready with official data",
-    "role": "AI can show each estate its rationing window, collect dry-tap reports to tell rationing apart from a local fault, and compare nearby vendor prices per jerrycan. It can warn a household before its window so storage is filled in time."
+    "role": "AI can show each estate its rationing window, collect dry-tap reports to tell rationing apart from a local fault, and compare nearby vendor prices per jerrycan. It can warn a household before its window so storage is filled in time.",
+    "robot": {
+     "relevant": true,
+     "name": "Pipe-inspection crawler robot",
+     "role": "A camera crawler can travel inside the neighbourhood supply pipes and film blockages, cracks and leaks, so crews dig at the right spot instead of guessing.",
+     "limits": "It only sees and reports — people still have to repair the pipe, and the crawler cannot enter collapsed or fully blocked sections.",
+     "cost_total_usd": "US$12,000–55,000",
+     "cost_basis": "Pipe crawlers list around US$7,200–35,000 per system; total adds shipping, setup, operator training and first-year maintenance."
+    }
    }
   },
   {
@@ -6580,7 +6960,15 @@
     "data": "It needs volunteer updates on pump status and queues, tanker prices, and basic safety notes from groups maintaining the water points.",
     "limits": "AI cannot certify water as safe to drink, repair a pump, or shorten a queue. Aid groups and local authorities still have to test sources, maintain pumps and supply water.",
     "readiness": "Ready now",
-    "role": "AI could combine neighbourhood volunteer reports into a map of working pumps, queue lengths and tanker price ranges. It could mark reports by freshness so families do not walk to a pump reported dry hours ago."
+    "role": "AI could combine neighbourhood volunteer reports into a map of working pumps, queue lengths and tanker price ranges. It could mark reports by freshness so families do not walk to a pump reported dry hours ago.",
+    "robot": {
+     "relevant": true,
+     "name": "Pipe-inspection crawler robot",
+     "role": "A camera crawler can travel inside the supply pipes and film blockages, cracks and leaks, so crews dig at the right spot instead of guessing.",
+     "limits": "It only sees and reports — people still have to repair the pipe, and the crawler cannot enter collapsed or fully blocked sections.",
+     "cost_total_usd": "US$12,000–55,000",
+     "cost_basis": "Pipe crawlers list around US$7,200–35,000 per system; total adds shipping, setup, operator training and first-year maintenance."
+    }
    }
   },
   {
@@ -6671,7 +7059,15 @@
     "role": "AI can match a family to verified food assistance, subsidised staples, and seasonal work in their district this week, in plain local language.",
     "data": "It needs dated aid distribution details, nearby staple prices, eligibility rules, and work openings confirmed by the organisations offering them.",
     "limits": "AI cannot supply food, money, or jobs, and aid agencies, markets, and employers must deliver what the board promises. Stale listings would waste a hungry family's travel money.",
-    "challenge": "Can AI show a family where food help or work is genuinely available in their district this week?"
+    "challenge": "Can AI show a family where food help or work is genuinely available in their district this week?",
+    "robot": {
+     "relevant": true,
+     "name": "Sidewalk delivery robot",
+     "role": "A small delivery robot can carry basic food parcels along pavements on short, repeated trips and prove each delivery with a photo and timestamp.",
+     "limits": "It carries small loads on mapped pavements only — permits, loading, theft risk and anything heavy or fragile still need people.",
+     "cost_total_usd": "US$15,000–45,000",
+     "cost_basis": "Sidewalk delivery robots cost roughly US$5,000–22,000 to build per unit and are usually operator-run; total adds shipping, a charging hub, permits, training and first-year maintenance."
+    }
    }
   },
   {
@@ -6754,7 +7150,15 @@
     "data": "It needs live wait and capacity figures published by health boards, plus opening hours and treatment scope for alternatives.",
     "limits": "AI cannot create beds or staff, and triage decisions belong to clinicians, not a web page. Health boards still run the departments and own the wait figures.",
     "readiness": "Ready with official data",
-    "role": "AI can show current reported waits by hospital alongside the nearest minor injury and out-of-hours services and what each can treat. It can ask about symptoms in plain language and point people to the right door first, without diagnosing."
+    "role": "AI can show current reported waits by hospital alongside the nearest minor injury and out-of-hours services and what each can treat. It can ask about symptoms in plain language and point people to the right door first, without diagnosing.",
+    "robot": {
+     "relevant": true,
+     "name": "Reception and queue-guidance robot",
+     "role": "A reception robot at the hospital entrance can check people in, print queue tickets, call numbers in local languages and point each person to the right counter.",
+     "limits": "It guides the queue, it cannot shorten it — counters, staff and the decision itself stay human, and it must never handle private documents alone.",
+     "cost_total_usd": "US$18,000–50,000",
+     "cost_basis": "Indoor service robots list around US$10,000–30,000; total adds shipping, installation, language setup, training and first-year maintenance."
+    }
    }
   },
   {
@@ -6845,7 +7249,11 @@
     "data": "It needs dated local store prices for staples and substitutes, updated often enough that a weekly comparison stays honest.",
     "limits": "AI cannot lower a shelf price, guarantee a substitute is in stock, or predict exactly when prices will ease. Stores still set prices, and supply problems remain outside an app's control.",
     "readiness": "Ready now",
-    "role": "AI could flag which fresh items rose fastest this week and suggest cheaper seasonal substitutes with local store price ranges. It could explain a spike only where a verified reason is available, and say so when it is not."
+    "role": "AI could flag which fresh items rose fastest this week and suggest cheaper seasonal substitutes with local store price ranges. It could explain a spike only where a verified reason is available, and say so when it is not.",
+    "robot": {
+     "relevant": false,
+     "note": "Prices change at the stall — a robot cannot set a fair price; dated price reports can expose one."
+    }
    }
   },
   {
@@ -6981,7 +7389,11 @@
     "role": "AI can coach someone through a pause-and-verify routine during a suspicious call, prompt them to hang up and ring the number on their card, and alert a named family contact.",
     "data": "It needs the family's agreed check routine, the bank's real contact route from the card or statement, and who to alert before any card or code is shared.",
     "limits": "AI cannot prove who is really calling or stop a scammer trying again, and banks and police must handle fraud reports and blocked accounts. It must never ask for codes or card details itself.",
-    "challenge": "Can AI help someone pause and verify a caller claiming to be their bank before any detail is shared?"
+    "challenge": "Can AI help someone pause and verify a caller claiming to be their bank before any detail is shared?",
+    "robot": {
+     "relevant": false,
+     "note": "No robot can un-send money or judge a caller — that takes bank freezes, police and fast reporting, not hardware."
+    }
    }
   },
   {
@@ -7055,7 +7467,15 @@
     "data": "It needs located resident reports plus shelter and closure updates verified by civil protection and councils.",
     "limits": "AI cannot rescue anyone or confirm a shelter has space and staff tonight. Civil protection still verifies warnings, opens shelters and carries out evacuations.",
     "readiness": "Ready now",
-    "role": "AI can gather resident reports of flooded streets, place them on an island map with timestamps, and match help requests from bedridden neighbours to nearby volunteers. It can keep shelter and road-closure information in one plain feed as conditions change."
+    "role": "AI can gather resident reports of flooded streets, place them on an island map with timestamps, and match help requests from bedridden neighbours to nearby volunteers. It can keep shelter and road-closure information in one plain feed as conditions change.",
+    "robot": {
+     "relevant": true,
+     "name": "Inspection drone with camera",
+     "role": "A camera drone can survey the flooded streets from above and map exactly where the problem is, street by street, within hours.",
+     "limits": "It maps and warns, but it cannot fix anything on the ground; flights need a licensed operator, permission, and calm enough weather.",
+     "cost_total_usd": "US$8,000–28,000",
+     "cost_basis": "Compact thermal/inspection drones list around US$4,000–16,000; total adds spare batteries, shipping, training/licensing and first-year maintenance."
+    }
    }
   },
   {
@@ -7164,7 +7584,15 @@
     "data": "It needs dated outlet prices, locations, opening hours and customer reports on weighing practice.",
     "limits": "AI cannot guarantee full weight, inspect a scale, or make an unsafe refill safe. Outlets and regulators still carry responsibility for honest measure and safe gas handling.",
     "readiness": "Ready now",
-    "role": "AI could build a neighbourhood refill board showing per-kilogramme price, last-checked date and whether the outlet weighs the cylinder in front of the customer. It could flag stale prices so households do not travel on old information."
+    "role": "AI could build a neighbourhood refill board showing per-kilogramme price, last-checked date and whether the outlet weighs the cylinder in front of the customer. It could flag stale prices so households do not travel on old information.",
+    "robot": {
+     "relevant": true,
+     "name": "Sidewalk delivery robot",
+     "role": "A small delivery robot can carry small refill orders along pavements on short, repeated trips and prove each delivery with a photo and timestamp.",
+     "limits": "It carries small loads on mapped pavements only — permits, loading, theft risk and anything heavy or fragile still need people.",
+     "cost_total_usd": "US$15,000–45,000",
+     "cost_basis": "Sidewalk delivery robots cost roughly US$5,000–22,000 to build per unit and are usually operator-run; total adds shipping, a charging hub, permits, training and first-year maintenance."
+    }
    }
   },
   {
@@ -7256,7 +7684,15 @@
     "role": "AI can map reported dark crossings, group repeat reports, show how long each has waited, and escalate cases past their repair deadline.",
     "data": "It needs which authority owns each light, report dates, inspection results, and repair status or deadline from that authority.",
     "limits": "AI cannot repair street lights or make a crossing safe tonight, so the road authority must send crews and fund the work. Public pressure helps only if someone is accountable for the deadline.",
-    "challenge": "Can AI keep a dark crossing visible until the responsible authority actually fixes the lights?"
+    "challenge": "Can AI keep a dark crossing visible until the responsible authority actually fixes the lights?",
+    "robot": {
+     "relevant": true,
+     "name": "Self-cleaning solar street light",
+     "role": "A solar street light that cleans its own panel keeps shining at the dark crossing or street without grid power or a cleaning crew, and reports its own faults.",
+     "limits": "One light fixes one spot — poles, placement, theft protection and the repair crew for real damage still belong to the city.",
+     "cost_total_usd": "US$600–1,800 per light installed",
+     "cost_basis": "Self-cleaning solar street lights list around US$120–450 per unit; total per light adds pole, installation and first-year maintenance."
+    }
    }
   },
   {
@@ -7383,7 +7819,15 @@
     "data": "It needs council assessment wait times, provider prices and availability, and current benefits rules.",
     "limits": "AI cannot wash, lift or sit with an elderly parent, and care assessments and safeguarding are human professional judgements. Councils and care workers still assess and deliver the care.",
     "readiness": "Ready with official data",
-    "role": "AI can pull assessment queues, vetted home-care prices, respite options and benefits rules into one plain-language plan for a family. It can flag when a wait is getting dangerous and suggest interim help instead of waiting for a crisis."
+    "role": "AI can pull assessment queues, vetted home-care prices, respite options and benefits rules into one plain-language plan for a family. It can flag when a wait is getting dangerous and suggest interim help instead of waiting for a crisis.",
+    "robot": {
+     "relevant": true,
+     "name": "Companion check-in robot",
+     "role": "A small companion robot at home can remind, video-call family, notice a missed morning routine and raise an alert when the older person does not respond.",
+     "limits": "It notices and calls — it cannot lift, wash, give medicine or replace family and carers, and it needs consent and a human who answers the alert.",
+     "cost_total_usd": "US$2,000–35,000",
+     "cost_basis": "Home companion robots range from about US$1,000 to US$20,000 for humanoid models; total adds shipping, setup, family training and first-year maintenance."
+    }
    }
   },
   {
@@ -7458,7 +7902,15 @@
     "data": "The official shedding schedule, reservoir and pumping notices, and timestamped resident reports.",
     "limits": "AI cannot repair pumps, pipes or power faults, and cannot know pressure in a specific street without sensors or resident reports; the council still has to fix and publish.",
     "readiness": "Ready with official data",
-    "role": "AI can cluster resident reports by suburb and time to show where water has actually returned versus where the schedule says it should have. It can also summarise council notices into plain suburb-by-suburb return windows."
+    "role": "AI can cluster resident reports by suburb and time to show where water has actually returned versus where the schedule says it should have. It can also summarise council notices into plain suburb-by-suburb return windows.",
+    "robot": {
+     "relevant": true,
+     "name": "Pipe-inspection crawler robot",
+     "role": "A camera crawler can travel inside the neighbourhood supply pipes and film blockages, cracks and leaks, so crews dig at the right spot instead of guessing.",
+     "limits": "It only sees and reports — people still have to repair the pipe, and the crawler cannot enter collapsed or fully blocked sections.",
+     "cost_total_usd": "US$12,000–55,000",
+     "cost_basis": "Pipe crawlers list around US$7,200–35,000 per system; total adds shipping, setup, operator training and first-year maintenance."
+    }
    }
   },
   {
@@ -7533,7 +7985,15 @@
     "data": "AEMET alerts, municipal refuge lists with hours, and a map of public buildings.",
     "limits": "AI cannot cool a home, staff a refuge or guarantee a listed building is open; municipalities must publish and update hours.",
     "readiness": "Ready with official data",
-    "role": "AI can match AEMET heat alerts to a resident's location and rank the nearest open cool places by distance and closing time. It can also flag neighbourhoods with alerts but no listed refuge."
+    "role": "AI can match AEMET heat alerts to a resident's location and rank the nearest open cool places by distance and closing time. It can also flag neighbourhoods with alerts but no listed refuge.",
+    "robot": {
+     "relevant": true,
+     "name": "Inspection drone with camera",
+     "role": "A camera drone can survey the hottest streets and rooftops from above and map exactly where the problem is, street by street, within hours.",
+     "limits": "It maps and warns, but it cannot fix anything on the ground; flights need a licensed operator, permission, and calm enough weather.",
+     "cost_total_usd": "US$8,000–28,000",
+     "cost_basis": "Compact thermal/inspection drones list around US$4,000–16,000; total adds spare batteries, shipping, training/licensing and first-year maintenance."
+    }
    }
   },
   {
@@ -7607,7 +8067,15 @@
     "data": "Grid-operator advisories, distribution-utility brownout schedules, and resident cut reports.",
     "limits": "AI cannot generate power or decide load shedding; only the grid operator and utilities know and control actual cuts.",
     "readiness": "Ready with official data",
-    "role": "AI can read each grid advisory and rewrite it per area: alert level, hours, plants out, and how similar past alerts ended. It can also collect resident reports of actual cuts to build that track record."
+    "role": "AI can read each grid advisory and rewrite it per area: alert level, hours, plants out, and how similar past alerts ended. It can also collect resident reports of actual cuts to build that track record.",
+    "robot": {
+     "relevant": true,
+     "name": "Inspection drone with camera",
+     "role": "A camera drone can survey the power lines from above and map exactly where the problem is, street by street, within hours.",
+     "limits": "It maps and warns, but it cannot fix anything on the ground; flights need a licensed operator, permission, and calm enough weather.",
+     "cost_total_usd": "US$8,000–28,000",
+     "cost_basis": "Compact thermal/inspection drones list around US$4,000–16,000; total adds spare batteries, shipping, training/licensing and first-year maintenance."
+    }
    }
   },
   {
@@ -7682,7 +8150,11 @@
     "data": "Parent-reported charges per school, uniform and book lists, and allowance rules.",
     "limits": "AI cannot set or waive school charges, and a cost sheet is only as complete as the parents who report; schools still decide what to ask.",
     "readiness": "Ready now",
-    "role": "AI can turn scattered parent reports into a clean itemised yearly cost per school and flag items that jump between years. It can also build a month-by-month payment plan from the same items."
+    "role": "AI can turn scattered parent reports into a clean itemised yearly cost per school and flag items that jump between years. It can also build a month-by-month payment plan from the same items.",
+    "robot": {
+     "relevant": false,
+     "note": "Fees are money and policy — no robot can lower a bill or make it clear; published prices can."
+    }
    }
   },
   {
@@ -7746,7 +8218,15 @@
     "data": "Official medicine supply notifications, substitution rules, and pharmacy-reported stock.",
     "limits": "AI cannot dispense, substitute or prescribe, and cannot see real stock inside a pharmacy unless pharmacies report it; pharmacists and GPs make the clinical call.",
     "readiness": "Ready with official data",
-    "role": "AI can match a patient's medicine to current supply notifications and explain, in plain words, the options the rules allow at the pharmacy counter. It can also summarise which strengths or forms are affected so the patient asks the right question first time."
+    "role": "AI can match a patient's medicine to current supply notifications and explain, in plain words, the options the rules allow at the pharmacy counter. It can also summarise which strengths or forms are affected so the patient asks the right question first time.",
+    "robot": {
+     "relevant": true,
+     "name": "Warehouse-style mobile robot (AMR)",
+     "role": "A mobile robot can move medicine boxes between shelves and counters on its own, so stock is where the system says it is.",
+     "limits": "It works inside one organised building — suppliers, pricing and the last trip to the customer still need people.",
+     "cost_total_usd": "US$40,000–120,000",
+     "cost_basis": "Warehouse mobile robots run about US$25,000–80,000 per unit; total adds shipping, mapping/integration, training and first-year maintenance."
+    }
    }
   },
   {
@@ -7820,7 +8300,11 @@
     "data": "Official reporting steps, the victim's own transfer details, and case status updates the victim receives.",
     "limits": "AI cannot freeze accounts, trace mule accounts or return money; only banks, police and courts can do that, and speed in the first minutes is human action.",
     "readiness": "Ready now",
-    "role": "AI can walk a victim through the first steps in order, collect the details officials will ask for, and explain what blocked, seized and returned each mean. It can also draft a clear timeline of the transfer for the report."
+    "role": "AI can walk a victim through the first steps in order, collect the details officials will ask for, and explain what blocked, seized and returned each mean. It can also draft a clear timeline of the transfer for the report.",
+    "robot": {
+     "relevant": false,
+     "note": "No robot can un-send money or judge a caller — that takes bank freezes, police and fast reporting, not hardware."
+    }
    }
   },
   {
@@ -7885,7 +8369,15 @@
     "data": "Council parking notices, site lists, vehicle-type rules and driver-reported charges.",
     "limits": "AI cannot set rates, run parking sites or settle a dispute at the barrier; the council and its contractors control charging.",
     "readiness": "Ready with official data",
-    "role": "AI can read council rate notices and answer 'what should I pay here, for this vehicle, today' with the rebate and seasonal change applied. It can also flag sites where reported charges differ from the official rate."
+    "role": "AI can read council rate notices and answer 'what should I pay here, for this vehicle, today' with the rebate and seasonal change applied. It can also flag sites where reported charges differ from the official rate.",
+    "robot": {
+     "relevant": true,
+     "name": "Inspection drone with camera",
+     "role": "A camera drone can survey the parking streets from above and map exactly where the problem is, street by street, within hours.",
+     "limits": "It maps and warns, but it cannot fix anything on the ground; flights need a licensed operator, permission, and calm enough weather.",
+     "cost_total_usd": "US$8,000–28,000",
+     "cost_basis": "Compact thermal/inspection drones list around US$4,000–16,000; total adds spare batteries, shipping, training/licensing and first-year maintenance."
+    }
    }
   },
   {
@@ -7949,7 +8441,11 @@
     "data": "The official minimum wage, bonus rules, and the worker's own attendance, seniority and overtime entries.",
     "limits": "AI cannot make a factory pay correctly or inspect payrolls; employers, unions and labour authorities enforce payment.",
     "readiness": "Ready with official data",
-    "role": "AI can turn the wage decision and bonus rules into a personal itemised estimate and explain each line in plain Khmer. It can also compare a worker's saved months and flag a missing bonus."
+    "role": "AI can turn the wage decision and bonus rules into a personal itemised estimate and explain each line in plain Khmer. It can also compare a worker's saved months and flag a missing bonus.",
+    "robot": {
+     "relevant": false,
+     "note": "Pay and hours are records and enforcement — no robot can make an employer pay on time."
+    }
    }
   },
   {
@@ -8013,7 +8509,15 @@
     "data": "Company price announcements, district price lists, and household reports of prices actually charged.",
     "limits": "AI cannot set gas prices, supply cylinders or force a shop to charge the announced price; companies and regulators control that.",
     "readiness": "Ready with official data",
-    "role": "AI can read each price announcement and update every district and cylinder size at once, then answer what a refill should cost today. It can also summarise how the price moved over the month so households can time a refill."
+    "role": "AI can read each price announcement and update every district and cylinder size at once, then answer what a refill should cost today. It can also summarise how the price moved over the month so households can time a refill.",
+    "robot": {
+     "relevant": true,
+     "name": "Sidewalk delivery robot",
+     "role": "A small delivery robot can carry small refill orders along pavements on short, repeated trips and prove each delivery with a photo and timestamp.",
+     "limits": "It carries small loads on mapped pavements only — permits, loading, theft risk and anything heavy or fragile still need people.",
+     "cost_total_usd": "US$15,000–45,000",
+     "cost_basis": "Sidewalk delivery robots cost roughly US$5,000–22,000 to build per unit and are usually operator-run; total adds shipping, a charging hub, permits, training and first-year maintenance."
+    }
    }
   },
   {
@@ -8078,7 +8582,15 @@
     "data": "Resident reports with location and photos, county notices, and repair confirmations.",
     "limits": "AI cannot repair lights, move sensors or set county work schedules; county crews and budgets decide when a street is lit again.",
     "readiness": "Ready now",
-    "role": "AI can cluster reports into unlit stretches, count the days each has been dark, and draft a clear repair request naming the stretch and the effect on traders. It can also summarise any county response into a public status line."
+    "role": "AI can cluster reports into unlit stretches, count the days each has been dark, and draft a clear repair request naming the stretch and the effect on traders. It can also summarise any county response into a public status line.",
+    "robot": {
+     "relevant": true,
+     "name": "Self-cleaning solar street light",
+     "role": "A solar street light that cleans its own panel keeps shining at the dark crossing or street without grid power or a cleaning crew, and reports its own faults.",
+     "limits": "One light fixes one spot — poles, placement, theft protection and the repair crew for real damage still belong to the city.",
+     "cost_total_usd": "US$600–1,800 per light installed",
+     "cost_basis": "Self-cleaning solar street lights list around US$120–450 per unit; total per light adds pole, installation and first-year maintenance."
+    }
    }
   }
  ],

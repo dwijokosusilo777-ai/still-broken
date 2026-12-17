@@ -673,6 +673,11 @@ function cardHTML(p){
       '<p style="margin:0 0 6px"><strong>AI\'s role:</strong> ' + esc(p.ai.role) + '</p>' +
       '<p style="margin:0 0 6px"><strong>Data it needs:</strong> ' + esc(p.ai.data) + '</p>' +
       '<p style="margin:0 0 6px"><strong>Honest limits:</strong> ' + esc(p.ai.limits) + '</p>' +
+      (p.ai.robot ? (p.ai.robot.relevant
+        ? '<p style="margin:0 0 6px"><strong>The robot:</strong> ' + esc(p.ai.robot.name) + '. ' + esc(p.ai.robot.role) + '</p>' +
+          '<p style="margin:0 0 6px"><strong>Robot limits:</strong> ' + esc(p.ai.robot.limits) + '</p>' +
+          '<p style="margin:0 0 6px"><strong>Estimated total cost to get one:</strong> ' + esc(p.ai.robot.cost_total_usd) + '</p>'
+        : '<p style="margin:0 0 6px"><strong>The robot:</strong> ' + esc(p.ai.robot.note) + '</p>') : '') +
       '<p style="margin:0;color:#8b919c;font-size:12.5px">Our assessment — not a promise AI will succeed.</p></div>' : '') +
     '<div class="vote">' +
       '<button type="button" data-vote="agree" data-id="' + p.id + '" aria-pressed="false">I feel this too</button>' +
