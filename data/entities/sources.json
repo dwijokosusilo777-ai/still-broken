@@ -518,5 +518,105 @@
   "date": "2026-12-07",
   "url": "https://eastleighvoice.co.ke/headlines/432385/eastleigh-traders-pedestrians-call-for-lighting-repairs-as-general-wariungi-street-remains-dark",
   "tier": 2
+ },
+ {
+  "id": "src-reuters-2026-12-17-p79",
+  "problem": "prb-ng-water-and-power-power-cuts-001",
+  "problem_alias": "p79",
+  "outlet": "Reuters",
+  "title": "Nigeria's power grid collapses for second time in 24 hours, operator data shows",
+  "date": "2026-12-17",
+  "url": "https://www.reuters.com/business/energy/nigerias-power-grid-collapses-second-time-24-hours-operator-data-shows-2026-12-17/",
+  "tier": 1
+ },
+ {
+  "id": "src-reuters-2026-12-02-p80",
+  "problem": "prb-fj-water-and-power-drinking-water-001",
+  "problem_alias": "p80",
+  "outlet": "Reuters",
+  "title": "Pacific Islands drought deepens as El Nino pushes island communities to the brink",
+  "date": "2026-12-02",
+  "url": "https://www.reuters.com/business/environment/pacific-islands-drought-deepens-el-nino-pushes-island-communities-brink-2026-12-02/",
+  "tier": 1
+ },
+ {
+  "id": "src-mirror-now-2026-12-03-p81",
+  "problem": "prb-in-waste-collection-missed-001",
+  "problem_alias": "p81",
+  "outlet": "Mirror Now",
+  "title": "Pimpri Chinchwad Garbage Crisis Deepens as Moshi Depot Protest Enters Fourth Day",
+  "date": "2026-12-03",
+  "url": "https://www.mirrornow.in/pune-news/pimpri-chinchwad-garbage-crisis-moshi-depot-protest-article-156602580",
+  "tier": 2
+ },
+ {
+  "id": "src-people-daily-2026-12-07-p82",
+  "problem": "prb-ke-health-medicine-stock-001",
+  "problem_alias": "p82",
+  "outlet": "People Daily",
+  "title": "Duale explains new SHA SMS system to curb drug diversion and expose hospital fraud",
+  "date": "2026-12-07",
+  "url": "https://peopledaily.digital/inside-politics/duale-explains-new-sha-sms-system-to-curb-drug-diversion-and-expose-hospital-fraud",
+  "tier": 2
+ },
+ {
+  "id": "src-pakistanpoint-2026-12-17-p83",
+  "problem": "prb-pk-documents-queues-and-appointments-001",
+  "problem_alias": "p83",
+  "outlet": "PakistanPoint",
+  "title": "Passport Services to Start at 968 NADRA Offices Nationwide, Says Naqvi",
+  "date": "2026-12-17",
+  "url": "https://www.pakistanpoint.com/en/story/2314558/passport-services-to-start-at-968-nadra-offices-nationw.html",
+  "tier": 2
+ },
+ {
+  "id": "src-reuters-2026-11-10-p84",
+  "problem": "prb-es-transport-public-transport-times-001",
+  "problem_alias": "p84",
+  "outlet": "Reuters",
+  "title": "Train drivers strike in Spain after two deadly crashes in a year",
+  "date": "2026-11-10",
+  "url": "https://www.reuters.com/world/europe/train-drivers-strike-spain-after-two-deadly-crashes-year-2026-11-10/",
+  "tier": 1
+ },
+ {
+  "id": "src-reuters-2026-11-25-p85",
+  "problem": "prb-gr-work-wages-and-hours-001",
+  "problem_alias": "p85",
+  "outlet": "Reuters",
+  "title": "Greeks strike over wages, public services",
+  "date": "2026-11-25",
+  "url": "https://www.reuters.com/world/greeks-strike-over-wages-public-services-2026-11-25/",
+  "tier": 1
+ },
+ {
+  "id": "src-realestate-com-au-2026-12-16-p86",
+  "problem": "prb-au-housing-rent-listings-001",
+  "problem_alias": "p86",
+  "outlet": "realestate.com.au",
+  "title": "Six in ten Australians living in share houses were pushed there by cost of living",
+  "date": "2026-12-16",
+  "url": "https://www.realestate.com.au/news/six-in-ten-australians-living-in-share-houses-were-pushed-there-by-cost-of-living/",
+  "tier": 2
+ },
+ {
+  "id": "src-channel-one-news-2026-12-14-p87",
+  "problem": "prb-gh-food-and-prices-market-prices-001",
+  "problem_alias": "p87",
+  "outlet": "Channel One News",
+  "title": "Channel One Market Price Barometer: Tomato prices increase 111% ahead of Christmas",
+  "date": "2026-12-14",
+  "url": "https://channelonenewsonline.com/2026/12/14/channel-one-market-price-barometer-tomato-prices-increase-111-ahead-of-christmas/",
+  "tier": 2
+ },
+ {
+  "id": "src-ventura-county-star-2026-12-17-p88",
+  "problem": "prb-us-weather-flooding-001",
+  "problem_alias": "p88",
+  "outlet": "Ventura County Star",
+  "title": "Camarillo residents return to flood-damaged homes. What comes next",
+  "date": "2026-12-17",
+  "url": "https://www.vcstar.com/story/news/local/2026/12/17/camarillo-springs-residents-return-to-flooded-damaged-homes/93196595007/",
+  "tier": 2
  }
 ]

@@ -1,15 +1,15 @@
 {
  "generated_from": "data/problems.json (published board view, unchanged)",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "counts": {
-  "countries": 37,
+  "countries": 39,
   "categories": 12,
-  "problems": 78,
-  "services": 277,
-  "solutions": 77,
-  "sources": 52,
-  "opportunities": 78,
-  "links": 526
+  "problems": 88,
+  "services": 367,
+  "solutions": 87,
+  "sources": 62,
+  "opportunities": 88,
+  "links": 711
  },
  "alias_to_id": {
   "p01": "prb-au-waste-which-bin-001",
@@ -89,7 +89,17 @@
   "p75": "prb-in-transport-parking-001",
   "p76": "prb-kh-work-wages-and-hours-001",
   "p77": "prb-lk-food-and-prices-cooking-fuel-001",
-  "p78": "prb-ke-safety-street-lighting-001"
+  "p78": "prb-ke-safety-street-lighting-001",
+  "p79": "prb-ng-water-and-power-power-cuts-001",
+  "p80": "prb-fj-water-and-power-drinking-water-001",
+  "p81": "prb-in-waste-collection-missed-001",
+  "p82": "prb-ke-health-medicine-stock-001",
+  "p83": "prb-pk-documents-queues-and-appointments-001",
+  "p84": "prb-es-transport-public-transport-times-001",
+  "p85": "prb-gr-work-wages-and-hours-001",
+  "p86": "prb-au-housing-rent-listings-001",
+  "p87": "prb-gh-food-and-prices-market-prices-001",
+  "p88": "prb-us-weather-flooding-001"
  },
  "note": "Old aliases p01..p40 never change; entity ids are stable. Regenerate with: python3 tools/inbox.py migrate"
 }

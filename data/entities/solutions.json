@@ -699,5 +699,95 @@
   "handler": "private",
   "status": "proposed",
   "by": "Daily catalogue 2026-12-17, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p79-00",
+  "problem": "prb-ng-water-and-power-power-cuts-001",
+  "problem_alias": "p79",
+  "text": "A street-level outage board that turns operator and distributor updates into plain restoration estimates by neighbourhood, with SMS alerts.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-18, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p80-00",
+  "problem": "prb-fj-water-and-power-drinking-water-001",
+  "problem_alias": "p80",
+  "text": "An island water noticeboard by village showing tank levels, shipment arrival days, ration amounts and the nearest safe collection point.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-18, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p81-00",
+  "problem": "prb-in-waste-collection-missed-001",
+  "problem_alias": "p81",
+  "text": "A missed-collection alert service that tells each housing society its revised pickup day and nearest temporary drop-off point during depot closures.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-18, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p82-00",
+  "problem": "prb-ke-health-medicine-stock-001",
+  "problem_alias": "p82",
+  "text": "A prescription stock check: patients enter the medicine name and see which nearby public facility confirms stock before leaving the hospital.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-18, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p83-00",
+  "problem": "prb-pk-documents-queues-and-appointments-001",
+  "problem_alias": "p83",
+  "text": "A nearest-counter finder that checks your document type, lists the closest office that can handle it, required documents and current queue estimate.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-18, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p84-00",
+  "problem": "prb-es-transport-public-transport-times-001",
+  "problem_alias": "p84",
+  "text": "A disruption-day journey planner that rebuilds a commuter's usual trip from only the trains and replacement buses confirmed running that morning.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-18, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p85-00",
+  "problem": "prb-gr-work-wages-and-hours-001",
+  "problem_alias": "p85",
+  "text": "A wage purchasing-power calculator that compares a worker's pay history with local rent, food and energy prices to produce a plain evidence sheet for pay talks.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-18, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p86-00",
+  "problem": "prb-au-housing-rent-listings-001",
+  "problem_alias": "p86",
+  "text": "A rent reality checker that converts listings and rooms to one all-in weekly cost with bills, bond and lease length, ranked by suburb.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-18, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p87-00",
+  "problem": "prb-gh-food-and-prices-market-prices-001",
+  "problem_alias": "p87",
+  "text": "A daily market price board by item and market, showing the going range and the cheapest nearby market before shoppers travel.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-18, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p88-00",
+  "problem": "prb-us-weather-flooding-001",
+  "problem_alias": "p88",
+  "text": "A flood-recovery checklist service that tracks each tagged home's repair steps, inspection appointment and available volunteer or aid help in one place.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-18, modelled on services catalogued the same day"
  }
 ]

@@ -36,6 +36,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-recycle-check",
+  "problem": "prb-au-waste-which-bin-001",
+  "problem_alias": "p01",
+  "note": "The Recycling Partnership's consumer tool answering, by local program, whether a specific item is accepted for recycling where you live, including common confusion cases like plastic bags and foil."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-recyglo",
+  "problem": "prb-au-waste-which-bin-001",
+  "problem_alias": "p01",
+  "note": "Southeast Asian waste platform founded in Yangon: waste audits, segregation bins and staff awareness training so households and businesses sort waste into the right stream, with scheduled pick-up and reporting."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-pihps-nasional-bank-indonesia",
   "problem": "prb-id-food-and-prices-market-prices-001",
   "problem_alias": "p02",
@@ -89,6 +103,13 @@
   "problem": "prb-id-food-and-prices-market-prices-001",
   "problem_alias": "p02",
   "note": "Pakistan's national statistics office publishes a weekly Sensitive Price Indicator tracking essential items, most recently for the week ended 10 December 2026; shoppers in Indonesia and the United States still lack an equally visible weekly staple-price check."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-bantay-presyo-price-monitoring-department-of-agriculture",
+  "problem": "prb-id-food-and-prices-market-prices-001",
+  "problem_alias": "p02",
+  "note": "Philippine agriculture department page publishing daily price index and weekly average retail prices for market goods."
  },
  {
   "type": "service-solves-problem",
@@ -169,6 +190,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-national-rail-live-departures",
+  "problem": "prb-id-transport-public-transport-times-001",
+  "problem_alias": "p03",
+  "note": "Real-time departures and arrivals for every National Rail station in Great Britain, with platform changes and delay alerts."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-transport-for-nsw-trip-planner",
+  "problem": "prb-id-transport-public-transport-times-001",
+  "problem_alias": "p03",
+  "note": "Official New South Wales planner showing real-time next departures from a chosen stop and saved regular trips."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-yo-waste",
   "problem": "prb-ke-waste-collection-missed-001",
   "problem_alias": "p04",
@@ -187,6 +222,20 @@
   "problem": "prb-ke-waste-collection-missed-001",
   "problem_alias": "p04",
   "note": "Kampala's city authority describes solid waste collection as a core service delivered with contracted private collectors; residents in Kenya and Rwanda likewise often cannot tell when a truck will actually come."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-takataka-solutions",
+  "problem": "prb-ke-waste-collection-missed-001",
+  "problem_alias": "p04",
+  "note": "Kenyan waste company running scheduled residential collection with colour-coded liners for source separation, sorting and composting, community recycling drop-off points in Nairobi, and a phone/WhatsApp line that responds to missed pickups."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-wasteaid",
+  "problem": "prb-ke-waste-collection-missed-001",
+  "problem_alias": "p04",
+  "note": "UK-based NGO that helps communities in low and middle-income countries build waste collection and recycling where formal service is missing, training local waste entrepreneurs and supporting community-led systems, including programmes in Uganda."
  },
  {
   "type": "service-solves-problem",
@@ -274,6 +323,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-pg-and-e-outage-alerts",
+  "problem": "prb-za-water-and-power-power-cuts-001",
+  "problem_alias": "p06",
+  "note": "California utility's outage alert service: automatic text and call alerts for your address, an outage map searchable by address, and advance warnings for planned public-safety power shutoffs."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-m-paspor-ditjen-imigrasi",
   "problem": "prb-id-documents-queues-and-appointments-001",
   "problem_alias": "p07",
@@ -320,6 +376,34 @@
   "problem": "prb-id-documents-queues-and-appointments-001",
   "problem_alias": "p07",
   "note": "Malaysia's National Registration Department portal publishes service information, e-services and office closure notices for identity documents, while queue and closure information is still scattered in Indonesia and Nigeria."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-national-identity-management-commission-nimc",
+  "problem": "prb-id-documents-queues-and-appointments-001",
+  "problem_alias": "p07",
+  "note": "Nigeria identity authority handling National Identification Number enrolment, pre-enrolment booking and updates."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ecitizen-kenya",
+  "problem": "prb-id-documents-queues-and-appointments-001",
+  "problem_alias": "p07",
+  "note": "Kenya single government-services portal for IDs, passports, certificates and other applications with tracking."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-passport-seva-india",
+  "problem": "prb-id-documents-queues-and-appointments-001",
+  "problem_alias": "p07",
+  "note": "India passport portal for applying, paying and scheduling an appointment at a passport centre."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-sobat-dukcapil-tangerang",
+  "problem": "prb-id-documents-queues-and-appointments-001",
+  "problem_alias": "p07",
+  "note": "Tangerang city online population-document service for ID cards, family cards and civil certificates without first queueing at the office."
  },
  {
   "type": "service-solves-problem",
@@ -386,6 +470,34 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-olx-brasil",
+  "problem": "prb-br-housing-rent-listings-001",
+  "problem_alias": "p08",
+  "note": "Brazilian classifieds portal with a property section including homes for rent, so renters can compare asking prices in one place."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-mamikos",
+  "problem": "prb-br-housing-rent-listings-001",
+  "problem_alias": "p08",
+  "note": "Indonesian platform for searching, surveying and paying for kos boarding rooms with listed prices and photos."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nobroker",
+  "problem": "prb-br-housing-rent-listings-001",
+  "problem_alias": "p08",
+  "note": "Indian rental platform connecting tenants directly with owners, with rent and deposit shown on listings."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-spareroom",
+  "problem": "prb-br-housing-rent-listings-001",
+  "problem_alias": "p08",
+  "note": "UK room and flatshare listings organised by area, with room prices shown per month or week."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-esanjeevani-national-telemedicine-service",
   "problem": "prb-in-health-clinics-and-doctors-001",
   "problem_alias": "p09",
@@ -442,6 +554,34 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-medibuddy",
+  "problem": "prb-in-health-clinics-and-doctors-001",
+  "problem_alias": "p09",
+  "note": "Indian platform for booking doctor appointments and online consultations."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-enel-med",
+  "problem": "prb-in-health-clinics-and-doctors-001",
+  "problem_alias": "p09",
+  "note": "Polish private medical centre network with online appointment booking."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-doctolib",
+  "problem": "prb-in-health-clinics-and-doctors-001",
+  "problem_alias": "p09",
+  "note": "Appointment booking platform used by healthcare professionals in France, Germany and Italy."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-zocdoc",
+  "problem": "prb-in-health-clinics-and-doctors-001",
+  "problem_alias": "p09",
+  "note": "US platform to search doctors by insurance and book open appointments."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-flywire",
   "problem": "prb-ng-school-school-fees-001",
   "problem_alias": "p10",
@@ -474,6 +614,34 @@
   "problem": "prb-ng-school-school-fees-001",
   "problem_alias": "p10",
   "note": "Megastudy sells online entrance-exam lectures in South Korea with course prices, discounts and refund offers shown upfront on its site, part of the cram-school economy families must budget for. In Nigeria and Kenya, extra-lesson costs are likewise rising while clear upfront pricing is rare."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-edves",
+  "problem": "prb-ng-school-school-fees-001",
+  "problem_alias": "p10",
+  "note": "Nigerian school platform handling fee invoicing, part payments and online collection."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ireland-schoolbooks-scheme",
+  "problem": "prb-ng-school-school-fees-001",
+  "problem_alias": "p10",
+  "note": "Irish government scheme funding free schoolbooks through schools."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-kcb-lipa-karo",
+  "problem": "prb-ng-school-school-fees-001",
+  "problem_alias": "p10",
+  "note": "KCB mobile app feature for paying registered schools by admission number."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-neis-academy-and-tutoring-centre-information",
+  "problem": "prb-ng-school-school-fees-001",
+  "problem_alias": "p10",
+  "note": "Korean public data on registered academies, courses and disclosed tuition fees."
  },
  {
   "type": "service-solves-problem",
@@ -554,6 +722,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-seif-pharmacies",
+  "problem": "prb-eg-health-medicine-stock-001",
+  "problem_alias": "p12",
+  "note": "Egyptian pharmacy chain with branches plus website and app ordering."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-healthera",
+  "problem": "prb-eg-health-medicine-stock-001",
+  "problem_alias": "p12",
+  "note": "UK platform connecting patients to local pharmacies for repeat prescriptions."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-clockify",
   "problem": "prb-pk-work-wages-and-hours-001",
   "problem_alias": "p13",
@@ -593,6 +775,20 @@
   "problem": "prb-pk-work-wages-and-hours-001",
   "problem_alias": "p13",
   "note": "Pakistan's Workers Welfare Fund explains eligibility and benefits such as housing, education, marriage and death grants for registered industrial workers, support tied to proof of employment that workers in Nepal and Bangladesh often lack."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-fair-work-ombudsman-minimum-wages",
+  "problem": "prb-pk-work-wages-and-hours-001",
+  "problem_alias": "p13",
+  "note": "Australian official minimum-wage guidance and pay-checking tools for workers and employers."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-punjab-labour-and-human-resource-department",
+  "problem": "prb-pk-work-wages-and-hours-001",
+  "problem_alias": "p13",
+  "note": "Punjab provincial labour department site with complaint registration and minimum-wage board links."
  },
  {
   "type": "service-solves-problem",
@@ -638,6 +834,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-lancashire-county-council-report-a-streetlight",
+  "problem": "prb-mx-safety-street-lighting-001",
+  "problem_alias": "p14",
+  "note": "County reporting form for a flashing, out or always-on streetlight, with location, description and optional photo."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-los-angeles-bureau-of-street-lighting-via-ladwp",
+  "problem": "prb-mx-safety-street-lighting-001",
+  "problem_alias": "p14",
+  "note": "City guide splitting streetlight repairs between the Bureau of Street Lighting and LADWP by pole type, with reporting routes for each."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-pradhan-mantri-ujjwala-yojana",
   "problem": "prb-bd-food-and-prices-cooking-fuel-001",
   "problem_alias": "p15",
@@ -677,6 +887,34 @@
   "problem": "prb-bd-food-and-prices-cooking-fuel-001",
   "problem_alias": "p15",
   "note": "South African pay-as-you-go LPG service letting families refill a cylinder from about USD 0.50 with precise metering instead of paying for a full cylinder; households in Nigeria and Bangladesh still face high upfront refill costs."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-litro-gas-lanka",
+  "problem": "prb-bd-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p15",
+  "note": "State-owned Sri Lankan LP gas supplier publishing a price list and dealer locator for household cylinders."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-laugfs-gas",
+  "problem": "prb-bd-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p15",
+  "note": "Sri Lankan LPG company supplying domestic cylinders through distributors and dealers across the island."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-bashundhara-lp-gas",
+  "problem": "prb-bd-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p15",
+  "note": "Bangladeshi LPG brand supplying household cylinders through distributors and retailers nationwide."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-burn",
+  "problem": "prb-bd-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p15",
+  "note": "Kenya-based maker of fuel-efficient clean cookstoves, aimed at cutting household cooking fuel use and cost."
  },
  {
   "type": "service-solves-problem",
@@ -743,6 +981,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-national-rail-live-departures",
+  "problem": "prb-de-transport-public-transport-times-001",
+  "problem_alias": "p16",
+  "note": "Real-time departures and arrivals for every National Rail station in Great Britain, with platform changes and delay alerts."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-transport-for-nsw-trip-planner",
+  "problem": "prb-de-transport-public-transport-times-001",
+  "problem_alias": "p16",
+  "note": "Official New South Wales planner showing real-time next departures from a chosen stop and saved regular trips."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-calibee-plumbing",
   "problem": "prb-vn-housing-finding-tradespeople-001",
   "problem_alias": "p17",
@@ -799,6 +1051,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-urban-company",
+  "problem": "prb-vn-housing-finding-tradespeople-001",
+  "problem_alias": "p17",
+  "note": "Indian home-services platform for booking plumbers and other trades at home with service options and reviews."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-taskrabbit",
+  "problem": "prb-vn-housing-finding-tradespeople-001",
+  "problem_alias": "p17",
+  "note": "Marketplace for booking local Taskers for handyman, plumbing and electrical help by price, skills and reviews."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-massar-service",
   "problem": "prb-ma-school-dates-and-closures-001",
   "problem_alias": "p18",
@@ -817,6 +1083,13 @@
   "problem": "prb-ma-school-dates-and-closures-001",
   "problem_alias": "p18",
   "note": "This London council publishes determined school term and holiday dates years ahead, so parents can plan around confirmed closures. Families in Morocco and Egypt still struggle to get one confirmed calendar for exam dates and closures."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nsw-department-of-education-term-dates",
+  "problem": "prb-ma-school-dates-and-closures-001",
+  "problem_alias": "p18",
+  "note": "Official New South Wales page listing term dates, holidays and development days."
  },
  {
   "type": "service-solves-problem",
@@ -862,6 +1135,27 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-m-pesa-safaricom",
+  "problem": "prb-ke-money-mobile-money-001",
+  "problem_alias": "p19",
+  "note": "Kenya mobile-money service with a nationwide agent network for deposits and withdrawals."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-bkash",
+  "problem": "prb-ke-money-mobile-money-001",
+  "problem_alias": "p19",
+  "note": "Bangladesh mobile financial service for sending money, paying bills and cashing out through agents and ATMs."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-mtn-momo-uganda",
+  "problem": "prb-ke-money-mobile-money-001",
+  "problem_alias": "p19",
+  "note": "Uganda mobile-money wallet with published sending, agent-withdrawal and bill-payment tariffs."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-fixmystreet",
   "problem": "prb-bd-weather-drains-before-rain-001",
   "problem_alias": "p20",
@@ -880,6 +1174,13 @@
   "problem": "prb-bd-weather-drains-before-rain-001",
   "problem_alias": "p20",
   "note": "Dhaka North City Corporation is the city authority responsible for civic services in northern Dhaka, including its engineering and waste departments that keep drains and canals working before monsoon rain; blocked drains before the rains are the same problem in India and Pakistan."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-adopt-a-drain",
+  "problem": "prb-bd-weather-drains-before-rain-001",
+  "problem_alias": "p20",
+  "note": "US community programme where residents adopt a neighbourhood storm drain online, keep its grate clear of leaves and trash before rain, and log debris collected, reducing localised street flooding."
  },
  {
   "type": "service-solves-problem",
@@ -918,6 +1219,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-metlink",
+  "problem": "prb-pe-transport-stops-and-routes-001",
+  "problem_alias": "p21",
+  "note": "Wellington region bus, rail and ferry network where stops are marked with a stop number and the timetable for routes serving that stop."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-bus-times",
+  "problem": "prb-pe-transport-stops-and-routes-001",
+  "problem_alias": "p21",
+  "note": "Open bus stop and route listings by locality, showing which services call at each stop and where they go."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-mohprompt",
   "problem": "prb-th-health-hospital-queues-001",
   "problem_alias": "p22",
@@ -950,6 +1265,20 @@
   "problem": "prb-th-health-hospital-queues-001",
   "problem_alias": "p22",
   "note": "The NHS My Planned Care site publishes hospital waiting-time information, updated weekly, so patients can compare average waits before choosing where to go. Thailand and Canada lack an equally plain public waiting-time comparison for ordinary patients."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-mordee",
+  "problem": "prb-th-health-hospital-queues-001",
+  "problem_alias": "p22",
+  "note": "Thai telemedicine app to consult doctors remotely instead of queueing at hospital."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nhs-app",
+  "problem": "prb-th-health-hospital-queues-001",
+  "problem_alias": "p22",
+  "note": "Official NHS app for appointments, referrals and waiting information in England."
  },
  {
   "type": "service-solves-problem",
@@ -1002,6 +1331,27 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-citizens-advice-get-help-with-scams",
+  "problem": "prb-gb-safety-scams-001",
+  "problem_alias": "p23",
+  "note": "Free consumer helpline, online chat and reporting form for people who think they have found or fallen for a scam."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-stop-scams-uk-call-159",
+  "problem": "prb-gb-safety-scams-001",
+  "problem_alias": "p23",
+  "note": "Short number 159 that connects a worried customer straight to their own bank after a suspicious call about money."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-scamshield",
+  "problem": "prb-gb-safety-scams-001",
+  "problem_alias": "p23",
+  "note": "Government anti-scam suite: app to check and block scam calls and messages, a 24/7 helpline, website and WhatsApp alerts."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-blacktown-city-council-beat-the-heat-cool-spaces",
   "problem": "prb-au-weather-heat-001",
   "problem_alias": "p24",
@@ -1034,6 +1384,13 @@
   "problem": "prb-au-weather-heat-001",
   "problem_alias": "p24",
   "note": "NSW Ambulance publishes current heatwave warning levels by weather district with actions to take, including seeking cool places and checking on vulnerable people; heat-exposed households in India and the United States face the same search for a cool refuge."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-aemet-meteorological-warnings",
+  "problem": "prb-au-weather-heat-001",
+  "problem_alias": "p24",
+  "note": "Spain's state meteorological agency warning service (Meteoalerta): zone-by-zone adverse-weather warnings including extreme heat, with level, timing and probability, updated as conditions evolve."
  },
  {
   "type": "service-solves-problem",
@@ -1121,6 +1478,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-tootris",
+  "problem": "prb-us-school-childcare-001",
+  "problem_alias": "p25",
+  "note": "US childcare platform showing provider availability, tours and enrolment."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-wee-watch",
+  "problem": "prb-us-school-childcare-001",
+  "problem_alias": "p25",
+  "note": "Licensed home childcare agency network in Ontario with parent applications."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-delhi-jal-board-schedule-of-water-tankers",
   "problem": "prb-in-water-and-power-water-supply-001",
   "problem_alias": "p26",
@@ -1156,6 +1527,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-jal-jeevan-mission",
+  "problem": "prb-in-water-and-power-water-supply-001",
+  "problem_alias": "p26",
+  "note": "Indian government programme providing safe drinking water through individual household tap connections in rural India, with source-sustainability measures and public dashboards tracking rural household tap connections."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-perumda-pasar-jaya",
   "problem": "prb-id-work-market-stalls-001",
   "problem_alias": "p27",
@@ -1188,6 +1566,13 @@
   "problem": "prb-id-work-market-stalls-001",
   "problem_alias": "p27",
   "note": "The Dordoi Association site lists the Dordoi bazaar and related market companies in Bishkek, a single named market operator for stallholders, while fee accountability is still murky in Indonesia and Kazakhstan."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-leeds-kirkgate-market-trader-stalls",
+  "problem": "prb-id-work-market-stalls-001",
+  "problem_alias": "p27",
+  "note": "Council market page listing vacant units, outdoor stall charges and how to apply to trade."
  },
  {
   "type": "service-solves-problem",
@@ -1247,6 +1632,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-psa-serbilis",
+  "problem": "prb-ph-documents-lost-documents-001",
+  "problem_alias": "p28",
+  "note": "Online ordering of replacement civil-registry certificates such as birth and marriage records in the Philippines."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-road-information-provision-system-mlit",
   "problem": "prb-jp-transport-roadworks-001",
   "problem_alias": "p29",
@@ -1258,6 +1650,27 @@
   "problem": "prb-jp-transport-roadworks-001",
   "problem_alias": "p29",
   "note": "NEXCO East gathers real-time expressway congestion, closures, restrictions and construction-regulation information, including its DraTra traffic service, so drivers can check roadworks before leaving, a pre-trip check that is far less unified in Indonesia and the United Kingdom."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-one-network",
+  "problem": "prb-jp-transport-roadworks-001",
+  "problem_alias": "p29",
+  "note": "Map used by UK councils to publish current and upcoming roadworks, closures and diversions so drivers can plan around them."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-caltrans-quickmap",
+  "problem": "prb-jp-transport-roadworks-001",
+  "problem_alias": "p29",
+  "note": "California state highway map with real-time lane and road closures from construction and maintenance, incidents and cameras."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-jartic-japan-road-traffic-information-center",
+  "problem": "prb-jp-transport-roadworks-001",
+  "problem_alias": "p29",
+  "note": "Nationwide road traffic information centre for Japan, covering congestion, closures and road conditions for route planning."
  },
  {
   "type": "service-solves-problem",
@@ -1293,6 +1706,20 @@
   "problem": "prb-za-money-funeral-costs-001",
   "problem_alias": "p30",
   "note": "Clientèle lists two funeral plans with monthly prices, payout ranges, family cover limits and claim documents, the kind of itemised pricing still hard to find in Zimbabwe and Zambia."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-capitec-funeral-cover",
+  "problem": "prb-za-money-funeral-costs-001",
+  "problem_alias": "p30",
+  "note": "South African bank funeral plan that can cover the policyholder and many family members on one policy."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-hollard-funeral-cover",
+  "problem": "prb-za-money-funeral-costs-001",
+  "problem_alias": "p30",
+  "note": "South African funeral insurance with stated cover limits, waiting periods and claims route."
  },
  {
   "type": "service-solves-problem",
@@ -1338,6 +1765,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-kuroneko-monitoring-service-hellolight",
+  "problem": "prb-jp-health-elderly-care-001",
+  "problem_alias": "p31",
+  "note": "Yamato service using IoT light bulbs to watch over elderly people living alone."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-royal-voluntary-service",
+  "problem": "prb-jp-health-elderly-care-001",
+  "problem_alias": "p31",
+  "note": "UK charity volunteers supporting older people in hospital and at home."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-motability",
   "problem": "prb-id-health-mobility-aids-001",
   "problem_alias": "p32",
@@ -1370,6 +1811,13 @@
   "problem": "prb-id-health-mobility-aids-001",
   "problem_alias": "p32",
   "note": "PUSPADI Bali is an NGO workshop making and fitting prosthetics, orthotics and adaptive wheelchairs for people in Bali and eastern Indonesia. In the Philippines and Vietnam, a correctly sized wheelchair near home is likewise hard to find outside big cities."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-motionaid",
+  "problem": "prb-id-health-mobility-aids-001",
+  "problem_alias": "p32",
+  "note": "Indonesian one-stop mobility aids provider for elderly and disabled people."
  },
  {
   "type": "service-solves-problem",
@@ -1408,6 +1856,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-southern-water-my-water-looks-smells-or-tastes-unusual",
+  "problem": "prb-gb-water-and-power-brown-water-001",
+  "problem_alias": "p33",
+  "note": "UK water company guidance page for discoloured tap water: what yellow, rust-coloured or brown water usually means, step-by-step flushing instructions, when to wait and retry, and when to call for testing."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-royal-borough-of-greenwich-street-trading-licence",
   "problem": "prb-th-work-permits-and-pitches-001",
   "problem_alias": "p34",
@@ -1433,6 +1888,20 @@
   "problem": "prb-th-work-permits-and-pitches-001",
   "problem_alias": "p34",
   "note": "Thailand's Department of Business Development links digital juristic registration, e-filing and e-services from one official page, a clear formalisation path still hard for small pitch traders in Malaysia and Vietnam."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-gov-uk-street-trading-licence",
+  "problem": "prb-th-work-permits-and-pitches-001",
+  "problem_alias": "p34",
+  "note": "Official guide to applying to the local council for a licence to trade in the street in England and Wales."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-chatuchak-market",
+  "problem": "prb-th-work-permits-and-pitches-001",
+  "problem_alias": "p34",
+  "note": "Bangkok weekend market with thousands of numbered stalls across named sections, run as a formal market site."
  },
  {
   "type": "service-solves-problem",
@@ -1492,6 +1961,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-brainfuse-helpnow",
+  "problem": "prb-ca-school-homework-help-001",
+  "problem_alias": "p35",
+  "note": "Live online tutoring offered free through Toronto Public Library cards."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-photomath",
+  "problem": "prb-ca-school-homework-help-001",
+  "problem_alias": "p35",
+  "note": "App giving step-by-step explanations for scanned maths problems in many languages."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-city-of-marion-bin-collection-days",
   "problem": "prb-au-waste-bin-day-and-schedule-001",
   "problem_alias": "p36",
@@ -1510,6 +1993,13 @@
   "problem": "prb-au-waste-bin-day-and-schedule-001",
   "problem_alias": "p36",
   "note": "Brisbane residents can search their address for collection days, download a yearly red/yellow/green bin calendar, and report a missed bin; households in New Zealand and the United Kingdom face the same holiday-schedule confusion without one address-level answer everywhere."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-recycle-coach",
+  "problem": "prb-au-waste-bin-day-and-schedule-001",
+  "problem_alias": "p36",
+  "note": "App and web tool used with municipalities in North America: personal collection calendar, pick-up reminders, holiday schedule changes, sorting search and missed-collection reporting."
  },
  {
   "type": "service-solves-problem",
@@ -1590,6 +2080,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-waze",
+  "problem": "prb-id-transport-congestion-001",
+  "problem_alias": "p37",
+  "note": "Driver navigation app using live GPS and crowdsourced hazard reports to route around congestion, accidents and road work."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-transport-for-london-congestion-charge",
   "problem": "prb-gb-transport-congestion-001",
   "problem_alias": "p38",
@@ -1625,6 +2122,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-waze",
+  "problem": "prb-gb-transport-congestion-001",
+  "problem_alias": "p38",
+  "note": "Driver navigation app using live GPS and crowdsourced hazard reports to route around congestion, accidents and road work."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-transmilenio",
   "problem": "prb-co-transport-congestion-001",
   "problem_alias": "p39",
@@ -1650,6 +2154,13 @@
   "problem": "prb-co-transport-congestion-001",
   "problem_alias": "p39",
   "note": "Bogotá's mobility secretariat publishes its Pico y Placa plate restrictions and public transport operating hours so drivers can plan around congestion rules, information that drivers in Indonesia and the United Kingdom also need when restrictions change by day or season."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-waze",
+  "problem": "prb-co-transport-congestion-001",
+  "problem_alias": "p39",
+  "note": "Driver navigation app using live GPS and crowdsourced hazard reports to route around congestion, accidents and road work."
  },
  {
   "type": "service-solves-problem",
@@ -1814,6 +2325,34 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-national-identity-management-commission-nimc",
+  "problem": "prb-ng-documents-queues-and-appointments-001",
+  "problem_alias": "p45",
+  "note": "Nigeria identity authority handling National Identification Number enrolment, pre-enrolment booking and updates."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ecitizen-kenya",
+  "problem": "prb-ng-documents-queues-and-appointments-001",
+  "problem_alias": "p45",
+  "note": "Kenya single government-services portal for IDs, passports, certificates and other applications with tracking."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-passport-seva-india",
+  "problem": "prb-ng-documents-queues-and-appointments-001",
+  "problem_alias": "p45",
+  "note": "India passport portal for applying, paying and scheduling an appointment at a passport centre."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-sobat-dukcapil-tangerang",
+  "problem": "prb-ng-documents-queues-and-appointments-001",
+  "problem_alias": "p45",
+  "note": "Tangerang city online population-document service for ID cards, family cards and civil certificates without first queueing at the office."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-winnie",
   "problem": "prb-ca-school-childcare-001",
   "problem_alias": "p46",
@@ -1870,10 +2409,31 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-tootris",
+  "problem": "prb-ca-school-childcare-001",
+  "problem_alias": "p46",
+  "note": "US childcare platform showing provider availability, tours and enrolment."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-wee-watch",
+  "problem": "prb-ca-school-childcare-001",
+  "problem_alias": "p46",
+  "note": "Licensed home childcare agency network in Ontario with parent applications."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-megastudy",
   "problem": "prb-kr-school-school-fees-001",
   "problem_alias": "p47",
   "note": "Megastudy sells online entrance-exam lectures in South Korea with course prices, discounts and refund offers shown upfront on its site, part of the cram-school economy families must budget for. In Nigeria and Kenya, extra-lesson costs are likewise rising while clear upfront pricing is rare."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-neis-academy-and-tutoring-centre-information",
+  "problem": "prb-kr-school-school-fees-001",
+  "problem_alias": "p47",
+  "note": "Korean public data on registered academies, courses and disclosed tuition fees."
  },
  {
   "type": "service-solves-problem",
@@ -1909,6 +2469,34 @@
   "problem": "prb-ke-school-school-fees-001",
   "problem_alias": "p48",
   "note": "Megastudy sells online entrance-exam lectures in South Korea with course prices, discounts and refund offers shown upfront on its site, part of the cram-school economy families must budget for. In Nigeria and Kenya, extra-lesson costs are likewise rising while clear upfront pricing is rare."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-edves",
+  "problem": "prb-ke-school-school-fees-001",
+  "problem_alias": "p48",
+  "note": "Nigerian school platform handling fee invoicing, part payments and online collection."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ireland-schoolbooks-scheme",
+  "problem": "prb-ke-school-school-fees-001",
+  "problem_alias": "p48",
+  "note": "Irish government scheme funding free schoolbooks through schools."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-kcb-lipa-karo",
+  "problem": "prb-ke-school-school-fees-001",
+  "problem_alias": "p48",
+  "note": "KCB mobile app feature for paying registered schools by admission number."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-neis-academy-and-tutoring-centre-information",
+  "problem": "prb-ke-school-school-fees-001",
+  "problem_alias": "p48",
+  "note": "Korean public data on registered academies, courses and disclosed tuition fees."
  },
  {
   "type": "service-solves-problem",
@@ -1975,6 +2563,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-mr-green-africa",
+  "problem": "prb-gb-waste-recycling-drop-off-001",
+  "problem_alias": "p49",
+  "note": "Nairobi plastic recycler: residents hand in plastic waste at TOTAL service station kiosks across Nairobi and earn Green Points redeemable for airtime or shop credit; informal collectors are integrated into its supply chain."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ewasa-epr-waste-association-of-south-africa",
+  "problem": "prb-gb-waste-recycling-drop-off-001",
+  "problem_alias": "p49",
+  "note": "South African producer-responsibility association whose retailer and recycler members run over a thousand drop-off points for appliances, electronics, lighting and batteries, with a drop-off map and members list to find a registered recycler."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-safeboda",
   "problem": "prb-ke-safety-road-safety-001",
   "problem_alias": "p50",
@@ -2024,6 +2626,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-vision-zero-nyc",
+  "problem": "prb-ke-safety-road-safety-001",
+  "problem_alias": "p50",
+  "note": "New York City programme to end traffic deaths and serious injuries through street design, lower speed limits and camera enforcement."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-national-road-safety-authority-ghana",
+  "problem": "prb-ke-safety-road-safety-001",
+  "problem_alias": "p50",
+  "note": "Ghana lead road safety agency running awareness campaigns, crash data and compliance work to cut road deaths and injuries."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-community-water-and-sanitation-agency-cwsa-ghana",
   "problem": "prb-gh-water-and-power-drinking-water-001",
   "problem_alias": "p51",
@@ -2042,6 +2658,13 @@
   "problem": "prb-gh-water-and-power-drinking-water-001",
   "problem_alias": "p51",
   "note": "Scottish Water explains how it treats and regularly tests drinking water at treatment works and customers' taps against legal standards; communities in Ghana and Afghanistan lack that same assured, monitored supply when sources dry up."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ghana-water-limited",
+  "problem": "prb-gh-water-and-power-drinking-water-001",
+  "problem_alias": "p51",
+  "note": "State-owned urban water utility producing and distributing potable water across Ghana, with regional and district offices, consumer guidance, and a call centre for no-flow, burst and leakage reports."
  },
  {
   "type": "service-solves-problem",
@@ -2070,6 +2693,13 @@
   "problem": "prb-kg-work-market-stalls-001",
   "problem_alias": "p52",
   "note": "The Dordoi Association site lists the Dordoi bazaar and related market companies in Bishkek, a single named market operator for stallholders, while fee accountability is still murky in Indonesia and Kazakhstan."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-leeds-kirkgate-market-trader-stalls",
+  "problem": "prb-kg-work-market-stalls-001",
+  "problem_alias": "p52",
+  "note": "Council market page listing vacant units, outdoor stall charges and how to apply to trade."
  },
  {
   "type": "service-solves-problem",
@@ -2108,6 +2738,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-ringgo",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "note": "Phone parking service to find a street or car park space by town or postcode, pay in the app and extend a session remotely."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-park",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "note": "Indian car-owner app for booking parking stops, alongside FASTag, challan and valet services."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-tymebank-south-africa",
   "problem": "prb-za-money-fees-and-charges-001",
   "problem_alias": "p54",
@@ -2136,6 +2780,27 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-capitec-personal-banking-fees",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "problem_alias": "p54",
+  "note": "Published South African personal-banking fee guide listing monthly and transaction charges in one place."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-absa-transact-account-pricing",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "problem_alias": "p54",
+  "note": "South African entry-level account pricing guide showing monthly and transaction fees."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-fnb-easy-zero-account",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "problem_alias": "p54",
+  "note": "South African zero-monthly-fee entry account with stated cash-at-till charge."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-yo-waste",
   "problem": "prb-ug-waste-collection-missed-001",
   "problem_alias": "p55",
@@ -2154,6 +2819,20 @@
   "problem": "prb-ug-waste-collection-missed-001",
   "problem_alias": "p55",
   "note": "Kampala's city authority describes solid waste collection as a core service delivered with contracted private collectors; residents in Kenya and Rwanda likewise often cannot tell when a truck will actually come."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-takataka-solutions",
+  "problem": "prb-ug-waste-collection-missed-001",
+  "problem_alias": "p55",
+  "note": "Kenyan waste company running scheduled residential collection with colour-coded liners for source separation, sorting and composting, community recycling drop-off points in Nairobi, and a phone/WhatsApp line that responds to missed pickups."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-wasteaid",
+  "problem": "prb-ug-waste-collection-missed-001",
+  "problem_alias": "p55",
+  "note": "UK-based NGO that helps communities in low and middle-income countries build waste collection and recycling where formal service is missing, training local waste entrepreneurs and supporting community-led systems, including programmes in Uganda."
  },
  {
   "type": "service-solves-problem",
@@ -2227,6 +2906,34 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-medibuddy",
+  "problem": "prb-pl-health-clinics-and-doctors-001",
+  "problem_alias": "p57",
+  "note": "Indian platform for booking doctor appointments and online consultations."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-enel-med",
+  "problem": "prb-pl-health-clinics-and-doctors-001",
+  "problem_alias": "p57",
+  "note": "Polish private medical centre network with online appointment booking."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-doctolib",
+  "problem": "prb-pl-health-clinics-and-doctors-001",
+  "problem_alias": "p57",
+  "note": "Appointment booking platform used by healthcare professionals in France, Germany and Italy."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-zocdoc",
+  "problem": "prb-pl-health-clinics-and-doctors-001",
+  "problem_alias": "p57",
+  "note": "US platform to search doctors by insurance and book open appointments."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-pravesha-slr-smart-ticketing",
   "problem": "prb-lk-transport-public-transport-times-001",
   "problem_alias": "p58",
@@ -2262,10 +2969,31 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-national-rail-live-departures",
+  "problem": "prb-lk-transport-public-transport-times-001",
+  "problem_alias": "p58",
+  "note": "Real-time departures and arrivals for every National Rail station in Great Britain, with platform changes and delay alerts."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-transport-for-nsw-trip-planner",
+  "problem": "prb-lk-transport-public-transport-times-001",
+  "problem_alias": "p58",
+  "note": "Official New South Wales planner showing real-time next departures from a chosen stop and saved regular trips."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-nairobi-city-water-and-sewerage-company-faqs",
   "problem": "prb-ke-water-and-power-water-supply-001",
   "problem_alias": "p59",
   "note": "Nairobi's water company explains its equitable distribution schedule so residents can know which days their area is supplied, and how to report burst pipes; households in Uganda and Tanzania wait on the same unpredictable tap days."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-kiwasco-kisumu-water-and-sanitation-company",
+  "problem": "prb-ke-water-and-power-water-supply-001",
+  "problem_alias": "p59",
+  "note": "Kisumu County water utility supplying potable water and sanitation, with USSD and SMS self-service for bills and complaints, a hotline for bursts and leaks, and published coverage figures."
  },
  {
   "type": "service-solves-problem",
@@ -2304,6 +3032,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-feeding-america",
+  "problem": "prb-pk-food-and-prices-food-access-001",
+  "problem_alias": "p61",
+  "note": "US nonprofit network whose locator lists partner food banks that supply local pantries and meal programmes."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ozharvest",
+  "problem": "prb-pk-food-and-prices-food-access-001",
+  "problem_alias": "p61",
+  "note": "Australian food-rescue charity collecting surplus food from businesses and delivering it free to charities feeding people in need."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-bumrungrad-international-hospital",
   "problem": "prb-gb-health-hospital-queues-001",
   "problem_alias": "p62",
@@ -2315,6 +3057,20 @@
   "problem": "prb-gb-health-hospital-queues-001",
   "problem_alias": "p62",
   "note": "The NHS My Planned Care site publishes hospital waiting-time information, updated weekly, so patients can compare average waits before choosing where to go. Thailand and Canada lack an equally plain public waiting-time comparison for ordinary patients."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-mordee",
+  "problem": "prb-gb-health-hospital-queues-001",
+  "problem_alias": "p62",
+  "note": "Thai telemedicine app to consult doctors remotely instead of queueing at hospital."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nhs-app",
+  "problem": "prb-gb-health-hospital-queues-001",
+  "problem_alias": "p62",
+  "note": "Official NHS app for appointments, referrals and waiting information in England."
  },
  {
   "type": "service-solves-problem",
@@ -2336,6 +3092,13 @@
   "problem": "prb-us-food-and-prices-market-prices-001",
   "problem_alias": "p63",
   "note": "Pakistan's national statistics office publishes a weekly Sensitive Price Indicator tracking essential items, most recently for the week ended 10 December 2026; shoppers in Indonesia and the United States still lack an equally visible weekly staple-price check."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-bantay-presyo-price-monitoring-department-of-agriculture",
+  "problem": "prb-us-food-and-prices-market-prices-001",
+  "problem_alias": "p63",
+  "note": "Philippine agriculture department page publishing daily price index and weekly average retail prices for market goods."
  },
  {
   "type": "service-solves-problem",
@@ -2395,6 +3158,27 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-citizens-advice-get-help-with-scams",
+  "problem": "prb-ca-safety-scams-001",
+  "problem_alias": "p64",
+  "note": "Free consumer helpline, online chat and reporting form for people who think they have found or fallen for a scam."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-stop-scams-uk-call-159",
+  "problem": "prb-ca-safety-scams-001",
+  "problem_alias": "p64",
+  "note": "Short number 159 that connects a worried customer straight to their own bank after a suspicious call about money."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-scamshield",
+  "problem": "prb-ca-safety-scams-001",
+  "problem_alias": "p64",
+  "note": "Government anti-scam suite: app to check and block scam calls and messages, a 24/7 helpline, website and WhatsApp alerts."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-ipma-weather-warnings-timeline",
   "problem": "prb-pt-weather-flooding-001",
   "problem_alias": "p65",
@@ -2437,6 +3221,34 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-litro-gas-lanka",
+  "problem": "prb-ng-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p66",
+  "note": "State-owned Sri Lankan LP gas supplier publishing a price list and dealer locator for household cylinders."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-laugfs-gas",
+  "problem": "prb-ng-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p66",
+  "note": "Sri Lankan LPG company supplying domestic cylinders through distributors and dealers across the island."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-bashundhara-lp-gas",
+  "problem": "prb-ng-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p66",
+  "note": "Bangladeshi LPG brand supplying household cylinders through distributors and retailers nationwide."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-burn",
+  "problem": "prb-ng-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p66",
+  "note": "Kenya-based maker of fuel-efficient clean cookstoves, aimed at cutting household cooking fuel use and cost."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-0311-locatel-mexico-city",
   "problem": "prb-th-safety-street-lighting-001",
   "problem_alias": "p67",
@@ -2455,6 +3267,20 @@
   "problem": "prb-th-safety-street-lighting-001",
   "problem_alias": "p67",
   "note": "Los Angeles residents submit city service requests through MyLA311, including streetlight repair for damaged or non-operating lights, instead of guessing which bureau owns the pole, the same guesswork residents in Mexico and Thailand face with dark streets."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-lancashire-county-council-report-a-streetlight",
+  "problem": "prb-th-safety-street-lighting-001",
+  "problem_alias": "p67",
+  "note": "County reporting form for a flashing, out or always-on streetlight, with location, description and optional photo."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-los-angeles-bureau-of-street-lighting-via-ladwp",
+  "problem": "prb-th-safety-street-lighting-001",
+  "problem_alias": "p67",
+  "note": "City guide splitting streetlight repairs between the Bureau of Street Lighting and LADWP by pole type, with reporting routes for each."
  },
  {
   "type": "service-solves-problem",
@@ -2507,6 +3333,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-kuroneko-monitoring-service-hellolight",
+  "problem": "prb-gb-health-elderly-care-001",
+  "problem_alias": "p68",
+  "note": "Yamato service using IoT light bulbs to watch over elderly people living alone."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-royal-voluntary-service",
+  "problem": "prb-gb-health-elderly-care-001",
+  "problem_alias": "p68",
+  "note": "UK charity volunteers supporting older people in hospital and at home."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-nkana-water-supply-and-sanitation-company",
   "problem": "prb-zw-water-and-power-water-supply-001",
   "problem_alias": "p69",
@@ -2521,10 +3361,31 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-aemet-meteorological-warnings",
+  "problem": "prb-es-weather-heat-001",
+  "problem_alias": "p70",
+  "note": "Spain's state meteorological agency warning service (Meteoalerta): zone-by-zone adverse-weather warnings including extreme heat, with level, timing and probability, updated as conditions evolve."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-meralco",
   "problem": "prb-ph-water-and-power-power-cuts-001",
   "problem_alias": "p71",
   "note": "Manila electricity distributor with maintenance schedules."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-pg-and-e-outage-alerts",
+  "problem": "prb-ph-water-and-power-power-cuts-001",
+  "problem_alias": "p71",
+  "note": "California utility's outage alert service: automatic text and call alerts for your address, an outage map searchable by address, and advance warnings for planned public-safety power shutoffs."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-davao-light-and-power-company",
+  "problem": "prb-ph-water-and-power-power-cuts-001",
+  "problem_alias": "p71",
+  "note": "Davao-area distribution utility publishing dated power-interruption advisories naming affected streets and barangays, the reason for the work and the exact window, with a 24/7 contact line for unscheduled outages."
  },
  {
   "type": "service-solves-problem",
@@ -2535,10 +3396,171 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-ireland-schoolbooks-scheme",
+  "problem": "prb-ie-school-school-fees-001",
+  "problem_alias": "p72",
+  "note": "Irish government scheme funding free schoolbooks through schools."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-seif-pharmacies",
+  "problem": "prb-gb-health-medicine-stock-001",
+  "problem_alias": "p73",
+  "note": "Egyptian pharmacy chain with branches plus website and app ordering."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-healthera",
+  "problem": "prb-gb-health-medicine-stock-001",
+  "problem_alias": "p73",
+  "note": "UK platform connecting patients to local pharmacies for repeat prescriptions."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-scamwatch",
   "problem": "prb-my-safety-scams-001",
   "problem_alias": "p74",
   "note": "Australian government scam reporting form feeding the National Anti-Scam Centre to disrupt scam sites, calls and ads; many countries have no single national scam intelligence intake."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-citizens-advice-get-help-with-scams",
+  "problem": "prb-my-safety-scams-001",
+  "problem_alias": "p74",
+  "note": "Free consumer helpline, online chat and reporting form for people who think they have found or fallen for a scam."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-stop-scams-uk-call-159",
+  "problem": "prb-my-safety-scams-001",
+  "problem_alias": "p74",
+  "note": "Short number 159 that connects a worried customer straight to their own bank after a suspicious call about money."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-scamshield",
+  "problem": "prb-my-safety-scams-001",
+  "problem_alias": "p74",
+  "note": "Government anti-scam suite: app to check and block scam calls and messages, a 24/7 helpline, website and WhatsApp alerts."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ringgo",
+  "problem": "prb-in-transport-parking-001",
+  "problem_alias": "p75",
+  "note": "Phone parking service to find a street or car park space by town or postcode, pay in the app and extend a session remotely."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-park",
+  "problem": "prb-in-transport-parking-001",
+  "problem_alias": "p75",
+  "note": "Indian car-owner app for booking parking stops, alongside FASTag, challan and valet services."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-fair-work-ombudsman-minimum-wages",
+  "problem": "prb-kh-work-wages-and-hours-001",
+  "problem_alias": "p76",
+  "note": "Australian official minimum-wage guidance and pay-checking tools for workers and employers."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-punjab-labour-and-human-resource-department",
+  "problem": "prb-kh-work-wages-and-hours-001",
+  "problem_alias": "p76",
+  "note": "Punjab provincial labour department site with complaint registration and minimum-wage board links."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-litro-gas-lanka",
+  "problem": "prb-lk-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p77",
+  "note": "State-owned Sri Lankan LP gas supplier publishing a price list and dealer locator for household cylinders."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-laugfs-gas",
+  "problem": "prb-lk-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p77",
+  "note": "Sri Lankan LPG company supplying domestic cylinders through distributors and dealers across the island."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-bashundhara-lp-gas",
+  "problem": "prb-lk-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p77",
+  "note": "Bangladeshi LPG brand supplying household cylinders through distributors and retailers nationwide."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-lancashire-county-council-report-a-streetlight",
+  "problem": "prb-ke-safety-street-lighting-001",
+  "problem_alias": "p78",
+  "note": "County reporting form for a flashing, out or always-on streetlight, with location, description and optional photo."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-los-angeles-bureau-of-street-lighting-via-ladwp",
+  "problem": "prb-ke-safety-street-lighting-001",
+  "problem_alias": "p78",
+  "note": "City guide splitting streetlight repairs between the Bureau of Street Lighting and LADWP by pole type, with reporting routes for each."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-medplus-nigeria",
+  "problem": "prb-ke-health-medicine-stock-001",
+  "problem_alias": "p82",
+  "note": "Pharmacy chain with online ordering."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-mydawa",
+  "problem": "prb-ke-health-medicine-stock-001",
+  "problem_alias": "p82",
+  "note": "Online pharmacy."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-zipline",
+  "problem": "prb-ke-health-medicine-stock-001",
+  "problem_alias": "p82",
+  "note": "Drone delivery of medical supplies."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-uidai-aadhaar",
+  "problem": "prb-pk-documents-queues-and-appointments-001",
+  "problem_alias": "p83",
+  "note": "National identity authority services."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-passport-seva",
+  "problem": "prb-pk-documents-queues-and-appointments-001",
+  "problem_alias": "p83",
+  "note": "Official passport application and appointment system."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-bangladesh-e-passport-online-registration-portal",
+  "problem": "prb-pk-documents-queues-and-appointments-001",
+  "problem_alias": "p83",
+  "note": "Citizens apply online, pay the passport fee and book a biometric enrolment appointment slot before visiting the passport office once. Supply gap: many countries still make applicants queue in person just to submit the form and get a date."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-emt-madrid",
+  "problem": "prb-es-transport-public-transport-times-001",
+  "problem_alias": "p84",
+  "note": "Madrid municipal transport company site for its city bus network, service news and customer information; a single municipal source for bus times and disruptions is absent in many Portuguese and Italian cities."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-spareroom",
+  "problem": "prb-au-housing-rent-listings-001",
+  "problem_alias": "p86",
+  "note": "UK room and flatshare listings organised by area, with room prices shown per month or week."
  },
  {
   "type": "solution-based-on",
@@ -3457,5 +4479,229 @@
   "problem": "prb-ke-safety-street-lighting-001",
   "related_problem": "prb-ke-safety-road-safety-001",
   "related_alias": "p50"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-ng-water-and-power-power-cuts-001",
+  "source": "src-reuters-2026-12-17-p79"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ng-water-and-power-power-cuts-001",
+  "related_problem": "prb-za-water-and-power-power-cuts-001",
+  "related_alias": "p06"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ng-water-and-power-power-cuts-001",
+  "related_problem": "prb-ph-water-and-power-power-cuts-001",
+  "related_alias": "p71"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-fj-water-and-power-drinking-water-001",
+  "source": "src-reuters-2026-12-02-p80"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-fj-water-and-power-drinking-water-001",
+  "related_problem": "prb-gh-water-and-power-drinking-water-001",
+  "related_alias": "p51"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-fj-water-and-power-drinking-water-001",
+  "related_problem": "prb-af-water-and-power-drinking-water-001",
+  "related_alias": "p60"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-fj-water-and-power-drinking-water-001",
+  "related_problem": "prb-ph-water-and-power-drinking-water-001",
+  "related_alias": "p05"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-in-waste-collection-missed-001",
+  "source": "src-mirror-now-2026-12-03-p81"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-in-waste-collection-missed-001",
+  "related_problem": "prb-ke-waste-collection-missed-001",
+  "related_alias": "p04"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-in-waste-collection-missed-001",
+  "related_problem": "prb-ug-waste-collection-missed-001",
+  "related_alias": "p55"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-in-waste-collection-missed-001",
+  "related_problem": "prb-gb-waste-recycling-drop-off-001",
+  "related_alias": "p49"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-ke-health-medicine-stock-001",
+  "source": "src-people-daily-2026-12-07-p82"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ke-health-medicine-stock-001",
+  "related_problem": "prb-eg-health-medicine-stock-001",
+  "related_alias": "p12"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ke-health-medicine-stock-001",
+  "related_problem": "prb-gb-health-medicine-stock-001",
+  "related_alias": "p73"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ke-health-medicine-stock-001",
+  "related_problem": "prb-in-health-clinics-and-doctors-001",
+  "related_alias": "p09"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-pk-documents-queues-and-appointments-001",
+  "source": "src-pakistanpoint-2026-12-17-p83"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-pk-documents-queues-and-appointments-001",
+  "related_problem": "prb-ng-documents-queues-and-appointments-001",
+  "related_alias": "p45"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-pk-documents-queues-and-appointments-001",
+  "related_problem": "prb-id-documents-queues-and-appointments-001",
+  "related_alias": "p07"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-pk-documents-queues-and-appointments-001",
+  "related_problem": "prb-ph-documents-lost-documents-001",
+  "related_alias": "p28"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-es-transport-public-transport-times-001",
+  "source": "src-reuters-2026-11-10-p84"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-es-transport-public-transport-times-001",
+  "related_problem": "prb-de-transport-public-transport-times-001",
+  "related_alias": "p16"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-es-transport-public-transport-times-001",
+  "related_problem": "prb-id-transport-public-transport-times-001",
+  "related_alias": "p03"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-es-transport-public-transport-times-001",
+  "related_problem": "prb-lk-transport-public-transport-times-001",
+  "related_alias": "p58"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-gr-work-wages-and-hours-001",
+  "source": "src-reuters-2026-11-25-p85"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-gr-work-wages-and-hours-001",
+  "related_problem": "prb-pk-work-wages-and-hours-001",
+  "related_alias": "p13"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-gr-work-wages-and-hours-001",
+  "related_problem": "prb-kh-work-wages-and-hours-001",
+  "related_alias": "p76"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-gr-work-wages-and-hours-001",
+  "related_problem": "prb-za-money-fees-and-charges-001",
+  "related_alias": "p54"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-au-housing-rent-listings-001",
+  "source": "src-realestate-com-au-2026-12-16-p86"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-au-housing-rent-listings-001",
+  "related_problem": "prb-br-housing-rent-listings-001",
+  "related_alias": "p08"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-au-housing-rent-listings-001",
+  "related_problem": "prb-us-school-childcare-001",
+  "related_alias": "p25"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-au-housing-rent-listings-001",
+  "related_problem": "prb-ca-school-childcare-001",
+  "related_alias": "p46"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-gh-food-and-prices-market-prices-001",
+  "source": "src-channel-one-news-2026-12-14-p87"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-gh-food-and-prices-market-prices-001",
+  "related_problem": "prb-id-food-and-prices-market-prices-001",
+  "related_alias": "p02"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-gh-food-and-prices-market-prices-001",
+  "related_problem": "prb-us-food-and-prices-market-prices-001",
+  "related_alias": "p63"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-gh-food-and-prices-market-prices-001",
+  "related_problem": "prb-pk-food-and-prices-food-access-001",
+  "related_alias": "p61"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-us-weather-flooding-001",
+  "source": "src-ventura-county-star-2026-12-17-p88"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-us-weather-flooding-001",
+  "related_problem": "prb-id-weather-flooding-001",
+  "related_alias": "p11"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-us-weather-flooding-001",
+  "related_problem": "prb-th-weather-flooding-001",
+  "related_alias": "p41"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-us-weather-flooding-001",
+  "related_problem": "prb-pt-weather-flooding-001",
+  "related_alias": "p65"
  }
 ]

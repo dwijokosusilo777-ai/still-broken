@@ -5317,7 +5317,7 @@
   "inbox_id": "inb-2026-12-13-763a8952",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -5334,7 +5334,12 @@
     "South Africa"
    ],
    "note": "Pharmacy chain with online ordering. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-18",
+  "published_to": [
+   "p82"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-f57f8294",
@@ -6007,7 +6012,7 @@
   "inbox_id": "inb-2026-12-13-673f954c",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6030,7 +6035,12 @@
     "date": "2026-12-12",
     "url": "https://thegazette.ng/pharmacy-council-seals-349-drug-outlets-abuja/"
    }
-  }
+  },
+  "published_date": "2026-12-18",
+  "published_to": [
+   "p82"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-946da556",
@@ -6671,7 +6681,7 @@
   "inbox_id": "inb-2026-12-13-3f26430b",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6688,7 +6698,12 @@
     "Bangladesh"
    ],
    "note": "National identity authority services. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-18",
+  "published_to": [
+   "p83"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-b83f9cbb",
@@ -6740,7 +6755,7 @@
   "inbox_id": "inb-2026-12-13-1c1ecef6",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6763,7 +6778,12 @@
     "date": "2026-12-12",
     "url": "https://thegazette.ng/pharmacy-council-seals-349-drug-outlets-abuja/"
    }
-  }
+  },
+  "published_date": "2026-12-18",
+  "published_to": [
+   "p82"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-4789fe56",
@@ -6797,7 +6817,7 @@
   "inbox_id": "inb-2026-12-13-2a7c89e9",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6814,7 +6834,12 @@
     "Bangladesh"
    ],
    "note": "Official passport application and appointment system. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-18",
+  "published_to": [
+   "p83"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-ce6cf9dc",

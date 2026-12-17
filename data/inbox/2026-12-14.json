@@ -1622,7 +1622,7 @@
   "inbox_id": "inb-2026-12-14-86455020",
   "received": "2026-12-14",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -1639,7 +1639,12 @@
     "Pakistan"
    ],
    "note": "Citizens apply online, pay the passport fee and book a biometric enrolment appointment slot before visiting the passport office once. Supply gap: many countries still make applicants queue in person just to submit the form and get a date. Official URL verified live 2026-12-15."
-  }
+  },
+  "published_date": "2026-12-18",
+  "published_to": [
+   "p83"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-14-99dcbb7c",

@@ -622,5 +622,85 @@
   "gap": "Nobody has told traders and pedestrians what caused the outage, who owns the repair, or when the lights will return, so each evening is planned around darkness.",
   "customer": "Evening traders, pedestrians and county teams prioritising repairs",
   "monetisation": "Free for residents; counties or trader associations sponsor verified repair-status pages."
+ },
+ {
+  "id": "opp-p79",
+  "problem": "prb-ng-water-and-power-power-cuts-001",
+  "problem_alias": "p79",
+  "gap": "Residents cannot tell whether a cut is local or nationwide, or when their own area will be restored.",
+  "customer": "Households, shops and generator owners planning around blackouts",
+  "monetisation": "Free for residents; distributors or business associations sponsor verified area status pages."
+ },
+ {
+  "id": "opp-p80",
+  "problem": "prb-fj-water-and-power-drinking-water-001",
+  "problem_alias": "p80",
+  "gap": "Families do not know when shipped water will arrive, how much they will get, or where the nearest safe source is meanwhile.",
+  "customer": "Island families, village committees and relief coordinators",
+  "monetisation": "Free for families; aid agencies or island councils sponsor village noticeboards."
+ },
+ {
+  "id": "opp-p81",
+  "problem": "prb-in-waste-collection-missed-001",
+  "problem_alias": "p81",
+  "gap": "Households have no confirmed collection day or temporary drop-off point while the single depot is blocked.",
+  "customer": "Housing societies and the municipal collection service",
+  "monetisation": "Free for residents; housing-society associations or the municipality sponsor alerts."
+ },
+ {
+  "id": "opp-p82",
+  "problem": "prb-ke-health-medicine-stock-001",
+  "problem_alias": "p82",
+  "gap": "Patients at the counter still cannot verify on the spot whether their medicine is truly out of stock or where it is available nearby.",
+  "customer": "Patients, hospital pharmacies and the health insurer",
+  "monetisation": "Free for patients; facilities or the insurer sponsor verified stock pages."
+ },
+ {
+  "id": "opp-p83",
+  "problem": "prb-pk-documents-queues-and-appointments-001",
+  "problem_alias": "p83",
+  "gap": "Applicants still need a clear way to know which nearby counter handles their case, what to bring, and how long it will take.",
+  "customer": "Passport applicants and the offices serving them",
+  "monetisation": "Free for applicants; a small booking or document-check fee only where rules allow."
+ },
+ {
+  "id": "opp-p84",
+  "problem": "prb-es-transport-public-transport-times-001",
+  "problem_alias": "p84",
+  "gap": "Commuters cannot quickly see which of their usual trains still run and which bus replacement actually gets them there on time.",
+  "customer": "Commuters, employers and transport operators",
+  "monetisation": "Free on disruption days; employers or operators sponsor reliable commuter alerts."
+ },
+ {
+  "id": "opp-p85",
+  "problem": "prb-gr-work-wages-and-hours-001",
+  "problem_alias": "p85",
+  "gap": "Workers have no simple, trusted way to show how much purchasing power their own wage has lost against local rent, food and energy costs.",
+  "customer": "Workers preparing pay talks and unions or employers who want shared facts",
+  "monetisation": "Free basic calculator; unions or worker groups sponsor printable evidence sheets."
+ },
+ {
+  "id": "opp-p86",
+  "problem": "prb-au-housing-rent-listings-001",
+  "problem_alias": "p86",
+  "gap": "Renters cannot easily compare the true all-in cost of a solo listing versus a room, including bills and lease terms, before applying.",
+  "customer": "Renters comparing solo listings and rooms",
+  "monetisation": "Free for renters; listing sites or renter groups sponsor verified all-in cost tools."
+ },
+ {
+  "id": "opp-p87",
+  "problem": "prb-gh-food-and-prices-market-prices-001",
+  "problem_alias": "p87",
+  "gap": "Shoppers at a specific stall cannot tell whether today's price is the market going rate or well above it, or which nearby market is cheaper.",
+  "customer": "Market shoppers, traders and consumer groups",
+  "monetisation": "Free for shoppers; market associations or media price trackers sponsor daily boards."
+ },
+ {
+  "id": "opp-p88",
+  "problem": "prb-us-weather-flooding-001",
+  "problem_alias": "p88",
+  "gap": "Displaced residents lack one clear checklist of repair steps, inspection booking and help available for uninsured households.",
+  "customer": "Flood-displaced homeowners and the city inspection office",
+  "monetisation": "Free for residents; city or relief groups sponsor recovery checklists."
  }
 ]

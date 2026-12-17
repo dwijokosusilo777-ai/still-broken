@@ -1020,7 +1020,7 @@
   "inbox_id": "inb-2026-12-15-59f86e75",
   "received": "2026-12-15",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -1037,7 +1037,12 @@
     "Italy"
    ],
    "note": "Madrid municipal transport company site for its city bus network, service news and customer information; a single municipal source for bus times and disruptions is absent in many Portuguese and Italian cities. Official URL verified live 2026-12-16."
-  }
+  },
+  "published_date": "2026-12-18",
+  "published_to": [
+   "p84"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-15-d539c13c",
