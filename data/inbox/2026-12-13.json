@@ -6612,7 +6612,7 @@
   "inbox_id": "inb-2026-12-13-fd693854",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6629,7 +6629,12 @@
     "Nigeria"
    ],
    "note": "Card machines and payments for small businesses. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-19",
+  "published_to": [
+   "p97"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-6a715a6a",

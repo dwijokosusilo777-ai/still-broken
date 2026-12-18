@@ -702,5 +702,85 @@
   "gap": "Displaced residents lack one clear checklist of repair steps, inspection booking and help available for uninsured households.",
   "customer": "Flood-displaced homeowners and the city inspection office",
   "monetisation": "Free for residents; city or relief groups sponsor recovery checklists."
+ },
+ {
+  "id": "opp-p89",
+  "problem": "prb-eg-money-fees-and-charges-001",
+  "problem_alias": "p89",
+  "gap": "Riders have no single confirmed place to check which fare applies to each mode today and when the postponed rise may return.",
+  "customer": "Cairo commuters and the governorate transport office",
+  "monetisation": "Free for riders; transport operators or the governorate sponsor verified fare pages."
+ },
+ {
+  "id": "opp-p90",
+  "problem": "prb-be-waste-collection-missed-001",
+  "problem_alias": "p90",
+  "gap": "Affected streets had no confirmed catch-up time, so residents did not know whether to leave bags out or bring them back in.",
+  "customer": "Brussels households and the regional waste agency",
+  "monetisation": "Free for residents; the waste agency or municipalities sponsor street notices."
+ },
+ {
+  "id": "opp-p91",
+  "problem": "prb-pl-health-elderly-care-001",
+  "problem_alias": "p91",
+  "gap": "Families cannot easily compare available places, costs, waiting times and inspection results for individual providers in one place.",
+  "customer": "Families arranging care and municipalities buying care places",
+  "monetisation": "Free for families; municipalities or care associations sponsor the register."
+ },
+ {
+  "id": "opp-p92",
+  "problem": "prb-tr-school-dates-and-closures-001",
+  "problem_alias": "p92",
+  "gap": "Closure decisions differ by district and by school type, so parents must piece together overnight announcements to know if their own school is open.",
+  "customer": "Parents, pupils and district governorships",
+  "monetisation": "Free for parents; provincial education offices sponsor the morning check."
+ },
+ {
+  "id": "opp-p93",
+  "problem": "prb-ph-weather-flooding-001",
+  "problem_alias": "p93",
+  "gap": "Affected families need town-level information on displacement sites, cut roads and bridges, and where relief is going, in one current place.",
+  "customer": "Flood-affected families and local disaster offices",
+  "monetisation": "Free for families; disaster agencies or relief groups sponsor town boards."
+ },
+ {
+  "id": "opp-p94",
+  "problem": "prb-br-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p94",
+  "gap": "Households see a national average but not a simple local fair-price check for their own town before paying for a refill.",
+  "customer": "Households buying LPG and consumer groups",
+  "monetisation": "Free for households; consumer groups or price trackers sponsor the checker."
+ },
+ {
+  "id": "opp-p95",
+  "problem": "prb-gb-school-childcare-001",
+  "problem_alias": "p95",
+  "gap": "Parents cannot see live vacancies by age, day and neighbourhood, so they ring providers one by one to find any opening.",
+  "customer": "Parents of under-twos and the council childcare team",
+  "monetisation": "Free for parents; the council or provider associations sponsor vacancy updates."
+ },
+ {
+  "id": "opp-p96",
+  "problem": "prb-jp-safety-scams-001",
+  "problem_alias": "p96",
+  "gap": "A frightened resident has no quick, trusted way to verify a caller claiming to be police before transferring money or sending valuables.",
+  "customer": "Older residents, their families and banks",
+  "monetisation": "Free for residents; banks or police prevention programmes sponsor the check line."
+ },
+ {
+  "id": "opp-p97",
+  "problem": "prb-ke-work-market-stalls-001",
+  "problem_alias": "p97",
+  "gap": "There is no public, checkable list of who was allocated which stall, at what price, so disputes rest on competing claims.",
+  "customer": "Market traders and the county market office",
+  "monetisation": "Free for traders; the county or trader associations sponsor the public register."
+ },
+ {
+  "id": "opp-p98",
+  "problem": "prb-nl-housing-rent-listings-001",
+  "problem_alias": "p98",
+  "gap": "Listings do not show realistic chances: cheaper homes draw a disproportionate share of responses, so seekers waste effort on homes they are unlikely to secure.",
+  "customer": "Rental seekers and housing platforms",
+  "monetisation": "Free for seekers; listing platforms or tenant groups sponsor realistic-chance tools."
  }
 ]

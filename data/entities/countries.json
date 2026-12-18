@@ -12,6 +12,10 @@
   "name": "Bangladesh"
  },
  {
+  "id": "BE",
+  "name": "Belgium"
+ },
+ {
   "id": "BR",
   "name": "Brazil"
  },
@@ -84,6 +88,10 @@
   "name": "Morocco"
  },
  {
+  "id": "NL",
+  "name": "Netherlands"
+ },
+ {
   "id": "NG",
   "name": "Nigeria"
  },
@@ -130,6 +138,10 @@
  {
   "id": "TH",
   "name": "Thailand"
+ },
+ {
+  "id": "TR",
+  "name": "Turkey"
  },
  {
   "id": "UG",

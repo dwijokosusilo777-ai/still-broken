@@ -1,15 +1,15 @@
 {
  "generated_from": "data/problems.json (published board view, unchanged)",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "counts": {
-  "countries": 39,
+  "countries": 42,
   "categories": 12,
-  "problems": 88,
-  "services": 367,
-  "solutions": 87,
-  "sources": 62,
-  "opportunities": 88,
-  "links": 711
+  "problems": 98,
+  "services": 451,
+  "solutions": 97,
+  "sources": 72,
+  "opportunities": 98,
+  "links": 945
  },
  "alias_to_id": {
   "p01": "prb-au-waste-which-bin-001",
@@ -99,7 +99,17 @@
   "p85": "prb-gr-work-wages-and-hours-001",
   "p86": "prb-au-housing-rent-listings-001",
   "p87": "prb-gh-food-and-prices-market-prices-001",
-  "p88": "prb-us-weather-flooding-001"
+  "p88": "prb-us-weather-flooding-001",
+  "p89": "prb-eg-money-fees-and-charges-001",
+  "p90": "prb-be-waste-collection-missed-001",
+  "p91": "prb-pl-health-elderly-care-001",
+  "p92": "prb-tr-school-dates-and-closures-001",
+  "p93": "prb-ph-weather-flooding-001",
+  "p94": "prb-br-food-and-prices-cooking-fuel-001",
+  "p95": "prb-gb-school-childcare-001",
+  "p96": "prb-jp-safety-scams-001",
+  "p97": "prb-ke-work-market-stalls-001",
+  "p98": "prb-nl-housing-rent-listings-001"
  },
  "note": "Old aliases p01..p40 never change; entity ids are stable. Regenerate with: python3 tools/inbox.py migrate"
 }

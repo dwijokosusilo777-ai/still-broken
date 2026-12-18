@@ -1,7 +1,7 @@
 {
  "name": "Still Broken — Everyday Problems Atlas",
  "license": "MIT",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "problems": [
   {
    "id": "p01",
@@ -294,6 +294,24 @@
      "note": "Philippine agriculture department page publishing daily price index and weekly average retail prices for market goods.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "U.S. Bureau of Labor Statistics — Consumer Price Index",
+     "url": "https://www.bls.gov/cpi/home.htm",
+     "handler": "Government",
+     "country": "United States",
+     "note": "Official US consumer price index, including food and fruit-and-vegetable price changes, so households can see whether rises are local or nationwide.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Ghana Statistical Service",
+     "url": "https://statsghana.gov.gh/",
+     "handler": "Government",
+     "country": "Ghana",
+     "note": "Ghana's official statistics office, publishing monthly consumer price bulletins built from prices collected in markets across all 16 regions.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -481,6 +499,42 @@
      "note": "Official New South Wales planner showing real-time next departures from a chosen stop and saved regular trips.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Transit App",
+     "url": "https://transitapp.com/faqs-en",
+     "handler": "Private",
+     "country": "Canada",
+     "note": "Shows nearby buses, trains and other urban transport with live departure countdowns and trip planning in supported cities.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Trainline",
+     "url": "https://www.thetrainline.com/train-companies/national-rail",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Lets travellers search train timetables and live times, compare fares across operators and buy digital tickets.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "RATP",
+     "url": "https://www.ratp.fr/en/horaires-metro",
+     "handler": "Government",
+     "country": "France",
+     "note": "Paris transport operator site giving metro timetables with real-time information on next trains for planning journeys.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "MTA app",
+     "url": "https://www.mta.info/guides/apps",
+     "handler": "Government",
+     "country": "United States",
+     "note": "New York MTA's official apps show real-time subway and bus arrivals, service status and trip planning.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -609,6 +663,33 @@
      "note": "UK-based NGO that helps communities in low and middle-income countries build waste collection and recycling where formal service is missing, training local waste entrepreneurs and supporting community-led systems, including programmes in Uganda.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Birmingham City Council — Report a missed bin collection",
+     "url": "https://www.birmingham.gov.uk/reportmissedbin",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "Birmingham City Council service to check whether a missed round is already known and report a missed household bin collection for a rearranged pickup.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Sindh Solid Waste Management Board (SSWMB)",
+     "url": "https://sswmb.gos.pk/sindh-solid-waste-management-board-our-inititives-for-waste-management/",
+     "handler": "Government",
+     "country": "Pakistan",
+     "note": "Sindh provincial government board responsible for municipal solid waste collection and disposal in Karachi and other Sindh cities, publishing complaint numbers for residents.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Brihanmumbai Municipal Corporation (BMC) — Citizen complaint portal",
+     "url": "https://portal.mcgm.gov.in/irj/portal/anonymous?NavigationTarget=navurl://292767acb759a47eeb3b07911ad27c98&guest_user=english",
+     "handler": "Government",
+     "country": "India",
+     "note": "Mumbai municipal corporation portal where citizens lodge complaints including solid waste management and drainage, alongside ward facilitation centres and the 1916 helpline.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -716,6 +797,15 @@
      "note": "LWUA is the Philippine government corporation that promotes and oversees water supply systems and local water districts outside Metro Manila, with a finder for the nearest district; households in Indonesia and Vietnam face the same uncertainty about who guarantees their drinking water.",
      "status": "Proven",
      "checked": "2026-12-16"
+    },
+    {
+     "name": "Water Authority of Fiji",
+     "url": "https://waterauthority.com.fj/services/",
+     "handler": "Government",
+     "country": "Fiji",
+     "note": "Fiji's statutory water authority providing urban and rural water supply, water quality testing and a free water scheme for low-income households across Fiji.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -867,6 +957,24 @@
      "note": "California utility's outage alert service: automatic text and call alerts for your address, an outage map searchable by address, and advance warnings for planned public-safety power shutoffs.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "UK Power Networks — Power cut checker",
+     "url": "https://www.ukpowernetworks.co.uk/power-cut",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Electricity network operator's live service to search, track and report power cuts in London, East Anglia and South East England, with estimated restoration times and text alerts.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Ikeja Electric — Public notices",
+     "url": "https://www.ikejaelectric.com/public-notice-606/",
+     "handler": "Private",
+     "country": "Nigeria",
+     "note": "Lagos electricity distribution company's public notice channel reporting feeder supply shortfalls and service levels for its customers in parts of Lagos and Ogun.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -1039,6 +1147,33 @@
      "note": "Tangerang city online population-document service for ID cards, family cards and civil certificates without first queueing at the office.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Ditjen Dukcapil Kemendagri",
+     "url": "https://dukcapil.kemendagri.go.id/",
+     "handler": "Government",
+     "country": "Indonesia",
+     "note": "Indonesia's civil registration directorate publishes population-document services, KTP-el recording guidance and digital identity information so residents can check requirements before visiting a local office.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "DGIP e-Services Portal Pakistan",
+     "url": "https://onlinemrp.dgip.gov.pk",
+     "handler": "Government",
+     "country": "Pakistan",
+     "note": "Pakistan's immigration and passports directorate lets eligible citizens renew machine-readable passports online, pay by card and collect from a chosen passport office instead of queueing for the whole process.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "NBI Clearance Online Philippines",
+     "url": "https://clearance.nbi.gov.ph",
+     "handler": "Government",
+     "country": "Philippines",
+     "note": "The National Bureau of Investigation portal lets applicants register, book a branch appointment and pay the clearance fee online before the in-person photo and fingerprint visit.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -1212,6 +1347,51 @@
      "note": "UK room and flatshare listings organised by area, with room prices shown per month or week.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Housi",
+     "url": "https://housi.com",
+     "handler": "Private",
+     "country": "Brazil",
+     "note": "Brazilian platform renting furnished apartments online with flexible stays, bills included and no guarantor needed.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Flatmates.com.au",
+     "url": "https://flatmates.com.au/",
+     "handler": "Private",
+     "country": "Australia",
+     "note": "Australian share-accommodation site listing rooms and flatmates, with suburb-level price insights to judge a fair rent.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "realestate.com.au",
+     "url": "https://www.realestate.com.au/",
+     "handler": "Private",
+     "country": "Australia",
+     "note": "Large Australian property portal whose rental listings show weekly rent and bond, helping renters compare real asking prices.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Zillow",
+     "url": "https://www.zillow.com/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "US rental marketplace listing apartments with unit-level rents and fees shown up front.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Daft.ie",
+     "url": "https://www.daft.ie/property-for-rent/ireland",
+     "handler": "Private",
+     "country": "Ireland",
+     "note": "Ireland's main property site, with rental listings showing monthly or weekly prices across the country.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -1372,6 +1552,24 @@
      "note": "US platform to search doctors by insurance and book open appointments.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Healthengine",
+     "url": "https://support.healthengine.com.au/en-au/help-centre-patient/how-to-book-an-appointment-on-the-healthengine-website",
+     "handler": "Private",
+     "country": "Australia",
+     "note": "Australian booking platform showing clinic practitioners, prices and available appointment times so patients can book a GP online.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "BookDoc",
+     "url": "https://www.bookdoc.com",
+     "handler": "Private",
+     "country": "Malaysia",
+     "note": "Malaysian platform to search and book healthcare professionals and consult them remotely by chat or video.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -1509,6 +1707,33 @@
      "note": "Korean public data on registered academies, courses and disclosed tuition fees.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Zeraki",
+     "url": "https://www.zeraki.app/",
+     "handler": "Private",
+     "country": "Kenya",
+     "note": "Kenyan school platform whose finance tools track fee balances, receipting and reminders, with parents able to see balances.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Remita",
+     "url": "https://www.remita.net",
+     "handler": "Private",
+     "country": "Nigeria",
+     "note": "Nigerian payment platform used by schools and government billers, generating a reference code for each fee payment and receipt.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "SUSI (Student Universal Support Ireland)",
+     "url": "https://www.susi.ie/",
+     "handler": "Government",
+     "country": "Ireland",
+     "note": "Ireland's national student grant authority, with online eligibility checks and applications for fee and maintenance support.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -1629,6 +1854,24 @@
      "note": "InaRISK is Indonesia's national disaster agency risk portal, mapping hazard levels including flooding with exposed population and facilities; street-level flood risk information is just as hard to find in Malaysia and the Philippines.",
      "status": "Proven",
      "checked": "2026-12-16"
+    },
+    {
+     "name": "SEPA Floodline — Live flooding information",
+     "url": "https://floodline.sepa.org.uk/live-flood-information-map-help/",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "Scottish Environment Protection Agency flood warning map and Floodline signup giving live flood alerts, warnings and safety advice across Scotland.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "FEMA Flood Map Service Center",
+     "url": "https://msc.fema.gov/portal/resources/productsandtools",
+     "handler": "Government",
+     "country": "United States",
+     "note": "US Federal Emergency Management Agency's official source for flood hazard maps, letting residents check their community's flood risk by address.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -1757,6 +2000,15 @@
      "note": "UK platform connecting patients to local pharmacies for repeat prescriptions.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Netmeds",
+     "url": "https://www.netmeds.com/",
+     "handler": "Private",
+     "country": "India",
+     "note": "Indian online pharmacy selling medicines for home delivery across India, with doctor consultations as well.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -1885,6 +2137,33 @@
      "note": "Punjab provincial labour department site with complaint registration and minimum-wage board links.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Toggl Track",
+     "url": "https://toggl.com/features",
+     "handler": "Private",
+     "country": "Global",
+     "note": "Toggl Track records work hours by timer or manual entry and exports timesheets and reports, giving workers and freelancers a dated record of hours behind a pay claim.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "WageIndicator minimum wages Pakistan",
+     "url": "https://wageindicator.org/work/minimum-wage/updates/2026/minimum-wage-increased-in-balochistan-pakistan-from-1-july-2026-november-23-2026/",
+     "handler": "Community",
+     "country": "Pakistan",
+     "note": "The WageIndicator Foundation tracks notified minimum-wage changes by Pakistani province with effective dates, helping workers check whether pay meets the legal floor where they live.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Hellenic Labour Inspectorate — Remuneration",
+     "url": "https://www.hli.gov.gr/en/labour-relations/employees/entitlements/remuneration/",
+     "handler": "Government",
+     "country": "Greece",
+     "note": "Greece's labour inspectorate explains pay entitlements, overtime and holiday bonuses and how to complain to the local inspection department when wages are delayed or refused.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -2026,6 +2305,24 @@
      "note": "City guide splitting streetlight repairs between the Bureau of Street Lighting and LADWP by pole type, with reporting routes for each.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "City of Wolverhampton Council — Street Lighting",
+     "url": "https://www.wolverhampton.gov.uk/maintaining-and-managing-our-roads/street-lighting",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "Council page where residents report faulty street lights and damaged columns, signs or guard rails with location details.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Vector — Streetlight Faults",
+     "url": "https://vector.co.nz/help-and-support/report-a-problem/streetlight-faults",
+     "handler": "Private",
+     "country": "New Zealand",
+     "note": "Explains who maintains Auckland streetlights versus the power lines feeding them and how to report lights out, flickering or damaged.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -2174,6 +2471,42 @@
      "note": "Kenya-based maker of fuel-efficient clean cookstoves, aimed at cutting household cooking fuel use and cost.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Beximco LPG",
+     "url": "https://www.beximcolpg.com",
+     "handler": "Private",
+     "country": "Bangladesh",
+     "note": "Bangladeshi household LPG distributor supplying cylinders through a dealer network with home-delivery ordering.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Navana LPG",
+     "url": "https://www.navanalpg.com",
+     "handler": "Private",
+     "country": "Bangladesh",
+     "note": "Bangladeshi LPG company bottling and distributing cooking-gas cylinders countrywide from its Mongla plant.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "NIPCO PLC",
+     "url": "https://www.nipcoplc.com/lpg-division.html",
+     "handler": "Private",
+     "country": "Nigeria",
+     "note": "Nigerian LPG supplier running a terminal, storage and dozens of skid stations that feed bottlers and distributors across the country.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Techno Oil Limited",
+     "url": "https://technooil.com/lpg/",
+     "handler": "Private",
+     "country": "Nigeria",
+     "note": "Nigerian company importing, bottling and distributing LPG for household cooking, including cylinder manufacturing.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -2346,6 +2679,42 @@
      "note": "Official New South Wales planner showing real-time next departures from a chosen stop and saved regular trips.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Transit App",
+     "url": "https://transitapp.com/faqs-en",
+     "handler": "Private",
+     "country": "Canada",
+     "note": "Shows nearby buses, trains and other urban transport with live departure countdowns and trip planning in supported cities.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Trainline",
+     "url": "https://www.thetrainline.com/train-companies/national-rail",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Lets travellers search train timetables and live times, compare fares across operators and buy digital tickets.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "RATP",
+     "url": "https://www.ratp.fr/en/horaires-metro",
+     "handler": "Government",
+     "country": "France",
+     "note": "Paris transport operator site giving metro timetables with real-time information on next trains for planning journeys.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "MTA app",
+     "url": "https://www.mta.info/guides/apps",
+     "handler": "Government",
+     "country": "United States",
+     "note": "New York MTA's official apps show real-time subway and bus arrivals, service status and trip planning.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -2488,6 +2857,24 @@
      "note": "Marketplace for booking local Taskers for handyman, plumbing and electrical help by price, skills and reviews.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Thumbtack",
+     "url": "https://www.thumbtack.com/essential-home-services",
+     "handler": "Private",
+     "country": "United States",
+     "note": "US marketplace matching households with local pros for plumbing, electrical and appliance work, with typical prices shown.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "MyHammer",
+     "url": "https://www.my-hammer.de",
+     "handler": "Private",
+     "country": "Germany",
+     "note": "German tradespeople portal where posting a job is free and craftspeople reply with offers you can compare by profile and reviews.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -2576,6 +2963,15 @@
      "note": "Official New South Wales page listing term dates, holidays and development days.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "CBSE (Central Board of Secondary Education)",
+     "url": "https://www.cbse.gov.in/cbsenew/cbse.html",
+     "handler": "Government",
+     "country": "India",
+     "note": "India's national school board publishing official board-exam date sheets and circulars on its website.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -2709,6 +3105,24 @@
      "note": "Uganda mobile-money wallet with published sending, agent-withdrawal and bill-payment tariffs.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Wave Mobile Money",
+     "url": "https://www.wave.com",
+     "handler": "Private",
+     "country": "Senegal",
+     "note": "Wave offers phone-based deposits, withdrawals and bill payments through agents in Senegal and other West African markets, with free cash-in and cash-out and a flat sending fee.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "EcoCash Zimbabwe",
+     "url": "https://www.ecocash.co.zw",
+     "handler": "Private",
+     "country": "Zimbabwe",
+     "note": "EcoCash lets Zimbabwean users send money, pay bills and buy airtime from a mobile wallet, with cash-out at agent and partner locations across the country.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -2807,6 +3221,15 @@
      "note": "US community programme where residents adopt a neighbourhood storm drain online, keep its grate clear of leaves and trash before rain, and log debris collected, reducing localised street flooding.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Royal Borough of Kingston upon Thames — Report a blocked or flooded drain",
+     "url": "https://www.kingston.gov.uk/environmental-health-and-public-issues/flooding-and-drainage/report-blocked-or-flooded-drain",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "London borough council service to report a blocked roadside drain by map pin or form; the council cleans its roadside drains regularly to prevent local flooding.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -2937,6 +3360,15 @@
      "note": "Open bus stop and route listings by locality, showing which services call at each stop and where they go.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "OpenStreetMap",
+     "url": "https://wiki.openstreetmap.org/wiki/Public_transit",
+     "handler": "Community",
+     "country": "Global",
+     "note": "Community-mapped open map where volunteers record public transport stops, platforms and route relations that routing tools can reuse.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -3056,6 +3488,33 @@
      "note": "Official NHS app for appointments, referrals and waiting information in England.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Mobile JKN (BPJS Kesehatan)",
+     "url": "https://bpjs-kesehatan.go.id/user-manual-mobile-jkn/video_mjkn.html",
+     "handler": "Government",
+     "country": "Indonesia",
+     "note": "Official app of Indonesia's national health insurer letting members register for clinic and hospital queues online and monitor their number.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "HealthHub SG",
+     "url": "https://www.healthhub.sg/download-app",
+     "handler": "Government",
+     "country": "Singapore",
+     "note": "Singapore's national digital health platform for booking public healthcare appointments, pre-registering and checking queue numbers.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "DrDoctor",
+     "url": "https://www.drdoctor.co.uk/solutions/use-case/patient-engagement",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Patient platform used by NHS trusts so patients view, confirm, move or cancel hospital appointments from a text link.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -3208,6 +3667,24 @@
      "note": "Government anti-scam suite: app to check and block scam calls and messages, a 24/7 helpline, website and WhatsApp alerts.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "National Cyber Security Centre — report a scam text",
+     "url": "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-text-message",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "UK guidance on forwarding suspicious scam texts for free so providers can investigate and block malicious senders.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "eSafety Commissioner — Online scams",
+     "url": "https://www.esafety.gov.au/key-topics/staying-safe/online-scams",
+     "handler": "Government",
+     "country": "Australia",
+     "note": "Australian regulator guide to common online scams, from fake prizes to romance and charity fraud, and where to get help.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -3335,6 +3812,24 @@
      "note": "Spain's state meteorological agency warning service (Meteoalerta): zone-by-zone adverse-weather warnings including extreme heat, with level, timing and probability, updated as conditions evolve.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "City of Phoenix — Heat Response Plan and cooling centers",
+     "url": "https://www.phoenix.gov/newsroom/heat-news/city-of-phoenix-unveils-robust-2026-heat-response-plan.html",
+     "handler": "Government",
+     "country": "United States",
+     "note": "City of Phoenix heat programme providing 24/7 and extended-hour cooling and respite centers, hydration stations and extended library hours during the heat season.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Get Ready Queensland — Heatwave",
+     "url": "https://www.getready.qld.gov.au/during/heatwave",
+     "handler": "Government",
+     "country": "Australia",
+     "note": "Queensland Government guidance on what to do during a heatwave, including staying in cool or air-conditioned public spaces and recognising heat-related illness.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -3629,6 +4124,33 @@
      "note": "Indian government programme providing safe drinking water through individual household tap connections in rural India, with source-sustainability measures and public dashboards tracking rural household tap connections.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Zimbabwe National Water Authority (ZINWA)",
+     "url": "https://zinwa.co.zw/strategic-plan-2026-2030/",
+     "handler": "Government",
+     "country": "Zimbabwe",
+     "note": "Wholly government-owned authority managing Zimbabwe's water resources and quality water supply, publishing its 2026-2030 plan and customer contact channels.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Southern Water and Sanitation Company (SWSC) Zambia",
+     "url": "https://swasco.com.zm/pages/about-swsc/",
+     "handler": "Private",
+     "country": "Zambia",
+     "note": "Local-authority-owned company mandated to provide water and sanitation services in Zambia's Southern Province, including Livingstone and other towns.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "HMWSSB Citizen Services",
+     "url": "https://play.google.com/store/apps/details?id=com.hyderabadwater.hmwssb&hl=en",
+     "handler": "Government",
+     "country": "India",
+     "note": "Official app of the Hyderabad Metropolitan Water Supply and Sewerage Board for booking a water tanker, tracking tanker and complaint status, and paying bills.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -3757,6 +4279,15 @@
      "note": "Council market page listing vacant units, outdoor stall charges and how to apply to trade.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Queen Victoria Market — Become a Trader",
+     "url": "https://qvm.com.au/become-a-trader",
+     "handler": "Private",
+     "country": "Australia",
+     "note": "Melbourne's Queen Victoria Market publishes trader opportunities, stall licence and lease options and application routes for general merchandise, food and retail stalls.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -3900,6 +4431,24 @@
      "note": "Online ordering of replacement civil-registry certificates such as birth and marriage records in the Philippines.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "DigiLocker India",
+     "url": "https://www.digilocker.gov.in/",
+     "handler": "Government",
+     "country": "India",
+     "note": "India's government document wallet stores and shares authentic issued documents such as licences and certificates digitally, reducing dependence on a single paper copy.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "GOV.UK Cancel a lost or stolen passport",
+     "url": "https://www.gov.uk/report-a-lost-or-stolen-passport",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "HM Passport Office's online service cancels a lost or stolen British passport promptly so it cannot be used for travel or identity fraud, before a replacement is applied for.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -3997,6 +4546,24 @@
      "note": "Nationwide road traffic information centre for Japan, covering congestion, closures and road conditions for route planning.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Traffic Scotland",
+     "url": "https://www.traffic.gov.scot/traffic-information/incidents",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "Official Scottish trunk-road service listing current incidents, closures and roadworks with lane restrictions and diversions.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Fintraffic Traffic Situation",
+     "url": "https://www.fintraffic.fi/en/digitalservices/traffic-situation",
+     "handler": "Government",
+     "country": "Finland",
+     "note": "Map service showing Finnish road disruptions, road works, driving conditions, congestion and road cameras in one view.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -4116,6 +4683,24 @@
      "note": "South African funeral insurance with stated cover limits, waiting periods and claims route.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "FNB Funeral Cover",
+     "url": "https://www.fnb.co.za/promotions/FuneralCoverSocialCompetition/",
+     "handler": "Private",
+     "country": "South Africa",
+     "note": "FNB publishes funeral-cover amounts and monthly premiums by age and family member, with cover for up to 21 dependants on one plan and stated claim payout times.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Metropolitan Funeral Plan",
+     "url": "https://www.metropolitan.co.za/sites/default/files/media/pdf_overview/Metropolitan-Funeral-Plan-Brochure-final.pdf",
+     "handler": "Private",
+     "country": "South Africa",
+     "note": "Metropolitan's funeral plan brochure sets out cover levels for immediate family, parents and extended family, plus repatriation and memorial benefits, so households can compare costs in advance.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -4263,6 +4848,24 @@
      "note": "UK charity volunteers supporting older people in hospital and at home.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Papa",
+     "url": "https://www.papa.com/members",
+     "handler": "Private",
+     "country": "United States",
+     "note": "US companion-care service matching older adults with vetted local helpers for visits, rides, errands and check-ins.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Cera",
+     "url": "https://www.cerahq.com/organise-care-with-cera",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "UK home-care provider arranging elderly, live-in and complex care at home, with family updates through its app.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -4390,6 +4993,15 @@
      "note": "Indonesian one-stop mobility aids provider for elderly and disabled people.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "British Red Cross wheelchair hire",
+     "url": "https://www.redcross.org.uk/get-help/hire-a-wheelchair",
+     "handler": "Community",
+     "country": "United Kingdom",
+     "note": "Charity wheelchair hire across the UK with online booking by postcode, sizing help and home delivery.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -4500,6 +5112,15 @@
      "note": "UK water company guidance page for discoloured tap water: what yellow, rust-coloured or brown water usually means, step-by-step flushing instructions, when to wait and retry, and when to call for testing.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "United Utilities — Discoloured water",
+     "url": "https://www.unitedutilities.com/discolouredwater",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "North West England water company's advice page explaining straw-yellow to dark brown tap water, how to clear it by running the kitchen cold tap, and checking for local incidents.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -4612,6 +5233,24 @@
      "note": "Bangkok weekend market with thousands of numbered stalls across named sections, run as a formal market site.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "NEA Incubation Stall Programme Singapore",
+     "url": "https://www.nea.gov.sg/programmes-and-grants/incubation-stall-programme",
+     "handler": "Government",
+     "country": "Singapore",
+     "note": "Singapore's National Environment Agency offers aspiring hawkers incubation stalls at reduced rent for a fixed term, with eligibility rules and a published application and selection process.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "OSS Online Single Submission Indonesia",
+     "url": "https://oss.go.id/id",
+     "handler": "Government",
+     "country": "Indonesia",
+     "note": "Indonesia's OSS system issues the business identification number (NIB) and risk-based business licences online, giving small traders a single official route to legal permission.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -4754,6 +5393,15 @@
      "note": "App giving step-by-step explanations for scanned maths problems in many languages.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "BBC Bitesize",
+     "url": "https://www.bbc.co.uk/bitesize",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "Free BBC study service with subject guides, videos and quizzes to support homework and revision.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -4859,6 +5507,15 @@
      "note": "App and web tool used with municipalities in North America: personal collection calendar, pick-up reminders, holiday schedule changes, sorting search and missed-collection reporting.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "City of Vancouver — Collection schedules",
+     "url": "https://vancouver.ca/home-property-development/garbage-and-recycling-collection-schedules.aspx",
+     "handler": "Government",
+     "country": "Canada",
+     "note": "City of Vancouver address lookup for a household's garbage and green bin collection schedule, with reminders by email, phone or the VanCollect app.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -5052,6 +5709,33 @@
      "note": "Driver navigation app using live GPS and crowdsourced hazard reports to route around congestion, accidents and road work.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Congestion tax in Stockholm (Transportstyrelsen)",
+     "url": "https://www.transportstyrelsen.se/en/road/vehicles/taxes-and-fees/road-tolls/congestion-taxes-in-stockholm-and-gothenburg/congestion-tax-in-stockholm/",
+     "handler": "Government",
+     "country": "Sweden",
+     "note": "Swedish Transport Agency page explaining the time-varying charge for driving into and out of central Stockholm, meant to cut congestion and improve access.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Area C Milan (Comune di Milano)",
+     "url": "https://www.comune.milano.it/en/argomenti/mobilita/area-c-calendario-dei-divieti",
+     "handler": "Government",
+     "country": "Italy",
+     "note": "City of Milan page for its central limited-traffic zone, listing which vehicle classes may enter and when bans apply.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "INRIX",
+     "url": "https://inrix.com/wp-content/uploads/2025/04/INRIX-Traffic-Brochure.pdf",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Provides real-time traffic speeds, travel times and roadway alerts to transport agencies and apps for congestion monitoring.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -5179,6 +5863,33 @@
      "note": "Driver navigation app using live GPS and crowdsourced hazard reports to route around congestion, accidents and road work.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Congestion tax in Stockholm (Transportstyrelsen)",
+     "url": "https://www.transportstyrelsen.se/en/road/vehicles/taxes-and-fees/road-tolls/congestion-taxes-in-stockholm-and-gothenburg/congestion-tax-in-stockholm/",
+     "handler": "Government",
+     "country": "Sweden",
+     "note": "Swedish Transport Agency page explaining the time-varying charge for driving into and out of central Stockholm, meant to cut congestion and improve access.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Area C Milan (Comune di Milano)",
+     "url": "https://www.comune.milano.it/en/argomenti/mobilita/area-c-calendario-dei-divieti",
+     "handler": "Government",
+     "country": "Italy",
+     "note": "City of Milan page for its central limited-traffic zone, listing which vehicle classes may enter and when bans apply.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "INRIX",
+     "url": "https://inrix.com/wp-content/uploads/2025/04/INRIX-Traffic-Brochure.pdf",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Provides real-time traffic speeds, travel times and roadway alerts to transport agencies and apps for congestion monitoring.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -5291,6 +6002,33 @@
      "note": "Driver navigation app using live GPS and crowdsourced hazard reports to route around congestion, accidents and road work.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Congestion tax in Stockholm (Transportstyrelsen)",
+     "url": "https://www.transportstyrelsen.se/en/road/vehicles/taxes-and-fees/road-tolls/congestion-taxes-in-stockholm-and-gothenburg/congestion-tax-in-stockholm/",
+     "handler": "Government",
+     "country": "Sweden",
+     "note": "Swedish Transport Agency page explaining the time-varying charge for driving into and out of central Stockholm, meant to cut congestion and improve access.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Area C Milan (Comune di Milano)",
+     "url": "https://www.comune.milano.it/en/argomenti/mobilita/area-c-calendario-dei-divieti",
+     "handler": "Government",
+     "country": "Italy",
+     "note": "City of Milan page for its central limited-traffic zone, listing which vehicle classes may enter and when bans apply.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "INRIX",
+     "url": "https://inrix.com/wp-content/uploads/2025/04/INRIX-Traffic-Brochure.pdf",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Provides real-time traffic speeds, travel times and roadway alerts to transport agencies and apps for congestion monitoring.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -5409,6 +6147,33 @@
      "note": "The UK government page lists Clean Air Zone cities and lets drivers check and pay a charge before driving in, a deliberate price on centre driving that cities in Indonesia and Singapore are still debating how to make equally legible.",
      "status": "Proven",
      "checked": "2026-12-16"
+    },
+    {
+     "name": "Congestion tax in Stockholm (Transportstyrelsen)",
+     "url": "https://www.transportstyrelsen.se/en/road/vehicles/taxes-and-fees/road-tolls/congestion-taxes-in-stockholm-and-gothenburg/congestion-tax-in-stockholm/",
+     "handler": "Government",
+     "country": "Sweden",
+     "note": "Swedish Transport Agency page explaining the time-varying charge for driving into and out of central Stockholm, meant to cut congestion and improve access.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Area C Milan (Comune di Milano)",
+     "url": "https://www.comune.milano.it/en/argomenti/mobilita/area-c-calendario-dei-divieti",
+     "handler": "Government",
+     "country": "Italy",
+     "note": "City of Milan page for its central limited-traffic zone, listing which vehicle classes may enter and when bans apply.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "INRIX",
+     "url": "https://inrix.com/wp-content/uploads/2025/04/INRIX-Traffic-Brochure.pdf",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Provides real-time traffic speeds, travel times and roadway alerts to transport agencies and apps for congestion monitoring.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -5518,6 +6283,24 @@
      "note": "Thailand's national disaster department runs the official 1784 disaster hotline and public warning channels for floods and other hazards; residents in Vietnam and Cambodia face the same question of which streets stay passable as water rises.",
      "status": "Proven",
      "checked": "2026-12-16"
+    },
+    {
+     "name": "SEPA Floodline — Live flooding information",
+     "url": "https://floodline.sepa.org.uk/live-flood-information-map-help/",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "Scottish Environment Protection Agency flood warning map and Floodline signup giving live flood alerts, warnings and safety advice across Scotland.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "FEMA Flood Map Service Center",
+     "url": "https://msc.fema.gov/portal/resources/productsandtools",
+     "handler": "Government",
+     "country": "United States",
+     "note": "US Federal Emergency Management Agency's official source for flood hazard maps, letting residents check their community's flood risk by address.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -5618,6 +6401,24 @@
      "note": "Thailand's national disaster department runs the official 1784 disaster hotline and public warning channels for floods and other hazards; residents in Vietnam and Cambodia face the same question of which streets stay passable as water rises.",
      "status": "Proven",
      "checked": "2026-12-16"
+    },
+    {
+     "name": "SEPA Floodline — Live flooding information",
+     "url": "https://floodline.sepa.org.uk/live-flood-information-map-help/",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "Scottish Environment Protection Agency flood warning map and Floodline signup giving live flood alerts, warnings and safety advice across Scotland.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "FEMA Flood Map Service Center",
+     "url": "https://msc.fema.gov/portal/resources/productsandtools",
+     "handler": "Government",
+     "country": "United States",
+     "note": "US Federal Emergency Management Agency's official source for flood hazard maps, letting residents check their community's flood risk by address.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -5718,6 +6519,24 @@
      "note": "Pakistan's NDMA offers an early warning application sending alerts and safety guidance for floods, cyclones and heatwaves with real-time updates; people in Bangladesh and Nepal likewise need one alert channel they actually check.",
      "status": "Proven",
      "checked": "2026-12-16"
+    },
+    {
+     "name": "SEPA Floodline — Live flooding information",
+     "url": "https://floodline.sepa.org.uk/live-flood-information-map-help/",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "Scottish Environment Protection Agency flood warning map and Floodline signup giving live flood alerts, warnings and safety advice across Scotland.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "FEMA Flood Map Service Center",
+     "url": "https://msc.fema.gov/portal/resources/productsandtools",
+     "handler": "Government",
+     "country": "United States",
+     "note": "US Federal Emergency Management Agency's official source for flood hazard maps, letting residents check their community's flood risk by address.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -5818,6 +6637,24 @@
      "note": "Sri Lanka's Department of Meteorology is the official weather and climate service issuing forecasts and severe weather warnings; coastal communities in India and Bangladesh face the same post-cyclone information gap.",
      "status": "Proven",
      "checked": "2026-12-16"
+    },
+    {
+     "name": "SEPA Floodline — Live flooding information",
+     "url": "https://floodline.sepa.org.uk/live-flood-information-map-help/",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "Scottish Environment Protection Agency flood warning map and Floodline signup giving live flood alerts, warnings and safety advice across Scotland.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "FEMA Flood Map Service Center",
+     "url": "https://msc.fema.gov/portal/resources/productsandtools",
+     "handler": "Government",
+     "country": "United States",
+     "note": "US Federal Emergency Management Agency's official source for flood hazard maps, letting residents check their community's flood risk by address.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -5972,6 +6809,33 @@
      "note": "Tangerang city online population-document service for ID cards, family cards and civil certificates without first queueing at the office.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Ditjen Dukcapil Kemendagri",
+     "url": "https://dukcapil.kemendagri.go.id/",
+     "handler": "Government",
+     "country": "Indonesia",
+     "note": "Indonesia's civil registration directorate publishes population-document services, KTP-el recording guidance and digital identity information so residents can check requirements before visiting a local office.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "DGIP e-Services Portal Pakistan",
+     "url": "https://onlinemrp.dgip.gov.pk",
+     "handler": "Government",
+     "country": "Pakistan",
+     "note": "Pakistan's immigration and passports directorate lets eligible citizens renew machine-readable passports online, pay by card and collect from a chosen passport office instead of queueing for the whole process.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "NBI Clearance Online Philippines",
+     "url": "https://clearance.nbi.gov.ph",
+     "handler": "Government",
+     "country": "Philippines",
+     "note": "The National Bureau of Investigation portal lets applicants register, book a branch appointment and pay the clearance fee online before the in-person photo and fingerprint visit.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -6221,6 +7085,15 @@
      "note": "Korean public data on registered academies, courses and disclosed tuition fees.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Zeraki",
+     "url": "https://www.zeraki.app/",
+     "handler": "Private",
+     "country": "Kenya",
+     "note": "Kenyan school platform whose finance tools track fee balances, receipting and reminders, with parents able to see balances.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -6370,6 +7243,33 @@
      "note": "Korean public data on registered academies, courses and disclosed tuition fees.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Zeraki",
+     "url": "https://www.zeraki.app/",
+     "handler": "Private",
+     "country": "Kenya",
+     "note": "Kenyan school platform whose finance tools track fee balances, receipting and reminders, with parents able to see balances.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Remita",
+     "url": "https://www.remita.net",
+     "handler": "Private",
+     "country": "Nigeria",
+     "note": "Nigerian payment platform used by schools and government billers, generating a reference code for each fee payment and receipt.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "SUSI (Student Universal Support Ireland)",
+     "url": "https://www.susi.ie/",
+     "handler": "Government",
+     "country": "Ireland",
+     "note": "Ireland's national student grant authority, with online eligibility checks and applications for fee and maintenance support.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -6538,6 +7438,15 @@
      "note": "South African producer-responsibility association whose retailer and recycler members run over a thousand drop-off points for appliances, electronics, lighting and batteries, with a drop-off map and members list to find a registered recycler.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Containers for Change",
+     "url": "https://containersforchange.com.au/",
+     "handler": "Community",
+     "country": "Australia",
+     "note": "Container refund recycling scheme operating in Queensland and Western Australia, with return points where residents drop off eligible drink containers.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -6691,6 +7600,24 @@
      "note": "Ghana lead road safety agency running awareness campaigns, crash data and compliance work to cut road deaths and injuries.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Euro NCAP",
+     "url": "https://www.euroncap.com/how-are-cars-tested-for-safety/",
+     "handler": "Community",
+     "country": "Belgium",
+     "note": "Independent car safety programme publishing star ratings from crash tests and driver-assistance assessments to help buyers compare models.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "THINK!",
+     "url": "https://www.think.gov.uk/about-think/story-of-think/",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "UK government road safety campaign targeting dangerous behaviours such as speeding and drink or drug driving.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -6800,6 +7727,15 @@
      "note": "State-owned urban water utility producing and distributing potable water across Ghana, with regional and district offices, consumer guidance, and a call centre for no-flow, burst and leakage reports.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Water Authority of Fiji",
+     "url": "https://waterauthority.com.fj/services/",
+     "handler": "Government",
+     "country": "Fiji",
+     "note": "Fiji's statutory water authority providing urban and rural water supply, water quality testing and a free water scheme for low-income households across Fiji.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -6918,6 +7854,15 @@
      "note": "Council market page listing vacant units, outdoor stall charges and how to apply to trade.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Queen Victoria Market — Become a Trader",
+     "url": "https://qvm.com.au/become-a-trader",
+     "handler": "Private",
+     "country": "Australia",
+     "note": "Melbourne's Queen Victoria Market publishes trader opportunities, stall licence and lease options and application routes for general merchandise, food and retail stalls.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -7047,6 +7992,33 @@
      "note": "Indian car-owner app for booking parking stops, alongside FASTag, challan and valet services.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "JustPark",
+     "url": "https://www.justpark.com/uk/parking/london/london-fields/jacaranda-grove/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Lets drivers find, compare and pre-book car parks and private driveways, with prices and availability shown before travelling.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "BestParking",
+     "url": "https://www.bestparking.com/chicago-il-parking/neighborhoods/old-town-triangle-chicago-il-parking/destinations/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Maps parking garages and lots near a destination, estimates total cost for the chosen hours and allows reserving spaces.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "ParkBee",
+     "url": "https://parkbee.com/en/how-it-works",
+     "handler": "Private",
+     "country": "Netherlands",
+     "note": "App and platform to find, compare and book car parks and pay for street parking by phone without paper tickets.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -7182,6 +8154,24 @@
      "note": "South African zero-monthly-fee entry account with stated cash-at-till charge.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "MyCiTi Cape Town bus fares",
+     "url": "https://myciti.org.za",
+     "handler": "Government",
+     "country": "South Africa",
+     "note": "Cape Town's MyCiTi bus service publishes distance-based peak and saver fares, card costs and multi-day and monthly passes so commuters can budget travel to work.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Gautrain fares",
+     "url": "https://gautrain.co.za",
+     "handler": "Government",
+     "country": "South Africa",
+     "note": "Gautrain publishes station-to-station peak and off-peak fares, feeder-bus and parking charges and weekly and monthly products for travel between Johannesburg, Pretoria and the airport.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -7295,6 +8285,33 @@
      "note": "UK-based NGO that helps communities in low and middle-income countries build waste collection and recycling where formal service is missing, training local waste entrepreneurs and supporting community-led systems, including programmes in Uganda.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Birmingham City Council — Report a missed bin collection",
+     "url": "https://www.birmingham.gov.uk/reportmissedbin",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "Birmingham City Council service to check whether a missed round is already known and report a missed household bin collection for a rearranged pickup.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Sindh Solid Waste Management Board (SSWMB)",
+     "url": "https://sswmb.gos.pk/sindh-solid-waste-management-board-our-inititives-for-waste-management/",
+     "handler": "Government",
+     "country": "Pakistan",
+     "note": "Sindh provincial government board responsible for municipal solid waste collection and disposal in Karachi and other Sindh cities, publishing complaint numbers for residents.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Brihanmumbai Municipal Corporation (BMC) — Citizen complaint portal",
+     "url": "https://portal.mcgm.gov.in/irj/portal/anonymous?NavigationTarget=navurl://292767acb759a47eeb3b07911ad27c98&guest_user=english",
+     "handler": "Government",
+     "country": "India",
+     "note": "Mumbai municipal corporation portal where citizens lodge complaints including solid waste management and drainage, alongside ward facilitation centres and the 1916 helpline.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -7403,6 +8420,33 @@
      "note": "Nkana Water, owned by Kitwe and Kalulushi councils, abstracts, treats and delivers water to homes across Kitwe, Kalulushi and Lufwanyama and publishes water quality reporting; neighbourhoods in Zimbabwe and Malawi face the same short tap supply.",
      "status": "Proven",
      "checked": "2026-12-16"
+    },
+    {
+     "name": "Zimbabwe National Water Authority (ZINWA)",
+     "url": "https://zinwa.co.zw/strategic-plan-2026-2030/",
+     "handler": "Government",
+     "country": "Zimbabwe",
+     "note": "Wholly government-owned authority managing Zimbabwe's water resources and quality water supply, publishing its 2026-2030 plan and customer contact channels.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Southern Water and Sanitation Company (SWSC) Zambia",
+     "url": "https://swasco.com.zm/pages/about-swsc/",
+     "handler": "Private",
+     "country": "Zambia",
+     "note": "Local-authority-owned company mandated to provide water and sanitation services in Zambia's Southern Province, including Livingstone and other towns.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "HMWSSB Citizen Services",
+     "url": "https://play.google.com/store/apps/details?id=com.hyderabadwater.hmwssb&hl=en",
+     "handler": "Government",
+     "country": "India",
+     "note": "Official app of the Hyderabad Metropolitan Water Supply and Sewerage Board for booking a water tanker, tracking tanker and complaint status, and paying bills.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -7566,6 +8610,24 @@
      "note": "US platform to search doctors by insurance and book open appointments.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Healthengine",
+     "url": "https://support.healthengine.com.au/en-au/help-centre-patient/how-to-book-an-appointment-on-the-healthengine-website",
+     "handler": "Private",
+     "country": "Australia",
+     "note": "Australian booking platform showing clinic practitioners, prices and available appointment times so patients can book a GP online.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "BookDoc",
+     "url": "https://www.bookdoc.com",
+     "handler": "Private",
+     "country": "Malaysia",
+     "note": "Malaysian platform to search and book healthcare professionals and consult them remotely by chat or video.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -7702,6 +8764,42 @@
      "note": "Official New South Wales planner showing real-time next departures from a chosen stop and saved regular trips.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Transit App",
+     "url": "https://transitapp.com/faqs-en",
+     "handler": "Private",
+     "country": "Canada",
+     "note": "Shows nearby buses, trains and other urban transport with live departure countdowns and trip planning in supported cities.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Trainline",
+     "url": "https://www.thetrainline.com/train-companies/national-rail",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Lets travellers search train timetables and live times, compare fares across operators and buy digital tickets.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "RATP",
+     "url": "https://www.ratp.fr/en/horaires-metro",
+     "handler": "Government",
+     "country": "France",
+     "note": "Paris transport operator site giving metro timetables with real-time information on next trains for planning journeys.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "MTA app",
+     "url": "https://www.mta.info/guides/apps",
+     "handler": "Government",
+     "country": "United States",
+     "note": "New York MTA's official apps show real-time subway and bus arrivals, service status and trip planning.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -7789,6 +8887,33 @@
      "note": "Kisumu County water utility supplying potable water and sanitation, with USSD and SMS self-service for bills and complaints, a hotline for bursts and leaks, and published coverage figures.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Zimbabwe National Water Authority (ZINWA)",
+     "url": "https://zinwa.co.zw/strategic-plan-2026-2030/",
+     "handler": "Government",
+     "country": "Zimbabwe",
+     "note": "Wholly government-owned authority managing Zimbabwe's water resources and quality water supply, publishing its 2026-2030 plan and customer contact channels.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Southern Water and Sanitation Company (SWSC) Zambia",
+     "url": "https://swasco.com.zm/pages/about-swsc/",
+     "handler": "Private",
+     "country": "Zambia",
+     "note": "Local-authority-owned company mandated to provide water and sanitation services in Zambia's Southern Province, including Livingstone and other towns.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "HMWSSB Citizen Services",
+     "url": "https://play.google.com/store/apps/details?id=com.hyderabadwater.hmwssb&hl=en",
+     "handler": "Government",
+     "country": "India",
+     "note": "Official app of the Hyderabad Metropolitan Water Supply and Sewerage Board for booking a water tanker, tracking tanker and complaint status, and paying bills.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -7880,6 +9005,15 @@
      "note": "UWASS is Afghanistan's state corporation managing urban and semi-urban water supply, with a stated mission to produce, treat and distribute safe drinking water; families in Pakistan and Tajikistan face the same daily search for affordable safe water.",
      "status": "Proven",
      "checked": "2026-12-16"
+    },
+    {
+     "name": "Water Authority of Fiji",
+     "url": "https://waterauthority.com.fj/services/",
+     "handler": "Government",
+     "country": "Fiji",
+     "note": "Fiji's statutory water authority providing urban and rural water supply, water quality testing and a free water scheme for low-income households across Fiji.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -7997,6 +9131,15 @@
      "note": "Australian food-rescue charity collecting surplus food from businesses and delivering it free to charities feeding people in need.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Edhi Foundation",
+     "url": "https://www.edhi.org/food-bank",
+     "handler": "Community",
+     "country": "Pakistan",
+     "note": "Pakistani welfare foundation distributing food packs of staples like rice, flour, oil and lentils to needy families through its centres.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -8106,6 +9249,33 @@
      "note": "Official NHS app for appointments, referrals and waiting information in England.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Mobile JKN (BPJS Kesehatan)",
+     "url": "https://bpjs-kesehatan.go.id/user-manual-mobile-jkn/video_mjkn.html",
+     "handler": "Government",
+     "country": "Indonesia",
+     "note": "Official app of Indonesia's national health insurer letting members register for clinic and hospital queues online and monitor their number.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "HealthHub SG",
+     "url": "https://www.healthhub.sg/download-app",
+     "handler": "Government",
+     "country": "Singapore",
+     "note": "Singapore's national digital health platform for booking public healthcare appointments, pre-registering and checking queue numbers.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "DrDoctor",
+     "url": "https://www.drdoctor.co.uk/solutions/use-case/patient-engagement",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Patient platform used by NHS trusts so patients view, confirm, move or cancel hospital appointments from a text link.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -8214,6 +9384,24 @@
      "note": "Philippine agriculture department page publishing daily price index and weekly average retail prices for market goods.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "U.S. Bureau of Labor Statistics — Consumer Price Index",
+     "url": "https://www.bls.gov/cpi/home.htm",
+     "handler": "Government",
+     "country": "United States",
+     "note": "Official US consumer price index, including food and fruit-and-vegetable price changes, so households can see whether rises are local or nationwide.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Ghana Statistical Service",
+     "url": "https://statsghana.gov.gh/",
+     "handler": "Government",
+     "country": "Ghana",
+     "note": "Ghana's official statistics office, publishing monthly consumer price bulletins built from prices collected in markets across all 16 regions.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -8381,6 +9569,24 @@
      "note": "Government anti-scam suite: app to check and block scam calls and messages, a 24/7 helpline, website and WhatsApp alerts.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "National Cyber Security Centre — report a scam text",
+     "url": "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-text-message",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "UK guidance on forwarding suspicious scam texts for free so providers can investigate and block malicious senders.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "eSafety Commissioner — Online scams",
+     "url": "https://www.esafety.gov.au/key-topics/staying-safe/online-scams",
+     "handler": "Government",
+     "country": "Australia",
+     "note": "Australian regulator guide to common online scams, from fake prizes to romance and charity fraud, and where to get help.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -8459,6 +9665,24 @@
      "note": "Portugal's IPMA publishes district-by-district weather warning timelines for mainland Portugal, Madeira and the Azores, updated through the day; residents in Spain and France face the same need to know where heavy rain will hit tonight.",
      "status": "Proven",
      "checked": "2026-12-16"
+    },
+    {
+     "name": "SEPA Floodline — Live flooding information",
+     "url": "https://floodline.sepa.org.uk/live-flood-information-map-help/",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "Scottish Environment Protection Agency flood warning map and Floodline signup giving live flood alerts, warnings and safety advice across Scotland.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "FEMA Flood Map Service Center",
+     "url": "https://msc.fema.gov/portal/resources/productsandtools",
+     "handler": "Government",
+     "country": "United States",
+     "note": "US Federal Emergency Management Agency's official source for flood hazard maps, letting residents check their community's flood risk by address.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -8612,6 +9836,42 @@
      "note": "Kenya-based maker of fuel-efficient clean cookstoves, aimed at cutting household cooking fuel use and cost.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Beximco LPG",
+     "url": "https://www.beximcolpg.com",
+     "handler": "Private",
+     "country": "Bangladesh",
+     "note": "Bangladeshi household LPG distributor supplying cylinders through a dealer network with home-delivery ordering.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Navana LPG",
+     "url": "https://www.navanalpg.com",
+     "handler": "Private",
+     "country": "Bangladesh",
+     "note": "Bangladeshi LPG company bottling and distributing cooking-gas cylinders countrywide from its Mongla plant.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "NIPCO PLC",
+     "url": "https://www.nipcoplc.com/lpg-division.html",
+     "handler": "Private",
+     "country": "Nigeria",
+     "note": "Nigerian LPG supplier running a terminal, storage and dozens of skid stations that feed bottlers and distributors across the country.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Techno Oil Limited",
+     "url": "https://technooil.com/lpg/",
+     "handler": "Private",
+     "country": "Nigeria",
+     "note": "Nigerian company importing, bottling and distributing LPG for household cooking, including cylinder manufacturing.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -8730,6 +9990,24 @@
      "note": "City guide splitting streetlight repairs between the Bureau of Street Lighting and LADWP by pole type, with reporting routes for each.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "City of Wolverhampton Council — Street Lighting",
+     "url": "https://www.wolverhampton.gov.uk/maintaining-and-managing-our-roads/street-lighting",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "Council page where residents report faulty street lights and damaged columns, signs or guard rails with location details.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Vector — Streetlight Faults",
+     "url": "https://vector.co.nz/help-and-support/report-a-problem/streetlight-faults",
+     "handler": "Private",
+     "country": "New Zealand",
+     "note": "Explains who maintains Auckland streetlights versus the power lines feeding them and how to report lights out, flickering or damaged.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -8883,6 +10161,24 @@
      "note": "UK charity volunteers supporting older people in hospital and at home.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Papa",
+     "url": "https://www.papa.com/members",
+     "handler": "Private",
+     "country": "United States",
+     "note": "US companion-care service matching older adults with vetted local helpers for visits, rides, errands and check-ins.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Cera",
+     "url": "https://www.cerahq.com/organise-care-with-cera",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "UK home-care provider arranging elderly, live-in and complex care at home, with family updates through its app.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -8922,7 +10218,7 @@
    "existing": "A published weekly water-shedding programme and water tankers assisting some affected communities.",
    "gap": "Residents cannot tell whether a dry tap after the scheduled return is a delayed reservoir refill, low pressure on higher ground, or a new fault — and there is no confirmed suburb-by-suburb restoration timetable.",
    "idea": "A suburb-level water-return tracker: residents report 'water back / still dry' by suburb, mapped against the shedding schedule, with tanker locations and borehole queues added by community reporters.",
-   "status": "Open gap",
+   "status": "Partially solved",
    "source": "https://www.thegranite.co.zw/articles/why-bulawayo-water-cuts-continue",
    "solutions": [
     {
@@ -8966,6 +10262,33 @@
      "note": "Nkana Water, owned by Kitwe and Kalulushi councils, abstracts, treats and delivers water to homes across Kitwe, Kalulushi and Lufwanyama and publishes water quality reporting; neighbourhoods in Zimbabwe and Malawi face the same short tap supply.",
      "status": "Proven",
      "checked": "2026-12-16"
+    },
+    {
+     "name": "Zimbabwe National Water Authority (ZINWA)",
+     "url": "https://zinwa.co.zw/strategic-plan-2026-2030/",
+     "handler": "Government",
+     "country": "Zimbabwe",
+     "note": "Wholly government-owned authority managing Zimbabwe's water resources and quality water supply, publishing its 2026-2030 plan and customer contact channels.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Southern Water and Sanitation Company (SWSC) Zambia",
+     "url": "https://swasco.com.zm/pages/about-swsc/",
+     "handler": "Private",
+     "country": "Zambia",
+     "note": "Local-authority-owned company mandated to provide water and sanitation services in Zambia's Southern Province, including Livingstone and other towns.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "HMWSSB Citizen Services",
+     "url": "https://play.google.com/store/apps/details?id=com.hyderabadwater.hmwssb&hl=en",
+     "handler": "Government",
+     "country": "India",
+     "note": "Official app of the Hyderabad Metropolitan Water Supply and Sewerage Board for booking a water tanker, tracking tanker and complaint status, and paying bills.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -9058,6 +10381,24 @@
      "note": "Spain's state meteorological agency warning service (Meteoalerta): zone-by-zone adverse-weather warnings including extreme heat, with level, timing and probability, updated as conditions evolve.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "City of Phoenix — Heat Response Plan and cooling centers",
+     "url": "https://www.phoenix.gov/newsroom/heat-news/city-of-phoenix-unveils-robust-2026-heat-response-plan.html",
+     "handler": "Government",
+     "country": "United States",
+     "note": "City of Phoenix heat programme providing 24/7 and extended-hour cooling and respite centers, hydration stations and extended library hours during the heat season.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Get Ready Queensland — Heatwave",
+     "url": "https://www.getready.qld.gov.au/during/heatwave",
+     "handler": "Government",
+     "country": "Australia",
+     "note": "Queensland Government guidance on what to do during a heatwave, including staying in cool or air-conditioned public spaces and recognising heat-related illness.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -9158,6 +10499,24 @@
      "note": "Davao-area distribution utility publishing dated power-interruption advisories naming affected streets and barangays, the reason for the work and the exact window, with a 24/7 contact line for unscheduled outages.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "UK Power Networks — Power cut checker",
+     "url": "https://www.ukpowernetworks.co.uk/power-cut",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Electricity network operator's live service to search, track and report power cuts in London, East Anglia and South East England, with estimated restoration times and text alerts.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Ikeja Electric — Public notices",
+     "url": "https://www.ikejaelectric.com/public-notice-606/",
+     "handler": "Private",
+     "country": "Nigeria",
+     "note": "Lagos electricity distribution company's public notice channel reporting feeder supply shortfalls and service levels for its customers in parts of Lagos and Ogun.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -9250,6 +10609,33 @@
      "note": "Irish government scheme funding free schoolbooks through schools.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Zeraki",
+     "url": "https://www.zeraki.app/",
+     "handler": "Private",
+     "country": "Kenya",
+     "note": "Kenyan school platform whose finance tools track fee balances, receipting and reminders, with parents able to see balances.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Remita",
+     "url": "https://www.remita.net",
+     "handler": "Private",
+     "country": "Nigeria",
+     "note": "Nigerian payment platform used by schools and government billers, generating a reference code for each fee payment and receipt.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "SUSI (Student Universal Support Ireland)",
+     "url": "https://www.susi.ie/",
+     "handler": "Government",
+     "country": "Ireland",
+     "note": "Ireland's national student grant authority, with online eligibility checks and applications for fee and maintenance support.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -9337,6 +10723,15 @@
      "note": "UK platform connecting patients to local pharmacies for repeat prescriptions.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Netmeds",
+     "url": "https://www.netmeds.com/",
+     "handler": "Private",
+     "country": "India",
+     "note": "Indian online pharmacy selling medicines for home delivery across India, with doctor consultations as well.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -9446,6 +10841,24 @@
      "note": "Government anti-scam suite: app to check and block scam calls and messages, a 24/7 helpline, website and WhatsApp alerts.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "National Cyber Security Centre — report a scam text",
+     "url": "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-text-message",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "UK guidance on forwarding suspicious scam texts for free so providers can investigate and block malicious senders.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "eSafety Commissioner — Online scams",
+     "url": "https://www.esafety.gov.au/key-topics/staying-safe/online-scams",
+     "handler": "Government",
+     "country": "Australia",
+     "note": "Australian regulator guide to common online scams, from fake prizes to romance and charity fraud, and where to get help.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -9534,6 +10947,33 @@
      "note": "Indian car-owner app for booking parking stops, alongside FASTag, challan and valet services.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "JustPark",
+     "url": "https://www.justpark.com/uk/parking/london/london-fields/jacaranda-grove/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Lets drivers find, compare and pre-book car parks and private driveways, with prices and availability shown before travelling.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "BestParking",
+     "url": "https://www.bestparking.com/chicago-il-parking/neighborhoods/old-town-triangle-chicago-il-parking/destinations/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Maps parking garages and lots near a destination, estimates total cost for the chosen hours and allows reserving spaces.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "ParkBee",
+     "url": "https://parkbee.com/en/how-it-works",
+     "handler": "Private",
+     "country": "Netherlands",
+     "note": "App and platform to find, compare and book car parks and pay for street parking by phone without paper tickets.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -9625,6 +11065,33 @@
      "note": "Punjab provincial labour department site with complaint registration and minimum-wage board links.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Toggl Track",
+     "url": "https://toggl.com/features",
+     "handler": "Private",
+     "country": "Global",
+     "note": "Toggl Track records work hours by timer or manual entry and exports timesheets and reports, giving workers and freelancers a dated record of hours behind a pay claim.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "WageIndicator minimum wages Pakistan",
+     "url": "https://wageindicator.org/work/minimum-wage/updates/2026/minimum-wage-increased-in-balochistan-pakistan-from-1-july-2026-november-23-2026/",
+     "handler": "Community",
+     "country": "Pakistan",
+     "note": "The WageIndicator Foundation tracks notified minimum-wage changes by Pakistani province with effective dates, helping workers check whether pay meets the legal floor where they live.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Hellenic Labour Inspectorate — Remuneration",
+     "url": "https://www.hli.gov.gr/en/labour-relations/employees/entitlements/remuneration/",
+     "handler": "Government",
+     "country": "Greece",
+     "note": "Greece's labour inspectorate explains pay entitlements, overtime and holiday bonuses and how to complain to the local inspection department when wages are delayed or refused.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -9721,6 +11188,42 @@
      "note": "Bangladeshi LPG brand supplying household cylinders through distributors and retailers nationwide.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Beximco LPG",
+     "url": "https://www.beximcolpg.com",
+     "handler": "Private",
+     "country": "Bangladesh",
+     "note": "Bangladeshi household LPG distributor supplying cylinders through a dealer network with home-delivery ordering.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Navana LPG",
+     "url": "https://www.navanalpg.com",
+     "handler": "Private",
+     "country": "Bangladesh",
+     "note": "Bangladeshi LPG company bottling and distributing cooking-gas cylinders countrywide from its Mongla plant.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "NIPCO PLC",
+     "url": "https://www.nipcoplc.com/lpg-division.html",
+     "handler": "Private",
+     "country": "Nigeria",
+     "note": "Nigerian LPG supplier running a terminal, storage and dozens of skid stations that feed bottlers and distributors across the country.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Techno Oil Limited",
+     "url": "https://technooil.com/lpg/",
+     "handler": "Private",
+     "country": "Nigeria",
+     "note": "Nigerian company importing, bottling and distributing LPG for household cooking, including cylinder manufacturing.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -9813,6 +11316,24 @@
      "note": "City guide splitting streetlight repairs between the Bureau of Street Lighting and LADWP by pole type, with reporting routes for each.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "City of Wolverhampton Council — Street Lighting",
+     "url": "https://www.wolverhampton.gov.uk/maintaining-and-managing-our-roads/street-lighting",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "Council page where residents report faulty street lights and damaged columns, signs or guard rails with location details.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Vector — Streetlight Faults",
+     "url": "https://vector.co.nz/help-and-support/report-a-problem/streetlight-faults",
+     "handler": "Private",
+     "country": "New Zealand",
+     "note": "Explains who maintains Auckland streetlights versus the power lines feeding them and how to report lights out, flickering or damaged.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -9852,7 +11373,7 @@
    "existing": "The system operator publishes grid data; no household-level restoration timing was confirmed in the report.",
    "gap": "Residents cannot tell whether a cut is local or nationwide, or when their own area will be restored.",
    "idea": "A street-level outage board that turns operator and distributor updates into plain restoration estimates by neighbourhood, with SMS alerts.",
-   "status": "Open gap",
+   "status": "Partially solved",
    "source": "https://www.reuters.com/business/energy/nigerias-power-grid-collapses-second-time-24-hours-operator-data-shows-2026-12-17/",
    "solutions": [
     {
@@ -9886,7 +11407,26 @@
     "tier": 1
    },
    "news_verified": true,
-   "existing_solutions": [],
+   "existing_solutions": [
+    {
+     "name": "UK Power Networks — Power cut checker",
+     "url": "https://www.ukpowernetworks.co.uk/power-cut",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Electricity network operator's live service to search, track and report power cuts in London, East Anglia and South East England, with estimated restoration times and text alerts.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Ikeja Electric — Public notices",
+     "url": "https://www.ikejaelectric.com/public-notice-606/",
+     "handler": "Private",
+     "country": "Nigeria",
+     "note": "Lagos electricity distribution company's public notice channel reporting feeder supply shortfalls and service levels for its customers in parts of Lagos and Ogun.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    }
+   ],
    "feasibility": {
     "capital": "Near-zero",
     "capital_note": "A status page fed by operator notices plus resident reports.",
@@ -9916,7 +11456,7 @@
    "existing": "The government was shipping water to islands including Vatulele, and Fiji had declared a national emergency on November 18.",
    "gap": "Families do not know when shipped water will arrive, how much they will get, or where the nearest safe source is meanwhile.",
    "idea": "An island water noticeboard by village showing tank levels, shipment arrival days, ration amounts and the nearest safe collection point.",
-   "status": "Open gap",
+   "status": "Partially solved",
    "source": "https://www.reuters.com/business/environment/pacific-islands-drought-deepens-el-nino-pushes-island-communities-brink-2026-12-02/",
    "solutions": [
     {
@@ -9951,7 +11491,17 @@
     "tier": 1
    },
    "news_verified": true,
-   "existing_solutions": [],
+   "existing_solutions": [
+    {
+     "name": "Water Authority of Fiji",
+     "url": "https://waterauthority.com.fj/services/",
+     "handler": "Government",
+     "country": "Fiji",
+     "note": "Fiji's statutory water authority providing urban and rural water supply, water quality testing and a free water scheme for low-income households across Fiji.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    }
+   ],
    "feasibility": {
     "capital": "Near-zero",
     "capital_note": "A village noticeboard updated by phone message or a local reporter.",
@@ -9981,7 +11531,7 @@
    "existing": "Officials were discussing faster biomining of legacy waste and a waste-to-biogas plant; no alternative disposal site was operating.",
    "gap": "Households have no confirmed collection day or temporary drop-off point while the single depot is blocked.",
    "idea": "A missed-collection alert service that tells each housing society its revised pickup day and nearest temporary drop-off point during depot closures.",
-   "status": "Open gap",
+   "status": "Partially solved",
    "source": "https://www.mirrornow.in/pune-news/pimpri-chinchwad-garbage-crisis-moshi-depot-protest-article-156602580",
    "solutions": [
     {
@@ -10016,7 +11566,35 @@
     "tier": 2
    },
    "news_verified": true,
-   "existing_solutions": [],
+   "existing_solutions": [
+    {
+     "name": "Birmingham City Council — Report a missed bin collection",
+     "url": "https://www.birmingham.gov.uk/reportmissedbin",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "Birmingham City Council service to check whether a missed round is already known and report a missed household bin collection for a rearranged pickup.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Sindh Solid Waste Management Board (SSWMB)",
+     "url": "https://sswmb.gos.pk/sindh-solid-waste-management-board-our-inititives-for-waste-management/",
+     "handler": "Government",
+     "country": "Pakistan",
+     "note": "Sindh provincial government board responsible for municipal solid waste collection and disposal in Karachi and other Sindh cities, publishing complaint numbers for residents.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Brihanmumbai Municipal Corporation (BMC) — Citizen complaint portal",
+     "url": "https://portal.mcgm.gov.in/irj/portal/anonymous?NavigationTarget=navurl://292767acb759a47eeb3b07911ad27c98&guest_user=english",
+     "handler": "Government",
+     "country": "India",
+     "note": "Mumbai municipal corporation portal where citizens lodge complaints including solid waste management and drainage, alongside ward facilitation centres and the 1916 helpline.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    }
+   ],
    "feasibility": {
     "capital": "Near-zero",
     "capital_note": "Society-level pickup notices sent by message, updated by the collection contractor.",
@@ -10108,6 +11686,15 @@
      "note": "Drone delivery of medical supplies.",
      "status": "Proven",
      "checked": "2026-12-13"
+    },
+    {
+     "name": "Netmeds",
+     "url": "https://www.netmeds.com/",
+     "handler": "Private",
+     "country": "India",
+     "note": "Indian online pharmacy selling medicines for home delivery across India, with doctor consultations as well.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -10201,6 +11788,33 @@
      "note": "Citizens apply online, pay the passport fee and book a biometric enrolment appointment slot before visiting the passport office once. Supply gap: many countries still make applicants queue in person just to submit the form and get a date.",
      "status": "Proven",
      "checked": "2026-12-14"
+    },
+    {
+     "name": "Ditjen Dukcapil Kemendagri",
+     "url": "https://dukcapil.kemendagri.go.id/",
+     "handler": "Government",
+     "country": "Indonesia",
+     "note": "Indonesia's civil registration directorate publishes population-document services, KTP-el recording guidance and digital identity information so residents can check requirements before visiting a local office.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "DGIP e-Services Portal Pakistan",
+     "url": "https://onlinemrp.dgip.gov.pk",
+     "handler": "Government",
+     "country": "Pakistan",
+     "note": "Pakistan's immigration and passports directorate lets eligible citizens renew machine-readable passports online, pay by card and collect from a chosen passport office instead of queueing for the whole process.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "NBI Clearance Online Philippines",
+     "url": "https://clearance.nbi.gov.ph",
+     "handler": "Government",
+     "country": "Philippines",
+     "note": "The National Bureau of Investigation portal lets applicants register, book a branch appointment and pay the clearance fee online before the in-person photo and fingerprint visit.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -10276,6 +11890,42 @@
      "note": "Madrid municipal transport company site for its city bus network, service news and customer information; a single municipal source for bus times and disruptions is absent in many Portuguese and Italian cities.",
      "status": "Proven",
      "checked": "2026-12-15"
+    },
+    {
+     "name": "Transit App",
+     "url": "https://transitapp.com/faqs-en",
+     "handler": "Private",
+     "country": "Canada",
+     "note": "Shows nearby buses, trains and other urban transport with live departure countdowns and trip planning in supported cities.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Trainline",
+     "url": "https://www.thetrainline.com/train-companies/national-rail",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Lets travellers search train timetables and live times, compare fares across operators and buy digital tickets.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "RATP",
+     "url": "https://www.ratp.fr/en/horaires-metro",
+     "handler": "Government",
+     "country": "France",
+     "note": "Paris transport operator site giving metro timetables with real-time information on next trains for planning journeys.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "MTA app",
+     "url": "https://www.mta.info/guides/apps",
+     "handler": "Government",
+     "country": "United States",
+     "note": "New York MTA's official apps show real-time subway and bus arrivals, service status and trip planning.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -10307,7 +11957,7 @@
    "existing": "Tax breaks and subsidies for low-income earners and pensioners were announced, with a promised average monthly salary of 1,800 euros in 2030 against about 1,400 euros now.",
    "gap": "Workers have no simple, trusted way to show how much purchasing power their own wage has lost against local rent, food and energy costs.",
    "idea": "A wage purchasing-power calculator that compares a worker's pay history with local rent, food and energy prices to produce a plain evidence sheet for pay talks.",
-   "status": "Open gap",
+   "status": "Partially solved",
    "source": "https://www.reuters.com/world/greeks-strike-over-wages-public-services-2026-11-25/",
    "solutions": [
     {
@@ -10342,7 +11992,35 @@
     "tier": 1
    },
    "news_verified": true,
-   "existing_solutions": [],
+   "existing_solutions": [
+    {
+     "name": "Toggl Track",
+     "url": "https://toggl.com/features",
+     "handler": "Private",
+     "country": "Global",
+     "note": "Toggl Track records work hours by timer or manual entry and exports timesheets and reports, giving workers and freelancers a dated record of hours behind a pay claim.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "WageIndicator minimum wages Pakistan",
+     "url": "https://wageindicator.org/work/minimum-wage/updates/2026/minimum-wage-increased-in-balochistan-pakistan-from-1-july-2026-november-23-2026/",
+     "handler": "Community",
+     "country": "Pakistan",
+     "note": "The WageIndicator Foundation tracks notified minimum-wage changes by Pakistani province with effective dates, helping workers check whether pay meets the legal floor where they live.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Hellenic Labour Inspectorate — Remuneration",
+     "url": "https://www.hli.gov.gr/en/labour-relations/employees/entitlements/remuneration/",
+     "handler": "Government",
+     "country": "Greece",
+     "note": "Greece's labour inspectorate explains pay entitlements, overtime and holiday bonuses and how to complain to the local inspection department when wages are delayed or refused.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    }
+   ],
    "feasibility": {
     "capital": "Near-zero",
     "capital_note": "A calculator using published price statistics and the worker's own pay history.",
@@ -10416,6 +12094,51 @@
      "note": "UK room and flatshare listings organised by area, with room prices shown per month or week.",
      "status": "Proven",
      "checked": "2026-12-17"
+    },
+    {
+     "name": "Housi",
+     "url": "https://housi.com",
+     "handler": "Private",
+     "country": "Brazil",
+     "note": "Brazilian platform renting furnished apartments online with flexible stays, bills included and no guarantor needed.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Flatmates.com.au",
+     "url": "https://flatmates.com.au/",
+     "handler": "Private",
+     "country": "Australia",
+     "note": "Australian share-accommodation site listing rooms and flatmates, with suburb-level price insights to judge a fair rent.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "realestate.com.au",
+     "url": "https://www.realestate.com.au/",
+     "handler": "Private",
+     "country": "Australia",
+     "note": "Large Australian property portal whose rental listings show weekly rent and bond, helping renters compare real asking prices.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Zillow",
+     "url": "https://www.zillow.com/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "US rental marketplace listing apartments with unit-level rents and fees shown up front.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Daft.ie",
+     "url": "https://www.daft.ie/property-for-rent/ireland",
+     "handler": "Private",
+     "country": "Ireland",
+     "note": "Ireland's main property site, with rental listings showing monthly or weekly prices across the country.",
+     "status": "Proven",
+     "checked": "2026-12-18"
     }
    ],
    "feasibility": {
@@ -10447,7 +12170,7 @@
    "existing": "The Channel One Market Price Barometer tracks 11 staples across Accra markets.",
    "gap": "Shoppers at a specific stall cannot tell whether today's price is the market going rate or well above it, or which nearby market is cheaper.",
    "idea": "A daily market price board by item and market, showing the going range and the cheapest nearby market before shoppers travel.",
-   "status": "Open gap",
+   "status": "Partially solved",
    "source": "https://channelonenewsonline.com/2026/12/14/channel-one-market-price-barometer-tomato-prices-increase-111-ahead-of-christmas/",
    "solutions": [
     {
@@ -10482,7 +12205,26 @@
     "tier": 2
    },
    "news_verified": true,
-   "existing_solutions": [],
+   "existing_solutions": [
+    {
+     "name": "U.S. Bureau of Labor Statistics — Consumer Price Index",
+     "url": "https://www.bls.gov/cpi/home.htm",
+     "handler": "Government",
+     "country": "United States",
+     "note": "Official US consumer price index, including food and fruit-and-vegetable price changes, so households can see whether rises are local or nationwide.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Ghana Statistical Service",
+     "url": "https://statsghana.gov.gh/",
+     "handler": "Government",
+     "country": "Ghana",
+     "note": "Ghana's official statistics office, publishing monthly consumer price bulletins built from prices collected in markets across all 16 regions.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    }
+   ],
    "feasibility": {
     "capital": "Near-zero",
     "capital_note": "Daily price collection from a few markets, published as ranges.",
@@ -10512,7 +12254,7 @@
    "existing": "Volunteer groups helped with clean-up, and the city obtained clearance to inspect and clear yellow-tagged homes once repairs are done.",
    "gap": "Displaced residents lack one clear checklist of repair steps, inspection booking and help available for uninsured households.",
    "idea": "A flood-recovery checklist service that tracks each tagged home's repair steps, inspection appointment and available volunteer or aid help in one place.",
-   "status": "Open gap",
+   "status": "Partially solved",
    "source": "https://www.vcstar.com/story/news/local/2026/12/17/camarillo-springs-residents-return-to-flooded-damaged-homes/93196595007/",
    "solutions": [
     {
@@ -10547,7 +12289,26 @@
     "tier": 2
    },
    "news_verified": true,
-   "existing_solutions": [],
+   "existing_solutions": [
+    {
+     "name": "SEPA Floodline — Live flooding information",
+     "url": "https://floodline.sepa.org.uk/live-flood-information-map-help/",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "Scottish Environment Protection Agency flood warning map and Floodline signup giving live flood alerts, warnings and safety advice across Scotland.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "FEMA Flood Map Service Center",
+     "url": "https://msc.fema.gov/portal/resources/productsandtools",
+     "handler": "Government",
+     "country": "United States",
+     "note": "US Federal Emergency Management Agency's official source for flood hazard maps, letting residents check their community's flood risk by address.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    }
+   ],
    "feasibility": {
     "capital": "Near-zero",
     "capital_note": "A per-home checklist with inspection booking links and aid contacts.",
@@ -10563,6 +12324,681 @@
     "data": "City tag and inspection rules, aid programme lists, owner progress reports.",
     "limits": "AI cannot repair homes, pay for uninsured damage or clear a safety tag; builders, money and inspectors do that.",
     "challenge": "Can AI walk every flood-displaced family back into a checked, safe home?"
+   }
+  },
+  {
+   "id": "p89",
+   "title": "Bus fare frozen for now, minibus fare already up — what will my trip cost next month?",
+   "place": "Cairo, Egypt",
+   "country": "Egypt",
+   "category": "Money",
+   "who": "Cairo commuters who rely on public buses, mass transit, minibuses and taxis",
+   "frequency": "Every trip, with fare decisions changing at short notice",
+   "evidence": "QNC News reported on 2026-12-13 that Cairo's governor postponed a public bus and mass transit fare rise due that Sunday after appeals from many residents, keeping current fares until further notice with no new date given; a separate 10 to 15 per cent rise for minibuses, intercity transport and metered taxis announced on 9 December remained in place.",
+   "existing": "Current governorate bus and mass transit fares stay in force for now, and the governor ordered tighter monitoring at stops and routes so drivers charge the existing fares.",
+   "gap": "Riders have no single confirmed place to check which fare applies to each mode today and when the postponed rise may return.",
+   "idea": "A fare board per route and mode showing today's confirmed price, the announced change, and its start date, updated from official notices.",
+   "status": "Open gap",
+   "source": "https://qncnews.com/2026/12/13/cairo-governor-postpones-bus-and-mass-transit-fare-increase/",
+   "solutions": [
+    {
+     "text": "A fare board per route and mode showing today's confirmed price, the announced change, and its start date, updated from official notices.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Fees & charges",
+   "city": "Cairo",
+   "area": "",
+   "related_problems": [
+    "p54",
+    "p03"
+   ],
+   "business_idea": {
+    "gap": "Riders have no single confirmed place to check which fare applies to each mode today and when the postponed rise may return.",
+    "customer": "Cairo commuters and the governorate transport office",
+    "monetisation": "Free for riders; transport operators or the governorate sponsor verified fare pages."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "QNC News",
+    "title": "Cairo Governor Postpones Bus And Mass Transit Fare Increase",
+    "date": "2026-12-13",
+    "url": "https://qncnews.com/2026/12/13/cairo-governor-postpones-bus-and-mass-transit-fare-increase/",
+    "tier": 2
+   },
+   "news_verified": true,
+   "existing_solutions": [],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "A fare board updated from official notices per mode and route.",
+    "payer": "Mixed",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Only officially announced fares may be shown as confirmed; postponed rises must stay labelled postponed.",
+    "technical": "No-code",
+    "basis": "StillProblem assessment, 2026-12-19 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can turn official fare notices into a plain per-route price for today and flag when a postponed rise gets a new date.",
+    "data": "Governorate fare notices, route and mode lists, rider reports of overcharging.",
+    "limits": "AI cannot set fares, stop drivers overcharging or fund subsidies; the governorate and enforcement do that.",
+    "challenge": "Can AI tell every Cairo rider the exact fare before they board?"
+   }
+  },
+  {
+   "id": "p90",
+   "title": "My rubbish bag was not collected today — when is the catch-up round?",
+   "place": "Brussels, Belgium",
+   "country": "Belgium",
+   "category": "Waste",
+   "who": "Brussels households whose bags were left on the pavement",
+   "frequency": "On collection day, whenever a shift does not leave the depot",
+   "evidence": "BelgiumNow reported on 2026-12-18 that a spontaneous strike by one shift at the Neder-Over-Heembeek depot kept collection trucks off the road that Friday, leaving about 50% of white bags uncollected in Koekelberg, about 30% in Molenbeek-Saint-Jean and about 60% of yellow bags in Woluwe-Saint-Pierre.",
+   "existing": "The Brussels regional waste agency apologised and said it was studying how to organise catch-up rounds as soon as possible, depending on available resources.",
+   "gap": "Affected streets had no confirmed catch-up time, so residents did not know whether to leave bags out or bring them back in.",
+   "idea": "A street-level missed-collection notice that tells each affected block its catch-up day and whether to leave bags out.",
+   "status": "Open gap",
+   "source": "https://belgium-now.com/2026/12/18/brussels-waste-depot-wildcat-strike-uncollected-bags/",
+   "solutions": [
+    {
+     "text": "A street-level missed-collection notice that tells each affected block its catch-up day and whether to leave bags out.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Collection missed",
+   "city": "Brussels",
+   "area": "",
+   "related_problems": [
+    "p04",
+    "p55",
+    "p81"
+   ],
+   "business_idea": {
+    "gap": "Affected streets had no confirmed catch-up time, so residents did not know whether to leave bags out or bring them back in.",
+    "customer": "Brussels households and the regional waste agency",
+    "monetisation": "Free for residents; the waste agency or municipalities sponsor street notices."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "BelgiumNow",
+    "title": "Wildcat strike at Brussels waste depot leaves bags uncollected in several municipalities",
+    "date": "2026-12-18",
+    "url": "https://belgium-now.com/2026/12/18/brussels-waste-depot-wildcat-strike-uncollected-bags/",
+    "tier": 2
+   },
+   "news_verified": true,
+   "existing_solutions": [],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "A street lookup fed by agency catch-up notices.",
+    "payer": "Mixed",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Catch-up times must come from the agency, not rumour.",
+    "technical": "No-code",
+    "basis": "StillProblem assessment, 2026-12-19 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can match each street to its missed round and announced catch-up day, and tell residents whether to leave bags out.",
+    "data": "Agency round data, strike and catch-up notices, resident missed-bag reports.",
+    "limits": "AI cannot drive trucks, settle a strike or clear pavements; crews and negotiations do that.",
+    "challenge": "Can AI tell every Brussels street when its bags will finally be taken?"
+   }
+  },
+  {
+   "id": "p91",
+   "title": "Mum needs daily care — why is the wait measured in months?",
+   "place": "Poland",
+   "country": "Poland",
+   "category": "Health",
+   "who": "Older people who cannot live independently and the families arranging their care",
+   "frequency": "Daily, for as long as the family waits for a care place or home nursing",
+   "evidence": "Poland Insight reported on 2026-12-18 that an OECD report published on 17 December 2026 found surveyed long-term care providers reported an average wait of 114 days, rising to 184 days among providers contracted by the National Health Fund, alongside severe staff shortages.",
+   "existing": "Municipal care services, National Health Fund long-term nursing care at home, day centres and respite care programmes exist, but access varies by location.",
+   "gap": "Families cannot easily compare available places, costs, waiting times and inspection results for individual providers in one place.",
+   "idea": "A public register of care providers showing free places, prices, current waiting times and inspection results by town.",
+   "status": "Open gap",
+   "source": "https://polandinsight.com/poland-long-term-care-oecd-14337/",
+   "solutions": [
+    {
+     "text": "A public register of care providers showing free places, prices, current waiting times and inspection results by town.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Elderly care",
+   "city": "",
+   "area": "",
+   "related_problems": [
+    "p31",
+    "p68",
+    "p57"
+   ],
+   "business_idea": {
+    "gap": "Families cannot easily compare available places, costs, waiting times and inspection results for individual providers in one place.",
+    "customer": "Families arranging care and municipalities buying care places",
+    "monetisation": "Free for families; municipalities or care associations sponsor the register."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "Poland Insight",
+    "title": "Poland’s Long-Term Care Providers Report 114-Day Waits",
+    "date": "2026-12-18",
+    "url": "https://polandinsight.com/poland-long-term-care-oecd-14337/",
+    "tier": 2
+   },
+   "news_verified": true,
+   "existing_solutions": [],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "A provider register with places, prices and waits confirmed by providers.",
+    "payer": "Mixed",
+    "regulatory_risk": "Medium",
+    "regulatory_note": "Care quality claims need inspection data; personal health details stay private.",
+    "technical": "Low-code",
+    "basis": "StillProblem assessment, 2026-12-19 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can compare providers by distance, price, waiting time and inspection result, and explain the options in plain language.",
+    "data": "Provider places and prices, waiting lists, inspection reports.",
+    "limits": "AI cannot create care places, hire nurses or judge care quality alone; funding, staff and inspectors do that.",
+    "challenge": "Can AI show every family the real wait for a care place near home?"
+   }
+  },
+  {
+   "id": "p92",
+   "title": "Snow overnight — is my child's school open this morning?",
+   "place": "Turkey",
+   "country": "Turkey",
+   "category": "School",
+   "who": "Parents and pupils in snow-hit districts deciding whether to travel to school",
+   "frequency": "On snowy mornings, announced overnight district by district",
+   "evidence": "Turkey Daily News reported on 2026-12-14 that schools were closed that Monday in parts of Samsun, Çorum, Ordu and Sinop after snowfall, following overnight announcements by governorships and district governorships, with some districts suspending all education and others only transport-based schooling.",
+   "existing": "Provincial and district governorships announce closures overnight, and local authorities could announce further closures.",
+   "gap": "Closure decisions differ by district and by school type, so parents must piece together overnight announcements to know if their own school is open.",
+   "idea": "A single morning check by school name showing open, closed, or transport-only suspension, fed by official district announcements.",
+   "status": "Open gap",
+   "source": "https://turkeydailynews.com/snow-schools-closed-samsun-corum-ordu-sinop-december-14/",
+   "solutions": [
+    {
+     "text": "A single morning check by school name showing open, closed, or transport-only suspension, fed by official district announcements.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Dates & closures",
+   "city": "",
+   "area": "Samsun, Çorum, Ordu and Sinop provinces",
+   "related_problems": [
+    "p18",
+    "p58"
+   ],
+   "business_idea": {
+    "gap": "Closure decisions differ by district and by school type, so parents must piece together overnight announcements to know if their own school is open.",
+    "customer": "Parents, pupils and district governorships",
+    "monetisation": "Free for parents; provincial education offices sponsor the morning check."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "Turkey Daily News",
+    "title": "Snow closes schools in Samsun, Çorum, Ordu, Sinop",
+    "date": "2026-12-14",
+    "url": "https://turkeydailynews.com/snow-schools-closed-samsun-corum-ordu-sinop-december-14/",
+    "tier": 2
+   },
+   "news_verified": true,
+   "existing_solutions": [],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "A school-name lookup fed by official district announcements.",
+    "payer": "Mixed",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Only official announcements may mark a school closed.",
+    "technical": "No-code",
+    "basis": "StillProblem assessment, 2026-12-19 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can turn overnight district announcements into one answer per school and message parents before they travel.",
+    "data": "District closure announcements, school lists, transport suspension notices.",
+    "limits": "AI cannot clear snow, decide closures or run school buses; authorities and weather decide that.",
+    "challenge": "Can AI tell every parent before dawn whether school is open today?"
+   }
+  },
+  {
+   "id": "p93",
+   "title": "Floodwater in our town — where do we go, and which roads are cut?",
+   "place": "Philippines",
+   "country": "Philippines",
+   "category": "Weather",
+   "who": "Families in flood and landslide-hit towns in the Caraga Region",
+   "frequency": "During heavy rain episodes in the wet season",
+   "evidence": "ReliefWeb reported on 2026-12-15 that moderate to occasionally heavy rainfall caused flooding and landslides in the Caraga Region, with about 41.5 thousand families affected across named towns and Tandag City, one death reported, 2,587 people displaced, and damage to houses, bridges and roads.",
+   "existing": "The AHA Centre said it was closely monitoring developments and stood ready to provide support should the need arise.",
+   "gap": "Affected families need town-level information on displacement sites, cut roads and bridges, and where relief is going, in one current place.",
+   "idea": "A town-by-town flood board listing displaced families, evacuation sites, and which roads and bridges are passable today.",
+   "status": "Open gap",
+   "source": "https://reliefweb.int/report/philippines/asean-weekly-disaster-update-week-50-7-13-december-2026",
+   "solutions": [
+    {
+     "text": "A town-by-town flood board listing displaced families, evacuation sites, and which roads and bridges are passable today.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Flooding",
+   "city": "",
+   "area": "Caraga Region",
+   "related_problems": [
+    "p41",
+    "p11",
+    "p65"
+   ],
+   "business_idea": {
+    "gap": "Affected families need town-level information on displacement sites, cut roads and bridges, and where relief is going, in one current place.",
+    "customer": "Flood-affected families and local disaster offices",
+    "monetisation": "Free for families; disaster agencies or relief groups sponsor town boards."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "ReliefWeb",
+    "title": "ASEAN Weekly Disaster Update Week 50 | 7 - 13 December 2026",
+    "date": "2026-12-15",
+    "url": "https://reliefweb.int/report/philippines/asean-weekly-disaster-update-week-50-7-13-december-2026",
+    "tier": 2
+   },
+   "news_verified": true,
+   "existing_solutions": [],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "A town board updated from official situation reports.",
+    "payer": "Mixed",
+    "regulatory_risk": "Medium",
+    "regulatory_note": "Evacuation and safety information must come from authorities, never crowd rumour alone.",
+    "technical": "No-code",
+    "basis": "StillProblem assessment, 2026-12-19 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can summarise official situation reports into town-level lists of evacuation sites, cut roads and relief points.",
+    "data": "Disaster office reports, road and bridge status, displacement counts.",
+    "limits": "AI cannot stop flooding, rebuild bridges or deliver relief; crews, boats and budgets do that.",
+    "challenge": "Can AI tell every flooded town where to go and which roads are cut?"
+   }
+  },
+  {
+   "id": "p94",
+   "title": "Cooking gas keeps rising while petrol falls — what should a refill cost here?",
+   "place": "Brazil",
+   "country": "Brazil",
+   "category": "Food & Prices",
+   "who": "Households that cook with bottled LPG, especially in the North where prices are highest",
+   "frequency": "Every refill, with prices moving week by week",
+   "evidence": "Alupetra reported on 2026-12-16 that Brazil's average 13kg LPG cylinder price rose again in the week of 6 to 12 December 2026 to R$115.62 even as gasoline and diesel prices fell, with the North averaging about R$124, extending a months-long climb.",
+   "existing": "The national regulator ANP publishes weekly average fuel prices, and a past federal subsidy had cushioned imported gas costs, though that measure predates the current run of increases.",
+   "gap": "Households see a national average but not a simple local fair-price check for their own town before paying for a refill.",
+   "idea": "A weekly refill price checker by state and town, built from the regulator's survey, flagging sellers well above the local average.",
+   "status": "Open gap",
+   "source": "https://www.alupetra.com/insights/brazil-lpg-cooking-gas-price-rise.html",
+   "solutions": [
+    {
+     "text": "A weekly refill price checker by state and town, built from the regulator's survey, flagging sellers well above the local average.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Cooking fuel",
+   "city": "",
+   "area": "",
+   "related_problems": [
+    "p15",
+    "p66",
+    "p77"
+   ],
+   "business_idea": {
+    "gap": "Households see a national average but not a simple local fair-price check for their own town before paying for a refill.",
+    "customer": "Households buying LPG and consumer groups",
+    "monetisation": "Free for households; consumer groups or price trackers sponsor the checker."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "Alupetra",
+    "title": "Brazil's Cooking Gas Keeps Rising as Pump Fuel Prices Fall",
+    "date": "2026-12-16",
+    "url": "https://www.alupetra.com/insights/brazil-lpg-cooking-gas-price-rise.html",
+    "tier": 2
+   },
+   "news_verified": true,
+   "existing_solutions": [],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "A weekly checker built on the regulator's published price survey.",
+    "payer": "Mixed",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Prices are survey observations with date and place named, not price controls.",
+    "technical": "No-code",
+    "basis": "StillProblem assessment, 2026-12-19 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can turn the regulator's weekly survey into a local fair-price range and flag sellers far above it.",
+    "data": "Regulator price survey, seller locations, household price reports.",
+    "limits": "AI cannot lower gas prices, subsidise refills or force a seller's price down; policy and supply decide that.",
+    "challenge": "Can AI tell every household the fair refill price before they pay?"
+   }
+  },
+  {
+   "id": "p95",
+   "title": "Baby place near home — is anywhere not already full?",
+   "place": "Bracknell, United Kingdom",
+   "country": "United Kingdom",
+   "category": "School",
+   "who": "Working parents of children under two looking for a nursery or childminder place",
+   "frequency": "When returning to work after a baby, and on the busiest weekdays",
+   "evidence": "Bracknell Online reported on 2026-12-03 that the council's Childcare Sufficiency Assessment for 2026 found places for under-twos tight in Bracknell Forest, with 51 of 66 surveyed childminders full on Wednesdays, 16 holding waiting lists for babies under one, and 32.5% of surveyed parents unable to get childcare in their preferred location.",
+   "existing": "Funded hours for working parents start at nine months, seven new providers opened in 2025/26, and nurseries had more room on Fridays.",
+   "gap": "Parents cannot see live vacancies by age, day and neighbourhood, so they ring providers one by one to find any opening.",
+   "idea": "A live vacancy board by age group, day of week and neighbourhood, updated by nurseries and childminders themselves.",
+   "status": "Open gap",
+   "source": "https://www.bracknellonline.co.uk/bracknell-forest-childcare-places-report-2026/",
+   "solutions": [
+    {
+     "text": "A live vacancy board by age group, day of week and neighbourhood, updated by nurseries and childminders themselves.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Childcare",
+   "city": "Bracknell",
+   "area": "Bracknell Forest",
+   "related_problems": [
+    "p25",
+    "p46"
+   ],
+   "business_idea": {
+    "gap": "Parents cannot see live vacancies by age, day and neighbourhood, so they ring providers one by one to find any opening.",
+    "customer": "Parents of under-twos and the council childcare team",
+    "monetisation": "Free for parents; the council or provider associations sponsor vacancy updates."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "Bracknell Online",
+    "title": "Bracknell Childcare: Baby Places Are the Hardest to Find",
+    "date": "2026-12-03",
+    "url": "https://www.bracknellonline.co.uk/bracknell-forest-childcare-places-report-2026/",
+    "tier": 2
+   },
+   "news_verified": true,
+   "existing_solutions": [],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "A vacancy board providers update by age group and day.",
+    "payer": "Mixed",
+    "regulatory_risk": "Medium",
+    "regulatory_note": "Provider registration and safeguarding status must come from official registers.",
+    "technical": "Low-code",
+    "basis": "StillProblem assessment, 2026-12-19 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can match a child's age and needed days to providers reporting vacancies nearby, and keep waiting-list parents updated.",
+    "data": "Provider vacancy reports, official provider register, parent requirements.",
+    "limits": "AI cannot create nursery places, hire childminders or fund hours; providers, staff and policy do that.",
+    "challenge": "Can AI find every baby a childcare place near home?"
+   }
+  },
+  {
+   "id": "p96",
+   "title": "The caller says he is police and my account is in a crime — how do I check before paying?",
+   "place": "Sapporo, Japan",
+   "country": "Japan",
+   "category": "Safety",
+   "who": "Older residents receiving calls from people impersonating police or officials",
+   "frequency": "Whenever a threatening call arrives; one case ran for about a year",
+   "evidence": "Particle reported on 2026-12-18 that police announced a woman in her 70s in Sapporo's Chuo Ward was defrauded of about 666 million yen in cash and gold over roughly a year by callers impersonating a cybersecurity centre and police investigators, the largest special-fraud loss on record in Hokkaido prefecture, with no arrests or recoveries publicly reported.",
+   "existing": "Police are treating the case as a special-fraud investigation, and the report notes likely wider warnings to elderly residents and closer scrutiny of bank transfers and handovers.",
+   "gap": "A frightened resident has no quick, trusted way to verify a caller claiming to be police before transferring money or sending valuables.",
+   "idea": "A one-tap call-back check that connects residents to the real police consultation line and walks them through pausing any payment.",
+   "status": "Open gap",
+   "source": "https://particle.news/story/sapporo-woman-loses-666-million-in-year-long-police-impersonation-scam",
+   "solutions": [
+    {
+     "text": "A one-tap call-back check that connects residents to the real police consultation line and walks them through pausing any payment.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Scams",
+   "city": "Sapporo",
+   "area": "Chuo Ward",
+   "related_problems": [
+    "p23",
+    "p64",
+    "p74"
+   ],
+   "business_idea": {
+    "gap": "A frightened resident has no quick, trusted way to verify a caller claiming to be police before transferring money or sending valuables.",
+    "customer": "Older residents, their families and banks",
+    "monetisation": "Free for residents; banks or police prevention programmes sponsor the check line."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "Particle",
+    "title": "Sapporo Woman Loses ¥666 Million in Year-Long Police-Impersonation Scam",
+    "date": "2026-12-18",
+    "url": "https://particle.news/story/sapporo-woman-loses-666-million-in-year-long-police-impersonation-scam",
+    "tier": 2
+   },
+   "news_verified": true,
+   "existing_solutions": [],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "A call-back check line with a pause-payment script in plain language.",
+    "payer": "Mixed",
+    "regulatory_risk": "High",
+    "regulatory_note": "Must never ask for account details or codes; verification goes through official police and bank channels only.",
+    "technical": "Low-code",
+    "basis": "StillProblem assessment, 2026-12-19 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can recognise impersonation scripts, coach the resident to hang up, and connect them to the real police consultation line before any payment.",
+    "data": "Known fraud scripts, official police and bank contact routes, resident call reports.",
+    "limits": "AI cannot arrest fraudsters, recover sent money or replace bank checks; police and banks do that.",
+    "challenge": "Can AI stop a frightened resident paying a fake police officer?"
+   }
+  },
+  {
+   "id": "p97",
+   "title": "I paid for a market stall — why was the same space given to someone else?",
+   "place": "Bumala, Kenya",
+   "country": "Kenya",
+   "category": "Work",
+   "who": "Small-scale traders, including women fish sellers, seeking a stall in the new market",
+   "frequency": "Daily trading, blocked while stall allocation is disputed",
+   "evidence": "TNX Africa reported on 2026-12-18 that traders protested stall allocation at the newly commissioned Bumala Modern Market in Busia County, alleging favouritism, stalls sold for between Sh150,000 and Sh300,000, some traders who paid Sh500 still without designated areas, and at least one trader finding her allocated stall given to another person.",
+   "existing": "The Sh230 million market was commissioned on 28 November 2026 as part of a government programme to improve trading infrastructure, and traders had petitioned the county government and County Assembly.",
+   "gap": "There is no public, checkable list of who was allocated which stall, at what price, so disputes rest on competing claims.",
+   "idea": "A public stall register for the market showing each space, its allocated trader, fee paid and receipt number, open to inspection.",
+   "status": "Open gap",
+   "source": "https://tnx.africa/western/article/2001564467/bumala-market-row-deepens-as-traders-demand-disbanding-of-committee",
+   "solutions": [
+    {
+     "text": "A public stall register for the market showing each space, its allocated trader, fee paid and receipt number, open to inspection.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Market stalls",
+   "city": "Bumala",
+   "area": "Busia County",
+   "related_problems": [
+    "p27",
+    "p52",
+    "p34"
+   ],
+   "business_idea": {
+    "gap": "There is no public, checkable list of who was allocated which stall, at what price, so disputes rest on competing claims.",
+    "customer": "Market traders and the county market office",
+    "monetisation": "Free for traders; the county or trader associations sponsor the public register."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "TNX Africa",
+    "title": "Bumala market row deepens as traders demand disbanding of committee",
+    "date": "2026-12-18",
+    "url": "https://tnx.africa/western/article/2001564467/bumala-market-row-deepens-as-traders-demand-disbanding-of-committee",
+    "tier": 2
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Yoco South Africa",
+     "url": "https://www.yoco.com/",
+     "handler": "Private",
+     "country": "South Africa",
+     "note": "Card machines and payments for small businesses.",
+     "status": "Proven",
+     "checked": "2026-12-13"
+    },
+    {
+     "name": "Kampala Capital City Authority (KCCA) public markets",
+     "url": "https://www.kcca.go.ug/",
+     "handler": "Government",
+     "country": "Uganda",
+     "note": "The city authority manages public markets, advertises thousands of available stalls across named markets and allocates workspaces to vendors displaced from streets, prioritising women, youth and persons with disabilities. Supply gap: evictions elsewhere happen without published vacant stalls or a fair allocation route.",
+     "status": "Proven",
+     "checked": "2026-12-14"
+    }
+   ],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "A public register of stalls, allocations and receipts.",
+    "payer": "Mixed",
+    "regulatory_risk": "Medium",
+    "regulatory_note": "Allocation decisions and disputes stay with the county; the register only makes them checkable.",
+    "technical": "No-code",
+    "basis": "StillProblem assessment, 2026-12-19 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can publish the stall register, flag double allocations, and help a trader check their receipt against the list.",
+    "data": "County allocation lists, fee receipts, trader reports.",
+    "limits": "AI cannot allocate stalls fairly by itself, refund fees or settle disputes; officials and courts do that.",
+    "challenge": "Can AI make every market stall allocation publicly checkable?"
+   }
+  },
+  {
+   "id": "p98",
+   "title": "Every affordable rental gets dozens of replies — which listings can I actually get?",
+   "place": "Rotterdam, Netherlands",
+   "country": "Netherlands",
+   "category": "Housing",
+   "who": "Prospective tenants searching for a free-sector rental home within a normal budget",
+   "frequency": "Throughout a house search that can stretch for months",
+   "evidence": "RotterdamStyle.com reported on 2026-12-02 that new free-sector tenants in Rotterdam paid an average of 22.92 euros per square metre in the third quarter of 2026, up 5% on a year earlier and the strongest rise among the five largest Dutch cities, while a housing platform survey found 52% of seekers rarely encountered properties they could afford.",
+   "existing": "Housing platforms list free-sector homes, a regional platform advertises social housing, and a rent calculator and municipal reporting route exist for checking legal rent and landlord behaviour.",
+   "gap": "Listings do not show realistic chances: cheaper homes draw a disproportionate share of responses, so seekers waste effort on homes they are unlikely to secure.",
+   "idea": "A listing view that shows total monthly cost, income requirement and response pressure per home, so seekers target homes they can realistically get.",
+   "status": "Partially solved",
+   "source": "https://rotterdamstyle.com/urban-development/rotterdam-rental-market-affordable-homes-rent-increases-2026",
+   "solutions": [
+    {
+     "text": "A listing view that shows total monthly cost, income requirement and response pressure per home, so seekers target homes they can realistically get.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Rent listings",
+   "city": "Rotterdam",
+   "area": "",
+   "related_problems": [
+    "p08",
+    "p86"
+   ],
+   "business_idea": {
+    "gap": "Listings do not show realistic chances: cheaper homes draw a disproportionate share of responses, so seekers waste effort on homes they are unlikely to secure.",
+    "customer": "Rental seekers and housing platforms",
+    "monetisation": "Free for seekers; listing platforms or tenant groups sponsor realistic-chance tools."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "outlet": "RotterdamStyle.com",
+    "title": "Rotterdam rental market under pressure as affordable homes become harder to find",
+    "date": "2026-12-02",
+    "url": "https://rotterdamstyle.com/urban-development/rotterdam-rental-market-affordable-homes-rent-increases-2026",
+    "tier": 2
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "funda",
+     "url": "https://www.funda.nl/en/zoeken/huur/",
+     "handler": "Private",
+     "country": "Netherlands",
+     "note": "Dutch housing platform with a dedicated rent search showing homes for rent across the Netherlands from estate agents.",
+     "status": "Proven",
+     "checked": "2026-12-15"
+    }
+   ],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "A listing view combining total cost, income rules and response pressure.",
+    "payer": "Mixed",
+    "regulatory_risk": "Medium",
+    "regulatory_note": "Listing data use must respect site terms; chance estimates must be labelled estimates.",
+    "technical": "Low-code",
+    "basis": "StillProblem assessment, 2026-12-19 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can rank listings by total cost and realistic chance, and warn seekers away from homes they cannot afford or secure.",
+    "data": "Public listings, income requirements, response counts where platforms publish them.",
+    "limits": "AI cannot lower rents, build homes or make landlords accept an application; supply and landlords decide that.",
+    "challenge": "Can AI show renters which homes they can actually get?"
    }
   }
  ],

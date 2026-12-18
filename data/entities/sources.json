@@ -618,5 +618,105 @@
   "date": "2026-12-17",
   "url": "https://www.vcstar.com/story/news/local/2026/12/17/camarillo-springs-residents-return-to-flooded-damaged-homes/93196595007/",
   "tier": 2
+ },
+ {
+  "id": "src-qnc-news-2026-12-13-p89",
+  "problem": "prb-eg-money-fees-and-charges-001",
+  "problem_alias": "p89",
+  "outlet": "QNC News",
+  "title": "Cairo Governor Postpones Bus And Mass Transit Fare Increase",
+  "date": "2026-12-13",
+  "url": "https://qncnews.com/2026/12/13/cairo-governor-postpones-bus-and-mass-transit-fare-increase/",
+  "tier": 2
+ },
+ {
+  "id": "src-belgiumnow-2026-12-18-p90",
+  "problem": "prb-be-waste-collection-missed-001",
+  "problem_alias": "p90",
+  "outlet": "BelgiumNow",
+  "title": "Wildcat strike at Brussels waste depot leaves bags uncollected in several municipalities",
+  "date": "2026-12-18",
+  "url": "https://belgium-now.com/2026/12/18/brussels-waste-depot-wildcat-strike-uncollected-bags/",
+  "tier": 2
+ },
+ {
+  "id": "src-poland-insight-2026-12-18-p91",
+  "problem": "prb-pl-health-elderly-care-001",
+  "problem_alias": "p91",
+  "outlet": "Poland Insight",
+  "title": "Poland’s Long-Term Care Providers Report 114-Day Waits",
+  "date": "2026-12-18",
+  "url": "https://polandinsight.com/poland-long-term-care-oecd-14337/",
+  "tier": 2
+ },
+ {
+  "id": "src-turkey-daily-news-2026-12-14-p92",
+  "problem": "prb-tr-school-dates-and-closures-001",
+  "problem_alias": "p92",
+  "outlet": "Turkey Daily News",
+  "title": "Snow closes schools in Samsun, Çorum, Ordu, Sinop",
+  "date": "2026-12-14",
+  "url": "https://turkeydailynews.com/snow-schools-closed-samsun-corum-ordu-sinop-december-14/",
+  "tier": 2
+ },
+ {
+  "id": "src-reliefweb-2026-12-15-p93",
+  "problem": "prb-ph-weather-flooding-001",
+  "problem_alias": "p93",
+  "outlet": "ReliefWeb",
+  "title": "ASEAN Weekly Disaster Update Week 50 | 7 - 13 December 2026",
+  "date": "2026-12-15",
+  "url": "https://reliefweb.int/report/philippines/asean-weekly-disaster-update-week-50-7-13-december-2026",
+  "tier": 2
+ },
+ {
+  "id": "src-alupetra-2026-12-16-p94",
+  "problem": "prb-br-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p94",
+  "outlet": "Alupetra",
+  "title": "Brazil's Cooking Gas Keeps Rising as Pump Fuel Prices Fall",
+  "date": "2026-12-16",
+  "url": "https://www.alupetra.com/insights/brazil-lpg-cooking-gas-price-rise.html",
+  "tier": 2
+ },
+ {
+  "id": "src-bracknell-online-2026-12-03-p95",
+  "problem": "prb-gb-school-childcare-001",
+  "problem_alias": "p95",
+  "outlet": "Bracknell Online",
+  "title": "Bracknell Childcare: Baby Places Are the Hardest to Find",
+  "date": "2026-12-03",
+  "url": "https://www.bracknellonline.co.uk/bracknell-forest-childcare-places-report-2026/",
+  "tier": 2
+ },
+ {
+  "id": "src-particle-2026-12-18-p96",
+  "problem": "prb-jp-safety-scams-001",
+  "problem_alias": "p96",
+  "outlet": "Particle",
+  "title": "Sapporo Woman Loses ¥666 Million in Year-Long Police-Impersonation Scam",
+  "date": "2026-12-18",
+  "url": "https://particle.news/story/sapporo-woman-loses-666-million-in-year-long-police-impersonation-scam",
+  "tier": 2
+ },
+ {
+  "id": "src-tnx-africa-2026-12-18-p97",
+  "problem": "prb-ke-work-market-stalls-001",
+  "problem_alias": "p97",
+  "outlet": "TNX Africa",
+  "title": "Bumala market row deepens as traders demand disbanding of committee",
+  "date": "2026-12-18",
+  "url": "https://tnx.africa/western/article/2001564467/bumala-market-row-deepens-as-traders-demand-disbanding-of-committee",
+  "tier": 2
+ },
+ {
+  "id": "src-rotterdamstyle-com-2026-12-02-p98",
+  "problem": "prb-nl-housing-rent-listings-001",
+  "problem_alias": "p98",
+  "outlet": "RotterdamStyle.com",
+  "title": "Rotterdam rental market under pressure as affordable homes become harder to find",
+  "date": "2026-12-02",
+  "url": "https://rotterdamstyle.com/urban-development/rotterdam-rental-market-affordable-homes-rent-increases-2026",
+  "tier": 2
  }
 ]

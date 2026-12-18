@@ -789,5 +789,95 @@
   "handler": "private",
   "status": "proposed",
   "by": "Daily catalogue 2026-12-18, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p89-00",
+  "problem": "prb-eg-money-fees-and-charges-001",
+  "problem_alias": "p89",
+  "text": "A fare board per route and mode showing today's confirmed price, the announced change, and its start date, updated from official notices.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p90-00",
+  "problem": "prb-be-waste-collection-missed-001",
+  "problem_alias": "p90",
+  "text": "A street-level missed-collection notice that tells each affected block its catch-up day and whether to leave bags out.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p91-00",
+  "problem": "prb-pl-health-elderly-care-001",
+  "problem_alias": "p91",
+  "text": "A public register of care providers showing free places, prices, current waiting times and inspection results by town.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p92-00",
+  "problem": "prb-tr-school-dates-and-closures-001",
+  "problem_alias": "p92",
+  "text": "A single morning check by school name showing open, closed, or transport-only suspension, fed by official district announcements.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p93-00",
+  "problem": "prb-ph-weather-flooding-001",
+  "problem_alias": "p93",
+  "text": "A town-by-town flood board listing displaced families, evacuation sites, and which roads and bridges are passable today.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p94-00",
+  "problem": "prb-br-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p94",
+  "text": "A weekly refill price checker by state and town, built from the regulator's survey, flagging sellers well above the local average.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p95-00",
+  "problem": "prb-gb-school-childcare-001",
+  "problem_alias": "p95",
+  "text": "A live vacancy board by age group, day of week and neighbourhood, updated by nurseries and childminders themselves.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p96-00",
+  "problem": "prb-jp-safety-scams-001",
+  "problem_alias": "p96",
+  "text": "A one-tap call-back check that connects residents to the real police consultation line and walks them through pausing any payment.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p97-00",
+  "problem": "prb-ke-work-market-stalls-001",
+  "problem_alias": "p97",
+  "text": "A public stall register for the market showing each space, its allocated trader, fee paid and receipt number, open to inspection.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p98-00",
+  "problem": "prb-nl-housing-rent-listings-001",
+  "problem_alias": "p98",
+  "text": "A listing view that shows total monthly cost, income requirement and response pressure per home, so seekers target homes they can realistically get.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day"
  }
 ]

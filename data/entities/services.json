@@ -176,6 +176,28 @@
   "status": "proven"
  },
  {
+  "id": "svc-u-s-bureau-of-labor-statistics-consumer-price-index",
+  "name": "U.S. Bureau of Labor Statistics — Consumer Price Index",
+  "url": "https://www.bls.gov/cpi/home.htm",
+  "handler": "government",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Official US consumer price index, including food and fruit-and-vegetable price changes, so households can see whether rises are local or nationwide.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-ghana-statistical-service",
+  "name": "Ghana Statistical Service",
+  "url": "https://statsghana.gov.gh/",
+  "handler": "government",
+  "home_country": "GH",
+  "coverage_note": "Ghana",
+  "note": "Ghana's official statistics office, publishing monthly consumer price bulletins built from prices collected in markets across all 16 regions.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-tj-transjakarta-app",
   "name": "TJ:Transjakarta app",
   "url": "https://play.google.com/store/apps/details?id=com.transjakmobile&hl=en_IN",
@@ -319,6 +341,50 @@
   "status": "proven"
  },
  {
+  "id": "svc-transit-app",
+  "name": "Transit App",
+  "url": "https://transitapp.com/faqs-en",
+  "handler": "private",
+  "home_country": "CA",
+  "coverage_note": "Canada",
+  "note": "Shows nearby buses, trains and other urban transport with live departure countdowns and trip planning in supported cities.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-trainline",
+  "name": "Trainline",
+  "url": "https://www.thetrainline.com/train-companies/national-rail",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Lets travellers search train timetables and live times, compare fares across operators and buy digital tickets.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-ratp",
+  "name": "RATP",
+  "url": "https://www.ratp.fr/en/horaires-metro",
+  "handler": "government",
+  "home_country": "FR",
+  "coverage_note": "France",
+  "note": "Paris transport operator site giving metro timetables with real-time information on next trains for planning journeys.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-mta-app",
+  "name": "MTA app",
+  "url": "https://www.mta.info/guides/apps",
+  "handler": "government",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "New York MTA's official apps show real-time subway and bus arrivals, service status and trip planning.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-yo-waste",
   "name": "Yo-Waste",
   "url": "https://yowasteapp.com/",
@@ -374,6 +440,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-birmingham-city-council-report-a-missed-bin-collection",
+  "name": "Birmingham City Council — Report a missed bin collection",
+  "url": "https://www.birmingham.gov.uk/reportmissedbin",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Birmingham City Council service to check whether a missed round is already known and report a missed household bin collection for a rearranged pickup.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-sindh-solid-waste-management-board-sswmb",
+  "name": "Sindh Solid Waste Management Board (SSWMB)",
+  "url": "https://sswmb.gos.pk/sindh-solid-waste-management-board-our-inititives-for-waste-management/",
+  "handler": "government",
+  "home_country": "PK",
+  "coverage_note": "Pakistan",
+  "note": "Sindh provincial government board responsible for municipal solid waste collection and disposal in Karachi and other Sindh cities, publishing complaint numbers for residents.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-brihanmumbai-municipal-corporation-bmc-citizen-complaint-portal",
+  "name": "Brihanmumbai Municipal Corporation (BMC) — Citizen complaint portal",
+  "url": "https://portal.mcgm.gov.in/irj/portal/anonymous?NavigationTarget=navurl://292767acb759a47eeb3b07911ad27c98&guest_user=english",
+  "handler": "government",
+  "home_country": "IN",
+  "coverage_note": "India",
+  "note": "Mumbai municipal corporation portal where citizens lodge complaints including solid waste management and drainage, alongside ward facilitation centres and the 1916 helpline.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-manila-water-service-advisories",
   "name": "Manila Water — Service Advisories",
   "url": "https://www.manilawater.com/customers/service-advisories",
@@ -426,6 +525,17 @@
   "coverage_note": "Philippines",
   "note": "LWUA is the Philippine government corporation that promotes and oversees water supply systems and local water districts outside Metro Manila, with a finder for the nearest district; households in Indonesia and Vietnam face the same uncertainty about who guarantees their drinking water.",
   "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-water-authority-of-fiji",
+  "name": "Water Authority of Fiji",
+  "url": "https://waterauthority.com.fj/services/",
+  "handler": "government",
+  "home_country": "FJ",
+  "coverage_note": "Fiji",
+  "note": "Fiji's statutory water authority providing urban and rural water supply, water quality testing and a free water scheme for low-income households across Fiji.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -514,6 +624,28 @@
   "coverage_note": "United States",
   "note": "California utility's outage alert service: automatic text and call alerts for your address, an outage map searchable by address, and advance warnings for planned public-safety power shutoffs.",
   "checked": "2026-12-17",
+  "status": "proven"
+ },
+ {
+  "id": "svc-uk-power-networks-power-cut-checker",
+  "name": "UK Power Networks — Power cut checker",
+  "url": "https://www.ukpowernetworks.co.uk/power-cut",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Electricity network operator's live service to search, track and report power cuts in London, East Anglia and South East England, with estimated restoration times and text alerts.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-ikeja-electric-public-notices",
+  "name": "Ikeja Electric — Public notices",
+  "url": "https://www.ikejaelectric.com/public-notice-606/",
+  "handler": "private",
+  "home_country": "NG",
+  "coverage_note": "Nigeria",
+  "note": "Lagos electricity distribution company's public notice channel reporting feeder supply shortfalls and service levels for its customers in parts of Lagos and Ogun.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -635,6 +767,39 @@
   "coverage_note": "Indonesia",
   "note": "Tangerang city online population-document service for ID cards, family cards and civil certificates without first queueing at the office.",
   "checked": "2026-12-17",
+  "status": "proven"
+ },
+ {
+  "id": "svc-ditjen-dukcapil-kemendagri",
+  "name": "Ditjen Dukcapil Kemendagri",
+  "url": "https://dukcapil.kemendagri.go.id/",
+  "handler": "government",
+  "home_country": "ID",
+  "coverage_note": "Indonesia",
+  "note": "Indonesia's civil registration directorate publishes population-document services, KTP-el recording guidance and digital identity information so residents can check requirements before visiting a local office.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-dgip-e-services-portal-pakistan",
+  "name": "DGIP e-Services Portal Pakistan",
+  "url": "https://onlinemrp.dgip.gov.pk",
+  "handler": "government",
+  "home_country": "PK",
+  "coverage_note": "Pakistan",
+  "note": "Pakistan's immigration and passports directorate lets eligible citizens renew machine-readable passports online, pay by card and collect from a chosen passport office instead of queueing for the whole process.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-nbi-clearance-online-philippines",
+  "name": "NBI Clearance Online Philippines",
+  "url": "https://clearance.nbi.gov.ph",
+  "handler": "government",
+  "home_country": "PH",
+  "coverage_note": "Philippines",
+  "note": "The National Bureau of Investigation portal lets applicants register, book a branch appointment and pay the clearance fee online before the in-person photo and fingerprint visit.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -781,6 +946,61 @@
   "status": "proven"
  },
  {
+  "id": "svc-housi",
+  "name": "Housi",
+  "url": "https://housi.com",
+  "handler": "private",
+  "home_country": "BR",
+  "coverage_note": "Brazil",
+  "note": "Brazilian platform renting furnished apartments online with flexible stays, bills included and no guarantor needed.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-flatmates-com-au",
+  "name": "Flatmates.com.au",
+  "url": "https://flatmates.com.au/",
+  "handler": "private",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Australian share-accommodation site listing rooms and flatmates, with suburb-level price insights to judge a fair rent.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-realestate-com-au",
+  "name": "realestate.com.au",
+  "url": "https://www.realestate.com.au/",
+  "handler": "private",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Large Australian property portal whose rental listings show weekly rent and bond, helping renters compare real asking prices.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-zillow",
+  "name": "Zillow",
+  "url": "https://www.zillow.com/",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "US rental marketplace listing apartments with unit-level rents and fees shown up front.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-daft-ie",
+  "name": "Daft.ie",
+  "url": "https://www.daft.ie/property-for-rent/ireland",
+  "handler": "private",
+  "home_country": "IE",
+  "coverage_note": "Ireland",
+  "note": "Ireland's main property site, with rental listings showing monthly or weekly prices across the country.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-esanjeevani-national-telemedicine-service",
   "name": "eSanjeevani — National Telemedicine Service",
   "url": "https://esanjeevani.mohfw.gov.in/#/",
@@ -913,6 +1133,28 @@
   "status": "proven"
  },
  {
+  "id": "svc-healthengine",
+  "name": "Healthengine",
+  "url": "https://support.healthengine.com.au/en-au/help-centre-patient/how-to-book-an-appointment-on-the-healthengine-website",
+  "handler": "private",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Australian booking platform showing clinic practitioners, prices and available appointment times so patients can book a GP online.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-bookdoc",
+  "name": "BookDoc",
+  "url": "https://www.bookdoc.com",
+  "handler": "private",
+  "home_country": "MY",
+  "coverage_note": "Malaysia",
+  "note": "Malaysian platform to search and book healthcare professionals and consult them remotely by chat or video.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-flywire",
   "name": "Flywire",
   "url": "https://www.flywire.com/industries/education/solution/accept-pay",
@@ -1012,6 +1254,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-zeraki",
+  "name": "Zeraki",
+  "url": "https://www.zeraki.app/",
+  "handler": "private",
+  "home_country": "KE",
+  "coverage_note": "Kenya",
+  "note": "Kenyan school platform whose finance tools track fee balances, receipting and reminders, with parents able to see balances.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-remita",
+  "name": "Remita",
+  "url": "https://www.remita.net",
+  "handler": "private",
+  "home_country": "NG",
+  "coverage_note": "Nigeria",
+  "note": "Nigerian payment platform used by schools and government billers, generating a reference code for each fee payment and receipt.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-susi-student-universal-support-ireland",
+  "name": "SUSI (Student Universal Support Ireland)",
+  "url": "https://www.susi.ie/",
+  "handler": "government",
+  "home_country": "IE",
+  "coverage_note": "Ireland",
+  "note": "Ireland's national student grant authority, with online eligibility checks and applications for fee and maintenance support.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-petabencana-id",
   "name": "PetaBencana.id",
   "url": "https://petabencana.id/",
@@ -1064,6 +1339,28 @@
   "coverage_note": "Indonesia",
   "note": "InaRISK is Indonesia's national disaster agency risk portal, mapping hazard levels including flooding with exposed population and facilities; street-level flood risk information is just as hard to find in Malaysia and the Philippines.",
   "checked": "2026-12-16",
+  "status": "proven"
+ },
+ {
+  "id": "svc-sepa-floodline-live-flooding-information",
+  "name": "SEPA Floodline — Live flooding information",
+  "url": "https://floodline.sepa.org.uk/live-flood-information-map-help/",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Scottish Environment Protection Agency flood warning map and Floodline signup giving live flood alerts, warnings and safety advice across Scotland.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-fema-flood-map-service-center",
+  "name": "FEMA Flood Map Service Center",
+  "url": "https://msc.fema.gov/portal/resources/productsandtools",
+  "handler": "government",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "US Federal Emergency Management Agency's official source for flood hazard maps, letting residents check their community's flood risk by address.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -1155,6 +1452,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-netmeds",
+  "name": "Netmeds",
+  "url": "https://www.netmeds.com/",
+  "handler": "private",
+  "home_country": "IN",
+  "coverage_note": "India",
+  "note": "Indian online pharmacy selling medicines for home delivery across India, with doctor consultations as well.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-clockify",
   "name": "Clockify",
   "url": "https://clockify.me/onpay-time-tracking",
@@ -1243,6 +1551,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-toggl-track",
+  "name": "Toggl Track",
+  "url": "https://toggl.com/features",
+  "handler": "private",
+  "home_country": null,
+  "coverage_note": "Global",
+  "note": "Toggl Track records work hours by timer or manual entry and exports timesheets and reports, giving workers and freelancers a dated record of hours behind a pay claim.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-wageindicator-minimum-wages-pakistan",
+  "name": "WageIndicator minimum wages Pakistan",
+  "url": "https://wageindicator.org/work/minimum-wage/updates/2026/minimum-wage-increased-in-balochistan-pakistan-from-1-july-2026-november-23-2026/",
+  "handler": "community",
+  "home_country": "PK",
+  "coverage_note": "Pakistan",
+  "note": "The WageIndicator Foundation tracks notified minimum-wage changes by Pakistani province with effective dates, helping workers check whether pay meets the legal floor where they live.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-hellenic-labour-inspectorate-remuneration",
+  "name": "Hellenic Labour Inspectorate — Remuneration",
+  "url": "https://www.hli.gov.gr/en/labour-relations/employees/entitlements/remuneration/",
+  "handler": "government",
+  "home_country": "GR",
+  "coverage_note": "Greece",
+  "note": "Greece's labour inspectorate explains pay entitlements, overtime and holiday bonuses and how to complain to the local inspection department when wages are delayed or refused.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-fixmystreet",
   "name": "FixMyStreet",
   "url": "https://www.fixmystreet.com/faq",
@@ -1328,6 +1669,28 @@
   "coverage_note": "United States",
   "note": "City guide splitting streetlight repairs between the Bureau of Street Lighting and LADWP by pole type, with reporting routes for each.",
   "checked": "2026-12-17",
+  "status": "proven"
+ },
+ {
+  "id": "svc-city-of-wolverhampton-council-street-lighting",
+  "name": "City of Wolverhampton Council — Street Lighting",
+  "url": "https://www.wolverhampton.gov.uk/maintaining-and-managing-our-roads/street-lighting",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Council page where residents report faulty street lights and damaged columns, signs or guard rails with location details.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-vector-streetlight-faults",
+  "name": "Vector — Streetlight Faults",
+  "url": "https://vector.co.nz/help-and-support/report-a-problem/streetlight-faults",
+  "handler": "private",
+  "home_country": "NZ",
+  "coverage_note": "New Zealand",
+  "note": "Explains who maintains Auckland streetlights versus the power lines feeding them and how to report lights out, flickering or damaged.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -1438,6 +1801,50 @@
   "coverage_note": "Kenya",
   "note": "Kenya-based maker of fuel-efficient clean cookstoves, aimed at cutting household cooking fuel use and cost.",
   "checked": "2026-12-17",
+  "status": "proven"
+ },
+ {
+  "id": "svc-beximco-lpg",
+  "name": "Beximco LPG",
+  "url": "https://www.beximcolpg.com",
+  "handler": "private",
+  "home_country": "BD",
+  "coverage_note": "Bangladesh",
+  "note": "Bangladeshi household LPG distributor supplying cylinders through a dealer network with home-delivery ordering.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-navana-lpg",
+  "name": "Navana LPG",
+  "url": "https://www.navanalpg.com",
+  "handler": "private",
+  "home_country": "BD",
+  "coverage_note": "Bangladesh",
+  "note": "Bangladeshi LPG company bottling and distributing cooking-gas cylinders countrywide from its Mongla plant.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-nipco-plc",
+  "name": "NIPCO PLC",
+  "url": "https://www.nipcoplc.com/lpg-division.html",
+  "handler": "private",
+  "home_country": "NG",
+  "coverage_note": "Nigeria",
+  "note": "Nigerian LPG supplier running a terminal, storage and dozens of skid stations that feed bottlers and distributors across the country.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-techno-oil-limited",
+  "name": "Techno Oil Limited",
+  "url": "https://technooil.com/lpg/",
+  "handler": "private",
+  "home_country": "NG",
+  "coverage_note": "Nigeria",
+  "note": "Nigerian company importing, bottling and distributing LPG for household cooking, including cylinder manufacturing.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -1584,6 +1991,28 @@
   "status": "proven"
  },
  {
+  "id": "svc-thumbtack",
+  "name": "Thumbtack",
+  "url": "https://www.thumbtack.com/essential-home-services",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "US marketplace matching households with local pros for plumbing, electrical and appliance work, with typical prices shown.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-myhammer",
+  "name": "MyHammer",
+  "url": "https://www.my-hammer.de",
+  "handler": "private",
+  "home_country": "DE",
+  "coverage_note": "Germany",
+  "note": "German tradespeople portal where posting a job is free and craftspeople reply with offers you can compare by profile and reviews.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-massar-service",
   "name": "Massar Service",
   "url": "https://massarservice.men.gov.ma",
@@ -1625,6 +2054,17 @@
   "coverage_note": "Australia",
   "note": "Official New South Wales page listing term dates, holidays and development days.",
   "checked": "2026-12-17",
+  "status": "proven"
+ },
+ {
+  "id": "svc-cbse-central-board-of-secondary-education",
+  "name": "CBSE (Central Board of Secondary Education)",
+  "url": "https://www.cbse.gov.in/cbsenew/cbse.html",
+  "handler": "government",
+  "home_country": "IN",
+  "coverage_note": "India",
+  "note": "India's national school board publishing official board-exam date sheets and circulars on its website.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -1727,6 +2167,28 @@
   "status": "proven"
  },
  {
+  "id": "svc-wave-mobile-money",
+  "name": "Wave Mobile Money",
+  "url": "https://www.wave.com",
+  "handler": "private",
+  "home_country": "SN",
+  "coverage_note": "Senegal",
+  "note": "Wave offers phone-based deposits, withdrawals and bill payments through agents in Senegal and other West African markets, with free cash-in and cash-out and a flat sending fee.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-ecocash-zimbabwe",
+  "name": "EcoCash Zimbabwe",
+  "url": "https://www.ecocash.co.zw",
+  "handler": "private",
+  "home_country": "ZW",
+  "coverage_note": "Zimbabwe",
+  "note": "EcoCash lets Zimbabwean users send money, pay bills and buy airtime from a mobile wallet, with cash-out at agent and partner locations across the country.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-city-of-cape-town-service-requests-c3-blocked-stormwater-drains",
   "name": "City of Cape Town service requests (C3) — blocked stormwater drains",
   "url": "https://www.capetown.gov.za/city-connect/report/municipal-services-and-maintenance/submit-a-service-request-c3/",
@@ -1757,6 +2219,17 @@
   "coverage_note": "United States",
   "note": "US community programme where residents adopt a neighbourhood storm drain online, keep its grate clear of leaves and trash before rain, and log debris collected, reducing localised street flooding.",
   "checked": "2026-12-17",
+  "status": "proven"
+ },
+ {
+  "id": "svc-royal-borough-of-kingston-upon-thames-report-a-blocked-or-flooded-drain",
+  "name": "Royal Borough of Kingston upon Thames — Report a blocked or flooded drain",
+  "url": "https://www.kingston.gov.uk/environmental-health-and-public-issues/flooding-and-drainage/report-blocked-or-flooded-drain",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "London borough council service to report a blocked roadside drain by map pin or form; the council cleans its roadside drains regularly to prevent local flooding.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -1837,6 +2310,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-openstreetmap",
+  "name": "OpenStreetMap",
+  "url": "https://wiki.openstreetmap.org/wiki/Public_transit",
+  "handler": "community",
+  "home_country": null,
+  "coverage_note": "Global",
+  "note": "Community-mapped open map where volunteers record public transport stops, platforms and route relations that routing tools can reuse.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-mohprompt",
   "name": "MohPrompt (หมอพร้อม)",
   "url": "https://play.google.com/store/apps/details?id=com.mor.promplus&ref=apkbog.com",
@@ -1911,6 +2395,39 @@
   "coverage_note": "United Kingdom",
   "note": "Official NHS app for appointments, referrals and waiting information in England.",
   "checked": "2026-12-17",
+  "status": "proven"
+ },
+ {
+  "id": "svc-mobile-jkn-bpjs-kesehatan",
+  "name": "Mobile JKN (BPJS Kesehatan)",
+  "url": "https://bpjs-kesehatan.go.id/user-manual-mobile-jkn/video_mjkn.html",
+  "handler": "government",
+  "home_country": "ID",
+  "coverage_note": "Indonesia",
+  "note": "Official app of Indonesia's national health insurer letting members register for clinic and hospital queues online and monitor their number.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-healthhub-sg",
+  "name": "HealthHub SG",
+  "url": "https://www.healthhub.sg/download-app",
+  "handler": "government",
+  "home_country": "SG",
+  "coverage_note": "Singapore",
+  "note": "Singapore's national digital health platform for booking public healthcare appointments, pre-registering and checking queue numbers.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-drdoctor",
+  "name": "DrDoctor",
+  "url": "https://www.drdoctor.co.uk/solutions/use-case/patient-engagement",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Patient platform used by NHS trusts so patients view, confirm, move or cancel hospital appointments from a text link.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -2024,6 +2541,28 @@
   "status": "proven"
  },
  {
+  "id": "svc-national-cyber-security-centre-report-a-scam-text",
+  "name": "National Cyber Security Centre — report a scam text",
+  "url": "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-text-message",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "UK guidance on forwarding suspicious scam texts for free so providers can investigate and block malicious senders.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-esafety-commissioner-online-scams",
+  "name": "eSafety Commissioner — Online scams",
+  "url": "https://www.esafety.gov.au/key-topics/staying-safe/online-scams",
+  "handler": "government",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Australian regulator guide to common online scams, from fake prizes to romance and charity fraud, and where to get help.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-blacktown-city-council-beat-the-heat-cool-spaces",
   "name": "Blacktown City Council — Beat the heat / Cool spaces",
   "url": "https://www.blacktown.nsw.gov.au/Services/Health-and-safety/Beat-the-heat",
@@ -2087,6 +2626,28 @@
   "coverage_note": "Spain",
   "note": "Spain's state meteorological agency warning service (Meteoalerta): zone-by-zone adverse-weather warnings including extreme heat, with level, timing and probability, updated as conditions evolve.",
   "checked": "2026-12-17",
+  "status": "proven"
+ },
+ {
+  "id": "svc-city-of-phoenix-heat-response-plan-and-cooling-centers",
+  "name": "City of Phoenix — Heat Response Plan and cooling centers",
+  "url": "https://www.phoenix.gov/newsroom/heat-news/city-of-phoenix-unveils-robust-2026-heat-response-plan.html",
+  "handler": "government",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "City of Phoenix heat programme providing 24/7 and extended-hour cooling and respite centers, hydration stations and extended library hours during the heat season.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-get-ready-queensland-heatwave",
+  "name": "Get Ready Queensland — Heatwave",
+  "url": "https://www.getready.qld.gov.au/during/heatwave",
+  "handler": "government",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Queensland Government guidance on what to do during a heatwave, including staying in cool or air-conditioned public spaces and recognising heat-related illness.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -2310,6 +2871,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-zimbabwe-national-water-authority-zinwa",
+  "name": "Zimbabwe National Water Authority (ZINWA)",
+  "url": "https://zinwa.co.zw/strategic-plan-2026-2030/",
+  "handler": "government",
+  "home_country": "ZW",
+  "coverage_note": "Zimbabwe",
+  "note": "Wholly government-owned authority managing Zimbabwe's water resources and quality water supply, publishing its 2026-2030 plan and customer contact channels.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-southern-water-and-sanitation-company-swsc-zambia",
+  "name": "Southern Water and Sanitation Company (SWSC) Zambia",
+  "url": "https://swasco.com.zm/pages/about-swsc/",
+  "handler": "private",
+  "home_country": "ZM",
+  "coverage_note": "Zambia",
+  "note": "Local-authority-owned company mandated to provide water and sanitation services in Zambia's Southern Province, including Livingstone and other towns.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-hmwssb-citizen-services",
+  "name": "HMWSSB Citizen Services",
+  "url": "https://play.google.com/store/apps/details?id=com.hyderabadwater.hmwssb&hl=en",
+  "handler": "government",
+  "home_country": "IN",
+  "coverage_note": "India",
+  "note": "Official app of the Hyderabad Metropolitan Water Supply and Sewerage Board for booking a water tanker, tracking tanker and complaint status, and paying bills.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-perumda-pasar-jaya",
   "name": "Perumda Pasar Jaya",
   "url": "https://www.jakarta.go.id/perumda-pasar-jaya",
@@ -2373,6 +2967,17 @@
   "coverage_note": "United Kingdom",
   "note": "Council market page listing vacant units, outdoor stall charges and how to apply to trade.",
   "checked": "2026-12-17",
+  "status": "proven"
+ },
+ {
+  "id": "svc-queen-victoria-market-become-a-trader",
+  "name": "Queen Victoria Market — Become a Trader",
+  "url": "https://qvm.com.au/become-a-trader",
+  "handler": "private",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Melbourne's Queen Victoria Market publishes trader opportunities, stall licence and lease options and application routes for general merchandise, food and retail stalls.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -2475,6 +3080,28 @@
   "status": "proven"
  },
  {
+  "id": "svc-digilocker-india",
+  "name": "DigiLocker India",
+  "url": "https://www.digilocker.gov.in/",
+  "handler": "government",
+  "home_country": "IN",
+  "coverage_note": "India",
+  "note": "India's government document wallet stores and shares authentic issued documents such as licences and certificates digitally, reducing dependence on a single paper copy.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-gov-uk-cancel-a-lost-or-stolen-passport",
+  "name": "GOV.UK Cancel a lost or stolen passport",
+  "url": "https://www.gov.uk/report-a-lost-or-stolen-passport",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "HM Passport Office's online service cancels a lost or stolen British passport promptly so it cannot be used for travel or identity fraud, before a replacement is applied for.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-road-information-provision-system-mlit",
   "name": "Road Information Provision System — MLIT",
   "url": "https://www.road-info-prvs.mlit.go.jp/roadinfo/pcen/pcTukokisei_81_1.html",
@@ -2527,6 +3154,28 @@
   "coverage_note": "Japan",
   "note": "Nationwide road traffic information centre for Japan, covering congestion, closures and road conditions for route planning.",
   "checked": "2026-12-17",
+  "status": "proven"
+ },
+ {
+  "id": "svc-traffic-scotland",
+  "name": "Traffic Scotland",
+  "url": "https://www.traffic.gov.scot/traffic-information/incidents",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Official Scottish trunk-road service listing current incidents, closures and roadworks with lane restrictions and diversions.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-fintraffic-traffic-situation",
+  "name": "Fintraffic Traffic Situation",
+  "url": "https://www.fintraffic.fi/en/digitalservices/traffic-situation",
+  "handler": "government",
+  "home_country": "FI",
+  "coverage_note": "Finland",
+  "note": "Map service showing Finnish road disruptions, road works, driving conditions, congestion and road cameras in one view.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -2604,6 +3253,28 @@
   "coverage_note": "South Africa",
   "note": "South African funeral insurance with stated cover limits, waiting periods and claims route.",
   "checked": "2026-12-17",
+  "status": "proven"
+ },
+ {
+  "id": "svc-fnb-funeral-cover",
+  "name": "FNB Funeral Cover",
+  "url": "https://www.fnb.co.za/promotions/FuneralCoverSocialCompetition/",
+  "handler": "private",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "FNB publishes funeral-cover amounts and monthly premiums by age and family member, with cover for up to 21 dependants on one plan and stated claim payout times.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-metropolitan-funeral-plan",
+  "name": "Metropolitan Funeral Plan",
+  "url": "https://www.metropolitan.co.za/sites/default/files/media/pdf_overview/Metropolitan-Funeral-Plan-Brochure-final.pdf",
+  "handler": "private",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "Metropolitan's funeral plan brochure sets out cover levels for immediate family, parents and extended family, plus repatriation and memorial benefits, so households can compare costs in advance.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -2695,6 +3366,28 @@
   "status": "proven"
  },
  {
+  "id": "svc-papa",
+  "name": "Papa",
+  "url": "https://www.papa.com/members",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "US companion-care service matching older adults with vetted local helpers for visits, rides, errands and check-ins.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-cera",
+  "name": "Cera",
+  "url": "https://www.cerahq.com/organise-care-with-cera",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "UK home-care provider arranging elderly, live-in and complex care at home, with family updates through its app.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-motability",
   "name": "Motability",
   "url": "https://www.motability.co.uk/",
@@ -2758,6 +3451,17 @@
   "coverage_note": "Indonesia",
   "note": "Indonesian one-stop mobility aids provider for elderly and disabled people.",
   "checked": "2026-12-17",
+  "status": "proven"
+ },
+ {
+  "id": "svc-british-red-cross-wheelchair-hire",
+  "name": "British Red Cross wheelchair hire",
+  "url": "https://www.redcross.org.uk/get-help/hire-a-wheelchair",
+  "handler": "community",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Charity wheelchair hire across the UK with online booking by postcode, sizing help and home delivery.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -2827,6 +3531,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-united-utilities-discoloured-water",
+  "name": "United Utilities — Discoloured water",
+  "url": "https://www.unitedutilities.com/discolouredwater",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "North West England water company's advice page explaining straw-yellow to dark brown tap water, how to clear it by running the kitchen cold tap, and checking for local incidents.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-royal-borough-of-greenwich-street-trading-licence",
   "name": "Royal Borough of Greenwich street trading licence",
   "url": "https://www.royalgreenwich.gov.uk/business-and-licences/licences-permits/market-street-trading/street-trading/apply",
@@ -2890,6 +3605,28 @@
   "coverage_note": "Thailand",
   "note": "Bangkok weekend market with thousands of numbered stalls across named sections, run as a formal market site.",
   "checked": "2026-12-17",
+  "status": "proven"
+ },
+ {
+  "id": "svc-nea-incubation-stall-programme-singapore",
+  "name": "NEA Incubation Stall Programme Singapore",
+  "url": "https://www.nea.gov.sg/programmes-and-grants/incubation-stall-programme",
+  "handler": "government",
+  "home_country": "SG",
+  "coverage_note": "Singapore",
+  "note": "Singapore's National Environment Agency offers aspiring hawkers incubation stalls at reduced rent for a fixed term, with eligibility rules and a published application and selection process.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-oss-online-single-submission-indonesia",
+  "name": "OSS Online Single Submission Indonesia",
+  "url": "https://oss.go.id/id",
+  "handler": "government",
+  "home_country": "ID",
+  "coverage_note": "Indonesia",
+  "note": "Indonesia's OSS system issues the business identification number (NIB) and risk-based business licences online, giving small traders a single official route to legal permission.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -3003,6 +3740,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-bbc-bitesize",
+  "name": "BBC Bitesize",
+  "url": "https://www.bbc.co.uk/bitesize",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Free BBC study service with subject guides, videos and quizzes to support homework and revision.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-city-of-marion-bin-collection-days",
   "name": "City of Marion — Bin collection days",
   "url": "https://www.marion.sa.gov.au/resident-information/waste-and-recycling/bin-collection-days",
@@ -3044,6 +3792,17 @@
   "coverage_note": "Canada",
   "note": "App and web tool used with municipalities in North America: personal collection calendar, pick-up reminders, holiday schedule changes, sorting search and missed-collection reporting.",
   "checked": "2026-12-17",
+  "status": "proven"
+ },
+ {
+  "id": "svc-city-of-vancouver-collection-schedules",
+  "name": "City of Vancouver — Collection schedules",
+  "url": "https://vancouver.ca/home-property-development/garbage-and-recycling-collection-schedules.aspx",
+  "handler": "government",
+  "home_country": "CA",
+  "coverage_note": "Canada",
+  "note": "City of Vancouver address lookup for a household's garbage and green bin collection schedule, with reminders by email, phone or the VanCollect app.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -3176,6 +3935,39 @@
   "coverage_note": "Global",
   "note": "Driver navigation app using live GPS and crowdsourced hazard reports to route around congestion, accidents and road work.",
   "checked": "2026-12-17",
+  "status": "proven"
+ },
+ {
+  "id": "svc-congestion-tax-in-stockholm-transportstyrelsen",
+  "name": "Congestion tax in Stockholm (Transportstyrelsen)",
+  "url": "https://www.transportstyrelsen.se/en/road/vehicles/taxes-and-fees/road-tolls/congestion-taxes-in-stockholm-and-gothenburg/congestion-tax-in-stockholm/",
+  "handler": "government",
+  "home_country": "SE",
+  "coverage_note": "Sweden",
+  "note": "Swedish Transport Agency page explaining the time-varying charge for driving into and out of central Stockholm, meant to cut congestion and improve access.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-area-c-milan-comune-di-milano",
+  "name": "Area C Milan (Comune di Milano)",
+  "url": "https://www.comune.milano.it/en/argomenti/mobilita/area-c-calendario-dei-divieti",
+  "handler": "government",
+  "home_country": "IT",
+  "coverage_note": "Italy",
+  "note": "City of Milan page for its central limited-traffic zone, listing which vehicle classes may enter and when bans apply.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-inrix",
+  "name": "INRIX",
+  "url": "https://inrix.com/wp-content/uploads/2025/04/INRIX-Traffic-Brochure.pdf",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Provides real-time traffic speeds, travel times and roadway alerts to transport agencies and apps for congestion monitoring.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -3443,6 +4235,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-containers-for-change",
+  "name": "Containers for Change",
+  "url": "https://containersforchange.com.au/",
+  "handler": "community",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Container refund recycling scheme operating in Queensland and Western Australia, with return points where residents drop off eligible drink containers.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-safeboda",
   "name": "SafeBoda",
   "url": "https://www.safeboda.com/",
@@ -3539,6 +4342,28 @@
   "coverage_note": "Ghana",
   "note": "Ghana lead road safety agency running awareness campaigns, crash data and compliance work to cut road deaths and injuries.",
   "checked": "2026-12-17",
+  "status": "proven"
+ },
+ {
+  "id": "svc-euro-ncap",
+  "name": "Euro NCAP",
+  "url": "https://www.euroncap.com/how-are-cars-tested-for-safety/",
+  "handler": "community",
+  "home_country": "BE",
+  "coverage_note": "Belgium",
+  "note": "Independent car safety programme publishing star ratings from crash tests and driver-assistance assessments to help buyers compare models.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-think",
+  "name": "THINK!",
+  "url": "https://www.think.gov.uk/about-think/story-of-think/",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "UK government road safety campaign targeting dangerous behaviours such as speeding and drink or drug driving.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -3641,6 +4466,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-justpark",
+  "name": "JustPark",
+  "url": "https://www.justpark.com/uk/parking/london/london-fields/jacaranda-grove/",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Lets drivers find, compare and pre-book car parks and private driveways, with prices and availability shown before travelling.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-bestparking",
+  "name": "BestParking",
+  "url": "https://www.bestparking.com/chicago-il-parking/neighborhoods/old-town-triangle-chicago-il-parking/destinations/",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Maps parking garages and lots near a destination, estimates total cost for the chosen hours and allows reserving spaces.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-parkbee",
+  "name": "ParkBee",
+  "url": "https://parkbee.com/en/how-it-works",
+  "handler": "private",
+  "home_country": "NL",
+  "coverage_note": "Netherlands",
+  "note": "App and platform to find, compare and book car parks and pay for street parking by phone without paper tickets.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
   "id": "svc-tymebank-south-africa",
   "name": "TymeBank South Africa",
   "url": "https://www.tymebank.co.za/",
@@ -3715,6 +4573,28 @@
   "coverage_note": "South Africa",
   "note": "South African zero-monthly-fee entry account with stated cash-at-till charge.",
   "checked": "2026-12-17",
+  "status": "proven"
+ },
+ {
+  "id": "svc-myciti-cape-town-bus-fares",
+  "name": "MyCiTi Cape Town bus fares",
+  "url": "https://myciti.org.za",
+  "handler": "government",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "Cape Town's MyCiTi bus service publishes distance-based peak and saver fares, card costs and multi-day and monthly passes so commuters can budget travel to work.",
+  "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-gautrain-fares",
+  "name": "Gautrain fares",
+  "url": "https://gautrain.co.za",
+  "handler": "government",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "Gautrain publishes station-to-station peak and off-peak fares, feeder-bus and parking charges and weekly and monthly products for travel between Johannesburg, Pretoria and the airport.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -3825,6 +4705,17 @@
   "coverage_note": "Australia",
   "note": "Australian food-rescue charity collecting surplus food from businesses and delivering it free to charities feeding people in need.",
   "checked": "2026-12-17",
+  "status": "proven"
+ },
+ {
+  "id": "svc-edhi-foundation",
+  "name": "Edhi Foundation",
+  "url": "https://www.edhi.org/food-bank",
+  "handler": "community",
+  "home_country": "PK",
+  "coverage_note": "Pakistan",
+  "note": "Pakistani welfare foundation distributing food packs of staples like rice, flour, oil and lentils to needy families through its centres.",
+  "checked": "2026-12-18",
   "status": "proven"
  },
  {
@@ -4033,6 +4924,39 @@
   "home_country": "ES",
   "coverage_note": "Spain",
   "note": "Madrid municipal transport company site for its city bus network, service news and customer information; a single municipal source for bus times and disruptions is absent in many Portuguese and Italian cities.",
+  "checked": "2026-12-15",
+  "status": "proven"
+ },
+ {
+  "id": "svc-yoco-south-africa",
+  "name": "Yoco South Africa",
+  "url": "https://www.yoco.com/",
+  "handler": "private",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "Card machines and payments for small businesses.",
+  "checked": "2026-12-13",
+  "status": "proven"
+ },
+ {
+  "id": "svc-kampala-capital-city-authority-kcca-public-markets",
+  "name": "Kampala Capital City Authority (KCCA) public markets",
+  "url": "https://www.kcca.go.ug/",
+  "handler": "government",
+  "home_country": "UG",
+  "coverage_note": "Uganda",
+  "note": "The city authority manages public markets, advertises thousands of available stalls across named markets and allocates workspaces to vendors displaced from streets, prioritising women, youth and persons with disabilities. Supply gap: evictions elsewhere happen without published vacant stalls or a fair allocation route.",
+  "checked": "2026-12-14",
+  "status": "proven"
+ },
+ {
+  "id": "svc-funda",
+  "name": "funda",
+  "url": "https://www.funda.nl/en/zoeken/huur/",
+  "handler": "private",
+  "home_country": "NL",
+  "coverage_note": "Netherlands",
+  "note": "Dutch housing platform with a dedicated rent search showing homes for rent across the Netherlands from estate agents.",
   "checked": "2026-12-15",
   "status": "proven"
  }
