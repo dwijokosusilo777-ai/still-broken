@@ -77,6 +77,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-better-sorting-by-fost-plus",
+  "name": "Better Sorting by Fost Plus",
+  "url": "https://www.bettersorting.be/blog/sorting-for-gardeners-where-do-you-put-garden-products-and-garden-waste",
+  "handler": "community",
+  "home_country": "BE",
+  "coverage_note": "Belgium",
+  "note": "Fost Plus, which organises household packaging collection and recycling in Belgium, answers item-by-item sorting questions such as blue-bag PMD versus hazardous waste or the recycling centre. Supply gap: unclear local sorting rules leave residents guessing at the bin.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-recycle-right-wa",
+  "name": "Recycle Right WA",
+  "url": "https://recycleright.wa.gov.au/about-us/",
+  "handler": "government",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Western Australian government platform with a materials A-Z, a Which Bin tool for the state's kerbside systems and a Find My Nearest drop-off search. Supply gap: bin rules differ by council, so residents need a state-level answer per item.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-zero-waste-scotland-recycling-sorter",
+  "name": "Zero Waste Scotland Recycling Sorter",
+  "url": "https://www.zerowastescotland.org.uk/resources/recycle-week-2023",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Scotland's circular-economy public body built a tool covering every Scottish local authority, showing which items each accepts and in which colour of bin. Supply gap: moving between council areas changes the rules with no single place to check.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
   "id": "svc-pihps-nasional-bank-indonesia",
   "name": "PIHPS Nasional — Bank Indonesia",
   "url": "https://www.bi.go.id/hargapangan",
@@ -195,6 +228,28 @@
   "coverage_note": "Ghana",
   "note": "Ghana's official statistics office, publishing monthly consumer price bulletins built from prices collected in markets across all 16 regions.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-quien-es-quien-en-los-precios-qqp",
+  "name": "Quién es Quién en los Precios (QQP)",
+  "url": "https://qqp.profeco.gob.mx/",
+  "handler": "government",
+  "home_country": "MX",
+  "coverage_note": "Mexico",
+  "note": "Run by PROFECO, Mexico's consumer protection authority; staff collect and publish dated reference prices for regular household products including food and drink from major stores in participating cities each working week. Supply gap: an official store-by-store reference price list is missing where shoppers cannot tell a fair price from an inflated one.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-sp2kp",
+  "name": "SP2KP",
+  "url": "https://sp2kp.kemendag.go.id/statistik/variant",
+  "handler": "government",
+  "home_country": "ID",
+  "coverage_note": "Indonesia",
+  "note": "Indonesia's Ministry of Trade price-monitoring system for staple goods; its public statistics pages show commodity price changes by province and city/regency so shoppers and officials can see how basic food prices move. Supply gap: daily staple-price statistics by district are missing in Ghana and elsewhere where tomato and rice prices swing without a public benchmark.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -385,6 +440,28 @@
   "status": "proven"
  },
  {
+  "id": "svc-renfe-cercanias-madrid-network",
+  "name": "Renfe Cercanías (Madrid network)",
+  "url": "https://www.renfe.com/es/en/suburban/suburban-madrid",
+  "handler": "government",
+  "home_country": "ES",
+  "coverage_note": "Spain",
+  "note": "Run by Spain's state rail operator Renfe. The Cercanías pages give commuter network information and a link to check hub train timetables in real time, alongside the Cercanías app. Supply gap: covers Renfe commuter rail, not every bus or metro operator, and equivalent real-time commuter checks are uneven in Indonesia, Germany and Sri Lanka.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-entur-journey-planner",
+  "name": "Entur Journey Planner",
+  "url": "https://developer.entur.no/docs/open-services/journey-planner",
+  "handler": "government",
+  "home_country": "NO",
+  "coverage_note": "Norway",
+  "note": "Run by state-owned Entur as Norway's national public transport data platform. Its journey planner provides departure boards for individual stops and point-to-point planning for all public transport in Norway, including real-time information across modes and operators, and powers most Norwegian travel apps. Supply gap: a national all-operator planner like this is missing or partial in Indonesia, Germany, Sri Lanka and Spain.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
   "id": "svc-yo-waste",
   "name": "Yo-Waste",
   "url": "https://yowasteapp.com/",
@@ -470,6 +547,39 @@
   "coverage_note": "India",
   "note": "Mumbai municipal corporation portal where citizens lodge complaints including solid waste management and drainage, alongside ward facilitation centres and the 1916 helpline.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-bruxelles-proprete-bag-collection-calendar",
+  "name": "Bruxelles-Propreté bag collection calendar",
+  "url": "https://www.arp-gan.be/en/put-out-your-bags",
+  "handler": "government",
+  "home_country": "BE",
+  "coverage_note": "Belgium",
+  "note": "Brussels regional agency Bruxelles-Propreté publishes put-out days and times, evening-collection arrangements and a free contact line for household bag collections in the Brussels-Capital Region. Supply gap: when a round is missed, residents need one official calendar and contact instead of rumours.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-bristol-city-council-missed-bin-collection",
+  "name": "Bristol City Council missed bin collection",
+  "url": "https://www.bristol.gov.uk/residents/bins-and-recycling/missed-bin-or-recycling-collection",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Bristol City Council lets residents report a missed rubbish or recycling collection in a set time window and promises collection within two working days. Supply gap: in board countries a missed round often has no report channel or return date.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-nyc311-missed-collection-reporting",
+  "name": "NYC311 missed collection reporting",
+  "url": "https://portal.311.nyc.gov/article?kanumber=KA-01788",
+  "handler": "government",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "New York City's 311 service accepts missed trash, recycling and compost reports from the morning after collection day, and the sanitation department collects within five days of a valid report. Supply gap: a tracked report with a return window is missing where collections are simply skipped.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -649,6 +759,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-electricity-company-of-ghana-planned-outage-notices",
+  "name": "Electricity Company of Ghana planned outage notices",
+  "url": "https://ecg.com.gh/blog/2026/10/19/ecg-engages-customers-as-barekese-project-promises-improved-power-supply/",
+  "handler": "government",
+  "home_country": "GH",
+  "coverage_note": "Ghana",
+  "note": "State distributor ECG engages affected communities ahead of planned outages for network upgrades in Ghana, naming districts, days and reasons so households can prepare. Supply gap: planned cuts announced only after the lights go out leave families unprepared.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
   "id": "svc-m-paspor-ditjen-imigrasi",
   "name": "M-Paspor (Ditjen Imigrasi)",
   "url": "https://kediri.imigrasi.go.id/m-paspor/",
@@ -800,6 +921,28 @@
   "coverage_note": "Philippines",
   "note": "The National Bureau of Investigation portal lets applicants register, book a branch appointment and pay the clearance fee online before the in-person photo and fingerprint visit.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-identitas-kependudukan-digital-ikd",
+  "name": "Identitas Kependudukan Digital (IKD)",
+  "url": "https://dukcapil.kemendagri.go.id/ikdnasional/read/17-7-juta-warga-sudah-aktivasi-ikd-kamu-kapan",
+  "handler": "government",
+  "home_country": "ID",
+  "coverage_note": "Indonesia",
+  "note": "Indonesia's Ditjen Dukcapil offers IKD, a phone-based digital identity activated with an officer, holding KTP-el and family documents and used to verify population documents. Supply gap: activation still needs an in-person Dukcapil visit and not every counter accepts the digital card yet.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-national-population-commission-vitalreg",
+  "name": "National Population Commission VitalReg",
+  "url": "https://nationalpopulation.gov.ng/news/npc-barnksforte-unicef-partner-to-improve-vitalreg-system-in-nigeria",
+  "handler": "government",
+  "home_country": "NG",
+  "coverage_note": "Nigeria",
+  "note": "Nigeria's National Population Commission runs VitalReg digital self-services for birth registration, birth attestation, death registration and certificate verification. Supply gap: a birth record is only one document in a passport chain, and applicants still face separate passport queues and touts.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -1001,6 +1144,50 @@
   "status": "proven"
  },
  {
+  "id": "svc-pararius",
+  "name": "Pararius",
+  "url": "https://www.pararius.com/",
+  "handler": "private",
+  "home_country": "NL",
+  "coverage_note": "Netherlands",
+  "note": "Private Dutch rental platform listing homes from estate agents and professional landlords across the Netherlands, with monthly rent, size and rental conditions shown per listing. Supply gap: renters in Brazil and Australia often face listings without a clear real price or conditions up front.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-rent-com-au",
+  "name": "Rent.com.au",
+  "url": "https://www.rent.com.au/",
+  "handler": "private",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Private Australian portal dedicated only to rental homes, with searchable listings and weekly prices across all states, plus renter profiles and enquiries to agents. Supply gap: a rent-only portal with transparent weekly prices is missing where renters must dig through sale listings to compare real rents.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-propertyguru-malaysia",
+  "name": "PropertyGuru Malaysia",
+  "url": "https://www.propertyguru.com.my/",
+  "handler": "private",
+  "home_country": "MY",
+  "coverage_note": "Malaysia",
+  "note": "Private Malaysian property marketplace run by PropertyGuru Group, with homes for rent listed by agents showing monthly rent, location and listing date. Supply gap: in Brazil, Australia and the Netherlands renters still struggle to see the true asking price and how fresh a listing is.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-immoscout24",
+  "name": "ImmoScout24",
+  "url": "https://www.immobilienscout24.de/en/seeker/transparency-and-fairness-in-the-housing-market.html",
+  "handler": "private",
+  "home_country": "DE",
+  "coverage_note": "Germany",
+  "note": "Private German property marketplace operated by Immobilien Scout GmbH, where home seekers search rental listings nationwide, join waitlists for addresses and list their current rental to swap. Supply gap: waitlist and tenant-swap tools are missing where every affordable rental is flooded with replies and seekers cannot signal interest early.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
   "id": "svc-esanjeevani-national-telemedicine-service",
   "name": "eSanjeevani — National Telemedicine Service",
   "url": "https://esanjeevani.mohfw.gov.in/#/",
@@ -1155,6 +1342,28 @@
   "status": "proven"
  },
  {
+  "id": "svc-doctoroncall",
+  "name": "DoctorOnCall",
+  "url": "https://www.doctoroncall.com.my/faq-category/online-consultation/",
+  "handler": "private",
+  "home_country": "MY",
+  "coverage_note": "Malaysia",
+  "note": "Private Malaysian telehealth service offering booked online consultations daily in daytime hours, plus specialist appointment booking and pharmacy delivery for Malaysian addresses. Supply gap: doctor availability varies, general teleconsultations do not issue medical certificates, and in-person care is still needed for physical examination.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-hotdoc",
+  "name": "HotDoc",
+  "url": "https://www.hotdoc.com.au/",
+  "handler": "private",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Private Australian booking platform listing participating clinics and practitioners with appointment types, opening hours and available times patients can book online or in the app. Supply gap: only participating practices appear, some bookings need clinic approval, and a listed slot does not guarantee the doctor is running on time.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
   "id": "svc-flywire",
   "name": "Flywire",
   "url": "https://www.flywire.com/industries/education/solution/accept-pay",
@@ -1287,6 +1496,28 @@
   "status": "proven"
  },
  {
+  "id": "svc-grayquest",
+  "name": "GrayQuest",
+  "url": "https://www.grayquest.com/parents",
+  "handler": "private",
+  "home_country": "IN",
+  "coverage_note": "India",
+  "note": "Private Indian education-payments platform used by partner schools and colleges so parents can see fee dues, pay by several digital methods, set auto-debit, or split annual fees into monthly instalments. Supply gap: only partner institutions are covered, instalment plans need eligibility checks, and it does not reduce the fee itself.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-karri",
+  "name": "Karri",
+  "url": "https://www.karri.co.za",
+  "handler": "private",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "Private South African school-payments platform where schools send payment requests and parents pay fees and school collections in the app with reminders instead of sending cash with the child. Supply gap: the school must use Karri, and clear payment requests do not make an unaffordable fee affordable.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
   "id": "svc-petabencana-id",
   "name": "PetaBencana.id",
   "url": "https://petabencana.id/",
@@ -1361,6 +1592,28 @@
   "coverage_note": "United States",
   "note": "US Federal Emergency Management Agency's official source for flood hazard maps, letting residents check their community's flood risk by address.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-check-for-flooding-in-england",
+  "name": "Check for flooding in England",
+  "url": "https://check-for-flooding.service.gov.uk/",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "The Environment Agency and Met Office service shows current flood alerts and warnings, a five-day flood forecast and river and sea levels for England, updated through the day. Supply gap: flood-prone streets need one live official map instead of scattered social posts.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-pagasa-flood-forecasting-and-warnings",
+  "name": "PAGASA flood forecasting and warnings",
+  "url": "https://bagong.pagasa.dost.gov.ph/learning-tools/floods",
+  "handler": "government",
+  "home_country": "PH",
+  "coverage_note": "Philippines",
+  "note": "Philippine state weather agency PAGASA monitors river basins and issues flood outlooks, advisories and warnings through disaster offices and media, alongside rainfall and thunderstorm warnings. Supply gap: basin-level warning with lead time is missing where floods arrive unannounced.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -1584,6 +1837,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-better-factories-cambodia",
+  "name": "Better Factories Cambodia",
+  "url": "https://betterwork.org/cambodia/",
+  "handler": "community",
+  "home_country": "KH",
+  "coverage_note": "Cambodia",
+  "note": "Better Factories Cambodia, the ILO-IFC Better Work programme in Cambodia, assesses garment, footwear and travel-goods factories and works on wages, including a shift to digital wage payments. Supply gap: factory assessments do not give every worker an individual pay-packet check they can run themselves.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-gov-gr-minimum-wage-and-daily-wage",
+  "name": "Gov.gr minimum wage and daily wage",
+  "url": "https://www.gov.gr/en/sdg/work-and-retirement/terms-and-conditions-of-employment/general/minimum-wage-and-minimum-daily-wage",
+  "handler": "government",
+  "home_country": "GR",
+  "coverage_note": "Greece",
+  "note": "Greece's gov.gr portal states the statutory minimum wage and minimum daily wage for full-time private-law employment across Greece and the rule against paying below them. Supply gap: a legal floor does not by itself raise a frozen wage above the minimum or match price rises.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-directorate-general-of-labour-sindh",
+  "name": "Directorate General of Labour Sindh",
+  "url": "https://dglabour.gos.pk/",
+  "handler": "government",
+  "home_country": "PK",
+  "coverage_note": "Pakistan",
+  "note": "Sindh's Directorate General of Labour is the provincial labour authority for worker welfare, inspections and dispute support, publishing labour policies and updates for Sindh, Pakistan. Supply gap: provincial coverage leaves workers elsewhere in Pakistan, and informal workers everywhere, without clear proof of hours when pay is late.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
   "id": "svc-fixmystreet",
   "name": "FixMyStreet",
   "url": "https://www.fixmystreet.com/faq",
@@ -1691,6 +1977,28 @@
   "coverage_note": "New Zealand",
   "note": "Explains who maintains Auckland streetlights versus the power lines feeding them and how to report lights out, flickering or damaged.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-seattle-city-light-streetlight-maintenance",
+  "name": "Seattle City Light streetlight maintenance",
+  "url": "https://seattle.gov/city-light/in-the-community/safety-and-reliability/streetlight-maintenance",
+  "handler": "government",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Run by Seattle City Light, the city's public electric utility. Residents report a streetlight that is out, blinking or on all day with the pole number and nearest address, online, by phone or via the Find It, Fix It app, and can check a repair tracker. Supply gap: Seattle only and split across departments by light type; residents in Mexico, Thailand and Kenya still struggle to find which office owns a dark light.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-western-power-streetlight-faults",
+  "name": "Western Power streetlight faults",
+  "url": "https://www.westernpower.com.au/resources-education/faqs/streetlights/",
+  "handler": "government",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Run by Western Power, the Western Australian government-owned electricity network. Its streetlight reporting tool and map cover lights it owns or manages for councils, with stated repair targets of five working days in metropolitan and major regional areas and nine in rural areas. Supply gap: Western Australia only, and freeway or council lights sit elsewhere; dark streets in Mexico, Thailand and Kenya lack a public map plus repair-time promise.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -1845,6 +2153,50 @@
   "coverage_note": "Nigeria",
   "note": "Nigerian company importing, bottling and distributing LPG for household cooking, including cylinder manufacturing.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-ultragaz",
+  "name": "Ultragaz",
+  "url": "https://www.ultragaz.com.br/",
+  "handler": "private",
+  "home_country": "BR",
+  "coverage_note": "Brazil",
+  "note": "Major private Brazilian LPG distributor supplying authorised resellers nationwide, with an online reseller locator and ordering by app, website, WhatsApp and phone. Supply gap: an authorised-reseller network with easy ordering is missing where households in Bangladesh, Nigeria and Sri Lanka cannot compare refill prices or availability nearby.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-indane",
+  "name": "Indane",
+  "url": "https://www.iocl.com/indane-cooking-gas-overview",
+  "handler": "government",
+  "home_country": "IN",
+  "coverage_note": "India",
+  "note": "State-owned IndianOil's domestic LPG brand across India, mainly 5 kg and 14.2 kg cylinders, with refill booking by SMS, missed call and WhatsApp, online payment and distributor information. Supply gap: simple phone-based refill booking with published prices is missing where households queue at dealers unsure of cost or stock.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-jamuna-gas",
+  "name": "Jamuna Gas",
+  "url": "https://jamunagas.com/products/",
+  "handler": "private",
+  "home_country": "BD",
+  "coverage_note": "Bangladesh",
+  "note": "Private Bangladeshi LPG supplier (Jamuna Spacetech Joint Venture) selling household cylinders of 5.5 kg, 12 kg and 12 kg composite for domestic cooking, with claimed nationwide coverage. Supply gap: clear household cylinder options from a nationwide supplier are still hard to compare on price in Nigeria, Sri Lanka and Brazil.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-petron-gasul",
+  "name": "Petron Gasul",
+  "url": "https://www.petron.com/faq_support/products-and-services/",
+  "handler": "private",
+  "home_country": "PH",
+  "coverage_note": "Philippines",
+  "note": "Private Philippine fuel company Petron sells Gasul and Fiesta Gas LPG to households through authorised stores nationwide, with a delivery hotline, SMS ordering and published LPG price advisories. Supply gap: published price advisories plus hotline ordering are missing where refill prices vary shop to shop with no reference.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -2013,6 +2365,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-gas-safe-register",
+  "name": "Gas Safe Register",
+  "url": "https://www.gassaferegister.co.uk/gas-safety/how-to-find-an-engineer-or-check-the-register",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "The official registration body for gas businesses and engineers in the United Kingdom, Isle of Man, Jersey and Guernsey; anyone can search by postcode or check an engineer by ID card number, name or phone before letting them work on gas appliances. Supply gap: a free official register to verify a tradesperson's licence is missing in most countries, including Vietnam.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
   "id": "svc-massar-service",
   "name": "Massar Service",
   "url": "https://massarservice.men.gov.ma",
@@ -2065,6 +2428,28 @@
   "coverage_note": "India",
   "note": "India's national school board publishing official board-exam date sheets and circulars on its website.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-ministere-de-leducation-nationale-calendrier-scolaire",
+  "name": "Ministère de l'Éducation nationale — Calendrier scolaire",
+  "url": "https://data.education.gouv.fr/explore/assets/fr-en-calendrier-scolaire",
+  "handler": "government",
+  "home_country": "FR",
+  "coverage_note": "France",
+  "note": "French education ministry official school calendar dataset giving term and holiday dates by academy and holiday zone, with downloadable calendar files for families. Supply gap: parents must know their zone, and one-off closures for weather or strikes still come from the school or academy.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-kultusministerkonferenz-kmk-ferienkalender",
+  "name": "Kultusministerkonferenz (KMK) — Ferienkalender",
+  "url": "https://www.kmk.org/service/ferien.html",
+  "handler": "government",
+  "home_country": "DE",
+  "coverage_note": "Germany",
+  "note": "German education ministers' conference publishes the agreed school-holiday overview for all sixteen states, with calendar downloads, while each state sets most of its own dates. Supply gap: families must check their state and their school's movable days, and sudden closures are announced locally.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -2186,6 +2571,39 @@
   "coverage_note": "Zimbabwe",
   "note": "EcoCash lets Zimbabwean users send money, pay bills and buy airtime from a mobile wallet, with cash-out at agent and partner locations across the country.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-hustler-fund-kenya",
+  "name": "Hustler Fund Kenya",
+  "url": "https://www.hustlerfund.go.ke/personal-loan",
+  "handler": "government",
+  "home_country": "KE",
+  "coverage_note": "Kenya",
+  "note": "Kenya's government Hustler Fund gives small personal loans by USSD or mobile-money mini-app, paid into M-Pesa, Airtel Money or T-Kash wallets, with part of each loan put into savings. Supply gap: money landing in a wallet still cannot be cashed out when the local agent has no float.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-jazzcash-pakistan",
+  "name": "JazzCash Pakistan",
+  "url": "https://www.jazzcash.com.pk/about-us",
+  "handler": "private",
+  "home_country": "PK",
+  "coverage_note": "Pakistan",
+  "note": "JazzCash, run with Mobilink Microfinance Bank, is a Pakistan-wide mobile wallet for sending money, paying bills, QR payments and cards without a bank branch. Supply gap: wallet access does not guarantee agent cash-out liquidity in Kenya's mobile-money market.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-gcash-philippines",
+  "name": "GCash Philippines",
+  "url": "https://gcash.com/about-us",
+  "handler": "private",
+  "home_country": "PH",
+  "coverage_note": "Philippines",
+  "note": "GCash, operated by G-Xchange under Mynt and regulated by the Bangko Sentral ng Pilipinas, lets users across the Philippines send and receive money, pay bills and pay merchants from a phone wallet. Supply gap: a large wallet network still depends on cash-in and cash-out points holding enough cash.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -2321,6 +2739,28 @@
   "status": "proven"
  },
  {
+  "id": "svc-sakay-ph",
+  "name": "Sakay.ph",
+  "url": "https://blog.sakay.ph/the-complete-p2p-bus-routes-and-schedule-updated-2023/",
+  "handler": "private",
+  "home_country": "PH",
+  "coverage_note": "Philippines",
+  "note": "Run by Philippine software company By Implication. Sakay.ph gives step-by-step Metro Manila commute directions across jeepneys, buses, UV Express, trains and the Pasig River Ferry, comparing routes by time and cost; its app was updated in December 2026. Supply gap: Metro Manila only and route data depends on crowdsourced updates; informal-stop cities such as those in Peru have no equivalent legible route layer.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-auckland-transport-journey-planner",
+  "name": "Auckland Transport Journey Planner",
+  "url": "https://at.govt.nz/bus-train-ferry",
+  "handler": "government",
+  "home_country": "NZ",
+  "coverage_note": "New Zealand",
+  "note": "Run by Auckland Transport, the city's public transport authority. Its Journey Planner and AT Mobile app plan bus, train and ferry trips across Auckland with timetables, fares and step-by-step options. Supply gap: one New Zealand city with formal stops; places in Peru where stops have no sign or route information need the same legibility built from scratch.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
   "id": "svc-mohprompt",
   "name": "MohPrompt (หมอพร้อม)",
   "url": "https://play.google.com/store/apps/details?id=com.mor.promplus&ref=apkbog.com",
@@ -2428,6 +2868,17 @@
   "coverage_note": "United Kingdom",
   "note": "Patient platform used by NHS trusts so patients view, confirm, move or cancel hospital appointments from a text link.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-solv",
+  "name": "Solv",
+  "url": "https://www.solvhealth.com/telemedicine",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Private United States platform for comparing urgent-care and virtual-visit providers, checking same-day availability and booking a time before travelling, which cuts waiting-room time for non-emergency care. Supply gap: it covers partner urgent-care clinics rather than hospital emergency departments, and availability and prices vary by place and insurance.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -2563,6 +3014,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-national-scam-response-centre-nsrc-997",
+  "name": "National Scam Response Centre (NSRC) 997",
+  "url": "https://www.bnm.gov.my/contact-us/enquiries-or-complaints/enquiries-or-requests/frequently-asked-questions/",
+  "handler": "government",
+  "home_country": "MY",
+  "coverage_note": "Malaysia",
+  "note": "Run by Malaysia's government agencies with Bank Negara Malaysia, police, the communications regulator, banks and telcos. Victims call 997 or their bank immediately so the centre can coordinate tracing, freezing and recovery of scammed funds, then lodge a police report. Supply gap: Malaysia only and speed-critical; victims in the United Kingdom, Canada and Japan still face slower, fragmented routes to freeze money.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-indonesia-anti-scam-centre-iasc",
+  "name": "Indonesia Anti-Scam Centre (IASC)",
+  "url": "https://iasc.ojk.go.id/",
+  "handler": "government",
+  "home_country": "ID",
+  "coverage_note": "Indonesia",
+  "note": "Led by Indonesia's Financial Services Authority (OJK) through Satgas PASTI, with banks, payment providers and e-commerce firms. Victims report online with transfer evidence; the centre routes the report to the institutions involved to delay or block the scammer's account and try to return remaining funds, alongside a police report. Supply gap: Indonesia only and paperwork-heavy in a panic; Malaysia, the United Kingdom, Canada and Japan need the same one-door freeze route.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-sos47-special-fraud-prevention-national-police-agency",
+  "name": "SOS47 special-fraud prevention (National Police Agency)",
+  "url": "https://www.npa.go.jp/bureau/safetylife/sos47/eventreport/250514/index.html",
+  "handler": "government",
+  "home_country": "JP",
+  "coverage_note": "Japan",
+  "note": "Run by Japan's National Police Agency with all 47 prefectural police forces. SOS47 campaigns explain current special-fraud tactics, including fake-police callers who move victims to video calls and show fake badges or warrants, and stress that real police never do this. Supply gap: awareness in Japanese and prevention-focused rather than a fund-freezing desk; fake-bank and fake-police calls in the United Kingdom, Canada and Malaysia need the same tactic-by-tactic warnings.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
   "id": "svc-blacktown-city-council-beat-the-heat-cool-spaces",
   "name": "Blacktown City Council — Beat the heat / Cool spaces",
   "url": "https://www.blacktown.nsw.gov.au/Services/Health-and-safety/Beat-the-heat",
@@ -2648,6 +3132,17 @@
   "coverage_note": "Australia",
   "note": "Queensland Government guidance on what to do during a heatwave, including staying in cool or air-conditioned public spaces and recognising heat-related illness.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-vicemergency-warnings",
+  "name": "VicEmergency warnings",
+  "url": "https://emergency.vic.gov.au/about-this-site",
+  "handler": "government",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Victorian government VicEmergency is the central site and app for emergency warnings in Victoria, including Heat Health Alerts by district, with a hotline and watch zones. Supply gap: heat risk by district, pushed to residents, is missing where warnings stay generic.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -2805,6 +3300,28 @@
   "status": "proven"
  },
  {
+  "id": "svc-startingblocks-gov-au-acecqa",
+  "name": "StartingBlocks.gov.au (ACECQA)",
+  "url": "https://www.startingblocks.gov.au/about",
+  "handler": "government",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Australian government website run by ACECQA helping families find approved children's education and care services and compare quality ratings, fees, vacancies and inclusions. Supply gap: vacancy and fee details depend on services updating them, and a listing does not reserve a place.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-koru-kids",
+  "name": "Koru Kids",
+  "url": "https://www.korukids.co.uk/find-childcare/babysitting",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Private United Kingdom childcare platform matching families with vetted part-time nannies and regular babysitters for care in the child's own home, and handling contracts, payroll and checks. Supply gap: it is paid hourly care rather than a nursery place, and nanny supply is strongest in larger cities.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
   "id": "svc-delhi-jal-board-schedule-of-water-tankers",
   "name": "Delhi Jal Board — Schedule of water tankers",
   "url": "https://delhijalboard.delhi.gov.in/jalboard/schedule-water-tankers",
@@ -2904,6 +3421,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-ethekwini-municipality-water-supply-updates",
+  "name": "eThekwini Municipality water supply updates",
+  "url": "https://www.durban.gov.za/press-statement/update-watermain-relocation-works-and-progressive-restoration-of-power-supply",
+  "handler": "government",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "Durban's eThekwini Municipality issues reservoir-by-reservoir restoration updates, lists affected suburbs, deploys water tankers and gives fault-reporting channels. Supply gap: neighbourhoods under cuts need named areas, tanker relief and a restoration sequence.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
   "id": "svc-perumda-pasar-jaya",
   "name": "Perumda Pasar Jaya",
   "url": "https://www.jakarta.go.id/perumda-pasar-jaya",
@@ -2978,6 +3506,39 @@
   "coverage_note": "Australia",
   "note": "Melbourne's Queen Victoria Market publishes trader opportunities, stall licence and lease options and application routes for general merchandise, food and retail stalls.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-perumda-pasar-pakuan-jaya-bogor",
+  "name": "Perumda Pasar Pakuan Jaya Bogor",
+  "url": "https://www.pasarpakuanjaya.co.id/post/read/91866555149099480473/siaran.pers.(hak.sewa.pakai.kios.di.pasar.bogor)",
+  "handler": "government",
+  "home_country": "ID",
+  "coverage_note": "Indonesia",
+  "note": "Perumda Pasar Pakuan Jaya is Bogor city's regional market company; its official notices explain kiosk use-rights and charges at Pasar Bogor for traders. Supply gap: fee rules differ market by market across Indonesia, so traders still struggle to compare who charges what.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-nairobi-city-county-markets",
+  "name": "Nairobi City County markets",
+  "url": "https://nairobi.go.ke/disputes-on-allocation-of-stalls-at-the-newly-constructed-new-wakulima-market",
+  "handler": "government",
+  "home_country": "KE",
+  "coverage_note": "Kenya",
+  "note": "Nairobi City County runs county markets including Wakulima; its official update describes resolving stall-allocation disputes and enumerating traders before the new Wakulima Market opening. Supply gap: allocation disputes show traders still need a public, checkable record of who holds which stall.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-borough-market-become-a-trader",
+  "name": "Borough Market — become a trader",
+  "url": "https://boroughmarket.org.uk/become-a-trader/",
+  "handler": "community",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Borough Market in London, run by a charitable trust, invites food and drink businesses to register interest in trading, reviews fit against its food policy and invites formal applications when openings arise. Supply gap: a transparent waiting process does not protect stallholders in the gap countries from sudden fee rises.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -3102,6 +3663,17 @@
   "status": "proven"
  },
  {
+  "id": "svc-mysss-card-philippines",
+  "name": "MySSS Card Philippines",
+  "url": "https://www.sss.gov.ph/mysss-card/",
+  "handler": "government",
+  "home_country": "PH",
+  "coverage_note": "Philippines",
+  "note": "The Philippines Social Security System issues the MySSS Card as its official ID linked to a partner-bank account; members apply through the My.SSS portal under Services, and the bank produces the card. Supply gap: it replaces only the SSS card, so a lost wallet still means separate steps for other IDs.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
   "id": "svc-road-information-provision-system-mlit",
   "name": "Road Information Provision System — MLIT",
   "url": "https://www.road-info-prvs.mlit.go.jp/roadinfo/pcen/pcTukokisei_81_1.html",
@@ -3176,6 +3748,28 @@
   "coverage_note": "Finland",
   "note": "Map service showing Finnish road disruptions, road works, driving conditions, congestion and road cameras in one view.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-ontario-511",
+  "name": "Ontario 511",
+  "url": "https://511on.ca:443/about/faq",
+  "handler": "government",
+  "home_country": "CA",
+  "coverage_note": "Canada",
+  "note": "Run by Ontario's Ministry of Transportation. Ontario 511 gives free highway information on construction and roadwork, closures, collisions, road and weather conditions and cameras, via website, app and phone, with roadwork reported by ministry staff. Supply gap: provincial highways only, not city streets; drivers in Japan still need one equally clear check for roadworks on a weekly route.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-qldtraffic",
+  "name": "QLDTraffic",
+  "url": "https://qldtraffic.qld.gov.au/",
+  "handler": "government",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Run by Queensland's Department of Transport and Main Roads. QLDTraffic publishes real-time traffic reports and road-condition listings, including planned-roadworks closures with location, status and last-update time, plus an app and phone line. Supply gap: Queensland state network focus; a single dated, street-level roadworks check remains a gap for routine routes in Japan.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -3275,6 +3869,28 @@
   "coverage_note": "South Africa",
   "note": "Metropolitan's funeral plan brochure sets out cover levels for immediate family, parents and extended family, plus repatriation and memorial benefits, so households can compare costs in advance.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-assupol-funeral-cover",
+  "name": "Assupol funeral cover",
+  "url": "https://assupol.co.za/funeral-cover/absolute-advantage",
+  "handler": "private",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "Assupol sells funeral plans in South Africa with published cover amounts, family options, waiting periods and optional benefits, with quotes available by phone. Supply gap: premiums and waiting periods still leave families who never joined a plan facing full funeral costs at short notice.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-1life-funeral-cover",
+  "name": "1Life funeral cover",
+  "url": "https://www.1life.co.za/call-me-back/funeral-g",
+  "handler": "private",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "1Life Insurance offers South African funeral cover for up to 16 family members, with stated maximum cover per member, included benefits and valid claims paid within 48 business hours. Supply gap: cover must be bought before a death and premiums vary by risk, so uninsured families still scramble for cash.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -3388,6 +4004,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-honor",
+  "name": "Honor",
+  "url": "https://www.joinhonor.com/cancer-home-care",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Private home-care network in the United States matching older adults with screened care professionals for check-ins, personal care, meals, transport and companionship, with family updates through its platform. Supply gap: care is paid and coverage depends on local partner agencies, so rural families may still wait for a suitable carer.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-lottie",
+  "name": "Lottie",
+  "url": "https://lottie.org/home-care/",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Private United Kingdom care-finding service that shortlists vetted home-care agencies and private carers by need, place and budget, with free expert help for families. Supply gap: it is a finder, not the carer, and actual start dates and prices still depend on local provider capacity.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-mable",
+  "name": "Mable",
+  "url": "https://mable.com.au/aged-care/",
+  "handler": "private",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Private Australian marketplace where older people search verified independent aged-care support workers by language, skills, reviews and indicative rate, then agree shifts and pay through the platform. Supply gap: families still do the choosing and scheduling, and worker supply is thinner outside cities.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
   "id": "svc-motability",
   "name": "Motability",
   "url": "https://www.motability.co.uk/",
@@ -3465,6 +4114,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-remap",
+  "name": "REMAP",
+  "url": "https://remap.org.uk/",
+  "handler": "community",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Community charity with volunteer branches across England, Wales and Scotland that design, make or adapt equipment free of charge when a disabled person's mobility or daily-living need has no suitable shop-bought answer. Supply gap: it does not supply standard wheelchairs or repairs, and help depends on a local branch taking the referral.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-living-made-easy-disabled-living-foundation",
+  "name": "Living Made Easy (Disabled Living Foundation)",
+  "url": "https://www.livingmadeeasy.org.uk",
+  "handler": "community",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Community charity advice site for the United Kingdom comparing daily-living and mobility equipment, including wheelchairs and walking aids, with supplier details and occupational-therapist guidance. Supply gap: it does not sell or lend equipment itself, so the family still has to find, fund and fit the right size locally.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-momentum-wheels-for-humanity",
+  "name": "Momentum Wheels for Humanity",
+  "url": "https://momentum4humanity.org/at-supply-provision/",
+  "handler": "community",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Community nonprofit headquartered in Southern California supplying wheelchairs and other assistive products to governments, distributors, aid organisations and service providers, including in emergencies. Supply gap: individuals generally reach it through partner organisations rather than ordering a fitted chair directly, and local fitting and repair remain the bottleneck.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
   "id": "svc-drinking-water-inspectorate-discoloured-water",
   "name": "Drinking Water Inspectorate — Discoloured water",
   "url": "https://www.dwi.gov.uk/consumers/learn-more-about-your-water/discoloured-water/",
@@ -3539,6 +4221,28 @@
   "coverage_note": "United Kingdom",
   "note": "North West England water company's advice page explaining straw-yellow to dark brown tap water, how to clear it by running the kitchen cold tap, and checking for local incidents.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-yorkshire-water-dark-brown-or-black-water",
+  "name": "Yorkshire Water — dark brown or black water",
+  "url": "https://www.yorkshirewater.com/your-water/my-water-looks-different/my-water-is-dark-brown-or-black/",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Private water company Yorkshire Water explains why mains deposits discolour water in its Yorkshire supply area and gives step-by-step clearing advice plus a works checker. Supply gap: residents need a trusted first answer before drinking discoloured water.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-wessex-water-current-incidents",
+  "name": "Wessex Water current incidents",
+  "url": "https://incidents.wessexwater.co.uk/",
+  "handler": "private",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Private water company Wessex Water publishes current supply incidents for its south-west England area, with advice on low pressure and discoloured water and a flushing allowance. Supply gap: without live incident pages, households cannot tell a known repair from a new fault.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -3627,6 +4331,28 @@
   "coverage_note": "Indonesia",
   "note": "Indonesia's OSS system issues the business identification number (NIB) and risk-based business licences online, giving small traders a single official route to legal permission.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-nea-singapore-becoming-a-hawker",
+  "name": "NEA Singapore — becoming a hawker",
+  "url": "https://www.nea.gov.sg/service-and-information/hawker-management/becoming-a-hawker",
+  "handler": "government",
+  "home_country": "SG",
+  "coverage_note": "Singapore",
+  "note": "Singapore's National Environment Agency sets out who may tender for a hawker stall, including citizenship, age and licence conditions, and that stallholders must run the stall personally without subletting. Supply gap: a clear tender route in Singapore does not give night-market vendors in Thailand an equally clear legal pitch process.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-dbkl-licensing-for-hawkers-and-small-traders",
+  "name": "DBKL licensing for hawkers and small traders",
+  "url": "https://www.dbkl.gov.my/en/departments/jabatan-pelesenan-dan-pembangunan-perniagaan",
+  "handler": "government",
+  "home_country": "MY",
+  "coverage_note": "Malaysia",
+  "note": "Kuala Lumpur City Hall's Licensing and Business Development Department controls business and street-vendor activity in the Federal Territory of Kuala Lumpur and issues licences for street vendors and small traders. Supply gap: city-by-city licensing still leaves vendors unsure which office and rules apply to a specific night-market pitch.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -3751,6 +4477,28 @@
   "status": "proven"
  },
  {
+  "id": "svc-brainly",
+  "name": "Brainly",
+  "url": "https://brainly.com",
+  "handler": "private",
+  "home_country": null,
+  "coverage_note": "Global",
+  "note": "Private global homework-help platform where students upload a question or photo and get step-by-step explanations, community answers and optional tutor support. Supply gap: fuller help sits behind paid plans, answer quality varies, and it is not tied to a child's own school curriculum or language of instruction.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-oak-national-academy",
+  "name": "Oak National Academy",
+  "url": "https://www.thenational.academy/",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "United Kingdom public-body online classroom providing free lessons, worksheets and quizzes by year group and subject that pupils can use for homework and revision. Supply gap: lessons follow the English curriculum in English, so they do not replace homework help in a family's own language or local syllabus.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
   "id": "svc-city-of-marion-bin-collection-days",
   "name": "City of Marion — Bin collection days",
   "url": "https://www.marion.sa.gov.au/resident-information/waste-and-recycling/bin-collection-days",
@@ -3803,6 +4551,17 @@
   "coverage_note": "Canada",
   "note": "City of Vancouver address lookup for a household's garbage and green bin collection schedule, with reminders by email, phone or the VanCollect app.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-manchester-city-council-bin-collection-issues",
+  "name": "Manchester City Council bin collection issues",
+  "url": "https://www.manchester.gov.uk/bins-rubbish-and-recycling/current-bin-collection-issues",
+  "handler": "government",
+  "home_country": "GB",
+  "coverage_note": "United Kingdom",
+  "note": "Manchester City Council publishes current collection issues, bin-day checking, email reminders and rules for reporting a missed street or single bin. Supply gap: holiday changes are hard to confirm without an address-level official checker.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -3968,6 +4727,39 @@
   "coverage_note": "United States",
   "note": "Provides real-time traffic speeds, travel times and roadway alerts to transport agencies and apps for congestion monitoring.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-mta-congestion-relief-zone",
+  "name": "MTA Congestion Relief Zone",
+  "url": "https://www.mta.info/agency/bridges-and-tunnels/congestion-relief-zone",
+  "handler": "government",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Run by New York's Metropolitan Transportation Authority. Since January 2025 vehicles entering Manhattan at or below 60th Street pay a toll that varies by vehicle, time of day and payment method, with discounts and exemptions, to cut gridlock and fund transit. Supply gap: one US city zone; congested centres in Indonesia, the United Kingdom, Colombia and Singapore still debate or unevenly apply peak pricing.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-fjellinjen-oslo-toll-rings",
+  "name": "Fjellinjen Oslo toll rings",
+  "url": "https://www.fjellinjen.no/en/tariffs-and-toll-stations",
+  "handler": "government",
+  "home_country": "NO",
+  "coverage_note": "Norway",
+  "note": "Owned by Oslo Municipality and Akershus County. Fjellinjen operates 83 toll stations on three Greater Oslo toll rings, with higher rush-hour tariffs, a one-hour rule and monthly caps, funding public transport, walking and cycling. Supply gap: Oslo-specific and toll-funded rather than a pure congestion charge; cities in Indonesia, the United Kingdom, Colombia and Singapore lack an equally settled ring system.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-bison-fute-congestion-information",
+  "name": "Bison Futé congestion information",
+  "url": "https://m.bison-fute.gouv.fr/congestion-curves,langen.html",
+  "handler": "government",
+  "home_country": "FR",
+  "coverage_note": "France",
+  "note": "Run by the French government as its national road-traffic information service. Bison Futé publishes real-time cumulative traffic-jam totals for the national road network at national, regional and urban scales, plus the most congested routes. Supply gap: information only, with no pricing or priority measure attached; drivers in Indonesia, the United Kingdom, Colombia and Singapore still need both the warning and a faster alternative.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -4246,6 +5038,50 @@
   "status": "proven"
  },
  {
+  "id": "svc-earth911-recycling-search",
+  "name": "Earth911 Recycling Search",
+  "url": "http://search.earth911.com/",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Private US service; search by material and ZIP code across its North American listings of drop-off and collection options. Supply gap: residents in board countries with a closed local centre have no comparable material-by-material locator.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-recupel-collection-points",
+  "name": "Recupel collection points",
+  "url": "https://www.recupel.be/en/where-can-you-return-your-old-electrical-appliances-free-charge",
+  "handler": "community",
+  "home_country": "BE",
+  "coverage_note": "Belgium",
+  "note": "Non-profit Recupel organises free return of old electrical appliances across Belgium at shops, recycling centres and authorised partners, with a search tool for the nearest point. Supply gap: many places have no free, mapped take-back network for e-waste.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-bebat-battery-collection-points",
+  "name": "Bebat battery collection points",
+  "url": "https://www.bebat.be/en/collecting/which-batteries-where",
+  "handler": "community",
+  "home_country": "BE",
+  "coverage_note": "Belgium",
+  "note": "Non-profit Bebat runs a Belgium-wide network of collection points in shops, schools, companies and recycling centres, sorted by battery type and size. Supply gap: households elsewhere often have no nearby, clearly labelled battery drop-off.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-green-community-recycling-network",
+  "name": "GREEN@COMMUNITY recycling network",
+  "url": "https://www.wastereduction.gov.hk/en-hk/waste-reduction-programme/green-at-community",
+  "handler": "government",
+  "home_country": "HK",
+  "coverage_note": "Hong Kong",
+  "note": "Hong Kong's Environmental Protection Department runs recycling stations, stores and mobile spots across all districts, with locators and night-time drop-off at most stores. Supply gap: dense housing areas often lack a walkable, staffed recycling point.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
   "id": "svc-safeboda",
   "name": "SafeBoda",
   "url": "https://www.safeboda.com/",
@@ -4364,6 +5200,17 @@
   "coverage_note": "United Kingdom",
   "note": "UK government road safety campaign targeting dangerous behaviours such as speeding and drink or drug driving.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-arrive-alive",
+  "name": "Arrive Alive",
+  "url": "https://www.arrivealive.co.za/news.aspx?s=1",
+  "handler": "private",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "A private South African road-safety information portal, developed with private partners and endorsed by the Department of Transport. It publishes daily crash, traffic and road-safety news and awareness material to help drivers plan safer journeys. Supply gap: news and awareness rather than a pothole-reporting or repair-tracking service; highway drivers in Kenya still need hazard warnings tied to fixes.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -4499,6 +5346,39 @@
   "status": "proven"
  },
  {
+  "id": "svc-easypark",
+  "name": "EasyPark",
+  "url": "https://www.easypark.com/en-se/where-to-park",
+  "handler": "private",
+  "home_country": null,
+  "coverage_note": "Global",
+  "note": "Run by the private EasyPark Group. Its app covers street parking, car parks, garages and airports in more than 20 countries including the United States, showing parking areas so drivers can find and pay for a space in one app. Supply gap: coverage depends on local operator agreements and it does not operate in India, where drivers still circle and haggle over unclear charges.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-q-park-netherlands-app",
+  "name": "Q-Park Netherlands app",
+  "url": "https://www.q-park.nl/en-gb/app/",
+  "handler": "private",
+  "home_country": "NL",
+  "coverage_note": "Netherlands",
+  "note": "Run by private operator Q-Park in the Netherlands. Its app covers more than 150 Q-Park facilities and almost anywhere on-street, using number-plate recognition so barriers open automatically and sessions start and stop without a ticket or pay machine. Supply gap: Netherlands only; drivers in the United States and India still face fragmented apps, cash machines and unclear prices.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-paybyphone",
+  "name": "PayByPhone",
+  "url": "https://www.paybyphone.com/park-with-paybyphone",
+  "handler": "private",
+  "home_country": "US",
+  "coverage_note": "United States",
+  "note": "Run by private company PayByPhone across North America and the United Kingdom. Drivers enter the location number on parking signage, pay in the app and extend the session remotely instead of returning to the car or a meter. Supply gap: only where cities and operators have signed up, and no comparable single payment layer covers India's doubled and disputed parking charges.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
   "id": "svc-tymebank-south-africa",
   "name": "TymeBank South Africa",
   "url": "https://www.tymebank.co.za/",
@@ -4595,6 +5475,28 @@
   "coverage_note": "South Africa",
   "note": "Gautrain publishes station-to-station peak and off-peak fares, feeder-bus and parking charges and weekly and monthly products for travel between Johannesburg, Pretoria and the airport.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-nedbank-mypocket-rates-and-fees",
+  "name": "Nedbank MyPocket rates and fees",
+  "url": "https://personal.nedbank.co.za/bank/bank-accounts/goal-saving/mypocket/rates-and-fees.html",
+  "handler": "private",
+  "home_country": "ZA",
+  "coverage_note": "South Africa",
+  "note": "Nedbank publishes MyPocket account rates and fees in South Africa, including zero monthly fee, no minimum balance and free digital inter-account transfers. Supply gap: transparent bank fees help budgeting but do not stop transport fares themselves from rising.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-vodafone-cash-egypt",
+  "name": "Vodafone Cash Egypt",
+  "url": "https://web.vodafone.com.eg/en/vodafone-cash",
+  "handler": "private",
+  "home_country": "EG",
+  "coverage_note": "Egypt",
+  "note": "Vodafone Egypt's Vodafone Cash e-wallet lets customers register free with a national ID, deposit and withdraw through stores, dealers and ATMs, and download a service guide listing services, fees and codes. Supply gap: published wallet fees do not settle what informal minibus fares will charge next month.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {
@@ -4716,6 +5618,39 @@
   "coverage_note": "Pakistan",
   "note": "Pakistani welfare foundation distributing food packs of staples like rice, flour, oil and lentils to needy families through its centres.",
   "checked": "2026-12-18",
+  "status": "proven"
+ },
+ {
+  "id": "svc-too-good-to-go",
+  "name": "Too Good To Go",
+  "url": "https://www.toogoodtogo.com/en-gb/about-us/in-my-area",
+  "handler": "private",
+  "home_country": null,
+  "coverage_note": "Global",
+  "note": "Private app marketplace where local stores, cafés and restaurants sell surplus food at reduced prices; active across much of Europe, many US and Canadian cities, Melbourne in Australia and Greater Tokyo in Japan. Supply gap: discounted surplus-food marketplaces do not operate in Pakistan, where families facing high food costs have no such option.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-foodbank-australia",
+  "name": "Foodbank Australia",
+  "url": "https://www.foodbank.org.au/tas/who-we-are/",
+  "handler": "community",
+  "home_country": "AU",
+  "coverage_note": "Australia",
+  "note": "Not-for-profit federated organisation operating in every Australian state and territory, supplying food relief through frontline charities and school breakfast programmes. Supply gap: a coordinated national foodbank supplying local charities is missing where help in Pakistan depends on scattered individual giving.",
+  "checked": "2026-12-19",
+  "status": "proven"
+ },
+ {
+  "id": "svc-kadiwa-ni-ani-at-kita",
+  "name": "KADIWA ni Ani at Kita",
+  "url": "https://kadiwa.e.gov.ph/",
+  "handler": "government",
+  "home_country": "PH",
+  "coverage_note": "Philippines",
+  "note": "Philippine government programme under the Department of Agriculture running permanent stores, pop-up stores and mobile KADIWA on Wheels trucks that sell rice, fish, vegetables and other basics direct from farmers and fisherfolk at lower prices. Supply gap: direct producer-to-consumer affordable food stores are missing in Pakistan, where middlemen push staple prices beyond family budgets.",
+  "checked": "2026-12-19",
   "status": "proven"
  },
  {

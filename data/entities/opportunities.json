@@ -782,5 +782,85 @@
   "gap": "Listings do not show realistic chances: cheaper homes draw a disproportionate share of responses, so seekers waste effort on homes they are unlikely to secure.",
   "customer": "Rental seekers and housing platforms",
   "monetisation": "Free for seekers; listing platforms or tenant groups sponsor realistic-chance tools."
+ },
+ {
+  "id": "opp-p99",
+  "problem": "prb-mw-health-medicine-stock-001",
+  "problem_alias": "p99",
+  "gap": "A patient turned away has no reliable way to know which nearby facility or pharmacy actually has the prescribed item, or what it will cost, before travelling and queuing again.",
+  "customer": "Patients, clinics and pharmacies in Blantyre",
+  "monetisation": "Free for patients; clinics, pharmacies or health programmes sponsor the stock board."
+ },
+ {
+  "id": "opp-p100",
+  "problem": "prb-tz-transport-public-transport-times-001",
+  "problem_alias": "p100",
+  "gap": "A commuter at a stop has no single live view of which rapid-bus sections are flooded shut, which routes still run, and what alternative gets them to the central business district.",
+  "customer": "Dar es Salaam commuters and UDART",
+  "monetisation": "Free for commuters; UDART or the city sponsors disruption notices."
+ },
+ {
+  "id": "opp-p101",
+  "problem": "prb-lb-waste-collection-missed-001",
+  "problem_alias": "p101",
+  "gap": "Residents are not told street by street when collection will resume, where to put waste meanwhile, or whether any temporary drop-off point exists; a municipal member told AFP there was no alternate landfill or waste management plan.",
+  "customer": "Beirut residents and the municipality",
+  "monetisation": "Free for residents; the municipality sponsors collection notices."
+ },
+ {
+  "id": "opp-p102",
+  "problem": "prb-jo-water-and-power-water-supply-001",
+  "problem_alias": "p102",
+  "gap": "Households in the most burdened areas have no clear, local view of expected supply, planned network upgrades or rainwater-harvesting support for their own community while the big carrier project is built.",
+  "customer": "Low-income households, farmers, Badia communities and water authorities",
+  "monetisation": "Free for households; water authorities or aid programmes sponsor district outlooks."
+ },
+ {
+  "id": "opp-p103",
+  "problem": "prb-np-water-and-power-drinking-water-001",
+  "problem_alias": "p103",
+  "gap": "Households in settlements still far from drinking water access do not know where they sit in the expansion queue or when their tap is planned, so they keep planning days around carrying water.",
+  "customer": "Rural households and the rural municipality",
+  "monetisation": "Free for households; the municipality or water programmes sponsor the rollout list."
+ },
+ {
+  "id": "opp-p104",
+  "problem": "prb-hn-water-and-power-water-supply-001",
+  "problem_alias": "p104",
+  "gap": "A household must store nine days of water and guess how much to save for drinking, cooking and washing, without a personalised reminder of its delivery day, expected window, or nearby tanker and well points if storage runs out.",
+  "customer": "Households on the rotation and the municipal water unit",
+  "monetisation": "Free for households; the water unit sponsors reminders."
+ },
+ {
+  "id": "opp-p105",
+  "problem": "prb-ec-water-and-power-power-cuts-001",
+  "problem_alias": "p105",
+  "gap": "The schedule is written as long lists of sector and street names, so a resident must work out alone whether their exact home or shop is inside a cut zone and remember to act before 3 a.m.",
+  "customer": "Quito households, shops and the electricity utility",
+  "monetisation": "Free for residents; the utility sponsors the address checker."
+ },
+ {
+  "id": "opp-p106",
+  "problem": "prb-kh-weather-flooding-001",
+  "problem_alias": "p106",
+  "gap": "A flooded family outside the named distribution lists has no clear way to know if it qualifies, which of the distribution points to go to, or what to do if it missed the handout day.",
+  "customer": "Flood-affected families and commune/district offices",
+  "monetisation": "Free for families; disaster or food-reserve programmes sponsor notices."
+ },
+ {
+  "id": "opp-p107",
+  "problem": "prb-mm-water-and-power-power-cuts-001",
+  "problem_alias": "p107",
+  "gap": "Where actual outages run longer than the official schedule, families and shops cannot plan cooking, water pumping, study or work around the hours they will really receive.",
+  "customer": "Households, shops and township communities",
+  "monetisation": "Free for residents; community groups sponsor the outage log."
+ },
+ {
+  "id": "opp-p108",
+  "problem": "prb-gt-food-and-prices-market-prices-001",
+  "problem_alias": "p108",
+  "gap": "The basket is published as a monthly national figure, not as a practical weekly shopping guide showing where a family can buy the same staples cheapest near home this week.",
+  "customer": "Families and consumer/statistics authorities",
+  "monetisation": "Free for families; consumer groups or price monitors sponsor the guide."
  }
 ]

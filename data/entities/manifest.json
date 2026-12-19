@@ -1,15 +1,15 @@
 {
  "generated_from": "data/problems.json (published board view, unchanged)",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "counts": {
-  "countries": 42,
+  "countries": 51,
   "categories": 12,
-  "problems": 98,
-  "services": 451,
-  "solutions": 97,
-  "sources": 72,
-  "opportunities": 98,
-  "links": 945
+  "problems": 108,
+  "services": 536,
+  "solutions": 107,
+  "sources": 82,
+  "opportunities": 108,
+  "links": 1194
  },
  "alias_to_id": {
   "p01": "prb-au-waste-which-bin-001",
@@ -109,7 +109,17 @@
   "p95": "prb-gb-school-childcare-001",
   "p96": "prb-jp-safety-scams-001",
   "p97": "prb-ke-work-market-stalls-001",
-  "p98": "prb-nl-housing-rent-listings-001"
+  "p98": "prb-nl-housing-rent-listings-001",
+  "p99": "prb-mw-health-medicine-stock-001",
+  "p100": "prb-tz-transport-public-transport-times-001",
+  "p101": "prb-lb-waste-collection-missed-001",
+  "p102": "prb-jo-water-and-power-water-supply-001",
+  "p103": "prb-np-water-and-power-drinking-water-001",
+  "p104": "prb-hn-water-and-power-water-supply-001",
+  "p105": "prb-ec-water-and-power-power-cuts-001",
+  "p106": "prb-kh-weather-flooding-001",
+  "p107": "prb-mm-water-and-power-power-cuts-001",
+  "p108": "prb-gt-food-and-prices-market-prices-001"
  },
  "note": "Old aliases p01..p40 never change; entity ids are stable. Regenerate with: python3 tools/inbox.py migrate"
 }

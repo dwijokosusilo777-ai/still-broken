@@ -879,5 +879,95 @@
   "handler": "private",
   "status": "proposed",
   "by": "Daily catalogue 2026-12-19, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p99-00",
+  "problem": "prb-mw-health-medicine-stock-001",
+  "problem_alias": "p99",
+  "text": "A simple medicine-stock board for Blantyre: clinics and pharmacies post daily in-stock/out-of-stock status for common prescribed items by SMS or USSD, so patients check before travelling and clinics can refer to a facility that has stock.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-20, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p100-00",
+  "problem": "prb-tz-transport-public-transport-times-001",
+  "problem_alias": "p100",
+  "text": "A flood-disruption board for Dar es Salaam commuters, fed by UDART notices and passenger reports, showing suspended sections, running routes and suggested alternatives by SMS, WhatsApp and station posters with QR codes.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-20, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p101-00",
+  "problem": "prb-lb-waste-collection-missed-001",
+  "problem_alias": "p101",
+  "text": "A Beirut collection-status page and SMS line, updated by the municipality, showing which districts were collected today, which are delayed, and any temporary drop-off points, so residents can plan and overflowing streets can be reported and prioritised.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-20, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p102-00",
+  "problem": "prb-jo-water-and-power-water-supply-001",
+  "problem_alias": "p102",
+  "text": "A community water outlook service by district: expected supply pattern, leak-repair and upgrade schedule, and rainwater-harvesting guidance and sign-up, published in plain Arabic by SMS and noticeboards for low-income and Badia communities.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-20, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p103-00",
+  "problem": "prb-np-water-and-power-drinking-water-001",
+  "problem_alias": "p103",
+  "text": "A public tap-rollout list for the municipality: each settlement's status, planned phase and expected timing, posted at the ward office and by SMS, with a contact for households still carrying water from far away.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-20, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p104-00",
+  "problem": "prb-hn-water-and-power-water-supply-001",
+  "problem_alias": "p104",
+  "text": "A neighbourhood water-rotation service: SMS or WhatsApp reminders the day before a sector's delivery, a simple storage-planning guide by household size, and a map of tanker and well points for when tanks run dry early.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-20, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p105-00",
+  "problem": "prb-ec-water-and-power-power-cuts-001",
+  "problem_alias": "p105",
+  "text": "An address checker for Quito power maintenance: enter a street or neighbourhood to see if it is in a planned cut, the date and hours, and get an evening-before reminder with the unplug checklist.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-20, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p106-00",
+  "problem": "prb-kh-weather-flooding-001",
+  "problem_alias": "p106",
+  "text": "A flood-relief notice service by commune: who qualifies, distribution points and times, and a phone contact for missed households, announced by loudspeaker, SMS and commune noticeboards after each flood.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-20, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p107-00",
+  "problem": "prb-mm-water-and-power-power-cuts-001",
+  "problem_alias": "p107",
+  "text": "A community outage log by township: residents report actual on/off times by SMS, producing a realistic local power-hours pattern that households can plan around and that shows where reality differs from the schedule.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-20, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p108-00",
+  "problem": "prb-gt-food-and-prices-market-prices-001",
+  "problem_alias": "p108",
+  "text": "A weekly staple-price guide by department, built from official price monitoring: the basic-basket items, this week's market prices, and a sample family shop that fits a stated budget, shared by WhatsApp and market noticeboards.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-20, modelled on services catalogued the same day"
  }
 ]
