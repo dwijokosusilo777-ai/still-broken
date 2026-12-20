@@ -969,5 +969,95 @@
   "handler": "private",
   "status": "proposed",
   "by": "Daily catalogue 2026-12-20, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p109-00",
+  "problem": "prb-et-food-and-prices-food-access-001",
+  "problem_alias": "p109",
+  "text": "A district-level aid tracker by SMS and radio that lists, per village, the next food or cash distribution date, who qualifies, and a phone number to report being missed.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-21, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p110-00",
+  "problem": "prb-cm-water-and-power-water-supply-001",
+  "problem_alias": "p110",
+  "text": "A neighbourhood tap-pressure reporting service where residents log when water flows and the utility publishes a simple weekly supply-hours map per district.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-21, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p111-00",
+  "problem": "prb-py-weather-flooding-001",
+  "problem_alias": "p111",
+  "text": "A flood alert service by SMS and WhatsApp tied to river-gauge thresholds, giving each neighbourhood a leave/stay message, safe routes and live shelter capacity.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-21, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p112-00",
+  "problem": "prb-ye-work-market-stalls-001",
+  "problem_alias": "p112",
+  "text": "A trader-run fee and truck-release tracker that records each checkpoint charge and detention by route, so shops can quote prices and associations can challenge unlawful levies with evidence.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-21, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p113-00",
+  "problem": "prb-jm-water-and-power-water-supply-001",
+  "problem_alias": "p113",
+  "text": "A lock-off calendar service that sends each neighbourhood its expected supply hours by SMS the evening before, with changes flagged when reservoir levels shift.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-21, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p114-00",
+  "problem": "prb-ht-health-clinics-and-doctors-001",
+  "problem_alias": "p114",
+  "text": "A daily public-hospital service board by radio, SMS and posted notice listing departments open that day, expected charges, and safe access points.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-21, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p115-00",
+  "problem": "prb-ar-money-fees-and-charges-001",
+  "problem_alias": "p115",
+  "text": "A commute-cost calculator that takes a home-to-work route and card type and shows the monthly total, the cheapest line combination, and when a discount threshold is reached.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-21, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p116-00",
+  "problem": "prb-uz-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p116",
+  "text": "A street-level gas-pressure alert service combining utility schedules with resident reports, warning households hours ahead of likely cut-offs and suggesting safe backup options.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-21, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p117-00",
+  "problem": "prb-sd-school-dates-and-closures-001",
+  "problem_alias": "p117",
+  "text": "A school-calendar alert service where parents register their child's school and receive confirmed term, holiday and closure changes by SMS as soon as the ministry or school issues them.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-21, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p118-00",
+  "problem": "prb-za-school-childcare-001",
+  "problem_alias": "p118",
+  "text": "A holiday childcare finder listing verified centres with places, ages accepted, fees and hours, updated weekly through the school break and searchable by neighbourhood.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-21, modelled on services catalogued the same day"
  }
 ]

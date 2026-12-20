@@ -818,5 +818,105 @@
   "date": "2026-12-17",
   "url": "https://guatemalaherald.com/2026/12/17/cuanto-deberia-aumentar-el-salario-minimo-en-el-2027/",
   "tier": 2
+ },
+ {
+  "id": "src-addis-standard-2026-12-10-p109",
+  "problem": "prb-et-food-and-prices-food-access-001",
+  "problem_alias": "p109",
+  "outlet": "Addis Standard",
+  "title": "Six million Ethiopians affected by drought, more than 9.1 million face overlapping humanitarian risks: IFRC",
+  "date": "2026-12-10",
+  "url": "https://addisstandard.com/six-million-ethiopians-affected-by-drought-more-than-9-1-million-face-overlapping-humanitarian-risks-ifrc/",
+  "tier": 1
+ },
+ {
+  "id": "src-cameroon-concord-2026-12-17-p110",
+  "problem": "prb-cm-water-and-power-water-supply-001",
+  "problem_alias": "p110",
+  "outlet": "Cameroon Concord",
+  "title": "Douala: CAMWATER Adds Two Industrial Boreholes",
+  "date": "2026-12-17",
+  "url": "https://www.cameroon-concord.com/society/douala-camwater-japoma-boreholes-6600-cubic-metres",
+  "tier": 1
+ },
+ {
+  "id": "src-reliefweb-2026-12-17-p111",
+  "problem": "prb-py-weather-flooding-001",
+  "problem_alias": "p111",
+  "outlet": "ReliefWeb",
+  "title": "Paraguay: Heavy Rainfall and Flooding Linked to El Niño in Paraguay - Situational Report No. 3 (December 17th, 2026)",
+  "date": "2026-12-17",
+  "url": "https://reliefweb.int/report/paraguay/paraguay-heavy-rainfall-and-flooding-linked-el-nino-paraguay-situational-report-no-3-december-17th-2026",
+  "tier": 1
+ },
+ {
+  "id": "src-yemen-monitor-2026-12-15-p112",
+  "problem": "prb-ye-work-market-stalls-001",
+  "problem_alias": "p112",
+  "outlet": "Yemen Monitor",
+  "title": "Al-Turbah Traders in Taiz Threaten Strike in Protest Against Houthi Levies",
+  "date": "2026-12-15",
+  "url": "https://www.yemenmonitor.com/en/Details/ArtMID/908/ArticleID/191091",
+  "tier": 1
+ },
+ {
+  "id": "src-jamaica-inquirer-2026-12-02-p113",
+  "problem": "prb-jm-water-and-power-water-supply-001",
+  "problem_alias": "p113",
+  "outlet": "Jamaica Inquirer",
+  "title": "NWC keeps Corporate Area water restrictions despite increased levels at main catchments",
+  "date": "2026-12-02",
+  "url": "https://jamaicainquirer.com/nwc-keeps-corporate-area-water-restrictions-despite-increased-levels-at-main-catchments/",
+  "tier": 1
+ },
+ {
+  "id": "src-associated-press-2026-12-02-p114",
+  "problem": "prb-ht-health-clinics-and-doctors-001",
+  "problem_alias": "p114",
+  "outlet": "Associated Press",
+  "title": "Haiti opens new public hospital in major triumph over gangs",
+  "date": "2026-12-02",
+  "url": "https://cmg-cmg-tv-10070-prod.cdn.arcpublishing.com/news/health/haiti-opens-new/ZAJLRCYZLE3OXGGWGKXAEJ566Q/",
+  "tier": 1
+ },
+ {
+  "id": "src-news-argentina-2026-12-02-p115",
+  "problem": "prb-ar-money-fees-and-charges-001",
+  "problem_alias": "p115",
+  "outlet": "News Argentina",
+  "title": "Buenos Aires City and Greater Buenos Aires Raise Public Transport Fares",
+  "date": "2026-12-02",
+  "url": "https://news-argentina.com/en/post/121929/buenos-aires-city-and-greater-buenos-aires-raise-public",
+  "tier": 1
+ },
+ {
+  "id": "src-spot-2026-12-19-p116",
+  "problem": "prb-uz-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p116",
+  "outlet": "Spot",
+  "title": "«Газа больше не станет»: что думают эксперты об энергокризисе и как на экономику влияют школьные каникулы",
+  "date": "2026-12-19",
+  "url": "https://www.spot.uz/ru/2026/12/19/energycrisis/",
+  "tier": 1
+ },
+ {
+  "id": "src-the-sudan-times-2026-12-19-p117",
+  "problem": "prb-sd-school-dates-and-closures-001",
+  "problem_alias": "p117",
+  "outlet": "The Sudan Times",
+  "title": "Khartoum cancels first-term school holiday",
+  "date": "2026-12-19",
+  "url": "https://thesudantimes.com/sudan/khartoum-cancels-first-term-school-holiday/",
+  "tier": 1
+ },
+ {
+  "id": "src-educationdesk-2026-12-17-p118",
+  "problem": "prb-za-school-childcare-001",
+  "problem_alias": "p118",
+  "outlet": "EducationDesk",
+  "title": "No school, no refuge: parents fear for children over the festive season",
+  "date": "2026-12-17",
+  "url": "https://educationdesk.org/2026/12/17/no-school-no-refuge-parents-fear-for-children-over-the-festive-season/",
+  "tier": 1
  }
 ]

@@ -862,5 +862,85 @@
   "gap": "The basket is published as a monthly national figure, not as a practical weekly shopping guide showing where a family can buy the same staples cheapest near home this week.",
   "customer": "Families and consumer/statistics authorities",
   "monetisation": "Free for families; consumer groups or price monitors sponsor the guide."
+ },
+ {
+  "id": "opp-p109",
+  "problem": "prb-et-food-and-prices-food-access-001",
+  "problem_alias": "p109",
+  "gap": "A family whose crops failed cannot easily tell whether its district is on a distribution list, what help is coming, or when, so it may sell assets or pull children from school while waiting.",
+  "customer": "Drought-affected households and aid agencies planning distributions",
+  "monetisation": "Free for households; aid agencies or local government sponsor the tracker."
+ },
+ {
+  "id": "opp-p110",
+  "problem": "prb-cm-water-and-power-water-supply-001",
+  "problem_alias": "p110",
+  "gap": "Residents still cannot know from capacity announcements whether water will arrive at their own tap, at what hours, or for how long, so they keep storing and buying water just in case.",
+  "customer": "Uphill households in Douala and the water utility",
+  "monetisation": "Free for residents; the utility or city sponsor the pressure board."
+ },
+ {
+  "id": "opp-p111",
+  "problem": "prb-py-weather-flooding-001",
+  "problem_alias": "p111",
+  "gap": "A household near the river still lacks a clear, street-level signal for when to leave, which routes remain passable, and which nearby shelter still has space for its family.",
+  "customer": "Riverside families and local disaster offices",
+  "monetisation": "Free for families; disaster agencies or municipalities sponsor the alerts."
+ },
+ {
+  "id": "opp-p112",
+  "problem": "prb-ye-work-market-stalls-001",
+  "problem_alias": "p112",
+  "gap": "A small trader cannot price goods or plan stock when charges on incoming trucks are unpredictable and deliveries may be held, and shoppers face sudden shortages and price jumps.",
+  "customer": "Market traders, shopkeepers and truckers paying checkpoint levies",
+  "monetisation": "Free for traders; trader associations sponsor the route tracker."
+ },
+ {
+  "id": "opp-p113",
+  "problem": "prb-jm-water-and-power-water-supply-001",
+  "problem_alias": "p113",
+  "gap": "Households still need a dependable street-by-street timetable for lock-offs so they can store water for cooking, bathing and school mornings without guessing.",
+  "customer": "Households under water restrictions and the water commission",
+  "monetisation": "Free for households; the water commission or parishes sponsor the calendar."
+ },
+ {
+  "id": "opp-p114",
+  "problem": "prb-ht-health-clinics-and-doctors-001",
+  "problem_alias": "p114",
+  "gap": "Patients still cannot tell which services are actually available on a given day, whether they will be charged, or whether the route to the hospital is safe, so many delay care.",
+  "customer": "Patients who cannot afford private care and public hospital managers",
+  "monetisation": "Free for patients; hospital administration or health groups sponsor the board."
+ },
+ {
+  "id": "opp-p115",
+  "problem": "prb-ar-money-fees-and-charges-001",
+  "problem_alias": "p115",
+  "gap": "A commuter combining city, provincial and national lines still has to work out each fare and discount threshold by hand to know the true monthly cost of getting to work.",
+  "customer": "Daily commuters and transport authorities",
+  "monetisation": "Free for riders; transport operators or rider groups sponsor the calculator."
+ },
+ {
+  "id": "opp-p116",
+  "problem": "prb-uz-food-and-prices-cooking-fuel-001",
+  "problem_alias": "p116",
+  "gap": "A household still gets no reliable advance notice of low-pressure hours on its street, so cooking, heating and hot water fail without a chance to prepare alternatives.",
+  "customer": "Households cooking and heating with gas and the gas utility",
+  "monetisation": "Free for households; the utility or municipalities sponsor the alerts."
+ },
+ {
+  "id": "opp-p117",
+  "problem": "prb-sd-school-dates-and-closures-001",
+  "problem_alias": "p117",
+  "gap": "Families who planned travel, work or childcare around the announced break may not hear of the change in time, and each school may pass the message on differently.",
+  "customer": "Parents, pupils and school administrations",
+  "monetisation": "Free for parents; education offices or school associations sponsor the alerts."
+ },
+ {
+  "id": "opp-p118",
+  "problem": "prb-za-school-childcare-001",
+  "problem_alias": "p118",
+  "gap": "A working parent still cannot easily find which nearby centre has holiday places for an older child, what it costs, and whether the walk there is safe.",
+  "customer": "Working parents and holiday childcare providers",
+  "monetisation": "Free for parents; providers or municipalities sponsor verified listings."
  }
 ]

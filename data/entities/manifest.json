@@ -1,15 +1,15 @@
 {
  "generated_from": "data/problems.json (published board view, unchanged)",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "counts": {
-  "countries": 51,
+  "countries": 60,
   "categories": 12,
-  "problems": 108,
-  "services": 536,
-  "solutions": 107,
-  "sources": 82,
-  "opportunities": 108,
-  "links": 1194
+  "problems": 118,
+  "services": 636,
+  "solutions": 117,
+  "sources": 92,
+  "opportunities": 118,
+  "links": 1443
  },
  "alias_to_id": {
   "p01": "prb-au-waste-which-bin-001",
@@ -119,7 +119,17 @@
   "p105": "prb-ec-water-and-power-power-cuts-001",
   "p106": "prb-kh-weather-flooding-001",
   "p107": "prb-mm-water-and-power-power-cuts-001",
-  "p108": "prb-gt-food-and-prices-market-prices-001"
+  "p108": "prb-gt-food-and-prices-market-prices-001",
+  "p109": "prb-et-food-and-prices-food-access-001",
+  "p110": "prb-cm-water-and-power-water-supply-001",
+  "p111": "prb-py-weather-flooding-001",
+  "p112": "prb-ye-work-market-stalls-001",
+  "p113": "prb-jm-water-and-power-water-supply-001",
+  "p114": "prb-ht-health-clinics-and-doctors-001",
+  "p115": "prb-ar-money-fees-and-charges-001",
+  "p116": "prb-uz-food-and-prices-cooking-fuel-001",
+  "p117": "prb-sd-school-dates-and-closures-001",
+  "p118": "prb-za-school-childcare-001"
  },
  "note": "Old aliases p01..p40 never change; entity ids are stable. Regenerate with: python3 tools/inbox.py migrate"
 }

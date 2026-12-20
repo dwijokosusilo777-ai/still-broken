@@ -1500,7 +1500,7 @@
   "inbox_id": "inb-2026-12-14-75514618",
   "received": "2026-12-14",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -1517,7 +1517,12 @@
     "South Africa"
    ],
    "note": "Famly gives nurseries daily diaries, observations, messaging, invoicing and payments in one parent app. Many childcare settings elsewhere still rely on paper notes and chat groups instead. Official URL verified live 2026-12-15."
-  }
+  },
+  "published_date": "2026-12-21",
+  "published_to": [
+   "p118"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-14-437394dc",
