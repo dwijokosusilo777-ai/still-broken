@@ -179,8 +179,11 @@ class Site:
                   + json.dumps(jsonld, ensure_ascii=False) + "</script>")
         return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#0d0f12">
 <title>{esc(title)}</title><meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{esc(url)}">
+<link rel="alternate" type="application/atom+xml" title="StillProblem — newest problems" href="{BASE}/feed.xml">
 <meta property="og:type" content="website"><meta property="og:site_name" content="StillProblem">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
@@ -195,6 +198,7 @@ class Site:
 <meta name="twitter:image:alt" content="StillProblem globe atlas of everyday problems">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">{ld}
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
 <link rel="stylesheet" href="/assets/share.css"></head><body>
@@ -219,6 +223,19 @@ Verified news only, with clear attribution. Open source, MIT licence.
     def write_page(self, path, title, description, body, priority, jsonld=None,
                    extra_script=""):
         """path like /problem/<slug>/ -> problem/<slug>/index.html"""
+        if jsonld is None:
+            jsonld = {
+                "@context": "https://schema.org", "@type": "WebPage",
+                "name": title, "description": description,
+                "url": BASE + path,
+                "isPartOf": {"@type": "WebSite", "name": "StillProblem",
+                             "url": BASE + "/"},
+                "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
+                    {"@type": "ListItem", "position": 1,
+                     "name": "StillProblem", "item": BASE + "/"},
+                    {"@type": "ListItem", "position": 2,
+                     "name": title.split(" | ")[0], "item": BASE + path}]},
+            }
         rel = path.strip("/")
         target = ROOT / rel / "index.html" if rel else ROOT / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -1042,15 +1059,70 @@ Around the world · partially solved where a service is mapped · open gaps wher
                     ("/privacy.html", "0.5"), ("/contact.html", "0.5")]
         rows = []
         for path, priority in existing + self.urls:
+            # Google ignores changefreq/priority; loc + lastmod only.
             rows.append(f"<url><loc>{BASE}{path}</loc>"
-                        f"<lastmod>{self.updated}</lastmod>"
-                        f"<changefreq>monthly</changefreq>"
-                        f"<priority>{priority}</priority></url>")
+                        f"<lastmod>{self.updated}</lastmod></url>")
         (ROOT / "sitemap.xml").write_text(
             '<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
             + "\n".join(rows) + "\n</urlset>\n", encoding="utf-8")
         return len(rows)
+
+    def feed(self):
+        """Atom feed of the newest problems (highest ids) for discovery."""
+        def num(p):
+            m = re.search(r"\d+", str(p.get("id") or ""))
+            return int(m.group()) if m else 0
+        newest = sorted(self.problems, key=num, reverse=True)[:30]
+        entries = []
+        for p in newest:
+            url = BASE + self.problem_url(p)
+            challenge = (p.get("ai_solution") or {}).get("challenge") or ""
+            summary = clip(f"{challenge} {p.get('gap') or ''}", 300)
+            entries.append(
+                "<entry>"
+                f"<title>{esc(p['title'])} — {esc(place_of(p))}</title>"
+                f'<link href="{esc(url)}"/>'
+                f"<id>{esc(url)}</id>"
+                f"<updated>{self.updated}T00:00:00Z</updated>"
+                f"<summary>{esc(summary)}</summary>"
+                "</entry>")
+        (ROOT / "feed.xml").write_text(
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<feed xmlns="http://www.w3.org/2005/Atom">'
+            "<title>StillProblem — newest everyday problems</title>"
+            f"<subtitle>Real everyday problems, verified by news, each "
+            f"challenged to AI. It's my problem, then submit yours.</subtitle>"
+            f'<link href="{BASE}/feed.xml" rel="self"/>'
+            f'<link href="{BASE}/"/>'
+            f"<id>{BASE}/feed.xml</id>"
+            f"<updated>{self.updated}T00:00:00Z</updated>"
+            + "".join(entries) + "</feed>\n", encoding="utf-8")
+
+    def digital_browse(self):
+        """Crawlable links to every digital problem on /digital/ itself;
+        the board there is JS-rendered, so crawlers need plain anchors."""
+        index = ROOT / "digital" / "index.html"
+        if not index.exists():
+            return
+        path = ROOT / "data" / "digital-problems.json"
+        digital = json.loads(path.read_text(encoding="utf-8"))["problems"]
+        links = "".join(
+            f'<li><a href="/digital/problem/{esc(p["slug"])}/">'
+            f'{esc(p["title"])}</a></li>' for p in digital)
+        section = ("<!-- seo-digital-browse:start -->\n"
+                   '<nav aria-label="All digital problems" '
+                   'style="max-width:1120px;margin:24px auto;padding:0 14px">'
+                   "<h2>All digital problems</h2><ul>" + links +
+                   "</ul></nav>\n<!-- seo-digital-browse:end -->")
+        text = index.read_text(encoding="utf-8")
+        if "<!-- seo-digital-browse:start -->" in text:
+            text = re.sub(r"<!-- seo-digital-browse:start -->.*?"
+                          r"<!-- seo-digital-browse:end -->",
+                          section, text, flags=re.S)
+        else:
+            text = text.replace("</body>", section + "\n</body>", 1)
+        index.write_text(text, encoding="utf-8")
 
     def seo_links_js(self):
         links = {p["id"]: self.problem_url(p) for p in self.problems}
@@ -1104,6 +1176,8 @@ Around the world · partially solved where a service is mapped · open gaps wher
         self.opportunities_page()
         self.solutions_page()
         self.digital_pages()
+        self.digital_browse()
+        self.feed()
         self.seo_links_js()
         self.homepage_browse()
         total_urls = self.sitemap()
