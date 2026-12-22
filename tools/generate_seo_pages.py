@@ -529,6 +529,19 @@ no accusations. Found a verified report? Submit the link.</p>"""
             source_section += (f'<p><a href="{esc(p["source"])}" target="_blank" '
                                f'rel="noopener">Source / working example</a></p>')
 
+        # Citable block: one ready-to-copy citation so anyone quoting the
+        # label or the gap links back to this exact page. No totals that
+        # grow; the label and place come from the data file only.
+        cite_text = (f"StillProblem, “{p['title']}” ({place_of(p)}), "
+                     f"labelled {label_of(p)}. {BASE}{path}")
+        cite_section = f"""
+<section class="seo-panel"><h2>Cite this problem</h2>
+<p>Quoting this label, gap or mapped service? Please link back to this
+page so readers can check the news source and the label rule.</p>
+<p class="seo-meta">{esc(cite_text)}</p>
+<div class="share-row"><button type="button"
+data-share-copy="{esc(cite_text)}">Copy citation</button></div></section>"""
+
         related_section = ""
         if related:
             related_section = ("<h2>Same problem, other places</h2>"
@@ -547,6 +560,7 @@ no accusations. Found a verified report? Submit the link.</p>"""
             "isPartOf": {"@type": "WebSite", "name": "StillProblem",
                          "url": BASE + "/"},
             "about": {"@type": "Thing", "name": p["title"]},
+            "citation": BASE + path,
             "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "StillProblem",
                  "item": BASE + "/"},
@@ -588,6 +602,7 @@ no accusations. Found a verified report? Submit the link.</p>"""
 <section class="seo-panel">{existing_section}</section>
 <section class="seo-panel">{solutions_section}</section>
 {business_section}
+{cite_section}
 <section class="seo-panel">{related_section}{category_section}
  <div class="seo-links">
   <a href="{self.country_url(p['country'])}">All problems in {esc(p['country'])}</a>
