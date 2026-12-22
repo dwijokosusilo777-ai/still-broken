@@ -204,6 +204,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-perum-bulog-indonesia",
+  "problem": "prb-id-food-and-prices-market-prices-001",
+  "problem_alias": "p02",
+  "note": "Indonesian state logistics company managing government rice reserves and food distribution to stabilise staple supply and prices. Supply gap: shoppers in Indonesia, Kenya and Ghana still lack a trusted same-day fair price for rice and other staples at their own market."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-tj-transjakarta-app",
   "problem": "prb-id-transport-public-transport-times-001",
   "problem_alias": "p03",
@@ -481,6 +488,55 @@
   "problem": "prb-ke-waste-collection-missed-001",
   "problem_alias": "p04",
   "note": "The City of Calgary publishes community collection alerts and lets residents file a 311 request for a missed cart, cart by cart. Supply gap: in many cities a missed round has no visible reporting channel or catch-up date."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-city-of-tshwane-waste-management",
+  "problem": "prb-ke-waste-collection-missed-001",
+  "problem_alias": "p04",
+  "note": "The City of Tshwane's Waste Management division removes general waste on daily and weekly schedules, supplies bins and publishes regional waste offices for residents. Supply gap: households in Kenya, Uganda, India, Belgium and Lebanon often have no named office or catch-up channel when a round is missed."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-rubicon",
+  "problem": "prb-ke-waste-collection-missed-001",
+  "problem_alias": "p04",
+  "note": "Rubicon provides waste and recycling software and hauling services in the United States, tracking pickups so missed collections are visible. Supply gap: cities in Kenya, Uganda, India, Belgium, Lebanon and South Africa often cannot see which streets were skipped."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-cleanaway",
+  "problem": "prb-ke-waste-collection-missed-001",
+  "problem_alias": "p04",
+  "note": "Cleanaway is an Australian waste company running kerbside collection and recycling services for councils and businesses. Supply gap: neighbourhoods in Kenya, Uganda, India, Belgium, Lebanon and South Africa lack a contracted collector with a public service record."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-biffa",
+  "problem": "prb-ke-waste-collection-missed-001",
+  "problem_alias": "p04",
+  "note": "Biffa collects household and business waste and recycling across the United Kingdom under council and commercial contracts. Supply gap: residents in Kenya, Uganda, India, Belgium, Lebanon and South Africa face missed rounds with no accountable collector."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-prezero",
+  "problem": "prb-ke-waste-collection-missed-001",
+  "problem_alias": "p04",
+  "note": "PreZero, part of the Schwarz Group in Germany, provides waste collection, sorting and recycling services to municipalities and businesses. Supply gap: districts in Kenya, Uganda, India, Belgium, Lebanon and South Africa struggle to keep collection and recycling joined up."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-sensoneo",
+  "problem": "prb-ke-waste-collection-missed-001",
+  "problem_alias": "p04",
+  "note": "Sensoneo, from Slovakia, puts fill-level sensors in bins so collection routes are planned around real need instead of fixed rounds. Supply gap: overflowing bins in Kenya, Uganda, India, Belgium, Lebanon and South Africa wait for a scheduled truck that may not come."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-wastehero",
+  "problem": "prb-ke-waste-collection-missed-001",
+  "problem_alias": "p04",
+  "note": "WasteHero is a Danish smart-waste platform giving cities bin sensors, route planning and collection data in one system. Supply gap: municipalities in Kenya, Uganda, India, Belgium, Lebanon and South Africa cannot see missed collections street by street."
  },
  {
   "type": "service-solves-problem",
@@ -785,6 +841,34 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-directorate-of-immigration-services-kenya",
+  "problem": "prb-id-documents-queues-and-appointments-001",
+  "problem_alias": "p07",
+  "note": "Kenya government directorate responsible for passports, visas and immigration services, publishing application requirements and service information. Supply gap: Kenyans waiting months for identity documents still cannot track an application stage by stage or see the current wait at their office."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-independent-electoral-and-boundaries-commission-kenya-iebc",
+  "problem": "prb-id-documents-queues-and-appointments-001",
+  "problem_alias": "p07",
+  "note": "Kenya's electoral commission, responsible for voter registration and elections, publishing registration information for citizens with national identity documents. Supply gap: young Kenyans whose IDs are delayed for months risk missing voter registration, with no linked warning or catch-up appointment."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-irembo-rwanda",
+  "problem": "prb-id-documents-queues-and-appointments-001",
+  "problem_alias": "p07",
+  "note": "Rwanda government digital services portal where citizens apply and pay online for public services and certificates instead of queueing at offices. Supply gap: people in Indonesia, Kenya and Nigeria still queue all morning for one document with no online application, appointment slot or status tracking."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-eesti-ee-estonia-state-portal",
+  "problem": "prb-id-documents-queues-and-appointments-001",
+  "problem_alias": "p07",
+  "note": "Estonia's official state portal giving citizens and businesses online access to public e-services, documents and notifications in one place. Supply gap: in Indonesia, Kenya and Pakistan a single document still often means a physical queue, repeat visits and no digital copy or status update."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-quintoandar",
   "problem": "prb-br-housing-rent-listings-001",
   "problem_alias": "p08",
@@ -1002,6 +1086,76 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-fotocasa",
+  "problem": "prb-br-housing-rent-listings-001",
+  "problem_alias": "p08",
+  "note": "Private Spanish property portal listing homes to rent and buy across Spain, with filters by price, rooms and area and alerts for new listings. Supply gap: renters in Brazil, Australia, the Netherlands and Ireland still chase listings with no clear view of competition or total cost."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-badi",
+  "problem": "prb-br-housing-rent-listings-001",
+  "problem_alias": "p08",
+  "note": "Private Spanish room-rental platform founded in Barcelona where tenants browse rooms and flats, message listers and filter by budget and neighbourhood. Supply gap: people who must share to afford rent in Brazil, Australia, the Netherlands and Ireland lack a trusted room-by-room view near home."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-pisos-com",
+  "problem": "prb-br-housing-rent-listings-001",
+  "problem_alias": "p08",
+  "note": "Private Spanish property portal with rental and sale listings from agencies and private owners, searchable by city, price and property type. Supply gap: tenants in Brazil, Australia, the Netherlands and Ireland still cannot tell which advertised rents are real and still available."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-99-co",
+  "problem": "prb-br-housing-rent-listings-001",
+  "problem_alias": "p08",
+  "note": "Private Singapore property platform listing rooms, flats and homes to rent and buy, with map search and price filters. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain still struggle to find an affordable listing they can actually secure."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nestpick",
+  "problem": "prb-br-housing-rent-listings-001",
+  "problem_alias": "p08",
+  "note": "Private Berlin-based rental platform aggregating furnished flats and rooms for students and young professionals in cities worldwide, bookable online. Supply gap: newcomers in Brazil, Australia, the Netherlands, Ireland and Spain face dozens of replies per affordable home with no local rental history."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-flatio",
+  "problem": "prb-br-housing-rent-listings-001",
+  "problem_alias": "p08",
+  "note": "Private online rental platform for monthly furnished stays, letting tenants book verified homes for one month or more with the total price shown upfront. Supply gap: tenants in Brazil, Australia, the Netherlands, Ireland and Spain cannot easily compare the true monthly cost of moving versus staying."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-trade-me-property",
+  "problem": "prb-br-housing-rent-listings-001",
+  "problem_alias": "p08",
+  "note": "Private New Zealand marketplace's property section listing residential rentals nationwide with weekly rents, viewing details and saved-search alerts. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain still hunt through scarce listings with unclear availability."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-zumper",
+  "problem": "prb-br-housing-rent-listings-001",
+  "problem_alias": "p08",
+  "note": "Private United States rental platform listing apartments and houses with real-time availability, application and rent-payment tools for tenants and landlords. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain lack a live view of which affordable homes are genuinely still open."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-padmapper",
+  "problem": "prb-br-housing-rent-listings-001",
+  "problem_alias": "p08",
+  "note": "Private Canadian rental search service mapping apartment and house listings by price, bedrooms and commute, with alerts for new matches. Supply gap: tenants in Brazil, Australia, the Netherlands, Ireland and Spain still see listings without a trustworthy price or location check."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-onthemarket",
+  "problem": "prb-br-housing-rent-listings-001",
+  "problem_alias": "p08",
+  "note": "UK property portal listing homes to rent and buy from estate agents, with alerts for new listings. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain face listings with no real price or dozens of competing enquiries."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-esanjeevani-national-telemedicine-service",
   "problem": "prb-in-health-clinics-and-doctors-001",
   "problem_alias": "p09",
@@ -1153,6 +1307,20 @@
   "problem": "prb-in-health-clinics-and-doctors-001",
   "problem_alias": "p09",
   "note": "Private Swedish healthcare provider offering booked video and chat appointments with doctors, nurses and other clinicians through its app, plus in-person health centres bookable in the same app. Supply gap: in India, Poland and Haiti there is often no way to secure a clinician's time in advance instead of queueing and hoping."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-teladoc",
+  "problem": "prb-in-health-clinics-and-doctors-001",
+  "problem_alias": "p09",
+  "note": "Virtual care company connecting patients to licensed doctors by phone or video for everyday illness, without travelling to a clinic. Supply gap: patients in India, Poland and Haiti still travel to a clinic unsure whether a doctor will be there."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-sesame",
+  "problem": "prb-in-health-clinics-and-doctors-001",
+  "problem_alias": "p09",
+  "note": "Marketplace for in-person and virtual doctor visits with upfront cash prices shown before booking. Supply gap: patients in India, Poland and Haiti rarely know the price or availability before they queue."
  },
  {
   "type": "service-solves-problem",
@@ -1401,6 +1569,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-hochwasserzentralen-german-flood-information-portal",
+  "problem": "prb-id-weather-flooding-001",
+  "problem_alias": "p11",
+  "note": "Run jointly by Germany's federal states; the portal gathers current flood levels and warnings from state flood centres in one place. Supply gap: people in Thailand, Indonesia and Pakistan need one national page that joins up regional river and flood warnings instead of scattered local posts."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-floodsmart",
+  "problem": "prb-id-weather-flooding-001",
+  "problem_alias": "p11",
+  "note": "Official site of the US National Flood Insurance Program, explaining flood risk, insurance and recovery steps for households. Supply gap: families in Indonesia, Thailand, Vietnam, Pakistan, the Philippines, Cambodia, Paraguay and Malaysia get warnings but little plain guidance on recovery and insurance."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-vezeeta-doctors-and-pharmacy",
   "problem": "prb-eg-health-medicine-stock-001",
   "problem_alias": "p12",
@@ -1503,6 +1685,55 @@
   "problem": "prb-eg-health-medicine-stock-001",
   "problem_alias": "p12",
   "note": "Private Indian online pharmacy and healthcare platform sourcing from verified licensed pharmacies, with home delivery of medicines, lab-test booking and doctor consultations. Supply gap: patients in Egypt, Kenya, Malawi and the United Kingdom cannot easily check stock and get a prescription filled without visiting several pharmacies."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-stop-stockouts-project",
+  "problem": "prb-eg-health-medicine-stock-001",
+  "problem_alias": "p12",
+  "note": "Civil-society project that collects patient reports of medicine stockouts at public facilities and presses authorities to fix supply failures. Supply gap: in most countries stockouts stay invisible because patients have no public reporting channel."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-central-chronic-medicine-dispensing-and-distribution-ccmdd",
+  "problem": "prb-eg-health-medicine-stock-001",
+  "problem_alias": "p12",
+  "note": "National health department programme that lets stable chronic patients collect repeat medicine parcels at pickup points closer to home instead of queueing at clinics. Supply gap: chronic patients elsewhere must travel to a hospital pharmacy every month for the same pills."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-fda-drug-shortages-database",
+  "problem": "prb-eg-health-medicine-stock-001",
+  "problem_alias": "p12",
+  "note": "US Food and Drug Administration database lists current and resolved drug shortages with manufacturer and availability information. Supply gap: patients and pharmacists in many countries get no official shortage list to plan alternatives around."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ema-medicine-shortages-and-availability-issues",
+  "problem": "prb-eg-health-medicine-stock-001",
+  "problem_alias": "p12",
+  "note": "European Medicines Agency publishes guidance and information on medicine shortages and availability issues affecting EU patients. Supply gap: shortage warnings elsewhere rarely reach patients before they arrive at the pharmacy counter."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-health-canada-drug-shortages",
+  "problem": "prb-eg-health-medicine-stock-001",
+  "problem_alias": "p12",
+  "note": "Health Canada explains drug shortages and links to reporting and shortage information for patients and health professionals. Supply gap: many health systems announce shortages only to professionals, leaving patients to discover empty shelves."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nhs-find-a-pharmacy",
+  "problem": "prb-eg-health-medicine-stock-001",
+  "problem_alias": "p12",
+  "note": "NHS service search helps patients find a nearby pharmacy, including opening hours, so a prescription can be taken elsewhere when one pharmacy is out of stock. Supply gap: patients elsewhere have no official map of alternative pharmacies and hours."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-lifebank",
+  "problem": "prb-eg-health-medicine-stock-001",
+  "problem_alias": "p12",
+  "note": "Nigerian company that moves blood, oxygen and medical supplies to hospitals on demand using tracked logistics. Supply gap: hospitals in many regions wait on slow manual supply runs while patients are sent out to buy essentials themselves."
  },
  {
   "type": "service-solves-problem",
@@ -1653,6 +1884,55 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-ministry-of-labour-malawi",
+  "problem": "prb-pk-work-wages-and-hours-001",
+  "problem_alias": "p13",
+  "note": "Government ministry responsible for labour administration, employment and workplace relations in Malawi, publishing labour information and services for workers and employers. Supply gap: civil servants in Malawi still cannot check the stage of a delayed salary payment or get a firm payday when payroll processing slips."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-department-of-human-resource-management-and-development-malawi",
+  "problem": "prb-pk-work-wages-and-hours-001",
+  "problem_alias": "p13",
+  "note": "Malawi government department for public-service human resources, involved in supporting ministries and agencies on payroll processes. Supply gap: a Malawian civil servant waiting for November pay in December has no personal pay-status view showing whether her payroll was submitted, funded or sent to the bank."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-employers-consultative-association-of-malawi-ecam",
+  "problem": "prb-pk-work-wages-and-hours-001",
+  "problem_alias": "p13",
+  "note": "Malawi employers' association representing businesses in labour and employment matters, with member services and labour-relations information. Supply gap: workers in Malawi, Ghana and Pakistan still lack a shared, plain record of agreed pay dates and what happens when wages arrive late."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-department-of-employment-and-labour-south-africa",
+  "problem": "prb-pk-work-wages-and-hours-001",
+  "problem_alias": "p13",
+  "note": "South African government department for employment and labour, publishing minimum-wage, employment-equity and worker-protection information and services. Supply gap: workers in Malawi, Pakistan and Cambodia still struggle to prove hours worked and enforce a clear payday when wages are late."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-international-labour-organization-ilo",
+  "problem": "prb-pk-work-wages-and-hours-001",
+  "problem_alias": "p13",
+  "note": "United Nations agency for work, publishing labour standards, wage data and guidance on minimum wages and timely payment of wages for member countries. Supply gap: workers in Greece, Malawi and Ghana still cannot easily compare a fair wage or a late-pay remedy in their own country in plain language."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-national-labour-commission-ghana",
+  "problem": "prb-pk-work-wages-and-hours-001",
+  "problem_alias": "p13",
+  "note": "Ghanaian statutory body that settles industrial disputes between employers and workers through negotiation, mediation and arbitration. Supply gap: workers in Ghana and Malawi owed months of wages still face slow, unclear routes to a binding payment schedule."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-payscale",
+  "problem": "prb-pk-work-wages-and-hours-001",
+  "problem_alias": "p13",
+  "note": "Salary data platform showing pay ranges by job, experience and place, so workers can judge whether their wage is fair. Supply gap: workers in Pakistan, Cambodia, Greece, Ghana and Malawi have no trusted local pay range to negotiate against."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-fixmystreet",
   "problem": "prb-mx-safety-street-lighting-001",
   "problem_alias": "p14",
@@ -1762,6 +2042,13 @@
   "problem": "prb-mx-safety-street-lighting-001",
   "problem_alias": "p14",
   "note": "City of Cape Town publishes its streetlight repair workload and the official channels — call centre, SMS and WhatsApp — for reporting streetlight and electricity faults. Supply gap: many cities give no public repair counts, so dark streets stay invisible."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-oneservice-singapore-municipal-services",
+  "problem": "prb-mx-safety-street-lighting-001",
+  "problem_alias": "p14",
+  "note": "Run by Singapore's Municipal Services Office; residents report neighbourhood issues such as faulty street lighting through one app and website and track the case instead of guessing which agency owns it. Supply gap: residents in Mexico, Thailand and Kenya need one report-and-track door for a dark street, with the responsible office named."
  },
  {
   "type": "service-solves-problem",
@@ -2801,6 +3088,41 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-moneysense-phishing-scam-guide",
+  "problem": "prb-gb-safety-scams-001",
+  "problem_alias": "p23",
+  "note": "Run by MoneySense, Singapore's national financial education programme backed by the Monetary Authority of Singapore; it explains phishing by email, SMS and bogus calls, that banks never ask for login details or OTPs, and to contact the bank immediately to freeze accounts if caught. Supply gap: people in the United Kingdom, Canada, Malaysia and Japan need the same never-ask rules stated by an official source before a convincing message arrives."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-singapore-police-force-i-witness",
+  "problem": "prb-gb-safety-scams-001",
+  "problem_alias": "p23",
+  "note": "Run by the Singapore Police Force; members of the public submit information about crimes, including scams, online, with submissions kept confidential, alongside the Police Hotline. Supply gap: victims and witnesses in the United Kingdom, Malaysia and Japan need a simple confidential online route to pass scam numbers and accounts to police quickly."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-cert-nz-report-and-get-help",
+  "problem": "prb-gb-safety-scams-001",
+  "problem_alias": "p23",
+  "note": "Run by New Zealand's Computer Emergency Response Team; it takes reports of phishing, scams and cyber incidents and publishes plain guidance for individuals and small businesses. Supply gap: people in Canada, Singapore and the United Kingdom need an official report-and-advice service that also warns others about the same scheme."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-cybermalveillance-gouv-fr-french-cyber-assistance",
+  "problem": "prb-gb-safety-scams-001",
+  "problem_alias": "p23",
+  "note": "Run by the French government; it helps individuals, businesses and local authorities diagnose cyber incidents including fraud, find assistance, and learn prevention steps. Supply gap: people in the United Kingdom, Singapore and Canada need a guided diagnosis that ends with concrete help, not only awareness articles."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-econsumer-gov",
+  "problem": "prb-gb-safety-scams-001",
+  "problem_alias": "p23",
+  "note": "International consumer-protection reporting site where people report cross-border scams and read fraud-prevention guidance from participating agencies. Supply gap: victims in the United Kingdom, Canada, Malaysia, Japan and Singapore need one place to check and report scams that cross borders."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-blacktown-city-council-beat-the-heat-cool-spaces",
   "problem": "prb-au-weather-heat-001",
   "problem_alias": "p24",
@@ -2875,6 +3197,41 @@
   "problem": "prb-au-weather-heat-001",
   "problem_alias": "p24",
   "note": "The South African Weather Service publishes impact-based warnings and advisories, including heatwave and flooding thunderstorm alerts, on a map by area. Supply gap: outdoor workers and elderly residents elsewhere get temperature forecasts without an impact warning."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-city-of-johannesburg-municipal-swimming-pools-reopened",
+  "problem": "prb-au-weather-heat-001",
+  "problem_alias": "p24",
+  "note": "Run by the City of Johannesburg; its 2 December 2026 statement lists the 29 municipal swimming pools open to the public by region, with more reopening, as a place to cool down during summer heat. Supply gap: residents in Australia and Spain facing heatwaves need the same open-today list of public pools and cool spaces near home, not just general heat advice."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-city-of-cape-town-heatwave-leaflet",
+  "problem": "prb-au-weather-heat-001",
+  "problem_alias": "p24",
+  "note": "Run by the City of Cape Town's disaster risk management; the leaflet explains what a heatwave is, staying hydrated, planning to stay cool without air conditioning, and seeking air-conditioned public spaces such as libraries. Supply gap: households in Australia and Spain need this kind of plain before-and-during heatwave plan tied to places they can actually go."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-city-of-toronto-heat-relief-strategy-and-cool-spaces",
+  "problem": "prb-au-weather-heat-001",
+  "problem_alias": "p24",
+  "note": "Run by the City of Toronto; its Heat Relief Network links libraries, community centres, pools, malls and other cool spaces open through summer, including on Heat Warning days, with outreach wellness checks. Supply gap: people in South Africa, Australia and Spain need one mapped network of cool spaces that stays open on the hottest days."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ready-gov-extreme-heat",
+  "problem": "prb-au-weather-heat-001",
+  "problem_alias": "p24",
+  "note": "Run by the U.S. Department of Homeland Security's Ready campaign; it gives prepare, stay-safe and recover steps for extreme heat, including finding cooling centres and checking on others. Supply gap: families in South Africa and Australia need a short official checklist that starts before the heatwave, not during it."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-better-health-channel-heat-stress-and-heat-related-illness",
+  "problem": "prb-au-weather-heat-001",
+  "problem_alias": "p24",
+  "note": "Run by the Victorian Government's Better Health Channel; it lists symptoms of heat exhaustion and heatstroke, first aid, and who is most vulnerable during hot weather. Supply gap: residents in South Africa and Spain need symptom-by-symptom guidance on when cooling at home is enough and when to seek urgent care."
  },
  {
   "type": "service-solves-problem",
@@ -3015,6 +3372,48 @@
   "problem": "prb-us-school-childcare-001",
   "problem_alias": "p25",
   "note": "Private United States childcare provider running daycare and early-education centres, with a location finder by state and tour booking to check openings. Supply gap: parents in Canada, the United Kingdom and South Africa still face waitlists with no clear view of nearby places."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-canada-early-learning-and-child-care",
+  "problem": "prb-us-school-childcare-001",
+  "problem_alias": "p25",
+  "note": "Federal government hub for early learning and child care agreements, funding and family supports across provinces and territories. Supply gap: parents elsewhere cannot find one official page explaining what childcare help their government actually offers."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-xplor-education",
+  "problem": "prb-us-school-childcare-001",
+  "problem_alias": "p25",
+  "note": "Australian childcare management platform used by services for enrolments, waitlists, attendance and parent communication. Supply gap: many small services still run waitlists on paper, so families never learn where they stand."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-goodstart-early-learning",
+  "problem": "prb-us-school-childcare-001",
+  "problem_alias": "p25",
+  "note": "Australia's largest not-for-profit early learning provider runs childcare centres nationally with online centre search and enrolment enquiries. Supply gap: regional families often have no large not-for-profit provider adding baby places near home."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-guardian-childcare-and-education",
+  "problem": "prb-us-school-childcare-001",
+  "problem_alias": "p25",
+  "note": "Australian private childcare provider operates early learning centres with online tour booking and enrolment enquiries. Supply gap: parents elsewhere must visit centres in person just to ask whether a place exists."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-storypark",
+  "problem": "prb-us-school-childcare-001",
+  "problem_alias": "p25",
+  "note": "New Zealand platform that lets early childhood services share children's learning stories and communicate with families. Supply gap: parents in many services get no regular window into their child's day or progress."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-wonderschool",
+  "problem": "prb-us-school-childcare-001",
+  "problem_alias": "p25",
+  "note": "US company that helps home-based childcare providers start and run programmes and helps parents find local care. Supply gap: home-based carers elsewhere stay invisible to parents searching for a nearby place."
  },
  {
   "type": "service-solves-problem",
@@ -3998,6 +4397,41 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-seesaw",
+  "problem": "prb-ca-school-homework-help-001",
+  "problem_alias": "p35",
+  "note": "Classroom platform where students submit work, teachers give feedback and families follow progress. Supply gap: homework in many schools disappears into exercise books with no feedback loop for parents."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-teachmint",
+  "problem": "prb-ca-school-homework-help-001",
+  "problem_alias": "p35",
+  "note": "Indian education platform for schools and tutors to run classes, assignments and fee collection online. Supply gap: small tuition centres in many countries still coordinate classes and homework over scattered chat threads."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-outschool",
+  "problem": "prb-ca-school-homework-help-001",
+  "problem_alias": "p35",
+  "note": "Marketplace of live online classes for children taught by vetted teachers in small groups. Supply gap: families outside big cities often have no local tutor for subjects their child is stuck on."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ixl",
+  "problem": "prb-ca-school-homework-help-001",
+  "problem_alias": "p35",
+  "note": "Practice platform for maths, English, science and social studies, organised by grade and skill with instant feedback. Supply gap: families in Canada lack free, curriculum-matched practice in their language."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-mathway",
+  "problem": "prb-ca-school-homework-help-001",
+  "problem_alias": "p35",
+  "note": "Step-by-step maths problem solver covering basic maths through calculus, used by students stuck on homework. Supply gap: families in Canada still need free homework help their children can follow in their own language."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-city-of-marion-bin-collection-days",
   "problem": "prb-au-waste-bin-day-and-schedule-001",
   "problem_alias": "p36",
@@ -4621,6 +5055,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-hochwasserzentralen-german-flood-information-portal",
+  "problem": "prb-th-weather-flooding-001",
+  "problem_alias": "p41",
+  "note": "Run jointly by Germany's federal states; the portal gathers current flood levels and warnings from state flood centres in one place. Supply gap: people in Thailand, Indonesia and Pakistan need one national page that joins up regional river and flood warnings instead of scattered local posts."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-floodsmart",
+  "problem": "prb-th-weather-flooding-001",
+  "problem_alias": "p41",
+  "note": "Official site of the US National Flood Insurance Program, explaining flood risk, insurance and recovery steps for households. Supply gap: families in Indonesia, Thailand, Vietnam, Pakistan, the Philippines, Cambodia, Paraguay and Malaysia get warnings but little plain guidance on recovery and insurance."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-thaiwater-flood-monitoring-map",
   "problem": "prb-vn-weather-flooding-001",
   "problem_alias": "p42",
@@ -4684,6 +5132,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-floodsmart",
+  "problem": "prb-vn-weather-flooding-001",
+  "problem_alias": "p42",
+  "note": "Official site of the US National Flood Insurance Program, explaining flood risk, insurance and recovery steps for households. Supply gap: families in Indonesia, Thailand, Vietnam, Pakistan, the Philippines, Cambodia, Paraguay and Malaysia get warnings but little plain guidance on recovery and insurance."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-flood-forecasting-division-pakistan-meteorological-department",
   "problem": "prb-pk-weather-flooding-001",
   "problem_alias": "p43",
@@ -4730,6 +5185,20 @@
   "problem": "prb-pk-weather-flooding-001",
   "problem_alias": "p43",
   "note": "Philippine state weather agency PAGASA monitors river basins and issues flood outlooks, advisories and warnings through disaster offices and media, alongside rainfall and thunderstorm warnings. Supply gap: basin-level warning with lead time is missing where floods arrive unannounced."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-hochwasserzentralen-german-flood-information-portal",
+  "problem": "prb-pk-weather-flooding-001",
+  "problem_alias": "p43",
+  "note": "Run jointly by Germany's federal states; the portal gathers current flood levels and warnings from state flood centres in one place. Supply gap: people in Thailand, Indonesia and Pakistan need one national page that joins up regional river and flood warnings instead of scattered local posts."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-floodsmart",
+  "problem": "prb-pk-weather-flooding-001",
+  "problem_alias": "p43",
+  "note": "Official site of the US National Flood Insurance Program, explaining flood risk, insurance and recovery steps for households. Supply gap: families in Indonesia, Thailand, Vietnam, Pakistan, the Philippines, Cambodia, Paraguay and Malaysia get warnings but little plain guidance on recovery and insurance."
  },
  {
   "type": "service-solves-problem",
@@ -4908,6 +5377,41 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-directorate-of-immigration-services-kenya",
+  "problem": "prb-ng-documents-queues-and-appointments-001",
+  "problem_alias": "p45",
+  "note": "Kenya government directorate responsible for passports, visas and immigration services, publishing application requirements and service information. Supply gap: Kenyans waiting months for identity documents still cannot track an application stage by stage or see the current wait at their office."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-independent-electoral-and-boundaries-commission-kenya-iebc",
+  "problem": "prb-ng-documents-queues-and-appointments-001",
+  "problem_alias": "p45",
+  "note": "Kenya's electoral commission, responsible for voter registration and elections, publishing registration information for citizens with national identity documents. Supply gap: young Kenyans whose IDs are delayed for months risk missing voter registration, with no linked warning or catch-up appointment."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-national-database-and-registration-authority-pakistan-nadra",
+  "problem": "prb-ng-documents-queues-and-appointments-001",
+  "problem_alias": "p45",
+  "note": "Pakistan government authority issuing computerised national identity cards and related civil-registration documents through registration centres and online services. Supply gap: applicants in Pakistan and Kenya still travel far and queue without knowing processing stage or collection date in advance."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-irembo-rwanda",
+  "problem": "prb-ng-documents-queues-and-appointments-001",
+  "problem_alias": "p45",
+  "note": "Rwanda government digital services portal where citizens apply and pay online for public services and certificates instead of queueing at offices. Supply gap: people in Indonesia, Kenya and Nigeria still queue all morning for one document with no online application, appointment slot or status tracking."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nigeria-immigration-service",
+  "problem": "prb-ng-documents-queues-and-appointments-001",
+  "problem_alias": "p45",
+  "note": "Nigeria government service responsible for passports and immigration, publishing passport application and appointment information online. Supply gap: Nigerian and Kenyan applicants still face touts, opaque queues and no reliable way to see where an application sits."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-winnie",
   "problem": "prb-ca-school-childcare-001",
   "problem_alias": "p46",
@@ -5017,6 +5521,48 @@
   "problem": "prb-ca-school-childcare-001",
   "problem_alias": "p46",
   "note": "Private United States childcare provider running daycare and early-education centres, with a location finder by state and tour booking to check openings. Supply gap: parents in Canada, the United Kingdom and South Africa still face waitlists with no clear view of nearby places."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-canada-early-learning-and-child-care",
+  "problem": "prb-ca-school-childcare-001",
+  "problem_alias": "p46",
+  "note": "Federal government hub for early learning and child care agreements, funding and family supports across provinces and territories. Supply gap: parents elsewhere cannot find one official page explaining what childcare help their government actually offers."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-xplor-education",
+  "problem": "prb-ca-school-childcare-001",
+  "problem_alias": "p46",
+  "note": "Australian childcare management platform used by services for enrolments, waitlists, attendance and parent communication. Supply gap: many small services still run waitlists on paper, so families never learn where they stand."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-goodstart-early-learning",
+  "problem": "prb-ca-school-childcare-001",
+  "problem_alias": "p46",
+  "note": "Australia's largest not-for-profit early learning provider runs childcare centres nationally with online centre search and enrolment enquiries. Supply gap: regional families often have no large not-for-profit provider adding baby places near home."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-guardian-childcare-and-education",
+  "problem": "prb-ca-school-childcare-001",
+  "problem_alias": "p46",
+  "note": "Australian private childcare provider operates early learning centres with online tour booking and enrolment enquiries. Supply gap: parents elsewhere must visit centres in person just to ask whether a place exists."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-storypark",
+  "problem": "prb-ca-school-childcare-001",
+  "problem_alias": "p46",
+  "note": "New Zealand platform that lets early childhood services share children's learning stories and communicate with families. Supply gap: parents in many services get no regular window into their child's day or progress."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-wonderschool",
+  "problem": "prb-ca-school-childcare-001",
+  "problem_alias": "p46",
+  "note": "US company that helps home-based childcare providers start and run programmes and helps parents find local care. Supply gap: home-based carers elsewhere stay invisible to parents searching for a nearby place."
  },
  {
   "type": "service-solves-problem",
@@ -5384,6 +5930,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-remondis",
+  "problem": "prb-gb-waste-recycling-drop-off-001",
+  "problem_alias": "p49",
+  "note": "REMONDIS is a German recycling and water services group operating collection, sorting and drop-off infrastructure in many countries. Supply gap: residents in the United Kingdom lose recycling access when a local centre closes with no alternative nearby."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-safeboda",
   "problem": "prb-ke-safety-road-safety-001",
   "problem_alias": "p50",
@@ -5486,6 +6039,13 @@
   "problem": "prb-ke-safety-road-safety-001",
   "problem_alias": "p50",
   "note": "Ireland's statutory Road Safety Authority runs road-safety campaigns, driver testing and licensing oversight, vehicle standards and collision statistics. Supply gap: in many countries no single agency owns road-death data and prevention together."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-rospa-road-safety",
+  "problem": "prb-ke-safety-road-safety-001",
+  "problem_alias": "p50",
+  "note": "Run by the Royal Society for the Prevention of Accidents, a UK charity; it campaigns and advises on road safety for drivers, riders, pedestrians and employers. Supply gap: families in India and Kenya need practical, evidence-based road-safety guidance for the trips they actually make, beyond enforcement headlines."
  },
  {
   "type": "service-solves-problem",
@@ -5748,6 +6308,90 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-viettel-intelligent-parking-management-system",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "note": "Viettel's V-iParking platform connects parking facilities in Vietnam, showing each lot's location, managing unit, pricing and hours on a digital map with occupied and available space counts. Supply gap: drivers in the United States and India often circle blocks with no live view of legal spaces."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-iparking-vietnam",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "note": "iParking lets Hanoi drivers find participating parking spots, pay by card or SMS and get a warning before parking time expires. Supply gap: in the United States and India, street parking payment and expiry warnings are still fragmented by city."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-yourparkingspace",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "note": "YourParkingSpace is a UK marketplace where homeowners rent out driveways and garages by the hour, day or month, booked and paid online. Supply gap: empty private spaces stay invisible to drivers circling in the United States, India and Vietnam."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkable",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "note": "Parkable, founded in New Zealand, lets workplaces and buildings share and manage parking bays through an app so unused spaces can be booked by others. Supply gap: office and apartment bays sit empty while drivers in the United States, India and Vietnam hunt for street space."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkaround",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "note": "ParkAround compares and books parking spaces in Greek and other European cities, showing prices before drivers set off. Supply gap: drivers in the United States, India and Vietnam rarely see competing car park prices side by side."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parking-com",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "note": "Parking.com, run by SP Plus, lets drivers search, compare and reserve spaces in garages and lots across the United States. Supply gap: drivers in India and Vietnam mostly cannot reserve a legal space before arriving."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-airgarage",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "note": "AirGarage turns underused private lots in the United States into bookable public parking, handling payment and enforcement for owners. Supply gap: idle lots in India and Vietnam stay locked while streets around them clog with parked cars."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkster",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "note": "Parkster is a Swedish app for paying parking fees by phone in several European countries, charging for actual parking time. Supply gap: drivers in the United States, India and Vietnam still face cash meters and fixed minimum charges in many places."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkman",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "note": "ParkMan, from Finland, lets drivers pay for street and garage parking through one app across many European cities. Supply gap: drivers in the United States, India and Vietnam juggle separate apps and cash for each city or lot."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-moovy",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "note": "Moovy is a Finnish service for automatic, ticketless parking payment in garages using licence plate recognition. Supply gap: garages in the United States, India and Vietnam still queue cars at ticket machines and cash booths."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkamo",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "note": "Parkamo is a Finnish platform where space owners rent out parking spots and drivers book them through an app. Supply gap: private spaces in the United States, India and Vietnam cannot easily be offered to neighbours who need them."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkcloud",
+  "problem": "prb-us-transport-parking-001",
+  "problem_alias": "p53",
+  "note": "ParkCloud lets drivers pre-book parking at airports, stations and city car parks in the UK and abroad. Supply gap: travellers in the United States, India and Vietnam often cannot lock in a space and price before a trip."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-tymebank-south-africa",
   "problem": "prb-za-money-fees-and-charges-001",
   "problem_alias": "p54",
@@ -5853,6 +6497,76 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-airtel-money-zambia",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "problem_alias": "p54",
+  "note": "Private mobile money service of Airtel Zambia for sending money, paying bills and cashing out through agents, with published tariffs. Supply gap: users in South Africa, Egypt and Argentina still face rising fares and fees with no single upfront total before they pay."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-zanaco",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "problem_alias": "p54",
+  "note": "Private Zambian bank (Zambia National Commercial Bank) offering accounts, mobile and internet banking and transfers, with published service charges. Supply gap: customers in South Africa, Egypt and Argentina still piece together bank and fare charges from separate tariff tables."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ovo",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "problem_alias": "p54",
+  "note": "Private Indonesian e-money app for payments, transfers and top-ups, with in-app fees shown before a transaction is confirmed. Supply gap: commuters in South Africa, Egypt, Argentina and Zambia still budget around fees and fares that change without a clear total."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-maya",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "problem_alias": "p54",
+  "note": "Private Philippine digital bank and e-wallet for payments, transfers, savings and credit, showing charges in the app before confirming. Supply gap: households in South Africa, Egypt, Argentina and Zambia still cannot see next month's full fee and fare cost in one place."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-tigo-pesa-tanzania",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "problem_alias": "p54",
+  "note": "Tigo Tanzania's mobile money service lets customers send money, pay bills and cash out through agents, with published transaction charges. Supply gap: senders in South Africa, Egypt, Argentina and Zambia still pay layered network, levy and cash-out charges they cannot total upfront."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-sendwave",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "problem_alias": "p54",
+  "note": "Private United States money-transfer service sending from North America and Europe to mobile money wallets abroad, showing the fee and exchange rate before sending. Supply gap: families in South Africa, Egypt, Argentina and Zambia still lose money to charges they only discover after the transfer."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-chipper-cash",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "problem_alias": "p54",
+  "note": "Private African payments company offering free or low-cost person-to-person transfers, bill payments and cross-border sending through its app. Supply gap: users in South Africa, Egypt, Argentina and Zambia still face cross-network and cash-out charges that can reach several percent of the amount sent."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-kuda",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "problem_alias": "p54",
+  "note": "Private Nigerian digital bank with free transfers to other banks up to a monthly limit and in-app spending breakdowns. Supply gap: commuters in South Africa, Egypt, Argentina and Zambia still track rising fares and bank charges by hand each month."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-opay",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "problem_alias": "p54",
+  "note": "Private Nigerian payments platform for transfers, bill payments, airtime and transport-related payments through app and agents. Supply gap: workers in South Africa, Egypt, Argentina and Zambia still budget for travel without one clear view of fares plus payment fees."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-palmpay",
+  "problem": "prb-za-money-fees-and-charges-001",
+  "problem_alias": "p54",
+  "note": "Private Nigerian mobile payments app for transfers, bill and transport payments, with fees and cashback shown in the app. Supply gap: households in South Africa, Egypt, Argentina and Zambia still cannot predict what a month of fares and transaction charges will total."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-yo-waste",
   "problem": "prb-ug-waste-collection-missed-001",
   "problem_alias": "p55",
@@ -5948,6 +6662,55 @@
   "problem": "prb-ug-waste-collection-missed-001",
   "problem_alias": "p55",
   "note": "The City of Calgary publishes community collection alerts and lets residents file a 311 request for a missed cart, cart by cart. Supply gap: in many cities a missed round has no visible reporting channel or catch-up date."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-city-of-tshwane-waste-management",
+  "problem": "prb-ug-waste-collection-missed-001",
+  "problem_alias": "p55",
+  "note": "The City of Tshwane's Waste Management division removes general waste on daily and weekly schedules, supplies bins and publishes regional waste offices for residents. Supply gap: households in Kenya, Uganda, India, Belgium and Lebanon often have no named office or catch-up channel when a round is missed."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-rubicon",
+  "problem": "prb-ug-waste-collection-missed-001",
+  "problem_alias": "p55",
+  "note": "Rubicon provides waste and recycling software and hauling services in the United States, tracking pickups so missed collections are visible. Supply gap: cities in Kenya, Uganda, India, Belgium, Lebanon and South Africa often cannot see which streets were skipped."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-cleanaway",
+  "problem": "prb-ug-waste-collection-missed-001",
+  "problem_alias": "p55",
+  "note": "Cleanaway is an Australian waste company running kerbside collection and recycling services for councils and businesses. Supply gap: neighbourhoods in Kenya, Uganda, India, Belgium, Lebanon and South Africa lack a contracted collector with a public service record."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-biffa",
+  "problem": "prb-ug-waste-collection-missed-001",
+  "problem_alias": "p55",
+  "note": "Biffa collects household and business waste and recycling across the United Kingdom under council and commercial contracts. Supply gap: residents in Kenya, Uganda, India, Belgium, Lebanon and South Africa face missed rounds with no accountable collector."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-prezero",
+  "problem": "prb-ug-waste-collection-missed-001",
+  "problem_alias": "p55",
+  "note": "PreZero, part of the Schwarz Group in Germany, provides waste collection, sorting and recycling services to municipalities and businesses. Supply gap: districts in Kenya, Uganda, India, Belgium, Lebanon and South Africa struggle to keep collection and recycling joined up."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-sensoneo",
+  "problem": "prb-ug-waste-collection-missed-001",
+  "problem_alias": "p55",
+  "note": "Sensoneo, from Slovakia, puts fill-level sensors in bins so collection routes are planned around real need instead of fixed rounds. Supply gap: overflowing bins in Kenya, Uganda, India, Belgium, Lebanon and South Africa wait for a scheduled truck that may not come."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-wastehero",
+  "problem": "prb-ug-waste-collection-missed-001",
+  "problem_alias": "p55",
+  "note": "WasteHero is a Danish smart-waste platform giving cities bin sensors, route planning and collection data in one system. Supply gap: municipalities in Kenya, Uganda, India, Belgium, Lebanon and South Africa cannot see missed collections street by street."
  },
  {
   "type": "service-solves-problem",
@@ -6172,6 +6935,20 @@
   "problem": "prb-pl-health-clinics-and-doctors-001",
   "problem_alias": "p57",
   "note": "Private Swedish healthcare provider offering booked video and chat appointments with doctors, nurses and other clinicians through its app, plus in-person health centres bookable in the same app. Supply gap: in India, Poland and Haiti there is often no way to secure a clinician's time in advance instead of queueing and hoping."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-teladoc",
+  "problem": "prb-pl-health-clinics-and-doctors-001",
+  "problem_alias": "p57",
+  "note": "Virtual care company connecting patients to licensed doctors by phone or video for everyday illness, without travelling to a clinic. Supply gap: patients in India, Poland and Haiti still travel to a clinic unsure whether a doctor will be there."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-sesame",
+  "problem": "prb-pl-health-clinics-and-doctors-001",
+  "problem_alias": "p57",
+  "note": "Marketplace for in-person and virtual doctor visits with upfront cash prices shown before booking. Supply gap: patients in India, Poland and Haiti rarely know the price or availability before they queue."
  },
  {
   "type": "service-solves-problem",
@@ -6511,6 +7288,41 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-agricultural-development-and-marketing-corporation-malawi-admarc",
+  "problem": "prb-pk-food-and-prices-food-access-001",
+  "problem_alias": "p61",
+  "note": "Malawi state agricultural marketing corporation that buys, stores and sells staple crops such as maize through depots across the country. Supply gap: families in Malawi and Kenya still cannot check which depot has maize in stock today or at what price before travelling."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-grain-marketing-board-zimbabwe-gmb",
+  "problem": "prb-pk-food-and-prices-food-access-001",
+  "problem_alias": "p61",
+  "note": "Zimbabwe state grain board that procures, stores and distributes maize and other grains through depots for national food security. Supply gap: villages in Ethiopia, Kenya and Malawi still learn late where grain help will arrive and whether their depot has stock."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-national-food-reserve-agency-tanzania-nfra",
+  "problem": "prb-pk-food-and-prices-food-access-001",
+  "problem_alias": "p61",
+  "note": "Tanzania government agency maintaining a national food reserve, buying and releasing grain to stabilise supply in shortage areas. Supply gap: families in Pakistan, Ethiopia and Kenya still have no clear signal when reserve food will be released near them or at what price."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-department-of-social-welfare-and-development-philippines-dswd",
+  "problem": "prb-pk-food-and-prices-food-access-001",
+  "problem_alias": "p61",
+  "note": "Philippines government department running social protection and food-assistance programmes for poor and vulnerable households. Supply gap: families in Pakistan and Ethiopia still struggle to find organised food help they qualify for before a tight month becomes a crisis."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-reliefweb",
+  "problem": "prb-pk-food-and-prices-food-access-001",
+  "problem_alias": "p61",
+  "note": "United Nations OCHA humanitarian information service publishing situation reports, food-security updates and response information by country and crisis. Supply gap: families and local responders in Ethiopia and Pakistan still need earlier, place-specific warning of where food help will reach and when."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-bumrungrad-international-hospital",
   "problem": "prb-gb-health-hospital-queues-001",
   "problem_alias": "p62",
@@ -6826,6 +7638,34 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-moneysense-phishing-scam-guide",
+  "problem": "prb-ca-safety-scams-001",
+  "problem_alias": "p64",
+  "note": "Run by MoneySense, Singapore's national financial education programme backed by the Monetary Authority of Singapore; it explains phishing by email, SMS and bogus calls, that banks never ask for login details or OTPs, and to contact the bank immediately to freeze accounts if caught. Supply gap: people in the United Kingdom, Canada, Malaysia and Japan need the same never-ask rules stated by an official source before a convincing message arrives."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-cert-nz-report-and-get-help",
+  "problem": "prb-ca-safety-scams-001",
+  "problem_alias": "p64",
+  "note": "Run by New Zealand's Computer Emergency Response Team; it takes reports of phishing, scams and cyber incidents and publishes plain guidance for individuals and small businesses. Supply gap: people in Canada, Singapore and the United Kingdom need an official report-and-advice service that also warns others about the same scheme."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-cybermalveillance-gouv-fr-french-cyber-assistance",
+  "problem": "prb-ca-safety-scams-001",
+  "problem_alias": "p64",
+  "note": "Run by the French government; it helps individuals, businesses and local authorities diagnose cyber incidents including fraud, find assistance, and learn prevention steps. Supply gap: people in the United Kingdom, Singapore and Canada need a guided diagnosis that ends with concrete help, not only awareness articles."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-econsumer-gov",
+  "problem": "prb-ca-safety-scams-001",
+  "problem_alias": "p64",
+  "note": "International consumer-protection reporting site where people report cross-border scams and read fraud-prevention guidance from participating agencies. Supply gap: victims in the United Kingdom, Canada, Malaysia, Japan and Singapore need one place to check and report scams that cross borders."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-ipma-weather-warnings-timeline",
   "problem": "prb-pt-weather-flooding-001",
   "problem_alias": "p65",
@@ -6893,6 +7733,13 @@
   "problem": "prb-pt-weather-flooding-001",
   "problem_alias": "p65",
   "note": "Italy's National Civil Protection Service issues official hydrogeological and weather alerts by region, separate from general forecasts. Supply gap: households elsewhere cannot distinguish a forecast from an official alert that should change their plans."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-floodinfo-ie-flood-maps-and-information",
+  "problem": "prb-pt-weather-flooding-001",
+  "problem_alias": "p65",
+  "note": "Run by Ireland's Office of Public Works; it provides flood maps, historic flood information and guidance for communities and property owners. Supply gap: residents in Portugal, the Philippines and Malaysia need street-level flood risk and past-flood maps before water reaches their door."
  },
  {
   "type": "service-solves-problem",
@@ -7134,6 +7981,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-oneservice-singapore-municipal-services",
+  "problem": "prb-th-safety-street-lighting-001",
+  "problem_alias": "p67",
+  "note": "Run by Singapore's Municipal Services Office; residents report neighbourhood issues such as faulty street lighting through one app and website and track the case instead of guessing which agency owns it. Supply gap: residents in Mexico, Thailand and Kenya need one report-and-track door for a dark street, with the responsible office named."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-meals-on-wheels-america",
   "problem": "prb-gb-health-elderly-care-001",
   "problem_alias": "p68",
@@ -7372,6 +8226,48 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-city-of-johannesburg-municipal-swimming-pools-reopened",
+  "problem": "prb-es-weather-heat-001",
+  "problem_alias": "p70",
+  "note": "Run by the City of Johannesburg; its 2 December 2026 statement lists the 29 municipal swimming pools open to the public by region, with more reopening, as a place to cool down during summer heat. Supply gap: residents in Australia and Spain facing heatwaves need the same open-today list of public pools and cool spaces near home, not just general heat advice."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-city-of-cape-town-heatwave-leaflet",
+  "problem": "prb-es-weather-heat-001",
+  "problem_alias": "p70",
+  "note": "Run by the City of Cape Town's disaster risk management; the leaflet explains what a heatwave is, staying hydrated, planning to stay cool without air conditioning, and seeking air-conditioned public spaces such as libraries. Supply gap: households in Australia and Spain need this kind of plain before-and-during heatwave plan tied to places they can actually go."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-city-of-toronto-heat-relief-strategy-and-cool-spaces",
+  "problem": "prb-es-weather-heat-001",
+  "problem_alias": "p70",
+  "note": "Run by the City of Toronto; its Heat Relief Network links libraries, community centres, pools, malls and other cool spaces open through summer, including on Heat Warning days, with outreach wellness checks. Supply gap: people in South Africa, Australia and Spain need one mapped network of cool spaces that stays open on the hottest days."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-national-weather-service-heat-safety",
+  "problem": "prb-es-weather-heat-001",
+  "problem_alias": "p70",
+  "note": "Run by the U.S. National Weather Service; it explains heat illness signs, who is most at risk, and what to do during extreme heat, alongside local forecasts and warnings. Supply gap: residents in South Africa and Spain need heat warnings translated into same-day actions for home, work and older neighbours."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-japan-heatstroke-alert-wbgt-information",
+  "problem": "prb-es-weather-heat-001",
+  "problem_alias": "p70",
+  "note": "Run by Japan's Ministry of the Environment; it publishes Wet Bulb Globe Temperature readings and heatstroke alerts so schools, workplaces and sports organisers can judge real heat stress, not just air temperature. Supply gap: outdoor workers and schools in South Africa and Spain need a humidity-aware danger level with clear stop-or-rest thresholds."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-better-health-channel-heat-stress-and-heat-related-illness",
+  "problem": "prb-es-weather-heat-001",
+  "problem_alias": "p70",
+  "note": "Run by the Victorian Government's Better Health Channel; it lists symptoms of heat exhaustion and heatstroke, first aid, and who is most vulnerable during hot weather. Supply gap: residents in South Africa and Spain need symptom-by-symptom guidance on when cooling at home is enough and when to seek urgent care."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-meralco",
   "problem": "prb-ph-water-and-power-power-cuts-001",
   "problem_alias": "p71",
@@ -7575,6 +8471,48 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-stop-stockouts-project",
+  "problem": "prb-gb-health-medicine-stock-001",
+  "problem_alias": "p73",
+  "note": "Civil-society project that collects patient reports of medicine stockouts at public facilities and presses authorities to fix supply failures. Supply gap: in most countries stockouts stay invisible because patients have no public reporting channel."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-fda-drug-shortages-database",
+  "problem": "prb-gb-health-medicine-stock-001",
+  "problem_alias": "p73",
+  "note": "US Food and Drug Administration database lists current and resolved drug shortages with manufacturer and availability information. Supply gap: patients and pharmacists in many countries get no official shortage list to plan alternatives around."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ema-medicine-shortages-and-availability-issues",
+  "problem": "prb-gb-health-medicine-stock-001",
+  "problem_alias": "p73",
+  "note": "European Medicines Agency publishes guidance and information on medicine shortages and availability issues affecting EU patients. Supply gap: shortage warnings elsewhere rarely reach patients before they arrive at the pharmacy counter."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-health-canada-drug-shortages",
+  "problem": "prb-gb-health-medicine-stock-001",
+  "problem_alias": "p73",
+  "note": "Health Canada explains drug shortages and links to reporting and shortage information for patients and health professionals. Supply gap: many health systems announce shortages only to professionals, leaving patients to discover empty shelves."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nhs-find-a-pharmacy",
+  "problem": "prb-gb-health-medicine-stock-001",
+  "problem_alias": "p73",
+  "note": "NHS service search helps patients find a nearby pharmacy, including opening hours, so a prescription can be taken elsewhere when one pharmacy is out of stock. Supply gap: patients elsewhere have no official map of alternative pharmacies and hours."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-lifebank",
+  "problem": "prb-gb-health-medicine-stock-001",
+  "problem_alias": "p73",
+  "note": "Nigerian company that moves blood, oxygen and medical supplies to hospitals on demand using tracked logistics. Supply gap: hospitals in many regions wait on slow manual supply runs while patients are sent out to buy essentials themselves."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-scamwatch",
   "problem": "prb-my-safety-scams-001",
   "problem_alias": "p74",
@@ -7687,6 +8625,48 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-moneysense-phishing-scam-guide",
+  "problem": "prb-my-safety-scams-001",
+  "problem_alias": "p74",
+  "note": "Run by MoneySense, Singapore's national financial education programme backed by the Monetary Authority of Singapore; it explains phishing by email, SMS and bogus calls, that banks never ask for login details or OTPs, and to contact the bank immediately to freeze accounts if caught. Supply gap: people in the United Kingdom, Canada, Malaysia and Japan need the same never-ask rules stated by an official source before a convincing message arrives."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-singapore-police-force-i-witness",
+  "problem": "prb-my-safety-scams-001",
+  "problem_alias": "p74",
+  "note": "Run by the Singapore Police Force; members of the public submit information about crimes, including scams, online, with submissions kept confidential, alongside the Police Hotline. Supply gap: victims and witnesses in the United Kingdom, Malaysia and Japan need a simple confidential online route to pass scam numbers and accounts to police quickly."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-idcare-identity-and-cyber-support",
+  "problem": "prb-my-safety-scams-001",
+  "problem_alias": "p74",
+  "note": "Run by IDCARE, an Australian not-for-profit; it gives free support to people affected by identity theft and cyber scams, including response plans after money or documents are handed over. Supply gap: victims in Malaysia, Singapore and Japan need a calm, free caseworker-style service for the hours after a scam, not only a reporting form."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-fraudehelpdesk-dutch-fraud-help-desk",
+  "problem": "prb-my-safety-scams-001",
+  "problem_alias": "p74",
+  "note": "Run by the Netherlands' national fraud help desk; it warns about current scams, lets people report fraud and check suspicious messages, and advises victims on next steps. Supply gap: residents in Japan, Singapore and Malaysia need a check-this-message desk they can ask before transferring money to a supposed official."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-commissariato-di-ps-online-italian-postal-police",
+  "problem": "prb-my-safety-scams-001",
+  "problem_alias": "p74",
+  "note": "Run by Italy's Postal and Communications Police; the online police station publishes scam alerts and lets citizens report online fraud and other computer crimes. Supply gap: victims in Malaysia and Singapore need an online police desk specialised in payment fraud that can start the freeze-and-trace process fast."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-econsumer-gov",
+  "problem": "prb-my-safety-scams-001",
+  "problem_alias": "p74",
+  "note": "International consumer-protection reporting site where people report cross-border scams and read fraud-prevention guidance from participating agencies. Supply gap: victims in the United Kingdom, Canada, Malaysia, Japan and Singapore need one place to check and report scams that cross borders."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-ringgo",
   "problem": "prb-in-transport-parking-001",
   "problem_alias": "p75",
@@ -7768,6 +8748,90 @@
   "problem": "prb-in-transport-parking-001",
   "problem_alias": "p75",
   "note": "Toronto Parking Authority's Green P service lets drivers find city car parks and pay for on-street and off-street parking by phone. Supply gap: in many cities official parking still means coins, machines and no advance view of options."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-viettel-intelligent-parking-management-system",
+  "problem": "prb-in-transport-parking-001",
+  "problem_alias": "p75",
+  "note": "Viettel's V-iParking platform connects parking facilities in Vietnam, showing each lot's location, managing unit, pricing and hours on a digital map with occupied and available space counts. Supply gap: drivers in the United States and India often circle blocks with no live view of legal spaces."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-iparking-vietnam",
+  "problem": "prb-in-transport-parking-001",
+  "problem_alias": "p75",
+  "note": "iParking lets Hanoi drivers find participating parking spots, pay by card or SMS and get a warning before parking time expires. Supply gap: in the United States and India, street parking payment and expiry warnings are still fragmented by city."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-yourparkingspace",
+  "problem": "prb-in-transport-parking-001",
+  "problem_alias": "p75",
+  "note": "YourParkingSpace is a UK marketplace where homeowners rent out driveways and garages by the hour, day or month, booked and paid online. Supply gap: empty private spaces stay invisible to drivers circling in the United States, India and Vietnam."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkable",
+  "problem": "prb-in-transport-parking-001",
+  "problem_alias": "p75",
+  "note": "Parkable, founded in New Zealand, lets workplaces and buildings share and manage parking bays through an app so unused spaces can be booked by others. Supply gap: office and apartment bays sit empty while drivers in the United States, India and Vietnam hunt for street space."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkaround",
+  "problem": "prb-in-transport-parking-001",
+  "problem_alias": "p75",
+  "note": "ParkAround compares and books parking spaces in Greek and other European cities, showing prices before drivers set off. Supply gap: drivers in the United States, India and Vietnam rarely see competing car park prices side by side."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parking-com",
+  "problem": "prb-in-transport-parking-001",
+  "problem_alias": "p75",
+  "note": "Parking.com, run by SP Plus, lets drivers search, compare and reserve spaces in garages and lots across the United States. Supply gap: drivers in India and Vietnam mostly cannot reserve a legal space before arriving."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-airgarage",
+  "problem": "prb-in-transport-parking-001",
+  "problem_alias": "p75",
+  "note": "AirGarage turns underused private lots in the United States into bookable public parking, handling payment and enforcement for owners. Supply gap: idle lots in India and Vietnam stay locked while streets around them clog with parked cars."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkster",
+  "problem": "prb-in-transport-parking-001",
+  "problem_alias": "p75",
+  "note": "Parkster is a Swedish app for paying parking fees by phone in several European countries, charging for actual parking time. Supply gap: drivers in the United States, India and Vietnam still face cash meters and fixed minimum charges in many places."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkman",
+  "problem": "prb-in-transport-parking-001",
+  "problem_alias": "p75",
+  "note": "ParkMan, from Finland, lets drivers pay for street and garage parking through one app across many European cities. Supply gap: drivers in the United States, India and Vietnam juggle separate apps and cash for each city or lot."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-moovy",
+  "problem": "prb-in-transport-parking-001",
+  "problem_alias": "p75",
+  "note": "Moovy is a Finnish service for automatic, ticketless parking payment in garages using licence plate recognition. Supply gap: garages in the United States, India and Vietnam still queue cars at ticket machines and cash booths."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkamo",
+  "problem": "prb-in-transport-parking-001",
+  "problem_alias": "p75",
+  "note": "Parkamo is a Finnish platform where space owners rent out parking spots and drivers book them through an app. Supply gap: private spaces in the United States, India and Vietnam cannot easily be offered to neighbours who need them."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkcloud",
+  "problem": "prb-in-transport-parking-001",
+  "problem_alias": "p75",
+  "note": "ParkCloud lets drivers pre-book parking at airports, stations and city car parks in the UK and abroad. Supply gap: travellers in the United States, India and Vietnam often cannot lock in a space and price before a trip."
  },
  {
   "type": "service-solves-problem",
@@ -7873,6 +8937,34 @@
   "problem": "prb-kh-work-wages-and-hours-001",
   "problem_alias": "p76",
   "note": "Run by the U.S. Department of Labor's Wage and Hour Division; it explains the federal minimum wage, overtime after 40 hours, state rates and how wage rules are enforced. Supply gap: workers in Cambodia, Pakistan and Greece need an official hours-and-overtime explainer tied to a real complaint route."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ministry-of-labour-malawi",
+  "problem": "prb-kh-work-wages-and-hours-001",
+  "problem_alias": "p76",
+  "note": "Government ministry responsible for labour administration, employment and workplace relations in Malawi, publishing labour information and services for workers and employers. Supply gap: civil servants in Malawi still cannot check the stage of a delayed salary payment or get a firm payday when payroll processing slips."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-employers-consultative-association-of-malawi-ecam",
+  "problem": "prb-kh-work-wages-and-hours-001",
+  "problem_alias": "p76",
+  "note": "Malawi employers' association representing businesses in labour and employment matters, with member services and labour-relations information. Supply gap: workers in Malawi, Ghana and Pakistan still lack a shared, plain record of agreed pay dates and what happens when wages arrive late."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-department-of-employment-and-labour-south-africa",
+  "problem": "prb-kh-work-wages-and-hours-001",
+  "problem_alias": "p76",
+  "note": "South African government department for employment and labour, publishing minimum-wage, employment-equity and worker-protection information and services. Supply gap: workers in Malawi, Pakistan and Cambodia still struggle to prove hours worked and enforce a clear payday when wages are late."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-payscale",
+  "problem": "prb-kh-work-wages-and-hours-001",
+  "problem_alias": "p76",
+  "note": "Salary data platform showing pay ranges by job, experience and place, so workers can judge whether their wage is fair. Supply gap: workers in Pakistan, Cambodia, Greece, Ghana and Malawi have no trusted local pay range to negotiate against."
  },
  {
   "type": "service-solves-problem",
@@ -8051,6 +9143,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-oneservice-singapore-municipal-services",
+  "problem": "prb-ke-safety-street-lighting-001",
+  "problem_alias": "p78",
+  "note": "Run by Singapore's Municipal Services Office; residents report neighbourhood issues such as faulty street lighting through one app and website and track the case instead of guessing which agency owns it. Supply gap: residents in Mexico, Thailand and Kenya need one report-and-track door for a dark street, with the responsible office named."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-uk-power-networks-power-cut-checker",
   "problem": "prb-ng-water-and-power-power-cuts-001",
   "problem_alias": "p79",
@@ -8170,6 +9269,55 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-city-of-tshwane-waste-management",
+  "problem": "prb-in-waste-collection-missed-001",
+  "problem_alias": "p81",
+  "note": "The City of Tshwane's Waste Management division removes general waste on daily and weekly schedules, supplies bins and publishes regional waste offices for residents. Supply gap: households in Kenya, Uganda, India, Belgium and Lebanon often have no named office or catch-up channel when a round is missed."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-rubicon",
+  "problem": "prb-in-waste-collection-missed-001",
+  "problem_alias": "p81",
+  "note": "Rubicon provides waste and recycling software and hauling services in the United States, tracking pickups so missed collections are visible. Supply gap: cities in Kenya, Uganda, India, Belgium, Lebanon and South Africa often cannot see which streets were skipped."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-cleanaway",
+  "problem": "prb-in-waste-collection-missed-001",
+  "problem_alias": "p81",
+  "note": "Cleanaway is an Australian waste company running kerbside collection and recycling services for councils and businesses. Supply gap: neighbourhoods in Kenya, Uganda, India, Belgium, Lebanon and South Africa lack a contracted collector with a public service record."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-biffa",
+  "problem": "prb-in-waste-collection-missed-001",
+  "problem_alias": "p81",
+  "note": "Biffa collects household and business waste and recycling across the United Kingdom under council and commercial contracts. Supply gap: residents in Kenya, Uganda, India, Belgium, Lebanon and South Africa face missed rounds with no accountable collector."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-prezero",
+  "problem": "prb-in-waste-collection-missed-001",
+  "problem_alias": "p81",
+  "note": "PreZero, part of the Schwarz Group in Germany, provides waste collection, sorting and recycling services to municipalities and businesses. Supply gap: districts in Kenya, Uganda, India, Belgium, Lebanon and South Africa struggle to keep collection and recycling joined up."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-sensoneo",
+  "problem": "prb-in-waste-collection-missed-001",
+  "problem_alias": "p81",
+  "note": "Sensoneo, from Slovakia, puts fill-level sensors in bins so collection routes are planned around real need instead of fixed rounds. Supply gap: overflowing bins in Kenya, Uganda, India, Belgium, Lebanon and South Africa wait for a scheduled truck that may not come."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-wastehero",
+  "problem": "prb-in-waste-collection-missed-001",
+  "problem_alias": "p81",
+  "note": "WasteHero is a Danish smart-waste platform giving cities bin sensors, route planning and collection data in one system. Supply gap: municipalities in Kenya, Uganda, India, Belgium, Lebanon and South Africa cannot see missed collections street by street."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-medplus-nigeria",
   "problem": "prb-ke-health-medicine-stock-001",
   "problem_alias": "p82",
@@ -8237,6 +9385,55 @@
   "problem": "prb-ke-health-medicine-stock-001",
   "problem_alias": "p82",
   "note": "Private Indian online pharmacy and healthcare platform sourcing from verified licensed pharmacies, with home delivery of medicines, lab-test booking and doctor consultations. Supply gap: patients in Egypt, Kenya, Malawi and the United Kingdom cannot easily check stock and get a prescription filled without visiting several pharmacies."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-stop-stockouts-project",
+  "problem": "prb-ke-health-medicine-stock-001",
+  "problem_alias": "p82",
+  "note": "Civil-society project that collects patient reports of medicine stockouts at public facilities and presses authorities to fix supply failures. Supply gap: in most countries stockouts stay invisible because patients have no public reporting channel."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-central-chronic-medicine-dispensing-and-distribution-ccmdd",
+  "problem": "prb-ke-health-medicine-stock-001",
+  "problem_alias": "p82",
+  "note": "National health department programme that lets stable chronic patients collect repeat medicine parcels at pickup points closer to home instead of queueing at clinics. Supply gap: chronic patients elsewhere must travel to a hospital pharmacy every month for the same pills."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-fda-drug-shortages-database",
+  "problem": "prb-ke-health-medicine-stock-001",
+  "problem_alias": "p82",
+  "note": "US Food and Drug Administration database lists current and resolved drug shortages with manufacturer and availability information. Supply gap: patients and pharmacists in many countries get no official shortage list to plan alternatives around."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ema-medicine-shortages-and-availability-issues",
+  "problem": "prb-ke-health-medicine-stock-001",
+  "problem_alias": "p82",
+  "note": "European Medicines Agency publishes guidance and information on medicine shortages and availability issues affecting EU patients. Supply gap: shortage warnings elsewhere rarely reach patients before they arrive at the pharmacy counter."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-health-canada-drug-shortages",
+  "problem": "prb-ke-health-medicine-stock-001",
+  "problem_alias": "p82",
+  "note": "Health Canada explains drug shortages and links to reporting and shortage information for patients and health professionals. Supply gap: many health systems announce shortages only to professionals, leaving patients to discover empty shelves."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nhs-find-a-pharmacy",
+  "problem": "prb-ke-health-medicine-stock-001",
+  "problem_alias": "p82",
+  "note": "NHS service search helps patients find a nearby pharmacy, including opening hours, so a prescription can be taken elsewhere when one pharmacy is out of stock. Supply gap: patients elsewhere have no official map of alternative pharmacies and hours."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-lifebank",
+  "problem": "prb-ke-health-medicine-stock-001",
+  "problem_alias": "p82",
+  "note": "Nigerian company that moves blood, oxygen and medical supplies to hospitals on demand using tracked logistics. Supply gap: hospitals in many regions wait on slow manual supply runs while patients are sent out to buy essentials themselves."
  },
  {
   "type": "service-solves-problem",
@@ -8321,6 +9518,41 @@
   "problem": "prb-pk-documents-queues-and-appointments-001",
   "problem_alias": "p83",
   "note": "New South Wales government service that lets residents book a timed appointment online before visiting a service centre to have documents checked for licences, certificates and permits, with email/SMS confirmation and rescheduling. Supply gap: applicants in Indonesia, Nigeria and Pakistan still queue for hours with no booked slot or confirmation."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-directorate-of-immigration-services-kenya",
+  "problem": "prb-pk-documents-queues-and-appointments-001",
+  "problem_alias": "p83",
+  "note": "Kenya government directorate responsible for passports, visas and immigration services, publishing application requirements and service information. Supply gap: Kenyans waiting months for identity documents still cannot track an application stage by stage or see the current wait at their office."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-national-database-and-registration-authority-pakistan-nadra",
+  "problem": "prb-pk-documents-queues-and-appointments-001",
+  "problem_alias": "p83",
+  "note": "Pakistan government authority issuing computerised national identity cards and related civil-registration documents through registration centres and online services. Supply gap: applicants in Pakistan and Kenya still travel far and queue without knowing processing stage or collection date in advance."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-irembo-rwanda",
+  "problem": "prb-pk-documents-queues-and-appointments-001",
+  "problem_alias": "p83",
+  "note": "Rwanda government digital services portal where citizens apply and pay online for public services and certificates instead of queueing at offices. Supply gap: people in Indonesia, Kenya and Nigeria still queue all morning for one document with no online application, appointment slot or status tracking."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-eesti-ee-estonia-state-portal",
+  "problem": "prb-pk-documents-queues-and-appointments-001",
+  "problem_alias": "p83",
+  "note": "Estonia's official state portal giving citizens and businesses online access to public e-services, documents and notifications in one place. Supply gap: in Indonesia, Kenya and Pakistan a single document still often means a physical queue, repeat visits and no digital copy or status update."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nigeria-immigration-service",
+  "problem": "prb-pk-documents-queues-and-appointments-001",
+  "problem_alias": "p83",
+  "note": "Nigeria government service responsible for passports and immigration, publishing passport application and appointment information online. Supply gap: Nigerian and Kenyan applicants still face touts, opaque queues and no reliable way to see where an application sits."
  },
  {
   "type": "service-solves-problem",
@@ -8485,6 +9717,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-international-labour-organization-ilo",
+  "problem": "prb-gr-work-wages-and-hours-001",
+  "problem_alias": "p85",
+  "note": "United Nations agency for work, publishing labour standards, wage data and guidance on minimum wages and timely payment of wages for member countries. Supply gap: workers in Greece, Malawi and Ghana still cannot easily compare a fair wage or a late-pay remedy in their own country in plain language."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-payscale",
+  "problem": "prb-gr-work-wages-and-hours-001",
+  "problem_alias": "p85",
+  "note": "Salary data platform showing pay ranges by job, experience and place, so workers can judge whether their wage is fair. Supply gap: workers in Pakistan, Cambodia, Greece, Ghana and Malawi have no trusted local pay range to negotiate against."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-spareroom",
   "problem": "prb-au-housing-rent-listings-001",
   "problem_alias": "p86",
@@ -8618,6 +9864,76 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-fotocasa",
+  "problem": "prb-au-housing-rent-listings-001",
+  "problem_alias": "p86",
+  "note": "Private Spanish property portal listing homes to rent and buy across Spain, with filters by price, rooms and area and alerts for new listings. Supply gap: renters in Brazil, Australia, the Netherlands and Ireland still chase listings with no clear view of competition or total cost."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-badi",
+  "problem": "prb-au-housing-rent-listings-001",
+  "problem_alias": "p86",
+  "note": "Private Spanish room-rental platform founded in Barcelona where tenants browse rooms and flats, message listers and filter by budget and neighbourhood. Supply gap: people who must share to afford rent in Brazil, Australia, the Netherlands and Ireland lack a trusted room-by-room view near home."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-pisos-com",
+  "problem": "prb-au-housing-rent-listings-001",
+  "problem_alias": "p86",
+  "note": "Private Spanish property portal with rental and sale listings from agencies and private owners, searchable by city, price and property type. Supply gap: tenants in Brazil, Australia, the Netherlands and Ireland still cannot tell which advertised rents are real and still available."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-99-co",
+  "problem": "prb-au-housing-rent-listings-001",
+  "problem_alias": "p86",
+  "note": "Private Singapore property platform listing rooms, flats and homes to rent and buy, with map search and price filters. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain still struggle to find an affordable listing they can actually secure."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nestpick",
+  "problem": "prb-au-housing-rent-listings-001",
+  "problem_alias": "p86",
+  "note": "Private Berlin-based rental platform aggregating furnished flats and rooms for students and young professionals in cities worldwide, bookable online. Supply gap: newcomers in Brazil, Australia, the Netherlands, Ireland and Spain face dozens of replies per affordable home with no local rental history."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-flatio",
+  "problem": "prb-au-housing-rent-listings-001",
+  "problem_alias": "p86",
+  "note": "Private online rental platform for monthly furnished stays, letting tenants book verified homes for one month or more with the total price shown upfront. Supply gap: tenants in Brazil, Australia, the Netherlands, Ireland and Spain cannot easily compare the true monthly cost of moving versus staying."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-trade-me-property",
+  "problem": "prb-au-housing-rent-listings-001",
+  "problem_alias": "p86",
+  "note": "Private New Zealand marketplace's property section listing residential rentals nationwide with weekly rents, viewing details and saved-search alerts. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain still hunt through scarce listings with unclear availability."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-zumper",
+  "problem": "prb-au-housing-rent-listings-001",
+  "problem_alias": "p86",
+  "note": "Private United States rental platform listing apartments and houses with real-time availability, application and rent-payment tools for tenants and landlords. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain lack a live view of which affordable homes are genuinely still open."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-padmapper",
+  "problem": "prb-au-housing-rent-listings-001",
+  "problem_alias": "p86",
+  "note": "Private Canadian rental search service mapping apartment and house listings by price, bedrooms and commute, with alerts for new matches. Supply gap: tenants in Brazil, Australia, the Netherlands, Ireland and Spain still see listings without a trustworthy price or location check."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-onthemarket",
+  "problem": "prb-au-housing-rent-listings-001",
+  "problem_alias": "p86",
+  "note": "UK property portal listing homes to rent and buy from estate agents, with alerts for new listings. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain face listings with no real price or dozens of competing enquiries."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-u-s-bureau-of-labor-statistics-consumer-price-index",
   "problem": "prb-gh-food-and-prices-market-prices-001",
   "problem_alias": "p87",
@@ -8667,6 +9983,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-perum-bulog-indonesia",
+  "problem": "prb-gh-food-and-prices-market-prices-001",
+  "problem_alias": "p87",
+  "note": "Indonesian state logistics company managing government rice reserves and food distribution to stabilise staple supply and prices. Supply gap: shoppers in Indonesia, Kenya and Ghana still lack a trusted same-day fair price for rice and other staples at their own market."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-sepa-floodline-live-flooding-information",
   "problem": "prb-us-weather-flooding-001",
   "problem_alias": "p88",
@@ -8699,6 +10022,13 @@
   "problem": "prb-us-weather-flooding-001",
   "problem_alias": "p88",
   "note": "The Welsh environment body publishes live flood alerts and warnings by catchment, with status history, river levels and sign-up for free warnings. Supply gap: residents in Portugal, the United States and the Philippines need catchment-level warnings that say plainly whether an alert is in force where they live."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-floodsmart",
+  "problem": "prb-us-weather-flooding-001",
+  "problem_alias": "p88",
+  "note": "Official site of the US National Flood Insurance Program, explaining flood risk, insurance and recovery steps for households. Supply gap: families in Indonesia, Thailand, Vietnam, Pakistan, the Philippines, Cambodia, Paraguay and Malaysia get warnings but little plain guidance on recovery and insurance."
  },
  {
   "type": "service-solves-problem",
@@ -8744,6 +10074,76 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-airtel-money-zambia",
+  "problem": "prb-eg-money-fees-and-charges-001",
+  "problem_alias": "p89",
+  "note": "Private mobile money service of Airtel Zambia for sending money, paying bills and cashing out through agents, with published tariffs. Supply gap: users in South Africa, Egypt and Argentina still face rising fares and fees with no single upfront total before they pay."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-zanaco",
+  "problem": "prb-eg-money-fees-and-charges-001",
+  "problem_alias": "p89",
+  "note": "Private Zambian bank (Zambia National Commercial Bank) offering accounts, mobile and internet banking and transfers, with published service charges. Supply gap: customers in South Africa, Egypt and Argentina still piece together bank and fare charges from separate tariff tables."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ovo",
+  "problem": "prb-eg-money-fees-and-charges-001",
+  "problem_alias": "p89",
+  "note": "Private Indonesian e-money app for payments, transfers and top-ups, with in-app fees shown before a transaction is confirmed. Supply gap: commuters in South Africa, Egypt, Argentina and Zambia still budget around fees and fares that change without a clear total."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-maya",
+  "problem": "prb-eg-money-fees-and-charges-001",
+  "problem_alias": "p89",
+  "note": "Private Philippine digital bank and e-wallet for payments, transfers, savings and credit, showing charges in the app before confirming. Supply gap: households in South Africa, Egypt, Argentina and Zambia still cannot see next month's full fee and fare cost in one place."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-tigo-pesa-tanzania",
+  "problem": "prb-eg-money-fees-and-charges-001",
+  "problem_alias": "p89",
+  "note": "Tigo Tanzania's mobile money service lets customers send money, pay bills and cash out through agents, with published transaction charges. Supply gap: senders in South Africa, Egypt, Argentina and Zambia still pay layered network, levy and cash-out charges they cannot total upfront."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-sendwave",
+  "problem": "prb-eg-money-fees-and-charges-001",
+  "problem_alias": "p89",
+  "note": "Private United States money-transfer service sending from North America and Europe to mobile money wallets abroad, showing the fee and exchange rate before sending. Supply gap: families in South Africa, Egypt, Argentina and Zambia still lose money to charges they only discover after the transfer."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-chipper-cash",
+  "problem": "prb-eg-money-fees-and-charges-001",
+  "problem_alias": "p89",
+  "note": "Private African payments company offering free or low-cost person-to-person transfers, bill payments and cross-border sending through its app. Supply gap: users in South Africa, Egypt, Argentina and Zambia still face cross-network and cash-out charges that can reach several percent of the amount sent."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-kuda",
+  "problem": "prb-eg-money-fees-and-charges-001",
+  "problem_alias": "p89",
+  "note": "Private Nigerian digital bank with free transfers to other banks up to a monthly limit and in-app spending breakdowns. Supply gap: commuters in South Africa, Egypt, Argentina and Zambia still track rising fares and bank charges by hand each month."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-opay",
+  "problem": "prb-eg-money-fees-and-charges-001",
+  "problem_alias": "p89",
+  "note": "Private Nigerian payments platform for transfers, bill payments, airtime and transport-related payments through app and agents. Supply gap: workers in South Africa, Egypt, Argentina and Zambia still budget for travel without one clear view of fares plus payment fees."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-palmpay",
+  "problem": "prb-eg-money-fees-and-charges-001",
+  "problem_alias": "p89",
+  "note": "Private Nigerian mobile payments app for transfers, bill and transport payments, with fees and cashback shown in the app. Supply gap: households in South Africa, Egypt, Argentina and Zambia still cannot predict what a month of fares and transaction charges will total."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-bruxelles-proprete-bag-collection-calendar",
   "problem": "prb-be-waste-collection-missed-001",
   "problem_alias": "p90",
@@ -8762,6 +10162,55 @@
   "problem": "prb-be-waste-collection-missed-001",
   "problem_alias": "p90",
   "note": "New York City's 311 service accepts missed trash, recycling and compost reports from the morning after collection day, and the sanitation department collects within five days of a valid report. Supply gap: a tracked report with a return window is missing where collections are simply skipped."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-city-of-tshwane-waste-management",
+  "problem": "prb-be-waste-collection-missed-001",
+  "problem_alias": "p90",
+  "note": "The City of Tshwane's Waste Management division removes general waste on daily and weekly schedules, supplies bins and publishes regional waste offices for residents. Supply gap: households in Kenya, Uganda, India, Belgium and Lebanon often have no named office or catch-up channel when a round is missed."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-rubicon",
+  "problem": "prb-be-waste-collection-missed-001",
+  "problem_alias": "p90",
+  "note": "Rubicon provides waste and recycling software and hauling services in the United States, tracking pickups so missed collections are visible. Supply gap: cities in Kenya, Uganda, India, Belgium, Lebanon and South Africa often cannot see which streets were skipped."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-cleanaway",
+  "problem": "prb-be-waste-collection-missed-001",
+  "problem_alias": "p90",
+  "note": "Cleanaway is an Australian waste company running kerbside collection and recycling services for councils and businesses. Supply gap: neighbourhoods in Kenya, Uganda, India, Belgium, Lebanon and South Africa lack a contracted collector with a public service record."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-biffa",
+  "problem": "prb-be-waste-collection-missed-001",
+  "problem_alias": "p90",
+  "note": "Biffa collects household and business waste and recycling across the United Kingdom under council and commercial contracts. Supply gap: residents in Kenya, Uganda, India, Belgium, Lebanon and South Africa face missed rounds with no accountable collector."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-prezero",
+  "problem": "prb-be-waste-collection-missed-001",
+  "problem_alias": "p90",
+  "note": "PreZero, part of the Schwarz Group in Germany, provides waste collection, sorting and recycling services to municipalities and businesses. Supply gap: districts in Kenya, Uganda, India, Belgium, Lebanon and South Africa struggle to keep collection and recycling joined up."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-sensoneo",
+  "problem": "prb-be-waste-collection-missed-001",
+  "problem_alias": "p90",
+  "note": "Sensoneo, from Slovakia, puts fill-level sensors in bins so collection routes are planned around real need instead of fixed rounds. Supply gap: overflowing bins in Kenya, Uganda, India, Belgium, Lebanon and South Africa wait for a scheduled truck that may not come."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-wastehero",
+  "problem": "prb-be-waste-collection-missed-001",
+  "problem_alias": "p90",
+  "note": "WasteHero is a Danish smart-waste platform giving cities bin sensors, route planning and collection data in one system. Supply gap: municipalities in Kenya, Uganda, India, Belgium, Lebanon and South Africa cannot see missed collections street by street."
  },
  {
   "type": "service-solves-problem",
@@ -8905,6 +10354,20 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-floodinfo-ie-flood-maps-and-information",
+  "problem": "prb-ph-weather-flooding-001",
+  "problem_alias": "p93",
+  "note": "Run by Ireland's Office of Public Works; it provides flood maps, historic flood information and guidance for communities and property owners. Supply gap: residents in Portugal, the Philippines and Malaysia need street-level flood risk and past-flood maps before water reaches their door."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-floodsmart",
+  "problem": "prb-ph-weather-flooding-001",
+  "problem_alias": "p93",
+  "note": "Official site of the US National Flood Insurance Program, explaining flood risk, insurance and recovery steps for households. Supply gap: families in Indonesia, Thailand, Vietnam, Pakistan, the Philippines, Cambodia, Paraguay and Malaysia get warnings but little plain guidance on recovery and insurance."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-ultragaz",
   "problem": "prb-br-food-and-prices-cooking-fuel-001",
   "problem_alias": "p94",
@@ -9003,6 +10466,48 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-canada-early-learning-and-child-care",
+  "problem": "prb-gb-school-childcare-001",
+  "problem_alias": "p95",
+  "note": "Federal government hub for early learning and child care agreements, funding and family supports across provinces and territories. Supply gap: parents elsewhere cannot find one official page explaining what childcare help their government actually offers."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-xplor-education",
+  "problem": "prb-gb-school-childcare-001",
+  "problem_alias": "p95",
+  "note": "Australian childcare management platform used by services for enrolments, waitlists, attendance and parent communication. Supply gap: many small services still run waitlists on paper, so families never learn where they stand."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-goodstart-early-learning",
+  "problem": "prb-gb-school-childcare-001",
+  "problem_alias": "p95",
+  "note": "Australia's largest not-for-profit early learning provider runs childcare centres nationally with online centre search and enrolment enquiries. Supply gap: regional families often have no large not-for-profit provider adding baby places near home."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-guardian-childcare-and-education",
+  "problem": "prb-gb-school-childcare-001",
+  "problem_alias": "p95",
+  "note": "Australian private childcare provider operates early learning centres with online tour booking and enrolment enquiries. Supply gap: parents elsewhere must visit centres in person just to ask whether a place exists."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-storypark",
+  "problem": "prb-gb-school-childcare-001",
+  "problem_alias": "p95",
+  "note": "New Zealand platform that lets early childhood services share children's learning stories and communicate with families. Supply gap: parents in many services get no regular window into their child's day or progress."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-wonderschool",
+  "problem": "prb-gb-school-childcare-001",
+  "problem_alias": "p95",
+  "note": "US company that helps home-based childcare providers start and run programmes and helps parents find local care. Supply gap: home-based carers elsewhere stay invisible to parents searching for a nearby place."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-national-scam-response-centre-nsrc-997",
   "problem": "prb-jp-safety-scams-001",
   "problem_alias": "p96",
@@ -9063,6 +10568,41 @@
   "problem": "prb-jp-safety-scams-001",
   "problem_alias": "p96",
   "note": "Private Dutch-run checker (Ecommerce Operations B.V.) that scores a pasted website link, phone number or account identifier for scam risk before you pay or share details, explaining the warning signs behind the score. Supply gap: people in the United Kingdom, Canada, Malaysia and Japan still have no quick pre-payment check when a caller or message pushes them to a lookalike site."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-moneysense-phishing-scam-guide",
+  "problem": "prb-jp-safety-scams-001",
+  "problem_alias": "p96",
+  "note": "Run by MoneySense, Singapore's national financial education programme backed by the Monetary Authority of Singapore; it explains phishing by email, SMS and bogus calls, that banks never ask for login details or OTPs, and to contact the bank immediately to freeze accounts if caught. Supply gap: people in the United Kingdom, Canada, Malaysia and Japan need the same never-ask rules stated by an official source before a convincing message arrives."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-singapore-police-force-i-witness",
+  "problem": "prb-jp-safety-scams-001",
+  "problem_alias": "p96",
+  "note": "Run by the Singapore Police Force; members of the public submit information about crimes, including scams, online, with submissions kept confidential, alongside the Police Hotline. Supply gap: victims and witnesses in the United Kingdom, Malaysia and Japan need a simple confidential online route to pass scam numbers and accounts to police quickly."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-idcare-identity-and-cyber-support",
+  "problem": "prb-jp-safety-scams-001",
+  "problem_alias": "p96",
+  "note": "Run by IDCARE, an Australian not-for-profit; it gives free support to people affected by identity theft and cyber scams, including response plans after money or documents are handed over. Supply gap: victims in Malaysia, Singapore and Japan need a calm, free caseworker-style service for the hours after a scam, not only a reporting form."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-fraudehelpdesk-dutch-fraud-help-desk",
+  "problem": "prb-jp-safety-scams-001",
+  "problem_alias": "p96",
+  "note": "Run by the Netherlands' national fraud help desk; it warns about current scams, lets people report fraud and check suspicious messages, and advises victims on next steps. Supply gap: residents in Japan, Singapore and Malaysia need a check-this-message desk they can ask before transferring money to a supposed official."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-econsumer-gov",
+  "problem": "prb-jp-safety-scams-001",
+  "problem_alias": "p96",
+  "note": "International consumer-protection reporting site where people report cross-border scams and read fraud-prevention guidance from participating agencies. Supply gap: victims in the United Kingdom, Canada, Malaysia, Japan and Singapore need one place to check and report scams that cross borders."
  },
  {
   "type": "service-solves-problem",
@@ -9234,6 +10774,76 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-fotocasa",
+  "problem": "prb-nl-housing-rent-listings-001",
+  "problem_alias": "p98",
+  "note": "Private Spanish property portal listing homes to rent and buy across Spain, with filters by price, rooms and area and alerts for new listings. Supply gap: renters in Brazil, Australia, the Netherlands and Ireland still chase listings with no clear view of competition or total cost."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-badi",
+  "problem": "prb-nl-housing-rent-listings-001",
+  "problem_alias": "p98",
+  "note": "Private Spanish room-rental platform founded in Barcelona where tenants browse rooms and flats, message listers and filter by budget and neighbourhood. Supply gap: people who must share to afford rent in Brazil, Australia, the Netherlands and Ireland lack a trusted room-by-room view near home."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-pisos-com",
+  "problem": "prb-nl-housing-rent-listings-001",
+  "problem_alias": "p98",
+  "note": "Private Spanish property portal with rental and sale listings from agencies and private owners, searchable by city, price and property type. Supply gap: tenants in Brazil, Australia, the Netherlands and Ireland still cannot tell which advertised rents are real and still available."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-99-co",
+  "problem": "prb-nl-housing-rent-listings-001",
+  "problem_alias": "p98",
+  "note": "Private Singapore property platform listing rooms, flats and homes to rent and buy, with map search and price filters. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain still struggle to find an affordable listing they can actually secure."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nestpick",
+  "problem": "prb-nl-housing-rent-listings-001",
+  "problem_alias": "p98",
+  "note": "Private Berlin-based rental platform aggregating furnished flats and rooms for students and young professionals in cities worldwide, bookable online. Supply gap: newcomers in Brazil, Australia, the Netherlands, Ireland and Spain face dozens of replies per affordable home with no local rental history."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-flatio",
+  "problem": "prb-nl-housing-rent-listings-001",
+  "problem_alias": "p98",
+  "note": "Private online rental platform for monthly furnished stays, letting tenants book verified homes for one month or more with the total price shown upfront. Supply gap: tenants in Brazil, Australia, the Netherlands, Ireland and Spain cannot easily compare the true monthly cost of moving versus staying."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-trade-me-property",
+  "problem": "prb-nl-housing-rent-listings-001",
+  "problem_alias": "p98",
+  "note": "Private New Zealand marketplace's property section listing residential rentals nationwide with weekly rents, viewing details and saved-search alerts. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain still hunt through scarce listings with unclear availability."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-zumper",
+  "problem": "prb-nl-housing-rent-listings-001",
+  "problem_alias": "p98",
+  "note": "Private United States rental platform listing apartments and houses with real-time availability, application and rent-payment tools for tenants and landlords. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain lack a live view of which affordable homes are genuinely still open."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-padmapper",
+  "problem": "prb-nl-housing-rent-listings-001",
+  "problem_alias": "p98",
+  "note": "Private Canadian rental search service mapping apartment and house listings by price, bedrooms and commute, with alerts for new matches. Supply gap: tenants in Brazil, Australia, the Netherlands, Ireland and Spain still see listings without a trustworthy price or location check."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-onthemarket",
+  "problem": "prb-nl-housing-rent-listings-001",
+  "problem_alias": "p98",
+  "note": "UK property portal listing homes to rent and buy from estate agents, with alerts for new listings. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain face listings with no real price or dozens of competing enquiries."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-dawaai",
   "problem": "prb-mw-health-medicine-stock-001",
   "problem_alias": "p99",
@@ -9269,6 +10879,55 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-stop-stockouts-project",
+  "problem": "prb-mw-health-medicine-stock-001",
+  "problem_alias": "p99",
+  "note": "Civil-society project that collects patient reports of medicine stockouts at public facilities and presses authorities to fix supply failures. Supply gap: in most countries stockouts stay invisible because patients have no public reporting channel."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-central-chronic-medicine-dispensing-and-distribution-ccmdd",
+  "problem": "prb-mw-health-medicine-stock-001",
+  "problem_alias": "p99",
+  "note": "National health department programme that lets stable chronic patients collect repeat medicine parcels at pickup points closer to home instead of queueing at clinics. Supply gap: chronic patients elsewhere must travel to a hospital pharmacy every month for the same pills."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-fda-drug-shortages-database",
+  "problem": "prb-mw-health-medicine-stock-001",
+  "problem_alias": "p99",
+  "note": "US Food and Drug Administration database lists current and resolved drug shortages with manufacturer and availability information. Supply gap: patients and pharmacists in many countries get no official shortage list to plan alternatives around."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ema-medicine-shortages-and-availability-issues",
+  "problem": "prb-mw-health-medicine-stock-001",
+  "problem_alias": "p99",
+  "note": "European Medicines Agency publishes guidance and information on medicine shortages and availability issues affecting EU patients. Supply gap: shortage warnings elsewhere rarely reach patients before they arrive at the pharmacy counter."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-health-canada-drug-shortages",
+  "problem": "prb-mw-health-medicine-stock-001",
+  "problem_alias": "p99",
+  "note": "Health Canada explains drug shortages and links to reporting and shortage information for patients and health professionals. Supply gap: many health systems announce shortages only to professionals, leaving patients to discover empty shelves."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nhs-find-a-pharmacy",
+  "problem": "prb-mw-health-medicine-stock-001",
+  "problem_alias": "p99",
+  "note": "NHS service search helps patients find a nearby pharmacy, including opening hours, so a prescription can be taken elsewhere when one pharmacy is out of stock. Supply gap: patients elsewhere have no official map of alternative pharmacies and hours."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-lifebank",
+  "problem": "prb-mw-health-medicine-stock-001",
+  "problem_alias": "p99",
+  "note": "Nigerian company that moves blood, oxygen and medical supplies to hospitals on demand using tracked logistics. Supply gap: hospitals in many regions wait on slow manual supply runs while patients are sent out to buy essentials themselves."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-udart-dar-es-salaam-rapid-transit",
   "problem": "prb-tz-transport-public-transport-times-001",
   "problem_alias": "p100",
@@ -9301,6 +10960,55 @@
   "problem": "prb-tz-transport-public-transport-times-001",
   "problem_alias": "p100",
   "note": "Run by Western Australia's Public Transport Authority; the free official app plans journeys and tracks Perth buses, trains and ferries live on a map, distinguishing live from merely scheduled trips. Supply gap: riders in Indonesia, Sri Lanka and Tanzania often get only a static timetable, with no live position to plan around."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-city-of-tshwane-waste-management",
+  "problem": "prb-lb-waste-collection-missed-001",
+  "problem_alias": "p101",
+  "note": "The City of Tshwane's Waste Management division removes general waste on daily and weekly schedules, supplies bins and publishes regional waste offices for residents. Supply gap: households in Kenya, Uganda, India, Belgium and Lebanon often have no named office or catch-up channel when a round is missed."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-rubicon",
+  "problem": "prb-lb-waste-collection-missed-001",
+  "problem_alias": "p101",
+  "note": "Rubicon provides waste and recycling software and hauling services in the United States, tracking pickups so missed collections are visible. Supply gap: cities in Kenya, Uganda, India, Belgium, Lebanon and South Africa often cannot see which streets were skipped."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-cleanaway",
+  "problem": "prb-lb-waste-collection-missed-001",
+  "problem_alias": "p101",
+  "note": "Cleanaway is an Australian waste company running kerbside collection and recycling services for councils and businesses. Supply gap: neighbourhoods in Kenya, Uganda, India, Belgium, Lebanon and South Africa lack a contracted collector with a public service record."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-biffa",
+  "problem": "prb-lb-waste-collection-missed-001",
+  "problem_alias": "p101",
+  "note": "Biffa collects household and business waste and recycling across the United Kingdom under council and commercial contracts. Supply gap: residents in Kenya, Uganda, India, Belgium, Lebanon and South Africa face missed rounds with no accountable collector."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-prezero",
+  "problem": "prb-lb-waste-collection-missed-001",
+  "problem_alias": "p101",
+  "note": "PreZero, part of the Schwarz Group in Germany, provides waste collection, sorting and recycling services to municipalities and businesses. Supply gap: districts in Kenya, Uganda, India, Belgium, Lebanon and South Africa struggle to keep collection and recycling joined up."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-sensoneo",
+  "problem": "prb-lb-waste-collection-missed-001",
+  "problem_alias": "p101",
+  "note": "Sensoneo, from Slovakia, puts fill-level sensors in bins so collection routes are planned around real need instead of fixed rounds. Supply gap: overflowing bins in Kenya, Uganda, India, Belgium, Lebanon and South Africa wait for a scheduled truck that may not come."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-wastehero",
+  "problem": "prb-lb-waste-collection-missed-001",
+  "problem_alias": "p101",
+  "note": "WasteHero is a Danish smart-waste platform giving cities bin sensors, route planning and collection data in one system. Supply gap: municipalities in Kenya, Uganda, India, Belgium, Lebanon and South Africa cannot see missed collections street by street."
  },
  {
   "type": "service-solves-problem",
@@ -9367,6 +11075,13 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-floodsmart",
+  "problem": "prb-kh-weather-flooding-001",
+  "problem_alias": "p106",
+  "note": "Official site of the US National Flood Insurance Program, explaining flood risk, insurance and recovery steps for households. Supply gap: families in Indonesia, Thailand, Vietnam, Pakistan, the Philippines, Cambodia, Paraguay and Malaysia get warnings but little plain guidance on recovery and insurance."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-tepco-power-grid-outage-guidance",
   "problem": "prb-mm-water-and-power-power-cuts-001",
   "problem_alias": "p107",
@@ -9392,6 +11107,13 @@
   "problem": "prb-gt-food-and-prices-market-prices-001",
   "problem_alias": "p108",
   "note": "Run by Kenya's Ministry of Agriculture and Livestock Development, KAMIS publishes dated wholesale and retail prices per kilogram by commodity, market and county, so shoppers and traders can check what a fair price looks like before buying or selling. Supply gap: in Ghana, Indonesia, Guatemala and the United States households facing fast-rising tomato and staple prices often have no single official daily market-price table to judge a fair price against."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-perum-bulog-indonesia",
+  "problem": "prb-gt-food-and-prices-market-prices-001",
+  "problem_alias": "p108",
+  "note": "Indonesian state logistics company managing government rice reserves and food distribution to stabilise staple supply and prices. Supply gap: shoppers in Indonesia, Kenya and Ghana still lack a trusted same-day fair price for rice and other staples at their own market."
  },
  {
   "type": "service-solves-problem",
@@ -9423,6 +11145,48 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-agricultural-development-and-marketing-corporation-malawi-admarc",
+  "problem": "prb-et-food-and-prices-food-access-001",
+  "problem_alias": "p109",
+  "note": "Malawi state agricultural marketing corporation that buys, stores and sells staple crops such as maize through depots across the country. Supply gap: families in Malawi and Kenya still cannot check which depot has maize in stock today or at what price before travelling."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-national-cereals-and-produce-board-kenya-ncpb",
+  "problem": "prb-et-food-and-prices-food-access-001",
+  "problem_alias": "p109",
+  "note": "Kenya state board that buys, stores and distributes cereals and produce, supporting national food reserves and farmer payments. Supply gap: Kenyan households still cannot see today's maize or maize-flour price and stock near them before prices rise at local markets."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-grain-marketing-board-zimbabwe-gmb",
+  "problem": "prb-et-food-and-prices-food-access-001",
+  "problem_alias": "p109",
+  "note": "Zimbabwe state grain board that procures, stores and distributes maize and other grains through depots for national food security. Supply gap: villages in Ethiopia, Kenya and Malawi still learn late where grain help will arrive and whether their depot has stock."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-national-food-reserve-agency-tanzania-nfra",
+  "problem": "prb-et-food-and-prices-food-access-001",
+  "problem_alias": "p109",
+  "note": "Tanzania government agency maintaining a national food reserve, buying and releasing grain to stabilise supply in shortage areas. Supply gap: families in Pakistan, Ethiopia and Kenya still have no clear signal when reserve food will be released near them or at what price."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-department-of-social-welfare-and-development-philippines-dswd",
+  "problem": "prb-et-food-and-prices-food-access-001",
+  "problem_alias": "p109",
+  "note": "Philippines government department running social protection and food-assistance programmes for poor and vulnerable households. Supply gap: families in Pakistan and Ethiopia still struggle to find organised food help they qualify for before a tight month becomes a crisis."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-reliefweb",
+  "problem": "prb-et-food-and-prices-food-access-001",
+  "problem_alias": "p109",
+  "note": "United Nations OCHA humanitarian information service publishing situation reports, food-security updates and response information by country and crisis. Supply gap: families and local responders in Ethiopia and Pakistan still need earlier, place-specific warning of where food help will reach and when."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-yarra-valley-water-faults-and-field-work-map",
   "problem": "prb-cm-water-and-power-water-supply-001",
   "problem_alias": "p110",
@@ -9434,6 +11198,13 @@
   "problem": "prb-py-weather-flooding-001",
   "problem_alias": "p111",
   "note": "Italy's National Civil Protection Service issues official hydrogeological and weather alerts by region, separate from general forecasts. Supply gap: households elsewhere cannot distinguish a forecast from an official alert that should change their plans."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-floodsmart",
+  "problem": "prb-py-weather-flooding-001",
+  "problem_alias": "p111",
+  "note": "Official site of the US National Flood Insurance Program, explaining flood risk, insurance and recovery steps for households. Supply gap: families in Indonesia, Thailand, Vietnam, Pakistan, the Philippines, Cambodia, Paraguay and Malaysia get warnings but little plain guidance on recovery and insurance."
  },
  {
   "type": "service-solves-problem",
@@ -9472,10 +11243,94 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-teladoc",
+  "problem": "prb-ht-health-clinics-and-doctors-001",
+  "problem_alias": "p114",
+  "note": "Virtual care company connecting patients to licensed doctors by phone or video for everyday illness, without travelling to a clinic. Supply gap: patients in India, Poland and Haiti still travel to a clinic unsure whether a doctor will be there."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-sesame",
+  "problem": "prb-ht-health-clinics-and-doctors-001",
+  "problem_alias": "p114",
+  "note": "Marketplace for in-person and virtual doctor visits with upfront cash prices shown before booking. Supply gap: patients in India, Poland and Haiti rarely know the price or availability before they queue."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-wise-pricing-united-states",
   "problem": "prb-ar-money-fees-and-charges-001",
   "problem_alias": "p115",
   "note": "Run by Wise, a private money-transfer company; its pricing page lists send and conversion fees, card and ATM charges, and receiving fees before a customer commits. Supply gap: households in South Africa, Egypt and Argentina need everyday fees shown this plainly, in advance, rather than discovered after payment."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-airtel-money-zambia",
+  "problem": "prb-ar-money-fees-and-charges-001",
+  "problem_alias": "p115",
+  "note": "Private mobile money service of Airtel Zambia for sending money, paying bills and cashing out through agents, with published tariffs. Supply gap: users in South Africa, Egypt and Argentina still face rising fares and fees with no single upfront total before they pay."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-zanaco",
+  "problem": "prb-ar-money-fees-and-charges-001",
+  "problem_alias": "p115",
+  "note": "Private Zambian bank (Zambia National Commercial Bank) offering accounts, mobile and internet banking and transfers, with published service charges. Supply gap: customers in South Africa, Egypt and Argentina still piece together bank and fare charges from separate tariff tables."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ovo",
+  "problem": "prb-ar-money-fees-and-charges-001",
+  "problem_alias": "p115",
+  "note": "Private Indonesian e-money app for payments, transfers and top-ups, with in-app fees shown before a transaction is confirmed. Supply gap: commuters in South Africa, Egypt, Argentina and Zambia still budget around fees and fares that change without a clear total."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-maya",
+  "problem": "prb-ar-money-fees-and-charges-001",
+  "problem_alias": "p115",
+  "note": "Private Philippine digital bank and e-wallet for payments, transfers, savings and credit, showing charges in the app before confirming. Supply gap: households in South Africa, Egypt, Argentina and Zambia still cannot see next month's full fee and fare cost in one place."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-tigo-pesa-tanzania",
+  "problem": "prb-ar-money-fees-and-charges-001",
+  "problem_alias": "p115",
+  "note": "Tigo Tanzania's mobile money service lets customers send money, pay bills and cash out through agents, with published transaction charges. Supply gap: senders in South Africa, Egypt, Argentina and Zambia still pay layered network, levy and cash-out charges they cannot total upfront."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-sendwave",
+  "problem": "prb-ar-money-fees-and-charges-001",
+  "problem_alias": "p115",
+  "note": "Private United States money-transfer service sending from North America and Europe to mobile money wallets abroad, showing the fee and exchange rate before sending. Supply gap: families in South Africa, Egypt, Argentina and Zambia still lose money to charges they only discover after the transfer."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-chipper-cash",
+  "problem": "prb-ar-money-fees-and-charges-001",
+  "problem_alias": "p115",
+  "note": "Private African payments company offering free or low-cost person-to-person transfers, bill payments and cross-border sending through its app. Supply gap: users in South Africa, Egypt, Argentina and Zambia still face cross-network and cash-out charges that can reach several percent of the amount sent."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-kuda",
+  "problem": "prb-ar-money-fees-and-charges-001",
+  "problem_alias": "p115",
+  "note": "Private Nigerian digital bank with free transfers to other banks up to a monthly limit and in-app spending breakdowns. Supply gap: commuters in South Africa, Egypt, Argentina and Zambia still track rising fares and bank charges by hand each month."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-opay",
+  "problem": "prb-ar-money-fees-and-charges-001",
+  "problem_alias": "p115",
+  "note": "Private Nigerian payments platform for transfers, bill payments, airtime and transport-related payments through app and agents. Supply gap: workers in South Africa, Egypt, Argentina and Zambia still budget for travel without one clear view of fares plus payment fees."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-palmpay",
+  "problem": "prb-ar-money-fees-and-charges-001",
+  "problem_alias": "p115",
+  "note": "Private Nigerian mobile payments app for transfers, bill and transport payments, with fees and cashback shown in the app. Supply gap: households in South Africa, Egypt, Argentina and Zambia still cannot predict what a month of fares and transaction charges will total."
  },
  {
   "type": "service-solves-problem",
@@ -9514,6 +11369,48 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-canada-early-learning-and-child-care",
+  "problem": "prb-za-school-childcare-001",
+  "problem_alias": "p118",
+  "note": "Federal government hub for early learning and child care agreements, funding and family supports across provinces and territories. Supply gap: parents elsewhere cannot find one official page explaining what childcare help their government actually offers."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-xplor-education",
+  "problem": "prb-za-school-childcare-001",
+  "problem_alias": "p118",
+  "note": "Australian childcare management platform used by services for enrolments, waitlists, attendance and parent communication. Supply gap: many small services still run waitlists on paper, so families never learn where they stand."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-goodstart-early-learning",
+  "problem": "prb-za-school-childcare-001",
+  "problem_alias": "p118",
+  "note": "Australia's largest not-for-profit early learning provider runs childcare centres nationally with online centre search and enrolment enquiries. Supply gap: regional families often have no large not-for-profit provider adding baby places near home."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-guardian-childcare-and-education",
+  "problem": "prb-za-school-childcare-001",
+  "problem_alias": "p118",
+  "note": "Australian private childcare provider operates early learning centres with online tour booking and enrolment enquiries. Supply gap: parents elsewhere must visit centres in person just to ask whether a place exists."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-storypark",
+  "problem": "prb-za-school-childcare-001",
+  "problem_alias": "p118",
+  "note": "New Zealand platform that lets early childhood services share children's learning stories and communicate with families. Supply gap: parents in many services get no regular window into their child's day or progress."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-wonderschool",
+  "problem": "prb-za-school-childcare-001",
+  "problem_alias": "p118",
+  "note": "US company that helps home-based childcare providers start and run programmes and helps parents find local care. Supply gap: home-based carers elsewhere stay invisible to parents searching for a nearby place."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-hong-kong-observatory-weather-warnings",
   "problem": "prb-my-weather-flooding-001",
   "problem_alias": "p119",
@@ -9525,6 +11422,20 @@
   "problem": "prb-my-weather-flooding-001",
   "problem_alias": "p119",
   "note": "The Malaysian Meteorological Department issues short-period thunderstorm and continuous rain warnings and explains the criteria behind them. Supply gap: residents in low-lying areas elsewhere hear rain forecasts without a flood-risk warning level."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-floodinfo-ie-flood-maps-and-information",
+  "problem": "prb-my-weather-flooding-001",
+  "problem_alias": "p119",
+  "note": "Run by Ireland's Office of Public Works; it provides flood maps, historic flood information and guidance for communities and property owners. Supply gap: residents in Portugal, the Philippines and Malaysia need street-level flood risk and past-flood maps before water reaches their door."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-floodsmart",
+  "problem": "prb-my-weather-flooding-001",
+  "problem_alias": "p119",
+  "note": "Official site of the US National Flood Insurance Program, explaining flood risk, insurance and recovery steps for households. Supply gap: families in Indonesia, Thailand, Vietnam, Pakistan, the Philippines, Cambodia, Paraguay and Malaysia get warnings but little plain guidance on recovery and insurance."
  },
  {
   "type": "service-solves-problem",
@@ -9549,10 +11460,136 @@
  },
  {
   "type": "service-solves-problem",
+  "service": "svc-rospa-road-safety",
+  "problem": "prb-in-safety-road-safety-001",
+  "problem_alias": "p122",
+  "note": "Run by the Royal Society for the Prevention of Accidents, a UK charity; it campaigns and advises on road safety for drivers, riders, pedestrians and employers. Supply gap: families in India and Kenya need practical, evidence-based road-safety guidance for the trips they actually make, beyond enforcement headlines."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ministry-of-labour-malawi",
+  "problem": "prb-gh-work-wages-and-hours-001",
+  "problem_alias": "p125",
+  "note": "Government ministry responsible for labour administration, employment and workplace relations in Malawi, publishing labour information and services for workers and employers. Supply gap: civil servants in Malawi still cannot check the stage of a delayed salary payment or get a firm payday when payroll processing slips."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-department-of-human-resource-management-and-development-malawi",
+  "problem": "prb-gh-work-wages-and-hours-001",
+  "problem_alias": "p125",
+  "note": "Malawi government department for public-service human resources, involved in supporting ministries and agencies on payroll processes. Supply gap: a Malawian civil servant waiting for November pay in December has no personal pay-status view showing whether her payroll was submitted, funded or sent to the bank."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-employers-consultative-association-of-malawi-ecam",
+  "problem": "prb-gh-work-wages-and-hours-001",
+  "problem_alias": "p125",
+  "note": "Malawi employers' association representing businesses in labour and employment matters, with member services and labour-relations information. Supply gap: workers in Malawi, Ghana and Pakistan still lack a shared, plain record of agreed pay dates and what happens when wages arrive late."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-department-of-employment-and-labour-south-africa",
+  "problem": "prb-gh-work-wages-and-hours-001",
+  "problem_alias": "p125",
+  "note": "South African government department for employment and labour, publishing minimum-wage, employment-equity and worker-protection information and services. Supply gap: workers in Malawi, Pakistan and Cambodia still struggle to prove hours worked and enforce a clear payday when wages are late."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-international-labour-organization-ilo",
+  "problem": "prb-gh-work-wages-and-hours-001",
+  "problem_alias": "p125",
+  "note": "United Nations agency for work, publishing labour standards, wage data and guidance on minimum wages and timely payment of wages for member countries. Supply gap: workers in Greece, Malawi and Ghana still cannot easily compare a fair wage or a late-pay remedy in their own country in plain language."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-national-labour-commission-ghana",
+  "problem": "prb-gh-work-wages-and-hours-001",
+  "problem_alias": "p125",
+  "note": "Ghanaian statutory body that settles industrial disputes between employers and workers through negotiation, mediation and arbitration. Supply gap: workers in Ghana and Malawi owed months of wages still face slow, unclear routes to a binding payment schedule."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-payscale",
+  "problem": "prb-gh-work-wages-and-hours-001",
+  "problem_alias": "p125",
+  "note": "Salary data platform showing pay ranges by job, experience and place, so workers can judge whether their wage is fair. Supply gap: workers in Pakistan, Cambodia, Greece, Ghana and Malawi have no trusted local pay range to negotiate against."
+ },
+ {
+  "type": "service-solves-problem",
   "service": "svc-daft-ie-2",
   "problem": "prb-ie-housing-rent-listings-001",
   "problem_alias": "p127",
   "note": "Daft.ie aggregates property-to-rent listings across Ireland with prices and locations. A single trusted national rental listings portal is missing in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-fotocasa",
+  "problem": "prb-ie-housing-rent-listings-001",
+  "problem_alias": "p127",
+  "note": "Private Spanish property portal listing homes to rent and buy across Spain, with filters by price, rooms and area and alerts for new listings. Supply gap: renters in Brazil, Australia, the Netherlands and Ireland still chase listings with no clear view of competition or total cost."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-badi",
+  "problem": "prb-ie-housing-rent-listings-001",
+  "problem_alias": "p127",
+  "note": "Private Spanish room-rental platform founded in Barcelona where tenants browse rooms and flats, message listers and filter by budget and neighbourhood. Supply gap: people who must share to afford rent in Brazil, Australia, the Netherlands and Ireland lack a trusted room-by-room view near home."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-pisos-com",
+  "problem": "prb-ie-housing-rent-listings-001",
+  "problem_alias": "p127",
+  "note": "Private Spanish property portal with rental and sale listings from agencies and private owners, searchable by city, price and property type. Supply gap: tenants in Brazil, Australia, the Netherlands and Ireland still cannot tell which advertised rents are real and still available."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-99-co",
+  "problem": "prb-ie-housing-rent-listings-001",
+  "problem_alias": "p127",
+  "note": "Private Singapore property platform listing rooms, flats and homes to rent and buy, with map search and price filters. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain still struggle to find an affordable listing they can actually secure."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nestpick",
+  "problem": "prb-ie-housing-rent-listings-001",
+  "problem_alias": "p127",
+  "note": "Private Berlin-based rental platform aggregating furnished flats and rooms for students and young professionals in cities worldwide, bookable online. Supply gap: newcomers in Brazil, Australia, the Netherlands, Ireland and Spain face dozens of replies per affordable home with no local rental history."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-flatio",
+  "problem": "prb-ie-housing-rent-listings-001",
+  "problem_alias": "p127",
+  "note": "Private online rental platform for monthly furnished stays, letting tenants book verified homes for one month or more with the total price shown upfront. Supply gap: tenants in Brazil, Australia, the Netherlands, Ireland and Spain cannot easily compare the true monthly cost of moving versus staying."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-trade-me-property",
+  "problem": "prb-ie-housing-rent-listings-001",
+  "problem_alias": "p127",
+  "note": "Private New Zealand marketplace's property section listing residential rentals nationwide with weekly rents, viewing details and saved-search alerts. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain still hunt through scarce listings with unclear availability."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-zumper",
+  "problem": "prb-ie-housing-rent-listings-001",
+  "problem_alias": "p127",
+  "note": "Private United States rental platform listing apartments and houses with real-time availability, application and rent-payment tools for tenants and landlords. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain lack a live view of which affordable homes are genuinely still open."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-padmapper",
+  "problem": "prb-ie-housing-rent-listings-001",
+  "problem_alias": "p127",
+  "note": "Private Canadian rental search service mapping apartment and house listings by price, bedrooms and commute, with alerts for new matches. Supply gap: tenants in Brazil, Australia, the Netherlands, Ireland and Spain still see listings without a trustworthy price or location check."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-onthemarket",
+  "problem": "prb-ie-housing-rent-listings-001",
+  "problem_alias": "p127",
+  "note": "UK property portal listing homes to rent and buy from estate agents, with alerts for new listings. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain face listings with no real price or dozens of competing enquiries."
  },
  {
   "type": "service-solves-problem",
@@ -9567,6 +11604,594 @@
   "problem": "prb-ke-food-and-prices-market-prices-001",
   "problem_alias": "p128",
   "note": "Run by Kenya's Ministry of Agriculture and Livestock Development, KAMIS publishes dated wholesale and retail prices per kilogram by commodity, market and county, so shoppers and traders can check what a fair price looks like before buying or selling. Supply gap: in Ghana, Indonesia, Guatemala and the United States households facing fast-rising tomato and staple prices often have no single official daily market-price table to judge a fair price against."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-perum-bulog-indonesia",
+  "problem": "prb-ke-food-and-prices-market-prices-001",
+  "problem_alias": "p128",
+  "note": "Indonesian state logistics company managing government rice reserves and food distribution to stabilise staple supply and prices. Supply gap: shoppers in Indonesia, Kenya and Ghana still lack a trusted same-day fair price for rice and other staples at their own market."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-city-of-tshwane-waste-management",
+  "problem": "prb-za-waste-collection-missed-001",
+  "problem_alias": "p129",
+  "note": "The City of Tshwane's Waste Management division removes general waste on daily and weekly schedules, supplies bins and publishes regional waste offices for residents. Supply gap: households in Kenya, Uganda, India, Belgium and Lebanon often have no named office or catch-up channel when a round is missed."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-rubicon",
+  "problem": "prb-za-waste-collection-missed-001",
+  "problem_alias": "p129",
+  "note": "Rubicon provides waste and recycling software and hauling services in the United States, tracking pickups so missed collections are visible. Supply gap: cities in Kenya, Uganda, India, Belgium, Lebanon and South Africa often cannot see which streets were skipped."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-cleanaway",
+  "problem": "prb-za-waste-collection-missed-001",
+  "problem_alias": "p129",
+  "note": "Cleanaway is an Australian waste company running kerbside collection and recycling services for councils and businesses. Supply gap: neighbourhoods in Kenya, Uganda, India, Belgium, Lebanon and South Africa lack a contracted collector with a public service record."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-biffa",
+  "problem": "prb-za-waste-collection-missed-001",
+  "problem_alias": "p129",
+  "note": "Biffa collects household and business waste and recycling across the United Kingdom under council and commercial contracts. Supply gap: residents in Kenya, Uganda, India, Belgium, Lebanon and South Africa face missed rounds with no accountable collector."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-prezero",
+  "problem": "prb-za-waste-collection-missed-001",
+  "problem_alias": "p129",
+  "note": "PreZero, part of the Schwarz Group in Germany, provides waste collection, sorting and recycling services to municipalities and businesses. Supply gap: districts in Kenya, Uganda, India, Belgium, Lebanon and South Africa struggle to keep collection and recycling joined up."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-sensoneo",
+  "problem": "prb-za-waste-collection-missed-001",
+  "problem_alias": "p129",
+  "note": "Sensoneo, from Slovakia, puts fill-level sensors in bins so collection routes are planned around real need instead of fixed rounds. Supply gap: overflowing bins in Kenya, Uganda, India, Belgium, Lebanon and South Africa wait for a scheduled truck that may not come."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-wastehero",
+  "problem": "prb-za-waste-collection-missed-001",
+  "problem_alias": "p129",
+  "note": "WasteHero is a Danish smart-waste platform giving cities bin sensors, route planning and collection data in one system. Supply gap: municipalities in Kenya, Uganda, India, Belgium, Lebanon and South Africa cannot see missed collections street by street."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-viettel-intelligent-parking-management-system",
+  "problem": "prb-vn-transport-parking-001",
+  "problem_alias": "p130",
+  "note": "Viettel's V-iParking platform connects parking facilities in Vietnam, showing each lot's location, managing unit, pricing and hours on a digital map with occupied and available space counts. Supply gap: drivers in the United States and India often circle blocks with no live view of legal spaces."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-iparking-vietnam",
+  "problem": "prb-vn-transport-parking-001",
+  "problem_alias": "p130",
+  "note": "iParking lets Hanoi drivers find participating parking spots, pay by card or SMS and get a warning before parking time expires. Supply gap: in the United States and India, street parking payment and expiry warnings are still fragmented by city."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-yourparkingspace",
+  "problem": "prb-vn-transport-parking-001",
+  "problem_alias": "p130",
+  "note": "YourParkingSpace is a UK marketplace where homeowners rent out driveways and garages by the hour, day or month, booked and paid online. Supply gap: empty private spaces stay invisible to drivers circling in the United States, India and Vietnam."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkable",
+  "problem": "prb-vn-transport-parking-001",
+  "problem_alias": "p130",
+  "note": "Parkable, founded in New Zealand, lets workplaces and buildings share and manage parking bays through an app so unused spaces can be booked by others. Supply gap: office and apartment bays sit empty while drivers in the United States, India and Vietnam hunt for street space."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkaround",
+  "problem": "prb-vn-transport-parking-001",
+  "problem_alias": "p130",
+  "note": "ParkAround compares and books parking spaces in Greek and other European cities, showing prices before drivers set off. Supply gap: drivers in the United States, India and Vietnam rarely see competing car park prices side by side."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parking-com",
+  "problem": "prb-vn-transport-parking-001",
+  "problem_alias": "p130",
+  "note": "Parking.com, run by SP Plus, lets drivers search, compare and reserve spaces in garages and lots across the United States. Supply gap: drivers in India and Vietnam mostly cannot reserve a legal space before arriving."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-airgarage",
+  "problem": "prb-vn-transport-parking-001",
+  "problem_alias": "p130",
+  "note": "AirGarage turns underused private lots in the United States into bookable public parking, handling payment and enforcement for owners. Supply gap: idle lots in India and Vietnam stay locked while streets around them clog with parked cars."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkster",
+  "problem": "prb-vn-transport-parking-001",
+  "problem_alias": "p130",
+  "note": "Parkster is a Swedish app for paying parking fees by phone in several European countries, charging for actual parking time. Supply gap: drivers in the United States, India and Vietnam still face cash meters and fixed minimum charges in many places."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkman",
+  "problem": "prb-vn-transport-parking-001",
+  "problem_alias": "p130",
+  "note": "ParkMan, from Finland, lets drivers pay for street and garage parking through one app across many European cities. Supply gap: drivers in the United States, India and Vietnam juggle separate apps and cash for each city or lot."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-moovy",
+  "problem": "prb-vn-transport-parking-001",
+  "problem_alias": "p130",
+  "note": "Moovy is a Finnish service for automatic, ticketless parking payment in garages using licence plate recognition. Supply gap: garages in the United States, India and Vietnam still queue cars at ticket machines and cash booths."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkamo",
+  "problem": "prb-vn-transport-parking-001",
+  "problem_alias": "p130",
+  "note": "Parkamo is a Finnish platform where space owners rent out parking spots and drivers book them through an app. Supply gap: private spaces in the United States, India and Vietnam cannot easily be offered to neighbours who need them."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-parkcloud",
+  "problem": "prb-vn-transport-parking-001",
+  "problem_alias": "p130",
+  "note": "ParkCloud lets drivers pre-book parking at airports, stations and city car parks in the UK and abroad. Supply gap: travellers in the United States, India and Vietnam often cannot lock in a space and price before a trip."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-stop-stockouts-project",
+  "problem": "prb-za-health-medicine-stock-001",
+  "problem_alias": "p131",
+  "note": "Civil-society project that collects patient reports of medicine stockouts at public facilities and presses authorities to fix supply failures. Supply gap: in most countries stockouts stay invisible because patients have no public reporting channel."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-central-chronic-medicine-dispensing-and-distribution-ccmdd",
+  "problem": "prb-za-health-medicine-stock-001",
+  "problem_alias": "p131",
+  "note": "National health department programme that lets stable chronic patients collect repeat medicine parcels at pickup points closer to home instead of queueing at clinics. Supply gap: chronic patients elsewhere must travel to a hospital pharmacy every month for the same pills."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-fda-drug-shortages-database",
+  "problem": "prb-za-health-medicine-stock-001",
+  "problem_alias": "p131",
+  "note": "US Food and Drug Administration database lists current and resolved drug shortages with manufacturer and availability information. Supply gap: patients and pharmacists in many countries get no official shortage list to plan alternatives around."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ema-medicine-shortages-and-availability-issues",
+  "problem": "prb-za-health-medicine-stock-001",
+  "problem_alias": "p131",
+  "note": "European Medicines Agency publishes guidance and information on medicine shortages and availability issues affecting EU patients. Supply gap: shortage warnings elsewhere rarely reach patients before they arrive at the pharmacy counter."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-health-canada-drug-shortages",
+  "problem": "prb-za-health-medicine-stock-001",
+  "problem_alias": "p131",
+  "note": "Health Canada explains drug shortages and links to reporting and shortage information for patients and health professionals. Supply gap: many health systems announce shortages only to professionals, leaving patients to discover empty shelves."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nhs-find-a-pharmacy",
+  "problem": "prb-za-health-medicine-stock-001",
+  "problem_alias": "p131",
+  "note": "NHS service search helps patients find a nearby pharmacy, including opening hours, so a prescription can be taken elsewhere when one pharmacy is out of stock. Supply gap: patients elsewhere have no official map of alternative pharmacies and hours."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-lifebank",
+  "problem": "prb-za-health-medicine-stock-001",
+  "problem_alias": "p131",
+  "note": "Nigerian company that moves blood, oxygen and medical supplies to hospitals on demand using tracked logistics. Supply gap: hospitals in many regions wait on slow manual supply runs while patients are sent out to buy essentials themselves."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-canada-early-learning-and-child-care",
+  "problem": "prb-au-school-childcare-001",
+  "problem_alias": "p132",
+  "note": "Federal government hub for early learning and child care agreements, funding and family supports across provinces and territories. Supply gap: parents elsewhere cannot find one official page explaining what childcare help their government actually offers."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-xplor-education",
+  "problem": "prb-au-school-childcare-001",
+  "problem_alias": "p132",
+  "note": "Australian childcare management platform used by services for enrolments, waitlists, attendance and parent communication. Supply gap: many small services still run waitlists on paper, so families never learn where they stand."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-goodstart-early-learning",
+  "problem": "prb-au-school-childcare-001",
+  "problem_alias": "p132",
+  "note": "Australia's largest not-for-profit early learning provider runs childcare centres nationally with online centre search and enrolment enquiries. Supply gap: regional families often have no large not-for-profit provider adding baby places near home."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-guardian-childcare-and-education",
+  "problem": "prb-au-school-childcare-001",
+  "problem_alias": "p132",
+  "note": "Australian private childcare provider operates early learning centres with online tour booking and enrolment enquiries. Supply gap: parents elsewhere must visit centres in person just to ask whether a place exists."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-storypark",
+  "problem": "prb-au-school-childcare-001",
+  "problem_alias": "p132",
+  "note": "New Zealand platform that lets early childhood services share children's learning stories and communicate with families. Supply gap: parents in many services get no regular window into their child's day or progress."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-wonderschool",
+  "problem": "prb-au-school-childcare-001",
+  "problem_alias": "p132",
+  "note": "US company that helps home-based childcare providers start and run programmes and helps parents find local care. Supply gap: home-based carers elsewhere stay invisible to parents searching for a nearby place."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-idealista",
+  "problem": "prb-es-housing-rent-listings-001",
+  "problem_alias": "p133",
+  "note": "Idealista is Spain's large property portal for homes to rent and buy, with filters and price reports. Comparable transparent rental portals are limited in the gap countries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-fotocasa",
+  "problem": "prb-es-housing-rent-listings-001",
+  "problem_alias": "p133",
+  "note": "Private Spanish property portal listing homes to rent and buy across Spain, with filters by price, rooms and area and alerts for new listings. Supply gap: renters in Brazil, Australia, the Netherlands and Ireland still chase listings with no clear view of competition or total cost."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-badi",
+  "problem": "prb-es-housing-rent-listings-001",
+  "problem_alias": "p133",
+  "note": "Private Spanish room-rental platform founded in Barcelona where tenants browse rooms and flats, message listers and filter by budget and neighbourhood. Supply gap: people who must share to afford rent in Brazil, Australia, the Netherlands and Ireland lack a trusted room-by-room view near home."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-pisos-com",
+  "problem": "prb-es-housing-rent-listings-001",
+  "problem_alias": "p133",
+  "note": "Private Spanish property portal with rental and sale listings from agencies and private owners, searchable by city, price and property type. Supply gap: tenants in Brazil, Australia, the Netherlands and Ireland still cannot tell which advertised rents are real and still available."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-99-co",
+  "problem": "prb-es-housing-rent-listings-001",
+  "problem_alias": "p133",
+  "note": "Private Singapore property platform listing rooms, flats and homes to rent and buy, with map search and price filters. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain still struggle to find an affordable listing they can actually secure."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nestpick",
+  "problem": "prb-es-housing-rent-listings-001",
+  "problem_alias": "p133",
+  "note": "Private Berlin-based rental platform aggregating furnished flats and rooms for students and young professionals in cities worldwide, bookable online. Supply gap: newcomers in Brazil, Australia, the Netherlands, Ireland and Spain face dozens of replies per affordable home with no local rental history."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-flatio",
+  "problem": "prb-es-housing-rent-listings-001",
+  "problem_alias": "p133",
+  "note": "Private online rental platform for monthly furnished stays, letting tenants book verified homes for one month or more with the total price shown upfront. Supply gap: tenants in Brazil, Australia, the Netherlands, Ireland and Spain cannot easily compare the true monthly cost of moving versus staying."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-trade-me-property",
+  "problem": "prb-es-housing-rent-listings-001",
+  "problem_alias": "p133",
+  "note": "Private New Zealand marketplace's property section listing residential rentals nationwide with weekly rents, viewing details and saved-search alerts. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain still hunt through scarce listings with unclear availability."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-zumper",
+  "problem": "prb-es-housing-rent-listings-001",
+  "problem_alias": "p133",
+  "note": "Private United States rental platform listing apartments and houses with real-time availability, application and rent-payment tools for tenants and landlords. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain lack a live view of which affordable homes are genuinely still open."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-padmapper",
+  "problem": "prb-es-housing-rent-listings-001",
+  "problem_alias": "p133",
+  "note": "Private Canadian rental search service mapping apartment and house listings by price, bedrooms and commute, with alerts for new matches. Supply gap: tenants in Brazil, Australia, the Netherlands, Ireland and Spain still see listings without a trustworthy price or location check."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-onthemarket",
+  "problem": "prb-es-housing-rent-listings-001",
+  "problem_alias": "p133",
+  "note": "UK property portal listing homes to rent and buy from estate agents, with alerts for new listings. Supply gap: renters in Brazil, Australia, the Netherlands, Ireland and Spain face listings with no real price or dozens of competing enquiries."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-airtel-money-zambia",
+  "problem": "prb-zm-money-fees-and-charges-001",
+  "problem_alias": "p134",
+  "note": "Private mobile money service of Airtel Zambia for sending money, paying bills and cashing out through agents, with published tariffs. Supply gap: users in South Africa, Egypt and Argentina still face rising fares and fees with no single upfront total before they pay."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-zanaco",
+  "problem": "prb-zm-money-fees-and-charges-001",
+  "problem_alias": "p134",
+  "note": "Private Zambian bank (Zambia National Commercial Bank) offering accounts, mobile and internet banking and transfers, with published service charges. Supply gap: customers in South Africa, Egypt and Argentina still piece together bank and fare charges from separate tariff tables."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ovo",
+  "problem": "prb-zm-money-fees-and-charges-001",
+  "problem_alias": "p134",
+  "note": "Private Indonesian e-money app for payments, transfers and top-ups, with in-app fees shown before a transaction is confirmed. Supply gap: commuters in South Africa, Egypt, Argentina and Zambia still budget around fees and fares that change without a clear total."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-maya",
+  "problem": "prb-zm-money-fees-and-charges-001",
+  "problem_alias": "p134",
+  "note": "Private Philippine digital bank and e-wallet for payments, transfers, savings and credit, showing charges in the app before confirming. Supply gap: households in South Africa, Egypt, Argentina and Zambia still cannot see next month's full fee and fare cost in one place."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-tigo-pesa-tanzania",
+  "problem": "prb-zm-money-fees-and-charges-001",
+  "problem_alias": "p134",
+  "note": "Tigo Tanzania's mobile money service lets customers send money, pay bills and cash out through agents, with published transaction charges. Supply gap: senders in South Africa, Egypt, Argentina and Zambia still pay layered network, levy and cash-out charges they cannot total upfront."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-sendwave",
+  "problem": "prb-zm-money-fees-and-charges-001",
+  "problem_alias": "p134",
+  "note": "Private United States money-transfer service sending from North America and Europe to mobile money wallets abroad, showing the fee and exchange rate before sending. Supply gap: families in South Africa, Egypt, Argentina and Zambia still lose money to charges they only discover after the transfer."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-chipper-cash",
+  "problem": "prb-zm-money-fees-and-charges-001",
+  "problem_alias": "p134",
+  "note": "Private African payments company offering free or low-cost person-to-person transfers, bill payments and cross-border sending through its app. Supply gap: users in South Africa, Egypt, Argentina and Zambia still face cross-network and cash-out charges that can reach several percent of the amount sent."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-kuda",
+  "problem": "prb-zm-money-fees-and-charges-001",
+  "problem_alias": "p134",
+  "note": "Private Nigerian digital bank with free transfers to other banks up to a monthly limit and in-app spending breakdowns. Supply gap: commuters in South Africa, Egypt, Argentina and Zambia still track rising fares and bank charges by hand each month."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-opay",
+  "problem": "prb-zm-money-fees-and-charges-001",
+  "problem_alias": "p134",
+  "note": "Private Nigerian payments platform for transfers, bill payments, airtime and transport-related payments through app and agents. Supply gap: workers in South Africa, Egypt, Argentina and Zambia still budget for travel without one clear view of fares plus payment fees."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-palmpay",
+  "problem": "prb-zm-money-fees-and-charges-001",
+  "problem_alias": "p134",
+  "note": "Private Nigerian mobile payments app for transfers, bill and transport payments, with fees and cashback shown in the app. Supply gap: households in South Africa, Egypt, Argentina and Zambia still cannot predict what a month of fares and transaction charges will total."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-south-african-weather-service-saws-warnings",
+  "problem": "prb-za-weather-heat-001",
+  "problem_alias": "p135",
+  "note": "National weather service issuing impact-based severe weather warnings and heat advisories, including very hot to extremely hot conditions for the Karoo districts in December 2026; localised heat warnings are still absent in many hot regions."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-city-of-johannesburg-municipal-swimming-pools-reopened",
+  "problem": "prb-za-weather-heat-001",
+  "problem_alias": "p135",
+  "note": "Run by the City of Johannesburg; its 2 December 2026 statement lists the 29 municipal swimming pools open to the public by region, with more reopening, as a place to cool down during summer heat. Supply gap: residents in Australia and Spain facing heatwaves need the same open-today list of public pools and cool spaces near home, not just general heat advice."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-city-of-cape-town-heatwave-leaflet",
+  "problem": "prb-za-weather-heat-001",
+  "problem_alias": "p135",
+  "note": "Run by the City of Cape Town's disaster risk management; the leaflet explains what a heatwave is, staying hydrated, planning to stay cool without air conditioning, and seeking air-conditioned public spaces such as libraries. Supply gap: households in Australia and Spain need this kind of plain before-and-during heatwave plan tied to places they can actually go."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-city-of-toronto-heat-relief-strategy-and-cool-spaces",
+  "problem": "prb-za-weather-heat-001",
+  "problem_alias": "p135",
+  "note": "Run by the City of Toronto; its Heat Relief Network links libraries, community centres, pools, malls and other cool spaces open through summer, including on Heat Warning days, with outreach wellness checks. Supply gap: people in South Africa, Australia and Spain need one mapped network of cool spaces that stays open on the hottest days."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-national-weather-service-heat-safety",
+  "problem": "prb-za-weather-heat-001",
+  "problem_alias": "p135",
+  "note": "Run by the U.S. National Weather Service; it explains heat illness signs, who is most at risk, and what to do during extreme heat, alongside local forecasts and warnings. Supply gap: residents in South Africa and Spain need heat warnings translated into same-day actions for home, work and older neighbours."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ready-gov-extreme-heat",
+  "problem": "prb-za-weather-heat-001",
+  "problem_alias": "p135",
+  "note": "Run by the U.S. Department of Homeland Security's Ready campaign; it gives prepare, stay-safe and recover steps for extreme heat, including finding cooling centres and checking on others. Supply gap: families in South Africa and Australia need a short official checklist that starts before the heatwave, not during it."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-japan-heatstroke-alert-wbgt-information",
+  "problem": "prb-za-weather-heat-001",
+  "problem_alias": "p135",
+  "note": "Run by Japan's Ministry of the Environment; it publishes Wet Bulb Globe Temperature readings and heatstroke alerts so schools, workplaces and sports organisers can judge real heat stress, not just air temperature. Supply gap: outdoor workers and schools in South Africa and Spain need a humidity-aware danger level with clear stop-or-rest thresholds."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-better-health-channel-heat-stress-and-heat-related-illness",
+  "problem": "prb-za-weather-heat-001",
+  "problem_alias": "p135",
+  "note": "Run by the Victorian Government's Better Health Channel; it lists symptoms of heat exhaustion and heatstroke, first aid, and who is most vulnerable during hot weather. Supply gap: residents in South Africa and Spain need symptom-by-symptom guidance on when cooling at home is enough and when to seek urgent care."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-anti-scam-centre-singapore",
+  "problem": "prb-sg-safety-scams-001",
+  "problem_alias": "p136",
+  "note": "ScamShield app and anti-scam guidance."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-moneysense-phishing-scam-guide",
+  "problem": "prb-sg-safety-scams-001",
+  "problem_alias": "p136",
+  "note": "Run by MoneySense, Singapore's national financial education programme backed by the Monetary Authority of Singapore; it explains phishing by email, SMS and bogus calls, that banks never ask for login details or OTPs, and to contact the bank immediately to freeze accounts if caught. Supply gap: people in the United Kingdom, Canada, Malaysia and Japan need the same never-ask rules stated by an official source before a convincing message arrives."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-singapore-police-force-i-witness",
+  "problem": "prb-sg-safety-scams-001",
+  "problem_alias": "p136",
+  "note": "Run by the Singapore Police Force; members of the public submit information about crimes, including scams, online, with submissions kept confidential, alongside the Police Hotline. Supply gap: victims and witnesses in the United Kingdom, Malaysia and Japan need a simple confidential online route to pass scam numbers and accounts to police quickly."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-idcare-identity-and-cyber-support",
+  "problem": "prb-sg-safety-scams-001",
+  "problem_alias": "p136",
+  "note": "Run by IDCARE, an Australian not-for-profit; it gives free support to people affected by identity theft and cyber scams, including response plans after money or documents are handed over. Supply gap: victims in Malaysia, Singapore and Japan need a calm, free caseworker-style service for the hours after a scam, not only a reporting form."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-cert-nz-report-and-get-help",
+  "problem": "prb-sg-safety-scams-001",
+  "problem_alias": "p136",
+  "note": "Run by New Zealand's Computer Emergency Response Team; it takes reports of phishing, scams and cyber incidents and publishes plain guidance for individuals and small businesses. Supply gap: people in Canada, Singapore and the United Kingdom need an official report-and-advice service that also warns others about the same scheme."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-fraudehelpdesk-dutch-fraud-help-desk",
+  "problem": "prb-sg-safety-scams-001",
+  "problem_alias": "p136",
+  "note": "Run by the Netherlands' national fraud help desk; it warns about current scams, lets people report fraud and check suspicious messages, and advises victims on next steps. Supply gap: residents in Japan, Singapore and Malaysia need a check-this-message desk they can ask before transferring money to a supposed official."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-cybermalveillance-gouv-fr-french-cyber-assistance",
+  "problem": "prb-sg-safety-scams-001",
+  "problem_alias": "p136",
+  "note": "Run by the French government; it helps individuals, businesses and local authorities diagnose cyber incidents including fraud, find assistance, and learn prevention steps. Supply gap: people in the United Kingdom, Singapore and Canada need a guided diagnosis that ends with concrete help, not only awareness articles."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-commissariato-di-ps-online-italian-postal-police",
+  "problem": "prb-sg-safety-scams-001",
+  "problem_alias": "p136",
+  "note": "Run by Italy's Postal and Communications Police; the online police station publishes scam alerts and lets citizens report online fraud and other computer crimes. Supply gap: victims in Malaysia and Singapore need an online police desk specialised in payment fraud that can start the freeze-and-trace process fast."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-econsumer-gov",
+  "problem": "prb-sg-safety-scams-001",
+  "problem_alias": "p136",
+  "note": "International consumer-protection reporting site where people report cross-border scams and read fraud-prevention guidance from participating agencies. Supply gap: victims in the United Kingdom, Canada, Malaysia, Japan and Singapore need one place to check and report scams that cross borders."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-ministry-of-labour-malawi",
+  "problem": "prb-mw-work-wages-and-hours-001",
+  "problem_alias": "p137",
+  "note": "Government ministry responsible for labour administration, employment and workplace relations in Malawi, publishing labour information and services for workers and employers. Supply gap: civil servants in Malawi still cannot check the stage of a delayed salary payment or get a firm payday when payroll processing slips."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-department-of-human-resource-management-and-development-malawi",
+  "problem": "prb-mw-work-wages-and-hours-001",
+  "problem_alias": "p137",
+  "note": "Malawi government department for public-service human resources, involved in supporting ministries and agencies on payroll processes. Supply gap: a Malawian civil servant waiting for November pay in December has no personal pay-status view showing whether her payroll was submitted, funded or sent to the bank."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-employers-consultative-association-of-malawi-ecam",
+  "problem": "prb-mw-work-wages-and-hours-001",
+  "problem_alias": "p137",
+  "note": "Malawi employers' association representing businesses in labour and employment matters, with member services and labour-relations information. Supply gap: workers in Malawi, Ghana and Pakistan still lack a shared, plain record of agreed pay dates and what happens when wages arrive late."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-department-of-employment-and-labour-south-africa",
+  "problem": "prb-mw-work-wages-and-hours-001",
+  "problem_alias": "p137",
+  "note": "South African government department for employment and labour, publishing minimum-wage, employment-equity and worker-protection information and services. Supply gap: workers in Malawi, Pakistan and Cambodia still struggle to prove hours worked and enforce a clear payday when wages are late."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-international-labour-organization-ilo",
+  "problem": "prb-mw-work-wages-and-hours-001",
+  "problem_alias": "p137",
+  "note": "United Nations agency for work, publishing labour standards, wage data and guidance on minimum wages and timely payment of wages for member countries. Supply gap: workers in Greece, Malawi and Ghana still cannot easily compare a fair wage or a late-pay remedy in their own country in plain language."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-national-labour-commission-ghana",
+  "problem": "prb-mw-work-wages-and-hours-001",
+  "problem_alias": "p137",
+  "note": "Ghanaian statutory body that settles industrial disputes between employers and workers through negotiation, mediation and arbitration. Supply gap: workers in Ghana and Malawi owed months of wages still face slow, unclear routes to a binding payment schedule."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-payscale",
+  "problem": "prb-mw-work-wages-and-hours-001",
+  "problem_alias": "p137",
+  "note": "Salary data platform showing pay ranges by job, experience and place, so workers can judge whether their wage is fair. Supply gap: workers in Pakistan, Cambodia, Greece, Ghana and Malawi have no trusted local pay range to negotiate against."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-directorate-of-immigration-services-kenya",
+  "problem": "prb-ke-documents-queues-and-appointments-001",
+  "problem_alias": "p138",
+  "note": "Kenya government directorate responsible for passports, visas and immigration services, publishing application requirements and service information. Supply gap: Kenyans waiting months for identity documents still cannot track an application stage by stage or see the current wait at their office."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-independent-electoral-and-boundaries-commission-kenya-iebc",
+  "problem": "prb-ke-documents-queues-and-appointments-001",
+  "problem_alias": "p138",
+  "note": "Kenya's electoral commission, responsible for voter registration and elections, publishing registration information for citizens with national identity documents. Supply gap: young Kenyans whose IDs are delayed for months risk missing voter registration, with no linked warning or catch-up appointment."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-national-database-and-registration-authority-pakistan-nadra",
+  "problem": "prb-ke-documents-queues-and-appointments-001",
+  "problem_alias": "p138",
+  "note": "Pakistan government authority issuing computerised national identity cards and related civil-registration documents through registration centres and online services. Supply gap: applicants in Pakistan and Kenya still travel far and queue without knowing processing stage or collection date in advance."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-irembo-rwanda",
+  "problem": "prb-ke-documents-queues-and-appointments-001",
+  "problem_alias": "p138",
+  "note": "Rwanda government digital services portal where citizens apply and pay online for public services and certificates instead of queueing at offices. Supply gap: people in Indonesia, Kenya and Nigeria still queue all morning for one document with no online application, appointment slot or status tracking."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-eesti-ee-estonia-state-portal",
+  "problem": "prb-ke-documents-queues-and-appointments-001",
+  "problem_alias": "p138",
+  "note": "Estonia's official state portal giving citizens and businesses online access to public e-services, documents and notifications in one place. Supply gap: in Indonesia, Kenya and Pakistan a single document still often means a physical queue, repeat visits and no digital copy or status update."
+ },
+ {
+  "type": "service-solves-problem",
+  "service": "svc-nigeria-immigration-service",
+  "problem": "prb-ke-documents-queues-and-appointments-001",
+  "problem_alias": "p138",
+  "note": "Nigeria government service responsible for passports and immigration, publishing passport application and appointment information online. Supply gap: Nigerian and Kenyan applicants still face touts, opaque queues and no reliable way to see where an application sits."
  },
  {
   "type": "solution-based-on",
@@ -11557,5 +14182,253 @@
   "problem": "prb-ke-food-and-prices-market-prices-001",
   "related_problem": "prb-gh-food-and-prices-market-prices-001",
   "related_alias": "p87"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-za-waste-collection-missed-001",
+  "source": "src-sowetan-2026-12-07-p129"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-za-waste-collection-missed-001",
+  "related_problem": "prb-ke-waste-collection-missed-001",
+  "related_alias": "p04"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-za-waste-collection-missed-001",
+  "related_problem": "prb-ug-waste-collection-missed-001",
+  "related_alias": "p55"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-za-waste-collection-missed-001",
+  "related_problem": "prb-in-waste-collection-missed-001",
+  "related_alias": "p81"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-vn-transport-parking-001",
+  "source": "src-vietnam-news-agency-vna-2026-12-09-p130"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-vn-transport-parking-001",
+  "related_problem": "prb-us-transport-parking-001",
+  "related_alias": "p53"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-vn-transport-parking-001",
+  "related_problem": "prb-in-transport-parking-001",
+  "related_alias": "p75"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-za-health-medicine-stock-001",
+  "source": "src-health-e-news-2026-12-17-p131"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-za-health-medicine-stock-001",
+  "related_problem": "prb-eg-health-medicine-stock-001",
+  "related_alias": "p12"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-za-health-medicine-stock-001",
+  "related_problem": "prb-gb-health-medicine-stock-001",
+  "related_alias": "p73"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-za-health-medicine-stock-001",
+  "related_problem": "prb-ke-health-medicine-stock-001",
+  "related_alias": "p82"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-za-health-medicine-stock-001",
+  "related_problem": "prb-mw-health-medicine-stock-001",
+  "related_alias": "p99"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-au-school-childcare-001",
+  "source": "src-regional-development-australia-mid-north-coast-2026-12-10-p132"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-au-school-childcare-001",
+  "related_problem": "prb-us-school-childcare-001",
+  "related_alias": "p25"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-au-school-childcare-001",
+  "related_problem": "prb-ca-school-childcare-001",
+  "related_alias": "p46"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-au-school-childcare-001",
+  "related_problem": "prb-gb-school-childcare-001",
+  "related_alias": "p95"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-au-school-childcare-001",
+  "related_problem": "prb-za-school-childcare-001",
+  "related_alias": "p118"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-es-housing-rent-listings-001",
+  "source": "src-spain-expat-press-2026-12-14-p133"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-es-housing-rent-listings-001",
+  "related_problem": "prb-br-housing-rent-listings-001",
+  "related_alias": "p08"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-es-housing-rent-listings-001",
+  "related_problem": "prb-au-housing-rent-listings-001",
+  "related_alias": "p86"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-es-housing-rent-listings-001",
+  "related_problem": "prb-nl-housing-rent-listings-001",
+  "related_alias": "p98"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-es-housing-rent-listings-001",
+  "related_problem": "prb-ie-housing-rent-listings-001",
+  "related_alias": "p127"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-zm-money-fees-and-charges-001",
+  "source": "src-the-zambian-peoples-pulse-2026-12-20-p134"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-zm-money-fees-and-charges-001",
+  "related_problem": "prb-za-money-fees-and-charges-001",
+  "related_alias": "p54"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-zm-money-fees-and-charges-001",
+  "related_problem": "prb-eg-money-fees-and-charges-001",
+  "related_alias": "p89"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-zm-money-fees-and-charges-001",
+  "related_problem": "prb-ar-money-fees-and-charges-001",
+  "related_alias": "p115"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-za-weather-heat-001",
+  "source": "src-sunday-independent-2026-12-20-p135"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-za-weather-heat-001",
+  "related_problem": "prb-au-weather-heat-001",
+  "related_alias": "p24"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-za-weather-heat-001",
+  "related_problem": "prb-es-weather-heat-001",
+  "related_alias": "p70"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-sg-safety-scams-001",
+  "source": "src-singapore-police-force-2026-12-17-p136"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-sg-safety-scams-001",
+  "related_problem": "prb-gb-safety-scams-001",
+  "related_alias": "p23"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-sg-safety-scams-001",
+  "related_problem": "prb-ca-safety-scams-001",
+  "related_alias": "p64"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-sg-safety-scams-001",
+  "related_problem": "prb-my-safety-scams-001",
+  "related_alias": "p74"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-sg-safety-scams-001",
+  "related_problem": "prb-jp-safety-scams-001",
+  "related_alias": "p96"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-mw-work-wages-and-hours-001",
+  "source": "src-nthanda-times-2026-12-14-p137"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-mw-work-wages-and-hours-001",
+  "related_problem": "prb-pk-work-wages-and-hours-001",
+  "related_alias": "p13"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-mw-work-wages-and-hours-001",
+  "related_problem": "prb-kh-work-wages-and-hours-001",
+  "related_alias": "p76"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-mw-work-wages-and-hours-001",
+  "related_problem": "prb-gr-work-wages-and-hours-001",
+  "related_alias": "p85"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-mw-work-wages-and-hours-001",
+  "related_problem": "prb-gh-work-wages-and-hours-001",
+  "related_alias": "p125"
+ },
+ {
+  "type": "problem-source",
+  "problem": "prb-ke-documents-queues-and-appointments-001",
+  "source": "src-people-daily-2026-12-17-p138"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ke-documents-queues-and-appointments-001",
+  "related_problem": "prb-id-documents-queues-and-appointments-001",
+  "related_alias": "p07"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ke-documents-queues-and-appointments-001",
+  "related_problem": "prb-ng-documents-queues-and-appointments-001",
+  "related_alias": "p45"
+ },
+ {
+  "type": "problem-related",
+  "problem": "prb-ke-documents-queues-and-appointments-001",
+  "related_problem": "prb-pk-documents-queues-and-appointments-001",
+  "related_alias": "p83"
  }
 ]

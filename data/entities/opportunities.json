@@ -1022,5 +1022,85 @@
   "gap": "A shopper hears staples may rise but cannot check today's price for onions, tomatoes or loose maize flour at her own market, compare it with a nearby market, or tell a seasonal rise from an inflated quote.",
   "customer": "Households buying staples and market price checkers",
   "monetisation": "Free for shoppers; consumer groups or county governments sponsor the board."
+ },
+ {
+  "id": "opp-p129",
+  "problem": "prb-za-waste-collection-missed-001",
+  "problem_alias": "p129",
+  "gap": "Residents whose round is skipped get no reliable street-level notice of when the catch-up truck will come, so bins overflow on pavements for days.",
+  "customer": "Johannesburg households and the city waste utility",
+  "monetisation": "Free for residents; the city or waste utility sponsors the board."
+ },
+ {
+  "id": "opp-p130",
+  "problem": "prb-vn-transport-parking-001",
+  "problem_alias": "p130",
+  "gap": "With over nine in ten planned lots unbuilt, drivers cannot see where legal spaces actually exist near home or work, so pavements become the default car park.",
+  "customer": "Hanoi drivers, ward authorities and parking operators",
+  "monetisation": "Free for drivers; parking operators pay for listed spaces."
+ },
+ {
+  "id": "opp-p131",
+  "problem": "prb-za-health-medicine-stock-001",
+  "problem_alias": "p131",
+  "gap": "A patient queueing before sunrise cannot know before travelling whether her medicine is in stock at her clinic, which nearby facility has it, or when the next delivery lands.",
+  "customer": "Chronic-medicine patients, clinics and provincial health departments",
+  "monetisation": "Free for patients; health departments or donors sponsor the checker."
+ },
+ {
+  "id": "opp-p132",
+  "problem": "prb-au-school-childcare-001",
+  "problem_alias": "p132",
+  "gap": "Parents cannot see real vacancies by age group and start date across local services, how long each waitlist really is, or which service might open a baby place next.",
+  "customer": "Parents on waitlists and local childcare services",
+  "monetisation": "Free for parents; services or councils sponsor the board."
+ },
+ {
+  "id": "opp-p133",
+  "problem": "prb-es-housing-rent-listings-001",
+  "problem_alias": "p133",
+  "gap": "A tenant cannot tell from a listing how many people are already chasing it, whether it will still exist tomorrow, or what total monthly cost and paperwork will actually be demanded before they can apply.",
+  "customer": "Tenants searching for long-term rentals and tenant associations",
+  "monetisation": "Free for tenants; tenant groups or relocation services sponsor alerts."
+ },
+ {
+  "id": "opp-p134",
+  "problem": "prb-zm-money-fees-and-charges-001",
+  "problem_alias": "p134",
+  "gap": "The sender sees the charges in pieces — network fee, government levy and the receiver's cash-out fee — with no single upfront total comparing same-network, cross-network and cash-out routes before they press send.",
+  "customer": "People sending money home and mobile-money providers",
+  "monetisation": "Free for senders; providers or consumer groups sponsor the calculator."
+ },
+ {
+  "id": "opp-p135",
+  "problem": "prb-za-weather-heat-001",
+  "problem_alias": "p135",
+  "gap": "Advice is scattered across statements: there is no single live list showing which municipal pools and cool public spaces near each neighbourhood are open today, their hours, and whether they still have space during the heatwave.",
+  "customer": "Residents in heatwave areas and municipal disaster teams",
+  "monetisation": "Free for residents; municipal disaster budgets pay for upkeep."
+ },
+ {
+  "id": "opp-p136",
+  "problem": "prb-sg-safety-scams-001",
+  "problem_alias": "p136",
+  "gap": "Help is strongest after money has moved: at the moment of decision — a seller, job offer, caller or investment pitch asking for a transfer — people still lack one quick check that says whether this account, number or offer has been flagged before they pay.",
+  "customer": "Bank and marketplace users, banks and police anti-scam teams",
+  "monetisation": "Free for users; banks and platforms that bear fraud losses pay."
+ },
+ {
+  "id": "opp-p137",
+  "problem": "prb-mw-work-wages-and-hours-001",
+  "problem_alias": "p137",
+  "gap": "A civil servant who has not been paid cannot check whether her own payroll was submitted, funded or stuck in processing, or get a firm date, while rent, transport and loan deductions still fall due.",
+  "customer": "Civil servants awaiting pay and government payroll offices",
+  "monetisation": "Free for workers; government or unions sponsor the checker."
+ },
+ {
+  "id": "opp-p138",
+  "problem": "prb-ke-documents-queues-and-appointments-001",
+  "problem_alias": "p138",
+  "gap": "A young applicant cannot track where her ID application sits, why her area takes months while another takes a week, or when to return, and without the card she may miss voter registration and services that require it.",
+  "customer": "ID applicants and registration offices",
+  "monetisation": "Free for applicants; the registration authority sponsors the tracker."
  }
 ]

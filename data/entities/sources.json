@@ -1018,5 +1018,105 @@
   "date": "2026-12-20",
   "url": "https://peopledaily.digital/business/5-food-items-that-could-become-more-expensive-in-kenya-in-december-cbk-survey",
   "tier": 1
+ },
+ {
+  "id": "src-sowetan-2026-12-07-p129",
+  "problem": "prb-za-waste-collection-missed-001",
+  "problem_alias": "p129",
+  "outlet": "Sowetan",
+  "title": "Five important things Mashaba revealed about Joburg crisis",
+  "date": "2026-12-07",
+  "url": "https://www.sowetan.co.za/news/2026-12-07-five-important-things-mashaba-revealed-about-joburg-crisis/",
+  "tier": 1
+ },
+ {
+  "id": "src-vietnam-news-agency-vna-2026-12-09-p130",
+  "problem": "prb-vn-transport-parking-001",
+  "problem_alias": "p130",
+  "outlet": "Vietnam News Agency (VNA)",
+  "title": "Hanoi proposes that each ward complete at least two parking facilities",
+  "date": "2026-12-09",
+  "url": "https://worldculturefestival.vn/en/ha-noi-de-nghi-moi-phuong-hoan-thanh-it-nhat-hai-diem-do-xe",
+  "tier": 1
+ },
+ {
+  "id": "src-health-e-news-2026-12-17-p131",
+  "problem": "prb-za-health-medicine-stock-001",
+  "problem_alias": "p131",
+  "outlet": "Health-e News",
+  "title": "“I Don’t Know What I Am Going To Do” – Patients Face Months Of Medicine Shortages",
+  "date": "2026-12-17",
+  "url": "https://health-e.org.za/2026/12/17/i-dont-know-what-i-am-going-to-do-patients-face-months-of-medicine-shortages/",
+  "tier": 1
+ },
+ {
+  "id": "src-regional-development-australia-mid-north-coast-2026-12-10-p132",
+  "problem": "prb-au-school-childcare-001",
+  "problem_alias": "p132",
+  "outlet": "Regional Development Australia Mid North Coast",
+  "title": "Early Childhood Education and Care on the Mid North Coast",
+  "date": "2026-12-10",
+  "url": "https://rdamnc.org.au/projects/childcare-on-the-mid-north-coast/",
+  "tier": 1
+ },
+ {
+  "id": "src-spain-expat-press-2026-12-14-p133",
+  "problem": "prb-es-housing-rent-listings-001",
+  "problem_alias": "p133",
+  "outlet": "Spain Expat Press",
+  "title": "Spain Expat Press analyses: fewer sales, hardly any rentals – Spain’s housing market heading into 2027",
+  "date": "2026-12-14",
+  "url": "https://spanienpress.com/spain-expat-press-analyses-fewer-sales-hardly-any-rentals-spains-housing-market-heading-into-2027/?lang=en",
+  "tier": 1
+ },
+ {
+  "id": "src-the-zambian-peoples-pulse-2026-12-20-p134",
+  "problem": "prb-zm-money-fees-and-charges-001",
+  "problem_alias": "p134",
+  "outlet": "The Zambian People's Pulse",
+  "title": "Mobile money charges: what it really costs to send and cash out K1,000",
+  "date": "2026-12-20",
+  "url": "https://thezambianpeoplespulse.news/money/60002-mobile-money-charges-what-it-really-costs-to-send-and-cash",
+  "tier": 1
+ },
+ {
+  "id": "src-sunday-independent-2026-12-20-p135",
+  "problem": "prb-za-weather-heat-001",
+  "problem_alias": "p135",
+  "outlet": "Sunday Independent",
+  "title": "Joburg heatwave expected to continue until Wednesday, EMS warns",
+  "date": "2026-12-20",
+  "url": "https://sundayindependent.co.za/news/2026-12-20-joburg-heatwave-expected-to-continue-until-wednesday-ems-warns/",
+  "tier": 1
+ },
+ {
+  "id": "src-singapore-police-force-2026-12-17-p136",
+  "problem": "prb-sg-safety-scams-001",
+  "problem_alias": "p136",
+  "outlet": "Singapore Police Force",
+  "title": "Police Investigate 239 Scammers And Money Mules In Islandwide Enforcement Operation",
+  "date": "2026-12-17",
+  "url": "https://pro.spf.gov.sg/media-hub/news/2026/12/20261217_police_investigate_239_scammers_and_money_mules_in_islandwide_enforcement_operation",
+  "tier": 1
+ },
+ {
+  "id": "src-nthanda-times-2026-12-14-p137",
+  "problem": "prb-mw-work-wages-and-hours-001",
+  "problem_alias": "p137",
+  "outlet": "Nthanda Times",
+  "title": "Govt blames new payroll system for November salary delays",
+  "date": "2026-12-14",
+  "url": "https://nthandatimesmw.com/govt-blames-new-payroll-system-for-november-salary-delays/",
+  "tier": 1
+ },
+ {
+  "id": "src-people-daily-2026-12-17-p138",
+  "problem": "prb-ke-documents-queues-and-appointments-001",
+  "problem_alias": "p138",
+  "outlet": "People Daily",
+  "title": "MP Mark Mwenje decries ID processing disparities as many Embakasi youths wait",
+  "date": "2026-12-17",
+  "url": "https://peopledaily.digital/inside-politics/mp-mark-mwenje-decries-id-processing-disparities-as-many-embakasi-youths-wait",
+  "tier": 1
  }
 ]

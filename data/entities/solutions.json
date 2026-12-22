@@ -1149,5 +1149,95 @@
   "handler": "private",
   "status": "proposed",
   "by": "Daily catalogue 2026-12-22, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p129-00",
+  "problem": "prb-za-waste-collection-missed-001",
+  "problem_alias": "p129",
+  "text": "A missed-collection board per suburb showing which rounds ran, which were skipped and the promised catch-up day, with a simple report channel for uncollected bins.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-23, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p130-00",
+  "problem": "prb-vn-transport-parking-001",
+  "problem_alias": "p130",
+  "text": "A live map of Hanoi's legal parking lots with capacity, price and occupancy, plus ward-level tracking of which planned lots are finally being built.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-23, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p131-00",
+  "problem": "prb-za-health-medicine-stock-001",
+  "problem_alias": "p131",
+  "text": "A public medicine-stock checker by clinic and medicine name, fed by facility stock counts and patient stockout reports, showing nearest facility with stock and expected delivery dates.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-23, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p132-00",
+  "problem": "prb-au-school-childcare-001",
+  "problem_alias": "p132",
+  "text": "A live local vacancy and waitlist board by child age and days needed, with services updating openings and families joining one shared queue instead of phoning centre by centre.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-23, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p133-00",
+  "problem": "prb-es-housing-rent-listings-001",
+  "problem_alias": "p133",
+  "text": "A tenant-side rental board that shows, for each long-term listing, how long it has been online, a realistic enquiry-pressure indicator, the full monthly cost including fees, and a ready-to-send document pack checklist, with instant alerts for new listings under a set budget in a chosen neighbourhood.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-23, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p134-00",
+  "problem": "prb-zm-money-fees-and-charges-001",
+  "problem_alias": "p134",
+  "text": "A plain transfer-cost calculator for Zambia: enter the amount and the sender and receiver networks, and it shows the network fee, the levy band and the cash-out charge as one total, plus the cheapest route, in kwacha and as a percentage, before the transfer is made.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-23, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p135-00",
+  "problem": "prb-za-weather-heat-001",
+  "problem_alias": "p135",
+  "text": "A neighbourhood cool-spaces finder for heatwave days: open municipal pools, libraries and shaded public buildings with hours and lifeguard status, updated by the city and readable by SMS or a light web page; low technical difficulty, paid for by municipal disaster-management budgets, with the hard part being keeping opening status current.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-23, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p136-00",
+  "problem": "prb-sg-safety-scams-001",
+  "problem_alias": "p136",
+  "text": "A pre-transfer check that combines flagged account, phone and seller lookups with a plain-language pause prompt inside banking and marketplace apps, run with banks and police data; medium technical difficulty, paid for by banks and platforms that bear fraud losses, with strict privacy and false-positive rules as the main risk.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-23, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p137-00",
+  "problem": "prb-mw-work-wages-and-hours-001",
+  "problem_alias": "p137",
+  "text": "A pay-status checker where each civil servant can see, by ministry and district, whether the payroll was submitted, funded and sent to banks, with the expected payment date and a plain explanation when a step is late.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-23, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p138-00",
+  "problem": "prb-ke-documents-queues-and-appointments-001",
+  "problem_alias": "p138",
+  "text": "An ID application tracker showing the stage of each application, the current average wait by registration office, and an SMS when the card is ready for collection, with a public backlog count per office.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-23, modelled on services catalogued the same day"
  }
 ]

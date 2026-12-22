@@ -418,7 +418,7 @@
   "inbox_id": "inb-2026-12-14-c7f705a3",
   "received": "2026-12-14",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -435,7 +435,12 @@
     "Botswana"
    ],
    "note": "National weather service issuing impact-based severe weather warnings and heat advisories, including very hot to extremely hot conditions for the Karoo districts in December 2026; localised heat warnings are still absent in many hot regions. Official URL verified live 2026-12-15."
-  }
+  },
+  "published_date": "2026-12-23",
+  "published_to": [
+   "p135"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-14-7a0ec7fd",
@@ -2206,7 +2211,7 @@
   "inbox_id": "inb-2026-12-14-6f45e0a8",
   "received": "2026-12-14",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -2223,7 +2228,12 @@
     "Tunisia"
    ],
    "note": "Idealista is Spain's large property portal for homes to rent and buy, with filters and price reports. Comparable transparent rental portals are limited in the gap countries. Official URL verified live 2026-12-15."
-  }
+  },
+  "published_date": "2026-12-23",
+  "published_to": [
+   "p133"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-14-2c0aaa5c",

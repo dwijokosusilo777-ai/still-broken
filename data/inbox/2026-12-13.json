@@ -6258,7 +6258,7 @@
   "inbox_id": "inb-2026-12-13-9058c2d0",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6275,7 +6275,12 @@
     "Philippines"
    ],
    "note": "ScamShield app and anti-scam guidance. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-23",
+  "published_to": [
+   "p136"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-593371bb",
