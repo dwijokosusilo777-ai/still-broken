@@ -1059,5 +1059,95 @@
   "handler": "private",
   "status": "proposed",
   "by": "Daily catalogue 2026-12-21, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p119-00",
+  "problem": "prb-my-weather-flooding-001",
+  "problem_alias": "p119",
+  "text": "A street-level flood readiness service that maps each neighbourhood to its nearest relief centre, first-flooding roads and a plain-language alert in Malay and English.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-22, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p120-00",
+  "problem": "prb-za-water-and-power-water-supply-001",
+  "problem_alias": "p120",
+  "text": "A neighbourhood water outlook that shows each reservoir system's storage, expected pressure window and tanker points in plain language, updated daily.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-22, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p121-00",
+  "problem": "prb-ng-transport-congestion-001",
+  "problem_alias": "p121",
+  "text": "A live corridor-and-fare alert service for festival periods: official road status, expected journey times by route, typical fare ranges, and rail alternatives, pushed before peak concert hours.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-22, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p122-00",
+  "problem": "prb-in-safety-road-safety-001",
+  "problem_alias": "p122",
+  "text": "A route-risk checker for everyday trips: deadliest stretches on your route, rest-stop and hospital points, operator safety signals, and pre-trip helmet/seatbelt prompts in local languages.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-22, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p123-00",
+  "problem": "prb-bg-health-elderly-care-001",
+  "problem_alias": "p123",
+  "text": "A simple care-home visiting board for the region: each home posts its current visiting status, exception rules and a phone or video-call booking slot for families, updated daily during epidemic weeks, with text alerts when visiting reopens.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-22, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p124-00",
+  "problem": "prb-eg-school-school-fees-001",
+  "problem_alias": "p124",
+  "text": "A parent-run fee tracker that collects each school's published March fees in one searchable table, shows the year-on-year percentage change against the 10 percent cap, and alerts parents when a school posts or changes its fees.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-22, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p125-00",
+  "problem": "prb-gh-work-wages-and-hours-001",
+  "problem_alias": "p125",
+  "text": "A public wage-arrears tracker for distressed factories: verified worker claims, amounts owed, payment milestones and SMS updates, paid for by government labour programmes or unions, with low technical difficulty but high trust and records risk.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-22, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p126-00",
+  "problem": "prb-in-work-permits-and-pitches-001",
+  "problem_alias": "p126",
+  "text": "A city pitch register showing vacant legal vending spots, fees, documents needed and application status by SMS, funded by municipal licence fees; technically simple, but allocation fairness and enforcement are the hard parts.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-22, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p127-00",
+  "problem": "prb-ie-housing-rent-listings-001",
+  "problem_alias": "p127",
+  "text": "A rent-listing checker that shows, for each advertised home, the area average for new and existing tenancies, the rules that apply to that listing, and a plain warning when the asking rent sits far above comparable registered rents.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-22, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p128-00",
+  "problem": "prb-ke-food-and-prices-market-prices-001",
+  "problem_alias": "p128",
+  "text": "A daily staple-price board for each market, reported by named local price checkers, showing the day's range for onions, tomatoes, peas, carrots and loose maize flour beside last week's range.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-22, modelled on services catalogued the same day"
  }
 ]

@@ -204,7 +204,7 @@
   "inbox_id": "inb-2026-12-14-9f9d52db",
   "received": "2026-12-14",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -221,7 +221,12 @@
     "South Africa"
    ],
    "note": "National water utility publishing outage updates, a supply and services map, free Eircode text alerts and alternative tanker supplies during bursts; many utilities give no address-level restoration updates, leaving residents guessing. Official URL verified live 2026-12-15."
-  }
+  },
+  "published_date": "2026-12-22",
+  "published_to": [
+   "p120"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-14-412dd84d",
@@ -487,7 +492,7 @@
   "inbox_id": "inb-2026-12-14-e1fd6039",
   "received": "2026-12-14",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -504,7 +509,12 @@
     "Malaysia"
    ],
    "note": "Official warning system with amber, red and black rainstorm signals, flooding announcements for the northern New Territories and very hot weather warnings; clear graded rainstorm signals tied to public action are missing in many rainy cities. Official URL verified live 2026-12-15."
-  }
+  },
+  "published_date": "2026-12-22",
+  "published_to": [
+   "p119"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-14-4ee1b4bd",
@@ -2168,7 +2178,7 @@
   "inbox_id": "inb-2026-12-14-ff878f5a",
   "received": "2026-12-14",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -2185,7 +2195,12 @@
     "Nepal"
    ],
    "note": "Daft.ie aggregates property-to-rent listings across Ireland with prices and locations. A single trusted national rental listings portal is missing in the gap countries. Official URL verified live 2026-12-15."
-  }
+  },
+  "published_date": "2026-12-22",
+  "published_to": [
+   "p127"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-14-6f45e0a8",

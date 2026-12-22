@@ -918,5 +918,105 @@
   "date": "2026-12-17",
   "url": "https://educationdesk.org/2026/12/17/no-school-no-refuge-parents-fear-for-children-over-the-festive-season/",
   "tier": 1
+ },
+ {
+  "id": "src-business-today-2026-12-20-p119",
+  "problem": "prb-my-weather-flooding-001",
+  "problem_alias": "p119",
+  "outlet": "Business Today",
+  "title": "Five Johor Districts Placed Under Continuous Rain Warning Until Monday",
+  "date": "2026-12-20",
+  "url": "https://www.businesstoday.com.my/2026/12/20/five-johor-districts-placed-under-continuous-rain-warning-until-monday/",
+  "tier": 1
+ },
+ {
+  "id": "src-sunday-independent-2026-12-03-p120",
+  "problem": "prb-za-water-and-power-water-supply-001",
+  "problem_alias": "p120",
+  "outlet": "Sunday Independent",
+  "title": "No end date for Joburg water disruptions as reservoir reserves drop to eight hours",
+  "date": "2026-12-03",
+  "url": "https://sundayindependent.co.za/news/2026-12-03-no-end-date-for-joburg-water-disruptions-as-reservoir-reserves-drop-to-eight-hours/",
+  "tier": 1
+ },
+ {
+  "id": "src-nglobenews-com-2026-12-20-p121",
+  "problem": "prb-ng-transport-congestion-001",
+  "problem_alias": "p121",
+  "outlet": "nglobenews.com",
+  "title": "Lagos grinds to a halt for Detty December: concert weekend jams the city, fares more than double and one trip across town takes four hours",
+  "date": "2026-12-20",
+  "url": "https://nglobenews.com/en/article/lagos-detty-december-concerts-traffic-gridlock-fares-double-2026-12-20/",
+  "tier": 1
+ },
+ {
+  "id": "src-the-economic-times-2026-12-12-p122",
+  "problem": "prb-in-safety-road-safety-001",
+  "problem_alias": "p122",
+  "outlet": "The Economic Times",
+  "title": "India saw 506 road deaths every day in 2025, highest on record",
+  "date": "2026-12-12",
+  "url": "https://s2sorigineconomictimes.timesofindia.co.in/news/india/india-saw-506-road-deaths-every-day-in-2025-highest-on-record/printarticle/136680598.cms",
+  "tier": 1
+ },
+ {
+  "id": "src-bulgarian-national-radio-nrb-2026-12-20-p123",
+  "problem": "prb-bg-health-elderly-care-001",
+  "problem_alias": "p123",
+  "outlet": "Bulgarian National Radio (NRB)",
+  "title": "Varna halts hospital visits from December 21 over flu",
+  "date": "2026-12-20",
+  "url": "https://nrb.bg/en/varna-halts-hospital-visits-from-december-21-over-flu/",
+  "tier": 1
+ },
+ {
+  "id": "src-cairo-portal-2026-12-21-p124",
+  "problem": "prb-eg-school-school-fees-001",
+  "problem_alias": "p124",
+  "outlet": "Cairo Portal",
+  "title": "New Regulations to Curb Tuition Fee Increases at Private, International Schools",
+  "date": "2026-12-21",
+  "url": "https://www.cairo.gov.eg/en/news/2026/december/21/df28931e8ede46c5a3f4a399c9dcad2b",
+  "tier": 1
+ },
+ {
+  "id": "src-news-alert-ghana-2026-12-16-p125",
+  "problem": "prb-gh-work-wages-and-hours-001",
+  "problem_alias": "p125",
+  "outlet": "News Alert Ghana",
+  "title": "Unpaid Wages, Shattered Livelihoods: Juapong Textile Workers Protest Over 42 Months of Arrears",
+  "date": "2026-12-16",
+  "url": "https://newsalertgh.com/2026/12/16/unpaid-wages-shattered-livelihoods-juapong-textile-workers-protest-over-42-months-of-arrears/",
+  "tier": 1
+ },
+ {
+  "id": "src-mirror-now-2026-12-07-p126",
+  "problem": "prb-in-work-permits-and-pitches-001",
+  "problem_alias": "p126",
+  "outlet": "Mirror Now",
+  "title": "Evicted Coimbatore Street Vendors Petition District Collector to Resume Trade",
+  "date": "2026-12-07",
+  "url": "https://www.mirrornow.in/coimbatore-news/evicted-coimbatore-street-vendors-petition-to-resume-cross-cut-road-trade-article-156630119",
+  "tier": 1
+ },
+ {
+  "id": "src-myhome-ie-2026-12-03-p127",
+  "problem": "prb-ie-housing-rent-listings-001",
+  "problem_alias": "p127",
+  "outlet": "MyHome.ie",
+  "title": "Law changes contribute to increase in rent for new tenancies",
+  "date": "2026-12-03",
+  "url": "https://news.myhome.ie/myhome-living/law-changes-contribute-to-increase-in-rent-for-new-tenancies-39348",
+  "tier": 1
+ },
+ {
+  "id": "src-people-daily-2026-12-20-p128",
+  "problem": "prb-ke-food-and-prices-market-prices-001",
+  "problem_alias": "p128",
+  "outlet": "People Daily",
+  "title": "5 food items that could become more expensive in Kenya in December, CBK survey",
+  "date": "2026-12-20",
+  "url": "https://peopledaily.digital/business/5-food-items-that-could-become-more-expensive-in-kenya-in-december-cbk-survey",
+  "tier": 1
  }
 ]

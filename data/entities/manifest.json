@@ -1,15 +1,15 @@
 {
  "generated_from": "data/problems.json (published board view, unchanged)",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "counts": {
-  "countries": 60,
+  "countries": 61,
   "categories": 12,
-  "problems": 118,
-  "services": 636,
-  "solutions": 117,
-  "sources": 92,
-  "opportunities": 118,
-  "links": 1443
+  "problems": 128,
+  "services": 736,
+  "solutions": 127,
+  "sources": 102,
+  "opportunities": 128,
+  "links": 1717
  },
  "alias_to_id": {
   "p01": "prb-au-waste-which-bin-001",
@@ -129,7 +129,17 @@
   "p115": "prb-ar-money-fees-and-charges-001",
   "p116": "prb-uz-food-and-prices-cooking-fuel-001",
   "p117": "prb-sd-school-dates-and-closures-001",
-  "p118": "prb-za-school-childcare-001"
+  "p118": "prb-za-school-childcare-001",
+  "p119": "prb-my-weather-flooding-001",
+  "p120": "prb-za-water-and-power-water-supply-001",
+  "p121": "prb-ng-transport-congestion-001",
+  "p122": "prb-in-safety-road-safety-001",
+  "p123": "prb-bg-health-elderly-care-001",
+  "p124": "prb-eg-school-school-fees-001",
+  "p125": "prb-gh-work-wages-and-hours-001",
+  "p126": "prb-in-work-permits-and-pitches-001",
+  "p127": "prb-ie-housing-rent-listings-001",
+  "p128": "prb-ke-food-and-prices-market-prices-001"
  },
  "note": "Old aliases p01..p40 never change; entity ids are stable. Regenerate with: python3 tools/inbox.py migrate"
 }

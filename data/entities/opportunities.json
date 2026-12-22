@@ -942,5 +942,85 @@
   "gap": "A working parent still cannot easily find which nearby centre has holiday places for an older child, what it costs, and whether the walk there is safe.",
   "customer": "Working parents and holiday childcare providers",
   "monetisation": "Free for parents; providers or municipalities sponsor verified listings."
+ },
+ {
+  "id": "opp-p119",
+  "problem": "prb-my-weather-flooding-001",
+  "problem_alias": "p119",
+  "gap": "Warnings name districts and river basins, but households still lack street-level guidance on which roads flood first and which relief centre to head to.",
+  "customer": "Families in low-lying areas and district disaster committees",
+  "monetisation": "Free for families; disaster agencies or municipalities sponsor the alerts."
+ },
+ {
+  "id": "opp-p120",
+  "problem": "prb-za-water-and-power-water-supply-001",
+  "problem_alias": "p120",
+  "gap": "Residents are told restrictions apply citywide but cannot see a reliable per-neighbourhood outlook for when their own supply will stabilise.",
+  "customer": "Johannesburg households and the water utility",
+  "monetisation": "Free for residents; the utility or city sponsor the outlook."
+ },
+ {
+  "id": "opp-p121",
+  "problem": "prb-ng-transport-congestion-001",
+  "problem_alias": "p121",
+  "gap": "No predictable way for ordinary commuters to know which corridors to avoid, what a fair fare is during gridlock, or when rail is the faster option.",
+  "customer": "Lagos commuters, concert-goers and transport authorities",
+  "monetisation": "Free for commuters; event organisers or transport authorities sponsor festival alerts."
+ },
+ {
+  "id": "opp-p122",
+  "problem": "prb-in-safety-road-safety-001",
+  "problem_alias": "p122",
+  "gap": "Families planning a trip cannot easily see which stretches are deadliest, whether a bus operator is safe, or get simple helmet and seatbelt reminders tied to the journey.",
+  "customer": "Families travelling by road and highway authorities",
+  "monetisation": "Free for families; road-safety agencies or insurers sponsor the checker."
+ },
+ {
+  "id": "opp-p123",
+  "problem": "prb-bg-health-elderly-care-001",
+  "problem_alias": "p123",
+  "gap": "Families get a blanket halt with no easy way to check, home by home, whether an exception applies, book a video or phone call instead, or learn the moment visits reopen.",
+  "customer": "Families of care-home residents and care homes",
+  "monetisation": "Free for families; care homes or the regional health authority sponsor the board."
+ },
+ {
+  "id": "opp-p124",
+  "problem": "prb-eg-school-school-fees-001",
+  "problem_alias": "p124",
+  "gap": "Fees will still be scattered across hundreds of school websites in different formats, so parents cannot compare the full yearly cost or check whether a school's increase stays within the cap.",
+  "customer": "Parents and private schools",
+  "monetisation": "Free for parents; parent associations or education groups sponsor the tracker."
+ },
+ {
+  "id": "opp-p125",
+  "problem": "prb-gh-work-wages-and-hours-001",
+  "problem_alias": "p125",
+  "gap": "No public arrears ledger, payment timetable or worker-by-worker proof of what is owed, so families cannot plan or verify progress.",
+  "customer": "Unpaid workers, unions and labour authorities",
+  "monetisation": "Free for workers; unions or labour programmes sponsor the tracker."
+ },
+ {
+  "id": "opp-p126",
+  "problem": "prb-in-work-permits-and-pitches-001",
+  "problem_alias": "p126",
+  "gap": "No published list of legal alternative pitches, permit criteria or decision date, so evicted vendors cannot restart income lawfully.",
+  "customer": "Street vendors and municipal licensing offices",
+  "monetisation": "Free for vendors; municipal licence fees fund the register."
+ },
+ {
+  "id": "opp-p127",
+  "problem": "prb-ie-housing-rent-listings-001",
+  "problem_alias": "p127",
+  "gap": "A person searching listings cannot easily see what the same home rented for before, whether a reset to market rent is lawful for that tenancy, or which areas still have homes near the existing-tenant average.",
+  "customer": "Renters who must move and tenancy regulators",
+  "monetisation": "Free for renters; tenant groups or regulators sponsor the checker."
+ },
+ {
+  "id": "opp-p128",
+  "problem": "prb-ke-food-and-prices-market-prices-001",
+  "problem_alias": "p128",
+  "gap": "A shopper hears staples may rise but cannot check today's price for onions, tomatoes or loose maize flour at her own market, compare it with a nearby market, or tell a seasonal rise from an inflated quote.",
+  "customer": "Households buying staples and market price checkers",
+  "monetisation": "Free for shoppers; consumer groups or county governments sponsor the board."
  }
 ]
