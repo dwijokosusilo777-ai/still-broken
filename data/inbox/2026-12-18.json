@@ -2612,7 +2612,7 @@
   "inbox_id": "inb-2026-12-18-4395f176",
   "received": "2026-12-18",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -2626,7 +2626,12 @@
    "problem_title": "Broken household item — repair it instead of throwing it away?",
    "note": "UK charity running free community Restart Party events where volunteer fixers help repair electronics and household items. Official URL verified live 2026-12-19.",
    "gap_countries": []
-  }
+  },
+  "published_date": "2026-12-24",
+  "published_to": [
+   "p141"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-18-3b994b4c",

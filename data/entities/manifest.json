@@ -1,15 +1,15 @@
 {
  "generated_from": "data/problems.json (published board view, unchanged)",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "counts": {
   "countries": 61,
   "categories": 12,
-  "problems": 138,
-  "services": 839,
-  "solutions": 137,
-  "sources": 112,
-  "opportunities": 138,
-  "links": 2135
+  "problems": 148,
+  "services": 949,
+  "solutions": 147,
+  "sources": 122,
+  "opportunities": 148,
+  "links": 2368
  },
  "alias_to_id": {
   "p01": "prb-au-waste-which-bin-001",
@@ -149,7 +149,17 @@
   "p135": "prb-za-weather-heat-001",
   "p136": "prb-sg-safety-scams-001",
   "p137": "prb-mw-work-wages-and-hours-001",
-  "p138": "prb-ke-documents-queues-and-appointments-001"
+  "p138": "prb-ke-documents-queues-and-appointments-001",
+  "p139": "prb-ie-waste-which-bin-001",
+  "p140": "prb-us-waste-recycling-drop-off-001",
+  "p141": "prb-gb-housing-repairs-001",
+  "p142": "prb-au-housing-finding-tradespeople-001",
+  "p143": "prb-gb-health-mobility-aids-001",
+  "p144": "prb-ie-health-hospital-queues-001",
+  "p145": "prb-ie-school-homework-help-001",
+  "p146": "prb-my-documents-lost-documents-001",
+  "p147": "prb-ke-transport-roadworks-001",
+  "p148": "prb-gb-transport-stops-and-routes-001"
  },
  "note": "Old aliases p01..p40 never change; entity ids are stable. Regenerate with: python3 tools/inbox.py migrate"
 }

@@ -1102,5 +1102,85 @@
   "gap": "A young applicant cannot track where her ID application sits, why her area takes months while another takes a week, or when to return, and without the card she may miss voter registration and services that require it.",
   "customer": "ID applicants and registration offices",
   "monetisation": "Free for applicants; the registration authority sponsors the tracker."
+ },
+ {
+  "id": "opp-p139",
+  "problem": "prb-ie-waste-which-bin-001",
+  "problem_alias": "p139",
+  "gap": "At the bin, residents still have to judge each awkward item themselves — coated wrapping paper, sweet wrappers, foil, batteries — and one wrong item can contaminate a whole bin of otherwise recyclable packaging.",
+  "customer": "Irish households and packaging producers",
+  "monetisation": "Free for households; packaging producers or councils sponsor the checker."
+ },
+ {
+  "id": "opp-p140",
+  "problem": "prb-us-waste-recycling-drop-off-001",
+  "problem_alias": "p140",
+  "gap": "Households near the closing Uptown and Ace Hardware boxes lose their nearby drop-off, and glass has no city recycling route left at all, so residents must work out a new trip or put bottles and jars in household garbage.",
+  "customer": "Richland households and the city recycling programme",
+  "monetisation": "Free for residents; the city sponsors the finder."
+ },
+ {
+  "id": "opp-p141",
+  "problem": "prb-gb-housing-repairs-001",
+  "problem_alias": "p141",
+  "gap": "Tenants whose repair is delayed or reopened get no clear, reliable date for when the work will actually be finished, so damp, leaks and broken fittings drag on while complaints escalate.",
+  "customer": "Council tenants and housing repair teams",
+  "monetisation": "Free for tenants; the council or housing association sponsors the tracker."
+ },
+ {
+  "id": "opp-p142",
+  "problem": "prb-au-housing-finding-tradespeople-001",
+  "problem_alias": "p142",
+  "gap": "With good tradies booked out, households cannot easily tell who is licensed, available soon and fairly priced, so some hire unlicensed operators or accept wildly different quotes for the same job.",
+  "customer": "Australian homeowners and licensed tradespeople",
+  "monetisation": "Free to search; tradespeople pay for verified listings."
+ },
+ {
+  "id": "opp-p143",
+  "problem": "prb-gb-health-mobility-aids-001",
+  "problem_alias": "p143",
+  "gap": "There is no reliable national picture of how many people are waiting, escalation routes when a provider underperforms are unclear, and users are left without a firm date for delivery or repair.",
+  "customer": "Wheelchair users, NHS wheelchair services and repairers",
+  "monetisation": "Free for users; wheelchair services sponsor the tracker."
+ },
+ {
+  "id": "opp-p144",
+  "problem": "prb-ie-health-hospital-queues-001",
+  "problem_alias": "p144",
+  "gap": "An admitted patient still cannot see their place in the bed queue, an expected time to a ward bed, or which delayed discharges are blocking beds in their hospital today.",
+  "customer": "Admitted patients, families and hospital bed teams",
+  "monetisation": "Free for patients; hospitals or the health service sponsor the board."
+ },
+ {
+  "id": "opp-p145",
+  "problem": "prb-ie-school-homework-help-001",
+  "problem_alias": "p145",
+  "gap": "Practical, plain-language parent guidance on checking AI homework answers, asking follow-up questions and knowing when human judgement matters, reachable outside school hours and not only for confident AI users.",
+  "customer": "Parents, children and schools",
+  "monetisation": "Free for parents; schools or education bodies sponsor the guide."
+ },
+ {
+  "id": "opp-p146",
+  "problem": "prb-my-documents-lost-documents-001",
+  "problem_alias": "p146",
+  "gap": "The report and the replacement are still two separate steps in two agencies, the deactivation is irreversible if the card is later found, and there is no single checklist that warns people to search first, shows which offices print on the same day, and states the exact fee and waiting time before they report.",
+  "customer": "Malaysians who lost their MyKad and registration offices",
+  "monetisation": "Free for citizens; the registration department sponsors the guide."
+ },
+ {
+  "id": "opp-p147",
+  "problem": "prb-ke-transport-roadworks-001",
+  "problem_alias": "p147",
+  "gap": "Residents still have no single live notice they can check each morning for whether the diversion is flowing, how long the delay is, or whether the end date has slipped, so each trip is planned by guesswork and word of mouth.",
+  "customer": "Nairobi drivers, matatu crews and road authorities",
+  "monetisation": "Free for drivers; the road authority sponsors the alerts."
+ },
+ {
+  "id": "opp-p148",
+  "problem": "prb-gb-transport-stops-and-routes-001",
+  "problem_alias": "p148",
+  "gap": "Passengers at each affected stop cannot see a firm installation date for their own stop or a temporary shelter and seat in the meantime, so older and disabled riders stand exposed in cold and rain for months.",
+  "customer": "Seaford bus users, the county council and shelter installers",
+  "monetisation": "Free for bus users; the council sponsors the tracker."
  }
 ]

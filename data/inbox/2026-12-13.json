@@ -4671,7 +4671,7 @@
   "inbox_id": "inb-2026-12-13-2aa6276f",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -4688,7 +4688,12 @@
     "Australia"
    ],
    "note": "Searchable recycling drop-off locator by material and postcode. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-24",
+  "published_to": [
+   "p140"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-da504fcb",
@@ -5133,7 +5138,7 @@
   "inbox_id": "inb-2026-12-13-69d91068",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -5150,7 +5155,12 @@
     "Australia"
    ],
    "note": "Train and coach journey planner and ticket seller. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-24",
+  "published_to": [
+   "p148"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-f7eb8760",
@@ -6383,7 +6393,7 @@
   "inbox_id": "inb-2026-12-13-645ad406",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -6400,7 +6410,12 @@
     "United States"
    ],
    "note": "Tradesperson matching and quoting platform. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-24",
+  "published_to": [
+   "p142"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-5d8afeb9",
@@ -7193,7 +7208,7 @@
   "inbox_id": "inb-2026-12-13-0bab5f46",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -7210,7 +7225,12 @@
     "Canada"
    ],
    "note": "Disability equality charity. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-24",
+  "published_to": [
+   "p143"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-3fc00424",
@@ -7262,7 +7282,7 @@
   "inbox_id": "inb-2026-12-13-5f925250",
   "received": "2026-12-13",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -7279,7 +7299,12 @@
     "United States"
    ],
    "note": "Disabled access review charity. Official URL verified live 2026-12-14. Gap countries are supply-gap candidates for monthly moderation; attach verified-news source before publishing unless source_media is present."
-  }
+  },
+  "published_date": "2026-12-24",
+  "published_to": [
+   "p143"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-13-691cc766",

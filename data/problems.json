@@ -1,7 +1,7 @@
 {
  "name": "Still Broken — Everyday Problems Atlas",
  "license": "MIT",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "problems": [
   {
    "id": "p01",
@@ -180,6 +180,69 @@
      "note": "France's ecological transition agency ADEME runs a sorting assistant that tells citizens how to sort, repair, reuse or drop off everyday objects near home. Supply gap: residents elsewhere get generic bin rules that do not cover awkward items.",
      "status": "Proven",
      "checked": "2026-12-22"
+    },
+    {
+     "name": "Repak",
+     "url": "https://repak.ie/news-room/dont-waste-earth-day/",
+     "handler": "Community",
+     "country": "Ireland",
+     "note": "Repak is Ireland's packaging recycling organisation and publishes household guidance on separating packaging into the correct recycling, compost, general waste, glass and deposit-return streams. Supply gap: households in Australia face the same item-by-item sorting doubt at the bin, especially for wrapping, foil and soft plastics.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Recycle BC",
+     "url": "https://recyclebc.ca/where-can-i-recycle/home-collection/university-endowment-lands/",
+     "handler": "Community",
+     "country": "Canada",
+     "note": "Recycle BC is the not-for-profit responsible for residential packaging and paper recycling in British Columbia, with material lists, sorting tips and an app showing what goes where. Supply gap: households in Ireland and Australia often have no single material-by-material answer for awkward packaging.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "How2Recycle",
+     "url": "https://how2recycle.info/about-the-how2recycle-label/",
+     "handler": "Community",
+     "country": "United States",
+     "note": "How2Recycle puts standardised disposal labels on packaging in the United States and Canada, grading each component as widely recyclable, check locally, store drop-off or not yet recyclable. Supply gap: shoppers in Ireland and Australia still have to guess from material symbols that do not say whether their local service accepts the item.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Junker",
+     "url": "https://www.junkerapp.it/en/junker-app/",
+     "handler": "Private",
+     "country": "Italy",
+     "note": "Junker is an Italian waste app that recognises products by barcode, photo or search and gives sorting instructions matched to the user's municipality. Supply gap: residents in Ireland and Australia lack a scan-and-answer tool tied to their own local bin rules.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "City of Amsterdam — Sorting your waste",
+     "url": "https://www.amsterdam.nl/english/en/sorting-your-waste",
+     "handler": "Government",
+     "country": "Netherlands",
+     "note": "The City of Amsterdam publishes a plain-language sorting guide telling residents which container each household waste stream belongs in and what must go to a recycling centre instead. Supply gap: households in Ireland and Australia often get bin colours without an item-level explanation of the exceptions.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Guide du tri sélectif (Citeo)",
+     "url": "https://play.google.com/store/apps/details?id=fr.ecoemballage.guidedutri",
+     "handler": "Community",
+     "country": "France",
+     "note": "Citeo's official sorting-guide app for France recognises packaging from a photo or barcode and answers with the sorting rules of the user's own town. Supply gap: households in Ireland and Australia have no equivalent photo-based answer matched to local rules.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Australasian Recycling Label (ARL)",
+     "url": "https://arl.org.au/",
+     "handler": "Community",
+     "country": "Australia",
+     "note": "The Australasian Recycling Label gives evidence-based on-pack instructions for each packaging component, including a check-locally option with an interactive local tool. Supply gap: households in Ireland face the same packaging confusion without a consistent component-by-component label.",
+     "status": "Proven",
+     "checked": "2026-12-23"
     }
    ],
    "feasibility": {
@@ -4306,6 +4369,96 @@
      "note": "Private New Zealand review platform where homeowners search local tradies by trade and area, read authenticated customer ratings, or post a job for businesses to respond to. Supply gap: in Vietnam there is no widely used verified-review directory to check a plumber's past work before letting them into the home.",
      "status": "Proven",
      "checked": "2026-12-22"
+    },
+    {
+     "name": "Rated People",
+     "url": "https://www.ratedpeople.com/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Rated People connects UK homeowners who post a job with local tradespeople, who reply with quotes the homeowner can compare alongside ratings and reviews. Supply gap: households in Australia and Vietnam have fewer ways to compare several rated quotes for the same job.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Word of Mouth Tradies",
+     "url": "https://www.wordofmouthtradies.com.au/",
+     "handler": "Private",
+     "country": "Australia",
+     "note": "Word of Mouth Tradies is an Australian directory of reviewed tradies where a verified badge means the platform checked the tradie's ABN, licence and insurance, and homeowners can search by suburb or lodge a job. Supply gap: in Vietnam there is no equivalent reviewed directory showing licence and insurance checks.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "TrustATrader",
+     "url": "https://www.trustatrader.com/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "TrustATrader is a UK directory of vetted tradespeople with verified customer reviews, searchable by postcode and trade. Supply gap: residents in Australia and Vietnam have limited access to vetted, review-backed trader directories.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Houzz",
+     "url": "https://www.houzz.com/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Houzz lets homeowners browse local professionals near them, see photos of past work and reviews, and contact pros for home projects. Supply gap: in Australia and Vietnam, judging a tradie's past work usually means trusting photos sent over chat.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "HomeAdvisor",
+     "url": "https://www.homeadvisor.com/near-me/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "HomeAdvisor matches United States homeowners with local home-improvement pros: describe the project, get matched with highly rated pros in the area, then compare quotes before choosing. Supply gap: homeowners in Australia and Vietnam often have to ring around one by one with no single place to compare several rated quotes for the same job.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Fantastic Services",
+     "url": "https://www.fantasticservices.com/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Fantastic Services lets customers in the United Kingdom book home and garden professionals online, check prices and availability, and reschedule or cancel the booking themselves, with insured specialists sent to the home. Supply gap: households in Australia and Vietnam often cannot book a vetted tradesperson at a fixed price with online rescheduling in one place.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Handy",
+     "url": "https://www.handy.com/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Handy connects United States customers with experienced, highly rated local pros for cleaning and handyman tasks, booked and paid for through its platform and app. Supply gap: residents in Australia and Vietnam have fewer app-based ways to book a rated handyman for small home jobs with payment handled in the platform.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "NeedHelp",
+     "url": "https://www.needhelp.com/",
+     "handler": "Private",
+     "country": "France",
+     "note": "NeedHelp is a French home-services marketplace: publish a request for work at home, receive tailored quotes, compare prices and provider profiles, then book, with providers checked by its teams and services covered by AXA insurance. Supply gap: households in Australia and Vietnam often have no single insured marketplace where one request brings several comparable quotes from checked local tradespeople.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Zaask",
+     "url": "https://www.zaask.pt/",
+     "handler": "Private",
+     "country": "Portugal",
+     "note": "Zaask is a Portuguese marketplace for hiring rated local professionals: describe the service needed, receive quotes, and hire professionals with customer reviews. Supply gap: residents in Australia and Vietnam still often rely on word of mouth instead of one place to request quotes and compare review-rated tradespeople for the same job.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "ServiceMarket",
+     "url": "https://servicemarket.com/en/dubai/maintenance-handyman-companies",
+     "handler": "Private",
+     "country": "United Arab Emirates",
+     "note": "ServiceMarket is a home-services marketplace in the United Arab Emirates where households book handymen and other trades such as electricians, carpenters, locksmiths, painters and plumbers from licensed maintenance companies by filling in a short form and choosing a date and time. Supply gap: households in Australia and Vietnam often cannot book a licensed tradesperson online at a set time with verified customer reviews in one place.",
+     "status": "Proven",
+     "checked": "2026-12-23"
     }
    ],
    "feasibility": {
@@ -4989,6 +5142,96 @@
      "note": "Vienna's city transport operator Wiener Linien publishes timetables and network maps for underground, tram, bus and night services. Supply gap: in many cities stops carry no route or timetable information at all.",
      "status": "Proven",
      "checked": "2026-12-22"
+    },
+    {
+     "name": "NaPTAN",
+     "url": "https://beta-naptan.dft.gov.uk/",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "NaPTAN is the UK Department for Transport's national dataset of public transport stops in England, Scotland and Wales, including bus stops with names, codes and locations, free to download. Supply gap: passengers in Peru and Kenya have no national stop register that apps and councils can all build on.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Bus Open Data Service",
+     "url": "https://www.bus-data.dft.gov.uk/",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "The Bus Open Data Service provides timetable, vehicle location and fares data for every local bus service in England, which operators must publish as open data. Supply gap: riders in Peru still depend on informal route knowledge because operators publish no shared timetable or live position feed.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Traveline",
+     "url": "https://www.traveline.info/",
+     "handler": "Community",
+     "country": "United Kingdom",
+     "note": "Traveline, a partnership of local authorities, transport companies and passenger groups, offers journey planning, live departures and timetables for buses, ferries and trams across Great Britain. Supply gap: passengers in Peru have no partnership service joining every operator's stops and times in one planner.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Stagecoach Bus",
+     "url": "https://www.stagecoachbus.com/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Stagecoach runs bus networks across the United Kingdom and publishes route maps, timetables, live tracking and nearby stops and services through its website and app. Supply gap: bus riders in Peru rarely get an operator route map showing every stop before they travel.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "First Bus",
+     "url": "https://www.firstbus.co.uk/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "First Bus operates services across the United Kingdom and publishes downloadable route maps and timetables with stop codes, plus live tracking in its app. Supply gap: passengers in Peru often cannot check the times at their exact stop in advance.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Arriva Bus",
+     "url": "https://www.arrivabus.co.uk/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Arriva operates bus services across many United Kingdom regions and publishes routes, boarding points and tickets through its website and app. Supply gap: riders in Peru have no single operator page confirming boarding bays and route variations for their town.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Transport for Wales",
+     "url": "https://tfw.wales/",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "Transport for Wales provides a multimodal journey planner and travel map showing bus stops, railway stations and park and ride options, plus its TrawsCymru bus network. Supply gap: passengers in Peru have no national travel map showing every stop and connecting route together.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Trueform",
+     "url": "https://trueform.com/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Trueform is a United Kingdom manufacturer of bus shelters and passenger waiting infrastructure, including eco shelters with seating, solar lighting and real-time information displays, installed and maintained for councils. Supply gap: stops in Peru and Kenya often have no shelter, seat or display because no contractor is accountable for providing them.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Papercast",
+     "url": "https://www.papercast.com/",
+     "handler": "Private",
+     "country": "Global",
+     "note": "Papercast makes solar and battery powered e-paper displays for bus stop poles and shelters, updated remotely with real-time passenger information and deployed in many countries. Supply gap: passengers in the United Kingdom and Peru wait at bare poles with no live information when shelters are missing or delayed.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Optibus",
+     "url": "https://www.optibus.com/",
+     "handler": "Private",
+     "country": "Israel",
+     "note": "Optibus, founded in Tel Aviv, provides cloud software that transport agencies and operators use for route planning, scheduling, rostering and operations. Supply gap: cities in the United Kingdom and Peru still plan stop patterns and timetables with tools that cannot test changes across the whole network.",
+     "status": "Proven",
+     "checked": "2026-12-23"
     }
    ],
    "feasibility": {
@@ -5180,6 +5423,78 @@
      "note": "Private United States queue-management company; clinics merge walk-ins and appointments into one virtual waitlist, patients check in remotely and get text updates instead of crowding a lobby. Supply gap: hospital queues in Thailand and the United Kingdom are still mostly physical lines with no live position or estimate.",
      "status": "Proven",
      "checked": "2026-12-22"
+    },
+    {
+     "name": "HSE Waiting for care",
+     "url": "https://www.hse.ie/services/activity-performance-data/waiting-for-care/",
+     "handler": "Government",
+     "country": "Ireland",
+     "note": "Ireland's Health Service Executive publishes waiting-for-care information showing how many people are waiting for care and for how long. Supply gap: patients in Thailand and the United Kingdom often cannot see a clear national picture of the queue they are in.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "National Treatment Purchase Fund",
+     "url": "https://www.ntpf.ie/home/nwld.htm",
+     "handler": "Government",
+     "country": "Ireland",
+     "note": "The National Treatment Purchase Fund is an Irish public body that collects, validates and publishes monthly national public hospital waiting lists for outpatients, inpatients, day cases and planned procedures. Supply gap: patients in Thailand and Indonesia rarely get independently assured waiting list data by hospital and specialty.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "INMO TrolleyWatch",
+     "url": "https://www.inmo.ie/News-Campaigns/Details/annual-overcrowding-record-broken-as-123262-patients-treated-without-a-bed",
+     "handler": "Community",
+     "country": "Ireland",
+     "note": "The Irish Nurses and Midwives Organisation publishes TrolleyWatch counts of admitted patients treated on trolleys or in other inappropriate spaces in Ireland's hospitals. Supply gap: families in the United Kingdom and Thailand have no daily public count of patients waiting without a proper bed.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Healthline",
+     "url": "https://www.healthline.govt.nz",
+     "handler": "Government",
+     "country": "New Zealand",
+     "note": "Healthline is New Zealand's free 24/7 phone service where nurses and paramedics assess symptoms, advise next steps and help find nearby services instead of defaulting to hospital. Supply gap: patients in Ireland, Thailand and the United Kingdom often queue at hospital because they cannot check alternatives first.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "ZorgkaartNederland",
+     "url": "https://www.zorgkaartnederland.nl",
+     "handler": "Community",
+     "country": "Netherlands",
+     "note": "ZorgkaartNederland, run by the Dutch Patient Federation, helps patients choose a care provider using patient reviews, choice tools and waiting time information. Supply gap: patients in Ireland and Thailand cannot compare hospital waiting times side by side before joining a queue.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "QLess",
+     "url": "https://www.qless.com/industry/healthcare/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "QLess provides cloud appointment and virtual queueing software for outpatient care, letting patients join a line or book by phone, website or kiosk and follow their place by message. Supply gap: hospital patients in Ireland, Thailand and the United Kingdom still wait physically with no live place in line.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "NHS 111 Wales",
+     "url": "https://111.wales.nhs.uk/",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "NHS 111 Wales gives free 24/7 urgent health advice by phone and online, symptom checkers, local service lists and information about wait times for planned care. Supply gap: patients in Ireland and Thailand lack one free first port of call that can redirect them from a hospital queue.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Doctoralia",
+     "url": "https://www.doctoralia.es/",
+     "handler": "Private",
+     "country": "Spain",
+     "note": "Doctoralia lets patients in Spain search specialists, read real patient reviews, see available appointment times and book online for free, with an SMS reminder before the visit instead of waiting on the phone. Supply gap: patients in Ireland, Thailand and the United Kingdom often still queue on the phone or in person with no live view of specialist availability.",
+     "status": "Proven",
+     "checked": "2026-12-23"
     }
    ],
    "feasibility": {
@@ -6546,6 +6861,78 @@
      "note": "Run by New Zealand's Department of Internal Affairs; it tells holders to declare a lost, stolen or damaged passport, when a police report is needed, and that the old passport is cancelled. Supply gap: people in the Philippines who lose documents need one ordered first-step page instead of guessing which office comes first.",
      "status": "Proven",
      "checked": "2026-12-22"
+    },
+    {
+     "name": "PDRM e-Reporting (Royal Malaysia Police)",
+     "url": "https://ereporting.rmp.gov.my",
+     "handler": "Government",
+     "country": "Malaysia",
+     "note": "Malaysia's police e-Reporting portal lets eligible citizens lodge a lost-document report online, and since 21 December 2026 that report automatically deactivates the lost MyKad in the National Registration Department system. Supply gap: the same first-step confusion over reporting and replacing lost identity documents is documented in the Philippines, where residents still need a clear ordered checklist.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "National Identification Authority — Ghana Card replacement",
+     "url": "https://nia.gov.gh/faqs/",
+     "handler": "Government",
+     "country": "Ghana",
+     "note": "Ghana's National Identification Authority explains that a lost, stolen or damaged Ghana Card starts with a police extract, followed by a paid replacement process at an NIA registration office or Ghana mission abroad. Supply gap: Malaysia faces the same police-report-first replacement burden for a lost MyKad, including a replacement fee that rises with repeat losses.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Australian Passport Office — Replacement passport",
+     "url": "https://www.passports.gov.au/help/replacement-passport",
+     "handler": "Government",
+     "country": "Australia",
+     "note": "Australia's Passport Office states that a lost, stolen or cancelled passport cannot be replaced through the replacement route and must be reported to the office or, overseas, to the nearest Australian embassy or consulate. Supply gap: residents in the Philippines face the same report-first, replace-second sequence for lost documents and need it stated in one place.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "U.S. Department of State — Report Your Passport Lost or Stolen",
+     "url": "https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html",
+     "handler": "Government",
+     "country": "United States",
+     "note": "The U.S. Department of State offers online, mail and in-person routes to report a lost or stolen passport, warning that reporting cancels it permanently even if it is later found. Supply gap: Malaysia's newly integrated MyKad deactivation creates the same irreversible-cancellation question for citizens who might still find their card.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Suomi.fi — Reports of missing documents (The Police)",
+     "url": "https://www.suomi.fi/services/reports-of-missing-documents-the-police/b8956eed-b244-49a8-a02f-3859ab8623a1",
+     "handler": "Government",
+     "country": "Finland",
+     "note": "Finland's Suomi.fi portal explains how to report missing police-issued documents such as passports and identity cards electronically or in person, after which the document is cancelled. Supply gap: Malaysia and the Philippines both need this kind of single official entry point that joins the loss report to cancellation and replacement.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Punto de Acceso General — Lost or stolen passports",
+     "url": "http://administracion.gob.es/en/tu-espacio-europeo/derechos-obligaciones/ciudadanos/viajes/documentos/pasaportes-perdidos",
+     "handler": "Government",
+     "country": "Spain",
+     "note": "Spain's general access point instructs citizens to report a lost or stolen national identity card or passport to law enforcement, then book an appointment with a Documentation Unit for a duplicate. Supply gap: the Philippines has the same multi-office sequence for lost documents, where the order of report and replacement is the main source of confusion.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Danish Police — Lost passport or identity document",
+     "url": "https://politi.dk/en/lost-passport-or-identity-document",
+     "handler": "Government",
+     "country": "Denmark",
+     "note": "The Danish police state that anyone who loses a residence card, foreign nationality passport or other identity document must fill in a statement to the police. Supply gap: residents in the Philippines face the same obligation to report lost documents before any replacement can begin.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Swedish Police Authority — Passport and National ID card",
+     "url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card",
+     "handler": "Government",
+     "country": "Sweden",
+     "note": "Sweden's police passport offices issue passports and national ID cards, and the authority instructs holders to report a lost document to the police so it is blocked and to hand in any old document later found. Supply gap: Malaysia's automatic MyKad deactivation raises the identical found-it-later problem for citizens after they report a loss.",
+     "status": "Proven",
+     "checked": "2026-12-23"
     }
    ],
    "feasibility": {
@@ -6706,6 +7093,96 @@
      "note": "Swedish Transport Administration Trafikverket provides real-time traffic information covering roadworks, closures, restrictions and road conditions. Supply gap: many road authorities publish works only as press releases, not as usable route data.",
      "status": "Proven",
      "checked": "2026-12-22"
+    },
+    {
+     "name": "Kenya Urban Roads Authority (KURA)",
+     "url": "https://kura.go.ke",
+     "handler": "Government",
+     "country": "Kenya",
+     "note": "KURA is Kenya's statutory authority for national trunk roads in urban areas, publishing its projects, services and public notices on road closures and diversions. Supply gap: drivers in Japan and the United Kingdom still piece together local closures from separate council and utility notices.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Roadworks England",
+     "url": "https://www.roadworksengland.co.uk/faq/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Roadworks England is an independent private project that maps road closures and works with traffic control in England from open permit, National Highways and Transport for London data, refreshed through the day. Supply gap: commuters in Kenya and Japan have no single public map joining council, utility and highway works on one route.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "NZTA Journey Planner",
+     "url": "https://www.journeys.nzta.govt.nz/traffic-bulletins",
+     "handler": "Government",
+     "country": "New Zealand",
+     "note": "The NZ Transport Agency Waka Kotahi Journey Planner publishes traffic bulletins and highway conditions covering roadworks, closures, expected delays and detour routes. Supply gap: road users in Kenya and Japan lack one official bulletin tying each work site to its delay and alternative route.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "511 Alberta",
+     "url": "https://511.alberta.ca/",
+     "handler": "Government",
+     "country": "Canada",
+     "note": "511 Alberta is the province's official source for highway construction, closures and incidents, with an interactive map, cameras and start and anticipated end times for each event. Supply gap: commuters in Kenya and Japan seldom see a public end date and speed restriction for every work zone on their route.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "DGT eTraffic",
+     "url": "https://etraffic.dgt.es/etrafficWEB/",
+     "handler": "Government",
+     "country": "Spain",
+     "note": "Spain's Directorate General of Traffic publishes live traffic conditions through its eTraffic service, including roadworks, closures and incidents drivers can check before setting out. Supply gap: drivers in Kenya and Japan have no single national live count of roadworks by road section.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Vegvesen trafikk",
+     "url": "https://www.vegvesen.no/trafikk/",
+     "handler": "Government",
+     "country": "Norway",
+     "note": "The Norwegian Public Roads Administration's traffic service and app give updated roadworks information, recommended routes based on construction sites and alerts for chosen locations and routes. Supply gap: commuters in Kenya and Japan cannot subscribe to official alerts for the exact roadworks on their daily route.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "SANRAL",
+     "url": "https://www.nra.co.za/",
+     "handler": "Government",
+     "country": "South Africa",
+     "note": "SANRAL, South Africa's national roads agency, plans, builds and maintains the national road network and issues traffic advisories on construction sections, speed limits and stop-go arrangements. Supply gap: drivers in Kenya and Japan get holiday roadworks advisories scattered across agencies rather than from one national roads operator.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "National Highways Authority of India (NHAI)",
+     "url": "https://nhai.gov.in/",
+     "handler": "Government",
+     "country": "India",
+     "note": "NHAI is India's national highways authority under the Ministry of Road Transport and Highways, publishing its highway development and maintenance work through its official website. Supply gap: road users in Kenya and Japan cannot always trace a disruptive work site back to the national authority responsible for it.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Trafikinfo.dk",
+     "url": "https://trafikinfo.dk/",
+     "handler": "Government",
+     "country": "Denmark",
+     "note": "Trafikinfo.dk is the Danish Road Directorate's traffic map showing warnings, roadworks and live traffic, with views for right now, the rest of today, a specific date or a period. Supply gap: drivers in Kenya and Japan seldom get one official map that shows current and planned roadworks by date before they set off.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Die Autobahn GmbH des Bundes",
+     "url": "https://www.autobahn.de/",
+     "handler": "Government",
+     "country": "Germany",
+     "note": "Die Autobahn GmbH des Bundes, Germany's federal motorway company, publishes a roadworks map showing where construction sites and closures on German motorways are, updated from its works management system so drivers can plan around them. Supply gap: drivers in Kenya and Japan often meet roadworks and closures with no single official advance map for their route.",
+     "status": "Proven",
+     "checked": "2026-12-23"
     }
    ],
    "feasibility": {
@@ -7333,6 +7810,96 @@
      "note": "Private German health-technology company making manual, power, children's and sports wheelchairs plus seating, individually adapted through specialist dealers. Supply gap: buyers in Indonesia still face a thin local market for correctly sized, fitted wheelchairs.",
      "status": "Proven",
      "checked": "2026-12-22"
+    },
+    {
+     "name": "AccessAble",
+     "url": "https://www.accessable.co.uk/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "AccessAble publishes surveyed Detailed Access Guides for tens of thousands of venues across the United Kingdom and Ireland, including shops, stations, hotels and hospitals, so wheelchair users can check access before going out. Supply gap: wheelchair users in Indonesia often have no surveyed access information for everyday venues near home.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Changing Places Toilets",
+     "url": "https://www.changing-places.org/find",
+     "handler": "Community",
+     "country": "United Kingdom",
+     "note": "Changing Places maintains a searchable map of registered larger accessible toilets across the United Kingdom, with venue, opening hours and access details for people who need a hoist or bench. Supply gap: people who need hoist-equipped toilets in Indonesia and Thailand have no national register to plan a trip around.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "AJM Healthcare",
+     "url": "https://www.ajmhealthcare.com/local-service-centres-list/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "AJM Healthcare provides NHS wheelchair services from local service centres across the United Kingdom, covering assessment, specialist seating, delivery, repairs and collection. Supply gap: wheelchair users in Indonesia often cannot find one accountable local service for assessment and repair.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Wheelchair Alliance",
+     "url": "https://www.wheelchair-alliance.co.uk/wheelchair-alliance-about-us",
+     "handler": "Community",
+     "country": "United Kingdom",
+     "note": "The Wheelchair Alliance is a UK community interest company that champions wheelchair users nationally, working with commissioners, providers and NHS England on provision standards. Supply gap: wheelchair users in Indonesia and Thailand have no single national voice pressing for consistent provision.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Permobil",
+     "url": "https://www.permobil.com",
+     "handler": "Private",
+     "country": "Sweden",
+     "note": "Permobil, headquartered in Sweden, makes powered and manual wheelchairs, seating and positioning solutions sold through dealers in many countries. Supply gap: people in the United Kingdom wait months or longer for suitable powered chairs, and users in Indonesia struggle to find fitted chairs nearby.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Sunrise Medical",
+     "url": "https://www.sunrisemedical.com/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Sunrise Medical designs and manufactures lightweight, powered and paediatric wheelchairs, cushions and positioning supports under brands such as QUICKIE and ZIPPIE. Supply gap: families in the United Kingdom and Indonesia often cannot compare fitted options before a long provision wait begins.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Invacare Australia",
+     "url": "https://www.invacare.com.au/move/powered-mobility",
+     "handler": "Private",
+     "country": "Australia",
+     "note": "Invacare Australia offers configurable powered wheelchairs in centre, rear and front wheel drive, plus power add-ons for manual wheelchair users. Supply gap: wheelchair users in the United Kingdom and Indonesia have limited chances to trial configurable powered chairs before being issued one.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Shonaquip Social Enterprise",
+     "url": "https://shonaquipse.org.za/all-products-page/",
+     "handler": "Community",
+     "country": "South Africa",
+     "note": "Shonaquip Social Enterprise in South Africa makes modular, customisable wheelchairs, buggies and positioning devices designed to be simple, durable and easy to maintain. Supply gap: children in Indonesia and the United Kingdom still wait for chairs that fit their body, home and terrain.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Wheelchairs For Kids Australia",
+     "url": "https://wheelchairsforkids.org/",
+     "handler": "Community",
+     "country": "Australia",
+     "note": "Wheelchairs For Kids Australia builds and donates all-terrain, adjustable wheelchairs for children with disability in developing countries, made by volunteers to World Health Organization guidelines. Supply gap: children in Indonesia and the United Kingdom can wait months for a first suitable wheelchair.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Pride Mobility",
+     "url": "https://www.pridemobility.com/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Pride Mobility is a United States manufacturer of power wheelchairs, mobility scooters, lift recliners and accessories, with a where-to-buy route to dealers and product support resources. Supply gap: people in the United Kingdom and Indonesia who need powered mobility often face a thinner choice of models, dealers and after-sales support close to home.",
+     "status": "Proven",
+     "checked": "2026-12-23"
     }
    ],
    "feasibility": {
@@ -7913,6 +8480,78 @@
      "note": "Step-by-step maths problem solver covering basic maths through calculus, used by students stuck on homework. Supply gap: families in Canada still need free homework help their children can follow in their own language.",
      "status": "Proven",
      "checked": "2026-12-22"
+    },
+    {
+     "name": "Scoilnet",
+     "url": "https://www.scoilnet.ie/scoilnet/news/article/news/detail/News/scoilnet-supports/",
+     "handler": "Government",
+     "country": "Ireland",
+     "note": "Scoilnet gives students and teachers free home access to over 20,000 teacher-shared primary and post-primary resources searchable by class, subject and learning outcome, plus free World Book Online for students in the Republic of Ireland. Supply gap: Canada has a board problem asking for free homework help in families' own language, showing the same need for trusted free resources at home.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Chegg Study",
+     "url": "https://www.chegg.com/homework-help",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Chegg Study offers searchable step-by-step solutions and 24/7 expert Q&A across more than 50 subjects, including maths, science, engineering and writing. Supply gap: Ireland parents report low confidence helping with AI-related homework, and Canada families seek free homework help in their own language, so explained help beyond a final answer is needed in both places.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "AnyQuestions",
+     "url": "https://anyquestions.govt.nz/how-it-works",
+     "handler": "Government",
+     "country": "New Zealand",
+     "note": "AnyQuestions is a free live text-chat service, open 10am to 3pm weekdays, where police-vetted librarians help New Zealand school students unpack questions and find quality online resources instead of just giving answers. Supply gap: Ireland parents worry children rely too much on AI for homework and want guidance on questioning what it gives them, and Canada families seek free homework help in their own language.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Tutorful",
+     "url": "https://tutorful.co.uk/search/tutors-in/london",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Tutorful matches children with vetted online tutors from across the UK and teaches in an interactive classroom with a shared whiteboard for solving problems in real time. Supply gap: Ireland parents report low confidence helping with homework tasks themselves, and Canada families look for free homework help in their own language, showing demand for guided human help in both countries.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "HomeworkCA",
+     "url": "https://www.tutor.com/homeworkca",
+     "handler": "Government",
+     "country": "United States",
+     "note": "HomeworkCA gives K-12 learners across California no-cost, unlimited live tutoring and homework help 24/7 in over 250 subjects, plus drop-off maths and essay review, through public libraries. Supply gap: Ireland parents want more support to guide homework instead of relying on AI, and Canada families seek free homework help in their own language, so a free library-based model fills a real gap in both.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Quizlet",
+     "url": "https://quizlet.com/features/ai-study-tools",
+     "handler": "Private",
+     "country": "Global",
+     "note": "Quizlet offers AI-powered homework help with alternate solution methods, concept breakdowns and personalised practice, alongside flashcards, practice tests and study guides made from class notes. Supply gap: Ireland parents worry about children becoming too reliant on AI for homework, so tools that explain and practise rather than only answer are directly relevant there and for Canada families seeking homework help.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "WolframAlpha",
+     "url": "https://www.wolframalpha.com/educators?source=frontpage-news",
+     "handler": "Private",
+     "country": "Global",
+     "note": "WolframAlpha lets students check answers for free and, with Pro, learn from step-by-step solutions and hints for algebra, calculus, trigonometry and basic maths homework. Supply gap: Ireland parents say many would not feel confident helping with homework tasks, and Canada families seek free homework help in their own language, so step-by-step checking supports both.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Mathletics",
+     "url": "https://www.mathletics.com/au/for-schools/homework/",
+     "handler": "Private",
+     "country": "Australia",
+     "note": "Mathletics sets curriculum-aligned maths homework activities with instant feedback and prompts that help students understand and solve problems, plus progress tracking for teachers. Supply gap: Ireland parents want practical guidance to support homework at home, and Canada families seek free homework help in their own language, showing the same need for feedback beyond the classroom.",
+     "status": "Proven",
+     "checked": "2026-12-23"
     }
    ],
    "feasibility": {
@@ -8063,6 +8702,60 @@
      "note": "Edinburgh Council lets residents search by street name for their recycling and waste collection day, including festive changes. Supply gap: flat-dwellers elsewhere often rely on neighbours' bins to guess the day.",
      "status": "Proven",
      "checked": "2026-12-22"
+    },
+    {
+     "name": "ReCollect Collection Calendar",
+     "url": "https://learn.routeware.com/hubfs/ReCollect%20Assets%20-%20Updated%20September%202022/Collection%20Calendar%20Fact%20Sheet.pdf",
+     "handler": "Private",
+     "country": "Global",
+     "note": "ReCollect gives councils and haulers a digital collection calendar that residents search by address, with reminders and real-time schedule changes for holidays. Supply gap: households in Australia and the United Kingdom still rely on printed calendars that go stale when holiday rounds move.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Greyhound Recycling",
+     "url": "https://greyhound.ie/download-app/",
+     "handler": "Private",
+     "country": "Ireland",
+     "note": "Greyhound collects household bins in Dublin and gives customers an app and online calendar showing collection days, bin weights and account details. Supply gap: households in Australia need the same address-level calendar when holiday weeks shift their bin day.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Panda",
+     "url": "https://www.panda.ie/faq-category/my-bin-collection/",
+     "handler": "Private",
+     "country": "Ireland",
+     "note": "Panda collects household waste across much of Ireland and lets customers view and download their collection calendar online or in its app, with push reminders and text alerts when Christmas changes a collection day. Supply gap: households in Australia and the United Kingdom often learn of a changed bin day only after the truck has passed.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Enviro NZ Garden Wheelie",
+     "url": "https://environz.co.nz/solutions/residential/gardenwheelie",
+     "handler": "Private",
+     "country": "New Zealand",
+     "note": "Enviro NZ delivers a 240-litre garden wheelie bin in selected New Zealand areas and lets residents book and pay for a collection through its app only when they need one. Supply gap: households in Australia on fixed rounds pay for collections whether or not the bin is full, and miss the truck when the day moves.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Christchurch City Council — Kerbside Collection",
+     "url": "https://www.newsline.ccc.govt.nz/news/story/holiday-hours",
+     "handler": "Government",
+     "country": "New Zealand",
+     "note": "Christchurch City Council publishes its kerbside collection changes for the Christmas and New Year holidays, moving Friday collections to the following Saturday while other days stay unchanged. Supply gap: households in Australia face the same holiday-week confusion about which day to put bins out.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Republic Services",
+     "url": "https://www.republicservices.com/municipality/fremont-ca",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Republic Services collects residential trash and recycling in many United States cities and publishes each area's holiday schedule, delaying pickups by one day when a holiday falls on the collection day. Supply gap: households in Australia and the United Kingdom need the same clear one-day-delay rule published before the holiday week begins.",
+     "status": "Proven",
+     "checked": "2026-12-23"
     }
    ],
    "feasibility": {
@@ -10858,6 +11551,69 @@
      "note": "REMONDIS is a German recycling and water services group operating collection, sorting and drop-off infrastructure in many countries. Supply gap: residents in the United Kingdom lose recycling access when a local centre closes with no alternative nearby.",
      "status": "Proven",
      "checked": "2026-12-22"
+    },
+    {
+     "name": "Batteries Plus Recycling",
+     "url": "https://www.batteriesplus.com/recycling",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Batteries Plus stores across the United States accept used batteries, light bulbs and small electronics for recycling, with a store finder on its recycling page. Supply gap: residents in the United Kingdom lose recycling access when a local centre closes and need retailer drop-off alternatives nearby.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Best Buy Electronics Recycling",
+     "url": "https://www.bestbuy.com/site/recycling/recycle-faqs/pcmcat174700050009.c",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Best Buy accepts most consumer electronics for recycling at the customer service counter of its United States stores, regardless of where the item was purchased. Supply gap: residents in the United Kingdom whose local recycling centre is closed need the same walk-in retailer route for old tech.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Staples Recycling Services",
+     "url": "https://www.staples.com/recycling",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Staples stores in the United States take back tech, ink and toner cartridges, school supplies and, for a fee in some states, batteries, printers and monitors. Supply gap: residents in the United Kingdom need one clear drop-off list when their usual recycling centre is unavailable.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "WEEE Ireland",
+     "url": "https://www.weeeireland.ie/household-recycling/where-can-i-recycle/",
+     "handler": "Community",
+     "country": "Ireland",
+     "note": "WEEE Ireland maps hundreds of free drop-off points at civic amenity sites, participating retailers and public collection events for anything with a plug or battery. Supply gap: residents in the United States and the United Kingdom often cannot see which nearby site still accepts their item after a closure.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Recycle Your Electricals",
+     "url": "https://recycleyourelectricals.org.uk/contact-us/",
+     "handler": "Community",
+     "country": "United Kingdom",
+     "note": "Material Focus runs the UK-wide Recycle Your Electricals campaign with a postcode locator covering tens of thousands of repair, donation and recycling drop-off points. Supply gap: residents in the United States whose drop boxes close need the same postcode-level view of what remains open near them.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Product Care Recycling",
+     "url": "https://www.productcare.org/",
+     "handler": "Community",
+     "country": "Canada",
+     "note": "Product Care Recycling runs free drop-off programs across Canadian provinces for paint, lighting, household hazardous waste and alarms, with a locator for participating sites. Supply gap: residents in the United States and the United Kingdom struggle to find a free, listed drop-off for these awkward household items.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "MobileMuster",
+     "url": "https://www.mobilemuster.com.au/recycle-a-mobile/",
+     "handler": "Community",
+     "country": "Australia",
+     "note": "MobileMuster is Australia's not-for-profit mobile phone recycling program, with thousands of drop-off points at retailers and councils plus free mail-back options. Supply gap: residents in the United States and the United Kingdom need the same dense, free drop-off network for phones that must never go in household bins.",
+     "status": "Proven",
+     "checked": "2026-12-23"
     }
    ],
    "feasibility": {
@@ -13677,6 +14433,69 @@
      "note": "Private United States queue-management company; clinics merge walk-ins and appointments into one virtual waitlist, patients check in remotely and get text updates instead of crowding a lobby. Supply gap: hospital queues in Thailand and the United Kingdom are still mostly physical lines with no live position or estimate.",
      "status": "Proven",
      "checked": "2026-12-22"
+    },
+    {
+     "name": "HSE Waiting for care",
+     "url": "https://www.hse.ie/services/activity-performance-data/waiting-for-care/",
+     "handler": "Government",
+     "country": "Ireland",
+     "note": "Ireland's Health Service Executive publishes waiting-for-care information showing how many people are waiting for care and for how long. Supply gap: patients in Thailand and the United Kingdom often cannot see a clear national picture of the queue they are in.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "INMO TrolleyWatch",
+     "url": "https://www.inmo.ie/News-Campaigns/Details/annual-overcrowding-record-broken-as-123262-patients-treated-without-a-bed",
+     "handler": "Community",
+     "country": "Ireland",
+     "note": "The Irish Nurses and Midwives Organisation publishes TrolleyWatch counts of admitted patients treated on trolleys or in other inappropriate spaces in Ireland's hospitals. Supply gap: families in the United Kingdom and Thailand have no daily public count of patients waiting without a proper bed.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Healthline",
+     "url": "https://www.healthline.govt.nz",
+     "handler": "Government",
+     "country": "New Zealand",
+     "note": "Healthline is New Zealand's free 24/7 phone service where nurses and paramedics assess symptoms, advise next steps and help find nearby services instead of defaulting to hospital. Supply gap: patients in Ireland, Thailand and the United Kingdom often queue at hospital because they cannot check alternatives first.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "116117 Patientenservice",
+     "url": "https://www.116117.de",
+     "handler": "Government",
+     "country": "Germany",
+     "note": "Germany's 116117 patient service runs a 24/7 out-of-hours medical line, a doctor search and an online appointment service for people with statutory insurance who cannot find a slot. Supply gap: patients in Ireland and the United Kingdom wait on hospital lists with no service obliged to find them an appointment.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "QLess",
+     "url": "https://www.qless.com/industry/healthcare/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "QLess provides cloud appointment and virtual queueing software for outpatient care, letting patients join a line or book by phone, website or kiosk and follow their place by message. Supply gap: hospital patients in Ireland, Thailand and the United Kingdom still wait physically with no live place in line.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "NHS 111 Wales",
+     "url": "https://111.wales.nhs.uk/",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "NHS 111 Wales gives free 24/7 urgent health advice by phone and online, symptom checkers, local service lists and information about wait times for planned care. Supply gap: patients in Ireland and Thailand lack one free first port of call that can redirect them from a hospital queue.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Doctoralia",
+     "url": "https://www.doctoralia.es/",
+     "handler": "Private",
+     "country": "Spain",
+     "note": "Doctoralia lets patients in Spain search specialists, read real patient reviews, see available appointment times and book online for free, with an SMS reminder before the visit instead of waiting on the phone. Supply gap: patients in Ireland, Thailand and the United Kingdom often still queue on the phone or in person with no live view of specialist availability.",
+     "status": "Proven",
+     "checked": "2026-12-23"
     }
    ],
    "feasibility": {
@@ -24953,6 +25772,1592 @@
     "data": "Application stages, office backlog counts, applicant phone numbers.",
     "limits": "AI cannot print cards faster or staff offices; the authority does that.",
     "challenge": "Can AI tell every applicant where their ID is and when it will be ready?"
+   }
+  },
+  {
+   "id": "p139",
+   "title": "102,000 tonnes of Christmas packaging — which bin does each piece go in?",
+   "place": "Ireland",
+   "country": "Ireland",
+   "category": "Waste",
+   "who": "Households across Ireland sorting gift boxes, wrapping paper, delivery packaging and food packaging over the Christmas period",
+   "frequency": "Daily over the festive period, when packaging waste peaks",
+   "evidence": "Shelflife Magazine reported on 21 December 2026 that an estimated 102,000 tonnes of packaging waste is expected in Ireland over Christmas, that 84% of people say they make a conscious effort to recycle correctly, and that plain wrapping paper can be recycled while glitter, foil or plastic-coated paper must stay out of the recycling bin, with batteries and electrical items kept separate.",
+   "existing": "Repak publishes festive recycling guidance — keep packaging clean, dry and loose, flatten cardboard, and use local recycling facilities for excess material — and households have kerbside recycling bins and local recycling centres.",
+   "gap": "At the bin, residents still have to judge each awkward item themselves — coated wrapping paper, sweet wrappers, foil, batteries — and one wrong item can contaminate a whole bin of otherwise recyclable packaging.",
+   "idea": "An item-by-item checker for Irish households: type or photograph the packaging and get a plain answer for the recycling bin, general waste, or a separate drop-off, matched to the clean-dry-loose rule.",
+   "status": "Partially solved",
+   "source": "https://www.shelflife.ie/irish-households-encouraged-to-recycle-right/",
+   "solutions": [
+    {
+     "text": "An item-by-item checker for Irish households: type or photograph the packaging and get a plain answer for the recycling bin, general waste, or a separate drop-off, matched to the clean-dry-loose rule.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Which bin",
+   "city": "",
+   "area": "",
+   "related_problems": [
+    "p01",
+    "p36",
+    "p49"
+   ],
+   "business_idea": {
+    "gap": "At the bin, residents still have to judge each awkward item themselves — coated wrapping paper, sweet wrappers, foil, batteries — and one wrong item can contaminate a whole bin of otherwise recyclable packaging.",
+    "customer": "Irish households and packaging producers",
+    "monetisation": "Free for households; packaging producers or councils sponsor the checker."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-12-21",
+    "outlet": "Shelflife Magazine",
+    "tier": 1,
+    "title": "Irish households encouraged to recycle right",
+    "url": "https://www.shelflife.ie/irish-households-encouraged-to-recycle-right/"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Repak",
+     "url": "https://repak.ie/news-room/dont-waste-earth-day/",
+     "handler": "Community",
+     "country": "Ireland",
+     "note": "Repak is Ireland's packaging recycling organisation and publishes household guidance on separating packaging into the correct recycling, compost, general waste, glass and deposit-return streams. Supply gap: households in Australia face the same item-by-item sorting doubt at the bin, especially for wrapping, foil and soft plastics.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Recycle BC",
+     "url": "https://recyclebc.ca/where-can-i-recycle/home-collection/university-endowment-lands/",
+     "handler": "Community",
+     "country": "Canada",
+     "note": "Recycle BC is the not-for-profit responsible for residential packaging and paper recycling in British Columbia, with material lists, sorting tips and an app showing what goes where. Supply gap: households in Ireland and Australia often have no single material-by-material answer for awkward packaging.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "How2Recycle",
+     "url": "https://how2recycle.info/about-the-how2recycle-label/",
+     "handler": "Community",
+     "country": "United States",
+     "note": "How2Recycle puts standardised disposal labels on packaging in the United States and Canada, grading each component as widely recyclable, check locally, store drop-off or not yet recyclable. Supply gap: shoppers in Ireland and Australia still have to guess from material symbols that do not say whether their local service accepts the item.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Junker",
+     "url": "https://www.junkerapp.it/en/junker-app/",
+     "handler": "Private",
+     "country": "Italy",
+     "note": "Junker is an Italian waste app that recognises products by barcode, photo or search and gives sorting instructions matched to the user's municipality. Supply gap: residents in Ireland and Australia lack a scan-and-answer tool tied to their own local bin rules.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "City of Amsterdam — Sorting your waste",
+     "url": "https://www.amsterdam.nl/english/en/sorting-your-waste",
+     "handler": "Government",
+     "country": "Netherlands",
+     "note": "The City of Amsterdam publishes a plain-language sorting guide telling residents which container each household waste stream belongs in and what must go to a recycling centre instead. Supply gap: households in Ireland and Australia often get bin colours without an item-level explanation of the exceptions.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Guide du tri sélectif (Citeo)",
+     "url": "https://play.google.com/store/apps/details?id=fr.ecoemballage.guidedutri",
+     "handler": "Community",
+     "country": "France",
+     "note": "Citeo's official sorting-guide app for France recognises packaging from a photo or barcode and answers with the sorting rules of the user's own town. Supply gap: households in Ireland and Australia have no equivalent photo-based answer matched to local rules.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Australasian Recycling Label (ARL)",
+     "url": "https://arl.org.au/",
+     "handler": "Community",
+     "country": "Australia",
+     "note": "The Australasian Recycling Label gives evidence-based on-pack instructions for each packaging component, including a check-locally option with an interactive local tool. Supply gap: households in Ireland face the same packaging confusion without a consistent component-by-component label.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    }
+   ],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "A packaging-to-bin checker using producer sorting rules per material.",
+    "payer": "Mixed",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Rules differ by council and material; every answer must name its rule source.",
+    "technical": "Low-code",
+    "basis": "StillProblem assessment, 2026-12-24 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can look at a packaging photo or description and name the right bin and any rinse or flatten step.",
+    "data": "Producer sorting rules, council bin rules, packaging material descriptions.",
+    "limits": "AI cannot collect, sort or recycle the packaging; households, hauliers and plants do that.",
+    "challenge": "Can AI tell every household which bin each piece of packaging goes in?"
+   }
+  },
+  {
+   "id": "p140",
+   "title": "Our two nearest recycling drop boxes close in January — where do we take glass and cardboard now?",
+   "place": "Richland, Washington, United States",
+   "country": "United States",
+   "category": "Waste",
+   "who": "Richland households who use the Uptown Shopping Center and Keene Road Ace Hardware recycling drop boxes, and anyone with glass bottles and jars to recycle",
+   "frequency": "Every trip to the drop box, from January 2027 when the changes take effect",
+   "evidence": "102.7 KORD reported on 15 December 2026 that from January 2027 the City of Richland will discontinue two recycling drop box locations, stop accepting glass at the remaining drop-off sites, and change residential curbside recycling enrolment, leaving drop boxes at Queensgate Drive, MCS Recycle on Saint Street and Horn Rapids Landfill, while glass is also not accepted in curbside carts.",
+   "existing": "Three drop-off locations stay open — Queensgate, MCS Recycle and Horn Rapids Landfill — and residents can use the city's residential curbside recycling service for accepted materials.",
+   "gap": "Households near the closing Uptown and Ace Hardware boxes lose their nearby drop-off, and glass has no city recycling route left at all, so residents must work out a new trip or put bottles and jars in household garbage.",
+   "idea": "A live drop-off map for the city showing which sites remain open, what each accepts after the change, and the nearest alternative for glass, updated whenever a site closes.",
+   "status": "Partially solved",
+   "source": "https://1027kord.com/richland-recycling-changes-2027/",
+   "solutions": [
+    {
+     "text": "A live drop-off map for the city showing which sites remain open, what each accepts after the change, and the nearest alternative for glass, updated whenever a site closes.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Recycling drop-off",
+   "city": "Richland",
+   "area": "",
+   "related_problems": [
+    "p49",
+    "p01",
+    "p36"
+   ],
+   "business_idea": {
+    "gap": "Households near the closing Uptown and Ace Hardware boxes lose their nearby drop-off, and glass has no city recycling route left at all, so residents must work out a new trip or put bottles and jars in household garbage.",
+    "customer": "Richland households and the city recycling programme",
+    "monetisation": "Free for residents; the city sponsors the finder."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-12-15",
+    "outlet": "102.7 KORD",
+    "tier": 1,
+    "title": "City of Richland Announces Recycling Service Changes for 2027",
+    "url": "https://1027kord.com/richland-recycling-changes-2027/"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Earth911",
+     "url": "https://earth911.com/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Searchable recycling drop-off locator by material and postcode.",
+     "status": "Proven",
+     "checked": "2026-12-13"
+    },
+    {
+     "name": "Batteries Plus Recycling",
+     "url": "https://www.batteriesplus.com/recycling",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Batteries Plus stores across the United States accept used batteries, light bulbs and small electronics for recycling, with a store finder on its recycling page. Supply gap: residents in the United Kingdom lose recycling access when a local centre closes and need retailer drop-off alternatives nearby.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Best Buy Electronics Recycling",
+     "url": "https://www.bestbuy.com/site/recycling/recycle-faqs/pcmcat174700050009.c",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Best Buy accepts most consumer electronics for recycling at the customer service counter of its United States stores, regardless of where the item was purchased. Supply gap: residents in the United Kingdom whose local recycling centre is closed need the same walk-in retailer route for old tech.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Staples Recycling Services",
+     "url": "https://www.staples.com/recycling",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Staples stores in the United States take back tech, ink and toner cartridges, school supplies and, for a fee in some states, batteries, printers and monitors. Supply gap: residents in the United Kingdom need one clear drop-off list when their usual recycling centre is unavailable.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "WEEE Ireland",
+     "url": "https://www.weeeireland.ie/household-recycling/where-can-i-recycle/",
+     "handler": "Community",
+     "country": "Ireland",
+     "note": "WEEE Ireland maps hundreds of free drop-off points at civic amenity sites, participating retailers and public collection events for anything with a plug or battery. Supply gap: residents in the United States and the United Kingdom often cannot see which nearby site still accepts their item after a closure.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Recycle Your Electricals",
+     "url": "https://recycleyourelectricals.org.uk/contact-us/",
+     "handler": "Community",
+     "country": "United Kingdom",
+     "note": "Material Focus runs the UK-wide Recycle Your Electricals campaign with a postcode locator covering tens of thousands of repair, donation and recycling drop-off points. Supply gap: residents in the United States whose drop boxes close need the same postcode-level view of what remains open near them.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Product Care Recycling",
+     "url": "https://www.productcare.org/",
+     "handler": "Community",
+     "country": "Canada",
+     "note": "Product Care Recycling runs free drop-off programs across Canadian provinces for paint, lighting, household hazardous waste and alarms, with a locator for participating sites. Supply gap: residents in the United States and the United Kingdom struggle to find a free, listed drop-off for these awkward household items.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "MobileMuster",
+     "url": "https://www.mobilemuster.com.au/recycle-a-mobile/",
+     "handler": "Community",
+     "country": "Australia",
+     "note": "MobileMuster is Australia's not-for-profit mobile phone recycling program, with thousands of drop-off points at retailers and councils plus free mail-back options. Supply gap: residents in the United States and the United Kingdom need the same dense, free drop-off network for phones that must never go in household bins.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    }
+   ],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "A drop-off finder listing what each site accepts, hours and the nearest alternative when one closes.",
+    "payer": "Mixed",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Accepted materials and hours must be confirmed with each site and dated.",
+    "technical": "No-code",
+    "basis": "StillProblem assessment, 2026-12-24 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can match glass, cardboard and other materials to the nearest open drop-off and warn before a site closes.",
+    "data": "Drop-off locations, accepted materials, opening hours and closure dates.",
+    "limits": "AI cannot haul recycling or reopen a closed box; the city and hauliers do that.",
+    "challenge": "Can AI show every resident where to take glass and cardboard when the nearest box closes?"
+   }
+  },
+  {
+   "id": "p141",
+   "title": "Our council home repair keeps slipping — when will it actually be fixed?",
+   "place": "Lambeth, London, United Kingdom",
+   "country": "United Kingdom",
+   "category": "Housing",
+   "who": "Council tenants in Lambeth whose home repairs and disrepair cases are not completed on time",
+   "frequency": "Ongoing: disrepair cases completed at less than half the monthly target, with tenant satisfaction with repairs at 64%",
+   "evidence": "London Local News reported on 2 December 2026 that Lambeth Council's main repairs contractor completes fewer than half the disrepair cases it is supposed to each month, averaging 44 against a target of 100, and that only 64% of tenants are satisfied with repairs, up from 56% but still well below the regulator's median of 74%.",
+   "existing": "The council runs an online repairs portal, call centre and repairs surgeries, sends tenants a text after each repair to sign it off or reopen it, and is weighing bringing the repairs service in-house from July 2028.",
+   "gap": "Tenants whose repair is delayed or reopened get no clear, reliable date for when the work will actually be finished, so damp, leaks and broken fittings drag on while complaints escalate.",
+   "idea": "A tenant-facing repair tracker showing each job's stage, promised date, contractor capacity and automatic escalation when a disrepair case passes its deadline.",
+   "status": "Partially solved",
+   "source": "https://londonlocal.news/stories/11666",
+   "solutions": [
+    {
+     "text": "A tenant-facing repair tracker showing each job's stage, promised date, contractor capacity and automatic escalation when a disrepair case passes its deadline.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Repairs",
+   "city": "London",
+   "area": "Lambeth",
+   "related_problems": [
+    "p17",
+    "p86",
+    "p98"
+   ],
+   "business_idea": {
+    "gap": "Tenants whose repair is delayed or reopened get no clear, reliable date for when the work will actually be finished, so damp, leaks and broken fittings drag on while complaints escalate.",
+    "customer": "Council tenants and housing repair teams",
+    "monetisation": "Free for tenants; the council or housing association sponsors the tracker."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-12-02",
+    "outlet": "London Local News",
+    "tier": 1,
+    "title": "'Still awful': Only 64% of Lambeth tenants satisfied with repairs",
+    "url": "https://londonlocal.news/stories/11666"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Angi",
+     "url": "https://www.angi.com",
+     "handler": "Private",
+     "country": "United States",
+     "note": "US home-services platform connecting homeowners with local pros for plumbing, electrical, roofing and other repairs, plus free cost guides.",
+     "status": "Proven",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "The Restart Project",
+     "url": "https://www.therestartproject.org",
+     "handler": "Community",
+     "country": "United Kingdom",
+     "note": "UK charity running free community Restart Party events where volunteer fixers help repair electronics and household items.",
+     "status": "Proven",
+     "checked": "2026-12-18"
+    },
+    {
+     "name": "Pimlico Plumbers",
+     "url": "https://www.pimlicoplumbers.com/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Pimlico Plumbers provides 24/7 plumbing, heating, electrical, drainage, roofing and handyman repairs across all 32 London boroughs, aiming to arrive within an hour in an emergency. Supply gap: households in Australia facing a burst pipe or no heating often wait days for an available tradesperson.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Dyno-Rod",
+     "url": "https://www.dyno.com/local-engineers",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Dyno-Rod runs a nationwide UK network of local drain and plumbing engineers available 24/7, with fixed-price quotes before work and a guarantee on unblocking. Supply gap: households in Australia facing blocked drains often wait days for an available plumber.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "HomeServe",
+     "url": "https://www.homeserve.co.uk/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "HomeServe sells UK home emergency cover for boiler and heating, plumbing and drainage, and electrics, arranging repairs through its engineer network when a claim is approved. Supply gap: homeowners in Australia have few combined repair-cover products that send an engineer instead of leaving them to find one.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Plentific",
+     "url": "https://www.plentific.com/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Plentific is a UK property operations platform that helps housing providers and landlords manage repair work orders and dispatch them to a marketplace of verified contractors. Supply gap: social landlords in Australia still track tenant repairs across disconnected systems with little visibility for residents.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Aspect Maintenance Services",
+     "url": "https://www.aspect.co.uk/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Aspect is a 24-hour property maintenance company covering London and the South East, with plumbing, electrics, heating, roofing and drainage teams for emergency and planned repairs. Supply gap: residents in Australia cannot easily book one multi-trade repair team around the clock.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Mears Group",
+     "url": "https://www.mearsgroup.co.uk/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Mears Group manages and maintains around 450,000 homes across the UK, delivering housing repairs and maintenance for central and local government partners. Supply gap: public housing tenants in Australia often face long repair queues with no large specialist maintenance provider accountable for turnaround.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Wates Property Services",
+     "url": "https://www.wates.co.uk/services/maintain/housing-maintenance/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Wates Property Services, part of Wates Group, delivers planned and responsive housing repairs and maintenance for social landlords, maintaining hundreds of thousands of homes nationally. Supply gap: social housing providers in Australia lack comparable large-scale responsive repair contractors with published volumes.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Mr. Handyman",
+     "url": "https://www.mrhandyman.com/handyman-services/repair/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Mr. Handyman is a franchise network of locally owned home repair services across the United States and Canada, covering interior, exterior and garage repairs. Supply gap: tenants and homeowners in the United Kingdom often cannot get small repairs bundled into one accountable visit.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "British Gas HomeCare",
+     "url": "https://www.britishgas.co.uk/cover/boiler-and-heating.html",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "British Gas HomeCare covers boiler and central heating repairs with unlimited callouts, parts and labour included, and an annual boiler service, with optional plumbing, drains and electrics cover. Supply gap: homeowners in Australia have no equivalent nationwide heating repair cover with same-day engineer aims.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Lambeth Council Housing Repairs",
+     "url": "https://www.lambeth.gov.uk/sites/default/files/2026-02/lambeth-repairs-manual-feb-2026.pdf",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "Lambeth Council's repairs service lets council tenants report and track repairs through an online portal, call centre and repairs surgeries, with published priority timescales in its 2026 Repairs Manual. Supply gap: public housing tenants in Australia often have no single portal showing repair priorities and tracking.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    }
+   ],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "A repair tracker showing job stage, contractor, promised date and escalation when it slips.",
+    "payer": "Mixed",
+    "regulatory_risk": "Medium",
+    "regulatory_note": "Tenant data must stay private; dates must come from the repair system, not guesses.",
+    "technical": "Low-code",
+    "basis": "StillProblem assessment, 2026-12-24 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can tell each tenant the stage of their repair, the promised date, and flag jobs slipping past it.",
+    "data": "Repair job stages, contractor schedules, promised dates, tenant reports.",
+    "limits": "AI cannot fix the leak or hire repair crews; tradespeople and budgets do that.",
+    "challenge": "Can AI tell every tenant when their council repair will actually happen?"
+   }
+  },
+  {
+   "id": "p142",
+   "title": "The good tradies are booked out for months — who can I trust to fix my home?",
+   "place": "Australia",
+   "country": "Australia",
+   "category": "Housing",
+   "who": "Australian homeowners and renters who need a plumber, electrician or carpenter but cannot find an available, licensed tradie",
+   "frequency": "Ongoing during a national trades shortage estimated at about 83,000 workers in residential construction",
+   "evidence": "realestate.com.au reported on 13 December 2026 that Australia's tradie shortage means good tradies are booked out for months, with botched jobs, wild overquoting and unlicensed operators rising; it cited estimates of an 83,000-worker gap in residential construction and official warnings to check licences after hundreds of tip-offs about unlicensed work in Victoria.",
+   "existing": "Platforms such as hipages, ServiceSeeking and Word of Mouth Tradies let households post jobs, compare quotes and check reviews, and state regulators publish licence checks and consumer warnings.",
+   "gap": "With good tradies booked out, households cannot easily tell who is licensed, available soon and fairly priced, so some hire unlicensed operators or accept wildly different quotes for the same job.",
+   "idea": "A tradie finder that combines licence-register checks, real availability windows and comparable quote ranges for common jobs, flagging unlicensed listings before a deposit is paid.",
+   "status": "Partially solved",
+   "source": "https://www.realestate.com.au/news/tradie-shortage-fuels-shoddy-work-across-australia/",
+   "solutions": [
+    {
+     "text": "A tradie finder that combines licence-register checks, real availability windows and comparable quote ranges for common jobs, flagging unlicensed listings before a deposit is paid.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Finding tradespeople",
+   "city": "",
+   "area": "",
+   "related_problems": [
+    "p17",
+    "p86"
+   ],
+   "business_idea": {
+    "gap": "With good tradies booked out, households cannot easily tell who is licensed, available soon and fairly priced, so some hire unlicensed operators or accept wildly different quotes for the same job.",
+    "customer": "Australian homeowners and licensed tradespeople",
+    "monetisation": "Free to search; tradespeople pay for verified listings."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-12-13",
+    "outlet": "realestate.com.au",
+    "tier": 1,
+    "title": "Tradie shortage fuels shoddy work across Australia",
+    "url": "https://www.realestate.com.au/news/tradie-shortage-fuels-shoddy-work-across-australia/"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "hipages",
+     "url": "https://hipages.com.au/",
+     "handler": "Private",
+     "country": "Australia",
+     "note": "Tradesperson matching and quoting platform.",
+     "status": "Proven",
+     "checked": "2026-12-13"
+    },
+    {
+     "name": "Checkatrade",
+     "url": "https://www.checkatrade.com/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "UK directory of tradespeople who pass up to 12 checks, with millions of customer reviews and quote requests.",
+     "status": "Proven",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Builderscrack",
+     "url": "https://builderscrack.co.nz",
+     "handler": "Private",
+     "country": "New Zealand",
+     "note": "New Zealand marketplace matching homeowners with verified trade professionals who respond to posted jobs with quotes and reviews.",
+     "status": "Proven",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "ServiceSeeking",
+     "url": "https://www.serviceseeking.com.au",
+     "handler": "Private",
+     "country": "Australia",
+     "note": "Australian marketplace where homeowners, renters and businesses request quotes from local tradies and service providers and compare responses.",
+     "status": "Proven",
+     "checked": "2026-12-15"
+    },
+    {
+     "name": "Rated People",
+     "url": "https://www.ratedpeople.com/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Rated People connects UK homeowners who post a job with local tradespeople, who reply with quotes the homeowner can compare alongside ratings and reviews. Supply gap: households in Australia and Vietnam have fewer ways to compare several rated quotes for the same job.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Word of Mouth Tradies",
+     "url": "https://www.wordofmouthtradies.com.au/",
+     "handler": "Private",
+     "country": "Australia",
+     "note": "Word of Mouth Tradies is an Australian directory of reviewed tradies where a verified badge means the platform checked the tradie's ABN, licence and insurance, and homeowners can search by suburb or lodge a job. Supply gap: in Vietnam there is no equivalent reviewed directory showing licence and insurance checks.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "TrustATrader",
+     "url": "https://www.trustatrader.com/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "TrustATrader is a UK directory of vetted tradespeople with verified customer reviews, searchable by postcode and trade. Supply gap: residents in Australia and Vietnam have limited access to vetted, review-backed trader directories.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Houzz",
+     "url": "https://www.houzz.com/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Houzz lets homeowners browse local professionals near them, see photos of past work and reviews, and contact pros for home projects. Supply gap: in Australia and Vietnam, judging a tradie's past work usually means trusting photos sent over chat.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "HomeAdvisor",
+     "url": "https://www.homeadvisor.com/near-me/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "HomeAdvisor matches United States homeowners with local home-improvement pros: describe the project, get matched with highly rated pros in the area, then compare quotes before choosing. Supply gap: homeowners in Australia and Vietnam often have to ring around one by one with no single place to compare several rated quotes for the same job.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Fantastic Services",
+     "url": "https://www.fantasticservices.com/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Fantastic Services lets customers in the United Kingdom book home and garden professionals online, check prices and availability, and reschedule or cancel the booking themselves, with insured specialists sent to the home. Supply gap: households in Australia and Vietnam often cannot book a vetted tradesperson at a fixed price with online rescheduling in one place.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Handy",
+     "url": "https://www.handy.com/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Handy connects United States customers with experienced, highly rated local pros for cleaning and handyman tasks, booked and paid for through its platform and app. Supply gap: residents in Australia and Vietnam have fewer app-based ways to book a rated handyman for small home jobs with payment handled in the platform.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "NeedHelp",
+     "url": "https://www.needhelp.com/",
+     "handler": "Private",
+     "country": "France",
+     "note": "NeedHelp is a French home-services marketplace: publish a request for work at home, receive tailored quotes, compare prices and provider profiles, then book, with providers checked by its teams and services covered by AXA insurance. Supply gap: households in Australia and Vietnam often have no single insured marketplace where one request brings several comparable quotes from checked local tradespeople.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Zaask",
+     "url": "https://www.zaask.pt/",
+     "handler": "Private",
+     "country": "Portugal",
+     "note": "Zaask is a Portuguese marketplace for hiring rated local professionals: describe the service needed, receive quotes, and hire professionals with customer reviews. Supply gap: residents in Australia and Vietnam still often rely on word of mouth instead of one place to request quotes and compare review-rated tradespeople for the same job.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "ServiceMarket",
+     "url": "https://servicemarket.com/en/dubai/maintenance-handyman-companies",
+     "handler": "Private",
+     "country": "United Arab Emirates",
+     "note": "ServiceMarket is a home-services marketplace in the United Arab Emirates where households book handymen and other trades such as electricians, carpenters, locksmiths, painters and plumbers from licensed maintenance companies by filling in a short form and choosing a date and time. Supply gap: households in Australia and Vietnam often cannot book a licensed tradesperson online at a set time with verified customer reviews in one place.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    }
+   ],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "A verified tradie board showing licence, real availability window and recent job reviews.",
+    "payer": "Mixed",
+    "regulatory_risk": "Medium",
+    "regulatory_note": "Licence status must be checked against official registers; fake reviews must be screened.",
+    "technical": "Low-code",
+    "basis": "StillProblem assessment, 2026-12-24 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can match a job to licensed tradies with a real opening and warn about unlicensed operators.",
+    "data": "Licence registers, tradie availability, job type and suburb, reviews.",
+    "limits": "AI cannot train or license more tradies; TAFE, employers and regulators do that.",
+    "challenge": "Can AI find every homeowner a licensed tradie who can actually come?"
+   }
+  },
+  {
+   "id": "p143",
+   "title": "My wheelchair is months late and the repair has no date — when will I be able to leave home again?",
+   "place": "England, United Kingdom",
+   "country": "United Kingdom",
+   "category": "Health",
+   "who": "Wheelchair users in England waiting for a first chair, a replacement or a repair, including children missing school and adults unable to work or go out",
+   "frequency": "Ongoing: complaints have risen for five years and most concern waits beyond the 18-week target",
+   "evidence": "The Public Service Ombudsman reported on 10 November 2026 that complaints about NHS wheelchair services in England rose from eight in 2020/21 to 110 in 2025/26, with more than 80% about independent providers and most about waiting far longer than the 18-week target for equipment or parts; in cases it examined, a three-year-old waited seven months and missed starting nursery, and a man assessed as urgently needing a replacement waited over two years for a working chair.",
+   "existing": "Local integrated care boards commission wheelchair services in England, often delivered by independent providers, with an 18-week target for receiving equipment.",
+   "gap": "There is no reliable national picture of how many people are waiting, escalation routes when a provider underperforms are unclear, and users are left without a firm date for delivery or repair.",
+   "idea": "A public wheelchair wait tracker per service showing current waits for assessment, delivery and repair, each user's place and promised date, and a clear escalation contact when the 18-week target is missed.",
+   "status": "Partially solved",
+   "source": "https://www.ombudsman.org.uk/news-and-blog/news/national-action-needed-improve-safety-and-independence-wheelchair-users",
+   "solutions": [
+    {
+     "text": "A public wheelchair wait tracker per service showing current waits for assessment, delivery and repair, each user's place and promised date, and a clear escalation contact when the 18-week target is missed.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Mobility aids",
+   "city": "",
+   "area": "England",
+   "related_problems": [
+    "p32",
+    "p68",
+    "p91"
+   ],
+   "business_idea": {
+    "gap": "There is no reliable national picture of how many people are waiting, escalation routes when a provider underperforms are unclear, and users are left without a firm date for delivery or repair.",
+    "customer": "Wheelchair users, NHS wheelchair services and repairers",
+    "monetisation": "Free for users; wheelchair services sponsor the tracker."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-11-10",
+    "outlet": "Public Service Ombudsman",
+    "tier": 1,
+    "title": "National action needed to improve safety and independence of wheelchair users",
+    "url": "https://www.ombudsman.org.uk/news-and-blog/news/national-action-needed-improve-safety-and-independence-wheelchair-users"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Scope UK",
+     "url": "https://www.scope.org.uk/",
+     "handler": "Community",
+     "country": "United Kingdom",
+     "note": "Disability equality charity.",
+     "status": "Proven",
+     "checked": "2026-12-13"
+    },
+    {
+     "name": "Euans Guide",
+     "url": "https://www.euansguide.com/",
+     "handler": "Community",
+     "country": "United Kingdom",
+     "note": "Disabled access review charity.",
+     "status": "Proven",
+     "checked": "2026-12-13"
+    },
+    {
+     "name": "AccessAble",
+     "url": "https://www.accessable.co.uk/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "AccessAble publishes surveyed Detailed Access Guides for tens of thousands of venues across the United Kingdom and Ireland, including shops, stations, hotels and hospitals, so wheelchair users can check access before going out. Supply gap: wheelchair users in Indonesia often have no surveyed access information for everyday venues near home.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Changing Places Toilets",
+     "url": "https://www.changing-places.org/find",
+     "handler": "Community",
+     "country": "United Kingdom",
+     "note": "Changing Places maintains a searchable map of registered larger accessible toilets across the United Kingdom, with venue, opening hours and access details for people who need a hoist or bench. Supply gap: people who need hoist-equipped toilets in Indonesia and Thailand have no national register to plan a trip around.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "AJM Healthcare",
+     "url": "https://www.ajmhealthcare.com/local-service-centres-list/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "AJM Healthcare provides NHS wheelchair services from local service centres across the United Kingdom, covering assessment, specialist seating, delivery, repairs and collection. Supply gap: wheelchair users in Indonesia often cannot find one accountable local service for assessment and repair.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Wheelchair Alliance",
+     "url": "https://www.wheelchair-alliance.co.uk/wheelchair-alliance-about-us",
+     "handler": "Community",
+     "country": "United Kingdom",
+     "note": "The Wheelchair Alliance is a UK community interest company that champions wheelchair users nationally, working with commissioners, providers and NHS England on provision standards. Supply gap: wheelchair users in Indonesia and Thailand have no single national voice pressing for consistent provision.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Permobil",
+     "url": "https://www.permobil.com",
+     "handler": "Private",
+     "country": "Sweden",
+     "note": "Permobil, headquartered in Sweden, makes powered and manual wheelchairs, seating and positioning solutions sold through dealers in many countries. Supply gap: people in the United Kingdom wait months or longer for suitable powered chairs, and users in Indonesia struggle to find fitted chairs nearby.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Sunrise Medical",
+     "url": "https://www.sunrisemedical.com/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Sunrise Medical designs and manufactures lightweight, powered and paediatric wheelchairs, cushions and positioning supports under brands such as QUICKIE and ZIPPIE. Supply gap: families in the United Kingdom and Indonesia often cannot compare fitted options before a long provision wait begins.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Invacare Australia",
+     "url": "https://www.invacare.com.au/move/powered-mobility",
+     "handler": "Private",
+     "country": "Australia",
+     "note": "Invacare Australia offers configurable powered wheelchairs in centre, rear and front wheel drive, plus power add-ons for manual wheelchair users. Supply gap: wheelchair users in the United Kingdom and Indonesia have limited chances to trial configurable powered chairs before being issued one.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Shonaquip Social Enterprise",
+     "url": "https://shonaquipse.org.za/all-products-page/",
+     "handler": "Community",
+     "country": "South Africa",
+     "note": "Shonaquip Social Enterprise in South Africa makes modular, customisable wheelchairs, buggies and positioning devices designed to be simple, durable and easy to maintain. Supply gap: children in Indonesia and the United Kingdom still wait for chairs that fit their body, home and terrain.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Wheelchairs For Kids Australia",
+     "url": "https://wheelchairsforkids.org/",
+     "handler": "Community",
+     "country": "Australia",
+     "note": "Wheelchairs For Kids Australia builds and donates all-terrain, adjustable wheelchairs for children with disability in developing countries, made by volunteers to World Health Organization guidelines. Supply gap: children in Indonesia and the United Kingdom can wait months for a first suitable wheelchair.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Pride Mobility",
+     "url": "https://www.pridemobility.com/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Pride Mobility is a United States manufacturer of power wheelchairs, mobility scooters, lift recliners and accessories, with a where-to-buy route to dealers and product support resources. Supply gap: people in the United Kingdom and Indonesia who need powered mobility often face a thinner choice of models, dealers and after-sales support close to home.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    }
+   ],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "A wheelchair order and repair tracker with stage, expected date and escalation route.",
+    "payer": "Mixed",
+    "regulatory_risk": "Medium",
+    "regulatory_note": "Health-related data must stay private; expected dates must come from the service.",
+    "technical": "Low-code",
+    "basis": "StillProblem assessment, 2026-12-24 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can show each user where their chair or repair sits, the expected date, and chase overdue cases.",
+    "data": "Order and repair stages, assessment dates, parts availability, user reports.",
+    "limits": "AI cannot build chairs, fit them or repair wheels; clinicians and technicians do that.",
+    "challenge": "Can AI tell every wheelchair user when their chair or repair will arrive?"
+   }
+  },
+  {
+   "id": "p144",
+   "title": "I have been admitted but there is no bed — how long will I wait on a trolley?",
+   "place": "Limerick, Ireland",
+   "country": "Ireland",
+   "category": "Health",
+   "who": "Admitted patients in Ireland waiting on trolleys or chairs for a hospital bed, and their families waiting with them",
+   "frequency": "Daily during winter pressure, with hundreds waiting nationally on a single day",
+   "evidence": "The Irish Examiner reported on 8 December 2026 that 690 admitted patients could not get a bed in hospitals across Ireland that day, including 124 at University Hospital Limerick, while separate HSE figures showed 81 people had already waited longer than 24 hours for a bed and 494 patients who had finished their care could not leave hospital for lack of supports.",
+   "existing": "The HSE publishes waiting-for-care information, the National Treatment Purchase Fund publishes monthly waiting lists, and the Irish Nurses and Midwives Organisation counts trolley patients daily.",
+   "gap": "An admitted patient still cannot see their place in the bed queue, an expected time to a ward bed, or which delayed discharges are blocking beds in their hospital today.",
+   "idea": "A live hospital bed-queue board per hospital showing admitted patients waiting, longest current waits and beds blocked by delayed discharge, with a family-facing estimate updated through the day.",
+   "status": "Partially solved",
+   "source": "https://irishexaminer-www-live.non-prod.zephrcf.com/news/arid-41947906.html",
+   "solutions": [
+    {
+     "text": "A live hospital bed-queue board per hospital showing admitted patients waiting, longest current waits and beds blocked by delayed discharge, with a family-facing estimate updated through the day.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Hospital queues",
+   "city": "Limerick",
+   "area": "University Hospital Limerick",
+   "related_problems": [
+    "p62",
+    "p22",
+    "p114"
+   ],
+   "business_idea": {
+    "gap": "An admitted patient still cannot see their place in the bed queue, an expected time to a ward bed, or which delayed discharges are blocking beds in their hospital today.",
+    "customer": "Admitted patients, families and hospital bed teams",
+    "monetisation": "Free for patients; hospitals or the health service sponsor the board."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-12-08",
+    "outlet": "Irish Examiner",
+    "tier": 1,
+    "title": "Almost 700 patients unable to get beds in Ireland's hospitals on Tuesday",
+    "url": "https://irishexaminer-www-live.non-prod.zephrcf.com/news/arid-41947906.html"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "HSE Waiting for care",
+     "url": "https://www.hse.ie/services/activity-performance-data/waiting-for-care/",
+     "handler": "Government",
+     "country": "Ireland",
+     "note": "Ireland's Health Service Executive publishes waiting-for-care information showing how many people are waiting for care and for how long. Supply gap: patients in Thailand and the United Kingdom often cannot see a clear national picture of the queue they are in.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "National Treatment Purchase Fund",
+     "url": "https://www.ntpf.ie/home/nwld.htm",
+     "handler": "Government",
+     "country": "Ireland",
+     "note": "The National Treatment Purchase Fund is an Irish public body that collects, validates and publishes monthly national public hospital waiting lists for outpatients, inpatients, day cases and planned procedures. Supply gap: patients in Thailand and Indonesia rarely get independently assured waiting list data by hospital and specialty.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "INMO TrolleyWatch",
+     "url": "https://www.inmo.ie/News-Campaigns/Details/annual-overcrowding-record-broken-as-123262-patients-treated-without-a-bed",
+     "handler": "Community",
+     "country": "Ireland",
+     "note": "The Irish Nurses and Midwives Organisation publishes TrolleyWatch counts of admitted patients treated on trolleys or in other inappropriate spaces in Ireland's hospitals. Supply gap: families in the United Kingdom and Thailand have no daily public count of patients waiting without a proper bed.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Healthline",
+     "url": "https://www.healthline.govt.nz",
+     "handler": "Government",
+     "country": "New Zealand",
+     "note": "Healthline is New Zealand's free 24/7 phone service where nurses and paramedics assess symptoms, advise next steps and help find nearby services instead of defaulting to hospital. Supply gap: patients in Ireland, Thailand and the United Kingdom often queue at hospital because they cannot check alternatives first.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "116117 Patientenservice",
+     "url": "https://www.116117.de",
+     "handler": "Government",
+     "country": "Germany",
+     "note": "Germany's 116117 patient service runs a 24/7 out-of-hours medical line, a doctor search and an online appointment service for people with statutory insurance who cannot find a slot. Supply gap: patients in Ireland and the United Kingdom wait on hospital lists with no service obliged to find them an appointment.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "sundhed.dk",
+     "url": "https://www.sundhed.dk",
+     "handler": "Government",
+     "country": "Denmark",
+     "note": "sundhed.dk is Denmark's national health portal where residents see their health data, appointments, test results and provider information, with a companion MinSundhed app. Supply gap: patients in Ireland and Indonesia cannot follow their hospital queue and appointments in one national portal.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "ZorgkaartNederland",
+     "url": "https://www.zorgkaartnederland.nl",
+     "handler": "Community",
+     "country": "Netherlands",
+     "note": "ZorgkaartNederland, run by the Dutch Patient Federation, helps patients choose a care provider using patient reviews, choice tools and waiting time information. Supply gap: patients in Ireland and Thailand cannot compare hospital waiting times side by side before joining a queue.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "QLess",
+     "url": "https://www.qless.com/industry/healthcare/",
+     "handler": "Private",
+     "country": "United States",
+     "note": "QLess provides cloud appointment and virtual queueing software for outpatient care, letting patients join a line or book by phone, website or kiosk and follow their place by message. Supply gap: hospital patients in Ireland, Thailand and the United Kingdom still wait physically with no live place in line.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "NHS 111 Wales",
+     "url": "https://111.wales.nhs.uk/",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "NHS 111 Wales gives free 24/7 urgent health advice by phone and online, symptom checkers, local service lists and information about wait times for planned care. Supply gap: patients in Ireland and Thailand lack one free first port of call that can redirect them from a hospital queue.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Doctoralia",
+     "url": "https://www.doctoralia.es/",
+     "handler": "Private",
+     "country": "Spain",
+     "note": "Doctoralia lets patients in Spain search specialists, read real patient reviews, see available appointment times and book online for free, with an SMS reminder before the visit instead of waiting on the phone. Supply gap: patients in Ireland, Thailand and the United Kingdom often still queue on the phone or in person with no live view of specialist availability.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    }
+   ],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "A trolley-wait board by hospital showing admitted patients without beds and typical wait today.",
+    "payer": "Mixed",
+    "regulatory_risk": "High",
+    "regulatory_note": "Figures must be official, timestamped and never identify a patient.",
+    "technical": "Low-code",
+    "basis": "StillProblem assessment, 2026-12-24 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can explain today's trolley count at each hospital and what families should expect, in plain language.",
+    "data": "Official trolley counts, bed occupancy, discharge numbers, timestamps.",
+    "limits": "AI cannot create beds, staff wards or discharge patients; hospitals and community care do that.",
+    "challenge": "Can AI tell every admitted patient how long the wait for a bed will be?"
+   }
+  },
+  {
+   "id": "p145",
+   "title": "My child uses AI for homework and I don't know how to help them use it well",
+   "place": "Cork, Ireland",
+   "country": "Ireland",
+   "category": "School",
+   "who": "Parents and carers of school children, especially those who rarely or never use AI themselves and lower-income families",
+   "frequency": "School nights, whenever homework or a school AI project comes home",
+   "evidence": "Irish Tech News reported on 16 November 2026 that nine in ten parents in Ireland were worried about children becoming too reliant on AI for homework, more than four in ten adults would not feel confident helping with an AI homework assignment, and 54 percent of lower socio-economic respondents were not confident compared with 39 percent of the higher group, in an iReach survey of 1,000 adults commissioned by STEM South West.",
+   "existing": "Free curriculum resources exist through Scoilnet, and schools and teachers give homework guidance, but parents in the survey said they want more guidance than they are getting on AI use at home.",
+   "gap": "Practical, plain-language parent guidance on checking AI homework answers, asking follow-up questions and knowing when human judgement matters, reachable outside school hours and not only for confident AI users.",
+   "idea": "School and library parent clinics plus a one-page AI homework checklist in plain language, showing how to ask a child to explain the steps, spot a copied answer, and when to ask the teacher instead.",
+   "status": "Partially solved",
+   "source": "https://irishtechnews.ie/9-in-10-irish-parents-worried-about-childrens-ai/",
+   "solutions": [
+    {
+     "text": "School and library parent clinics plus a one-page AI homework checklist in plain language, showing how to ask a child to explain the steps, spot a copied answer, and when to ask the teacher instead.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Homework help",
+   "city": "Cork",
+   "area": "",
+   "related_problems": [
+    "p35",
+    "p72",
+    "p18"
+   ],
+   "business_idea": {
+    "gap": "Practical, plain-language parent guidance on checking AI homework answers, asking follow-up questions and knowing when human judgement matters, reachable outside school hours and not only for confident AI users.",
+    "customer": "Parents, children and schools",
+    "monetisation": "Free for parents; schools or education bodies sponsor the guide."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-11-16",
+    "outlet": "Irish Tech News",
+    "tier": 1,
+    "title": "9 in 10 Irish Parents Worried About Children's AI Reliance for Homework",
+    "url": "https://irishtechnews.ie/9-in-10-irish-parents-worried-about-childrens-ai/"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Scoilnet",
+     "url": "https://www.scoilnet.ie/scoilnet/news/article/news/detail/News/scoilnet-supports/",
+     "handler": "Government",
+     "country": "Ireland",
+     "note": "Scoilnet gives students and teachers free home access to over 20,000 teacher-shared primary and post-primary resources searchable by class, subject and learning outcome, plus free World Book Online for students in the Republic of Ireland. Supply gap: Canada has a board problem asking for free homework help in families' own language, showing the same need for trusted free resources at home.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Chegg Study",
+     "url": "https://www.chegg.com/homework-help",
+     "handler": "Private",
+     "country": "United States",
+     "note": "Chegg Study offers searchable step-by-step solutions and 24/7 expert Q&A across more than 50 subjects, including maths, science, engineering and writing. Supply gap: Ireland parents report low confidence helping with AI-related homework, and Canada families seek free homework help in their own language, so explained help beyond a final answer is needed in both places.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "MyTutor",
+     "url": "https://www.mytutor.co.uk/find-tutors",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "MyTutor matches families with handpicked online tutors from UK universities for over 30 subjects from KS2 to GCSE and A Level, with an interactive lesson space where tutors annotate homework and practice questions together. Supply gap: Ireland parents say they want more guidance to help with homework rather than leaving children to AI alone, a need a human tutor model directly addresses.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "AnyQuestions",
+     "url": "https://anyquestions.govt.nz/how-it-works",
+     "handler": "Government",
+     "country": "New Zealand",
+     "note": "AnyQuestions is a free live text-chat service, open 10am to 3pm weekdays, where police-vetted librarians help New Zealand school students unpack questions and find quality online resources instead of just giving answers. Supply gap: Ireland parents worry children rely too much on AI for homework and want guidance on questioning what it gives them, and Canada families seek free homework help in their own language.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Tutorful",
+     "url": "https://tutorful.co.uk/search/tutors-in/london",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Tutorful matches children with vetted online tutors from across the UK and teaches in an interactive classroom with a shared whiteboard for solving problems in real time. Supply gap: Ireland parents report low confidence helping with homework tasks themselves, and Canada families look for free homework help in their own language, showing demand for guided human help in both countries.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "HomeworkCA",
+     "url": "https://www.tutor.com/homeworkca",
+     "handler": "Government",
+     "country": "United States",
+     "note": "HomeworkCA gives K-12 learners across California no-cost, unlimited live tutoring and homework help 24/7 in over 250 subjects, plus drop-off maths and essay review, through public libraries. Supply gap: Ireland parents want more support to guide homework instead of relying on AI, and Canada families seek free homework help in their own language, so a free library-based model fills a real gap in both.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Quizlet",
+     "url": "https://quizlet.com/features/ai-study-tools",
+     "handler": "Private",
+     "country": "Global",
+     "note": "Quizlet offers AI-powered homework help with alternate solution methods, concept breakdowns and personalised practice, alongside flashcards, practice tests and study guides made from class notes. Supply gap: Ireland parents worry about children becoming too reliant on AI for homework, so tools that explain and practise rather than only answer are directly relevant there and for Canada families seeking homework help.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "WolframAlpha",
+     "url": "https://www.wolframalpha.com/educators?source=frontpage-news",
+     "handler": "Private",
+     "country": "Global",
+     "note": "WolframAlpha lets students check answers for free and, with Pro, learn from step-by-step solutions and hints for algebra, calculus, trigonometry and basic maths homework. Supply gap: Ireland parents say many would not feel confident helping with homework tasks, and Canada families seek free homework help in their own language, so step-by-step checking supports both.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Mathletics",
+     "url": "https://www.mathletics.com/au/for-schools/homework/",
+     "handler": "Private",
+     "country": "Australia",
+     "note": "Mathletics sets curriculum-aligned maths homework activities with instant feedback and prompts that help students understand and solve problems, plus progress tracking for teachers. Supply gap: Ireland parents want practical guidance to support homework at home, and Canada families seek free homework help in their own language, showing the same need for feedback beyond the classroom.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Action Tutoring",
+     "url": "https://actiontutoring.org.uk/for-schools/partner-school-action-tutoring-academic-support-disadvantage/",
+     "handler": "Community",
+     "country": "United Kingdom",
+     "note": "Action Tutoring is a charity partnering with state schools across England to deliver heavily subsidised small-group English and maths tutoring for disadvantaged pupils in Years 5, 6, 7, 10 and 11, in person or online. Supply gap: Ireland survey results show lower-income adults are less confident helping with AI homework than higher-income adults, so subsidised school-based tutoring addresses a real equity gap there.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    }
+   ],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "A parent guide to AI homework help: prompts that coach instead of answering, by age and subject.",
+    "payer": "Mixed",
+    "regulatory_risk": "Medium",
+    "regulatory_note": "Advice must follow school policy and child-safety rules; no child data collected.",
+    "technical": "No-code",
+    "basis": "StillProblem assessment, 2026-12-24 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can coach a child with hints and questions instead of finished answers, and show parents what was asked.",
+    "data": "School AI policy, subject and age level, parent-set rules.",
+    "limits": "AI cannot replace teachers or parents checking understanding; adults still do that.",
+    "challenge": "Can AI help every child with homework without doing it for them?"
+   }
+  },
+  {
+   "id": "p146",
+   "title": "I lost my MyKad and reporting it switches it off for good — how do I replace it before my aid and banking stop?",
+   "place": "Kuala Lumpur, Malaysia",
+   "country": "Malaysia",
+   "category": "Documents",
+   "who": "Malaysian citizens who lose their MyKad, especially people who rely on it for government aid, subsidies and everyday identity checks",
+   "frequency": "Every time a MyKad is lost or stolen, with the replacement cost rising on the second and third loss",
+   "evidence": "RinggitPlus reported on 23 December 2026 that since 21 December 2026 a police report automatically deactivates a lost MyKad, that the holder must still apply for a new card at the National Registration Department and pay at least RM110, and that offices without card printers take five working days in Peninsular Malaysia and seven in Sabah, Sarawak and Labuan.",
+   "existing": "Since 21 December 2026 the National Registration Department and Royal Malaysia Police systems are integrated, so a lost MyKad reported at a police station or through police e-Reporting is automatically deactivated; the holder must still visit the National Registration Department promptly to apply and pay for a replacement, RM110 for a first loss, RM310 for a second and RM1,010 for a third or later loss.",
+   "gap": "The report and the replacement are still two separate steps in two agencies, the deactivation is irreversible if the card is later found, and there is no single checklist that warns people to search first, shows which offices print on the same day, and states the exact fee and waiting time before they report.",
+   "idea": "A one-page lost-MyKad checklist that sequences search, police report, deactivation warning and replacement, with a same-day-printing office finder, the fee for first, second and repeat losses, and what happens to aid balances while waiting.",
+   "status": "Partially solved",
+   "source": "https://ringgitplus.com/en/blog/personal-finance-news/lost-your-mykad-a-police-report-now-deactivates-it.html",
+   "solutions": [
+    {
+     "text": "A one-page lost-MyKad checklist that sequences search, police report, deactivation warning and replacement, with a same-day-printing office finder, the fee for first, second and repeat losses, and what happens to aid balances while waiting.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Lost documents",
+   "city": "Kuala Lumpur",
+   "area": "",
+   "related_problems": [
+    "p28",
+    "p45",
+    "p83"
+   ],
+   "business_idea": {
+    "gap": "The report and the replacement are still two separate steps in two agencies, the deactivation is irreversible if the card is later found, and there is no single checklist that warns people to search first, shows which offices print on the same day, and states the exact fee and waiting time before they report.",
+    "customer": "Malaysians who lost their MyKad and registration offices",
+    "monetisation": "Free for citizens; the registration department sponsors the guide."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-12-23",
+    "outlet": "RinggitPlus",
+    "tier": 1,
+    "title": "Lost Your MyKad? A Police Report Now Deactivates It",
+    "url": "https://ringgitplus.com/en/blog/personal-finance-news/lost-your-mykad-a-police-report-now-deactivates-it.html"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "PDRM e-Reporting (Royal Malaysia Police)",
+     "url": "https://ereporting.rmp.gov.my",
+     "handler": "Government",
+     "country": "Malaysia",
+     "note": "Malaysia's police e-Reporting portal lets eligible citizens lodge a lost-document report online, and since 21 December 2026 that report automatically deactivates the lost MyKad in the National Registration Department system. Supply gap: the same first-step confusion over reporting and replacing lost identity documents is documented in the Philippines, where residents still need a clear ordered checklist.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "National Identification Authority — Ghana Card replacement",
+     "url": "https://nia.gov.gh/faqs/",
+     "handler": "Government",
+     "country": "Ghana",
+     "note": "Ghana's National Identification Authority explains that a lost, stolen or damaged Ghana Card starts with a police extract, followed by a paid replacement process at an NIA registration office or Ghana mission abroad. Supply gap: Malaysia faces the same police-report-first replacement burden for a lost MyKad, including a replacement fee that rises with repeat losses.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "ICP Customer Happiness Center – AlRashidiya — Emirates ID replacement",
+     "url": "https://icp.gov.ae/en/icp_centers/customer-happiness-center-alrashidiya/",
+     "handler": "Government",
+     "country": "United Arab Emirates",
+     "note": "This Federal Authority for Identity, Citizenship, Customs and Port Security centre in Dubai lists an ID Card Replacement Service for UAE nationals, GCC nationals and residents, alongside fingerprinting and urgent collection. Supply gap: Malaysia has the same need for a clearly signposted in-person replacement route after a lost MyKad is deactivated.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Australian Passport Office — Replacement passport",
+     "url": "https://www.passports.gov.au/help/replacement-passport",
+     "handler": "Government",
+     "country": "Australia",
+     "note": "Australia's Passport Office states that a lost, stolen or cancelled passport cannot be replaced through the replacement route and must be reported to the office or, overseas, to the nearest Australian embassy or consulate. Supply gap: residents in the Philippines face the same report-first, replace-second sequence for lost documents and need it stated in one place.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "U.S. Department of State — Report Your Passport Lost or Stolen",
+     "url": "https://travel.state.gov/en/passports/renew-replace/report-passport-lost-stolen.html",
+     "handler": "Government",
+     "country": "United States",
+     "note": "The U.S. Department of State offers online, mail and in-person routes to report a lost or stolen passport, warning that reporting cancels it permanently even if it is later found. Supply gap: Malaysia's newly integrated MyKad deactivation creates the same irreversible-cancellation question for citizens who might still find their card.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Suomi.fi — Reports of missing documents (The Police)",
+     "url": "https://www.suomi.fi/services/reports-of-missing-documents-the-police/b8956eed-b244-49a8-a02f-3859ab8623a1",
+     "handler": "Government",
+     "country": "Finland",
+     "note": "Finland's Suomi.fi portal explains how to report missing police-issued documents such as passports and identity cards electronically or in person, after which the document is cancelled. Supply gap: Malaysia and the Philippines both need this kind of single official entry point that joins the loss report to cancellation and replacement.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Politie Nederland — lost official government document",
+     "url": "https://www.politie.nl/en/information/ive-lost-my-official-government-document-passport-drivers-license-id-card-residence-permit.-what-should-i-do.html",
+     "handler": "Government",
+     "country": "Netherlands",
+     "note": "The Dutch police advise checking the municipality's lost and found office first and explain how an official report is drawn up for a lost or stolen foreign identity document so a replacement can be requested. Supply gap: Malaysia needs the same plain first-step guidance now that a police report instantly deactivates a lost MyKad.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Danish Police — Lost passport or identity document",
+     "url": "https://politi.dk/en/lost-passport-or-identity-document",
+     "handler": "Government",
+     "country": "Denmark",
+     "note": "The Danish police state that anyone who loses a residence card, foreign nationality passport or other identity document must fill in a statement to the police. Supply gap: residents in the Philippines face the same obligation to report lost documents before any replacement can begin.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Swedish Police Authority — Passport and National ID card",
+     "url": "https://polisen.se/en/services-and-permits/passport-and-national-id-card",
+     "handler": "Government",
+     "country": "Sweden",
+     "note": "Sweden's police passport offices issue passports and national ID cards, and the authority instructs holders to report a lost document to the police so it is blocked and to hand in any old document later found. Supply gap: Malaysia's automatic MyKad deactivation raises the identical found-it-later problem for citizens after they report a loss.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    }
+   ],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "A step-by-step lost-MyKad guide: report, deactivation effect, replacement office, documents and fees.",
+    "payer": "Mixed",
+    "regulatory_risk": "Medium",
+    "regulatory_note": "Steps and fees must match official department guidance and carry a check date.",
+    "technical": "No-code",
+    "basis": "StillProblem assessment, 2026-12-24 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can walk each person through the report-and-replace steps in order and warn what stops working once reported.",
+    "data": "Official replacement steps, office locations, required documents and fees.",
+    "limits": "AI cannot issue a new MyKad or reactivate the old one; the department does that.",
+    "challenge": "Can AI guide every person who lost their MyKad to a replacement without losing aid or banking?"
+   }
+  },
+  {
+   "id": "p147",
+   "title": "Our main road is half-closed for drainage works until February — which diversion do we take?",
+   "place": "Ngong Road, Nairobi, Kenya",
+   "country": "Kenya",
+   "category": "Transport",
+   "who": "Commuters, public service vehicle passengers, pedestrians and motorists travelling between Nairobi's southwestern suburbs, Karen, Ngong Town and neighbouring Kajiado County",
+   "frequency": "Daily, from 20 December 2026 until 10 February 2027 while the partial closure is in place",
+   "evidence": "Capital FM reported on 19 December 2026 that the Kenya Urban Roads Authority would partially close Ngong Road at Bulbul Crossing from 20 December 2026 to 10 February 2027 to build a 15-metre box culvert across Bulbul Stream, with traffic sent onto a 6.5-metre-wide two-way gravel diversion, marshals at the work zone and a separate pedestrian passage on the shoulder.",
+   "existing": "The authority has announced the closure dates, a temporary two-way gravel diversion, traffic marshals, reflective barrier markings, warning lights and maintained pedestrian and emergency vehicle access.",
+   "gap": "Residents still have no single live notice they can check each morning for whether the diversion is flowing, how long the delay is, or whether the end date has slipped, so each trip is planned by guesswork and word of mouth.",
+   "idea": "A roadworks notice page per closure with the map, diversion, start and promised end dates, daily delay updates from marshals and an alert channel for regular users of the corridor.",
+   "status": "Partially solved",
+   "source": "https://capitalfm.africa/ngong-road-at-bulbul-crossing-to-face-partial-closure-until-february/",
+   "solutions": [
+    {
+     "text": "A roadworks notice page per closure with the map, diversion, start and promised end dates, daily delay updates from marshals and an alert channel for regular users of the corridor.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Roadworks",
+   "city": "Nairobi",
+   "area": "Bulbul Crossing, Ngong Road",
+   "related_problems": [
+    "p29",
+    "p50",
+    "p121"
+   ],
+   "business_idea": {
+    "gap": "Residents still have no single live notice they can check each morning for whether the diversion is flowing, how long the delay is, or whether the end date has slipped, so each trip is planned by guesswork and word of mouth.",
+    "customer": "Nairobi drivers, matatu crews and road authorities",
+    "monetisation": "Free for drivers; the road authority sponsors the alerts."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-12-19",
+    "outlet": "Capital FM",
+    "tier": 1,
+    "title": "Ngong Road at Bulbul Crossing to face partial closure until February",
+    "url": "https://capitalfm.africa/ngong-road-at-bulbul-crossing-to-face-partial-closure-until-february/"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Kenya Urban Roads Authority (KURA)",
+     "url": "https://kura.go.ke",
+     "handler": "Government",
+     "country": "Kenya",
+     "note": "KURA is Kenya's statutory authority for national trunk roads in urban areas, publishing its projects, services and public notices on road closures and diversions. Supply gap: drivers in Japan and the United Kingdom still piece together local closures from separate council and utility notices.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Roadworks England",
+     "url": "https://www.roadworksengland.co.uk/faq/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Roadworks England is an independent private project that maps road closures and works with traffic control in England from open permit, National Highways and Transport for London data, refreshed through the day. Supply gap: commuters in Kenya and Japan have no single public map joining council, utility and highway works on one route.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "NZTA Journey Planner",
+     "url": "https://www.journeys.nzta.govt.nz/traffic-bulletins",
+     "handler": "Government",
+     "country": "New Zealand",
+     "note": "The NZ Transport Agency Waka Kotahi Journey Planner publishes traffic bulletins and highway conditions covering roadworks, closures, expected delays and detour routes. Supply gap: road users in Kenya and Japan lack one official bulletin tying each work site to its delay and alternative route.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "511 Alberta",
+     "url": "https://511.alberta.ca/",
+     "handler": "Government",
+     "country": "Canada",
+     "note": "511 Alberta is the province's official source for highway construction, closures and incidents, with an interactive map, cameras and start and anticipated end times for each event. Supply gap: commuters in Kenya and Japan seldom see a public end date and speed restriction for every work zone on their route.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "DGT eTraffic",
+     "url": "https://etraffic.dgt.es/etrafficWEB/",
+     "handler": "Government",
+     "country": "Spain",
+     "note": "Spain's Directorate General of Traffic publishes live traffic conditions through its eTraffic service, including roadworks, closures and incidents drivers can check before setting out. Supply gap: drivers in Kenya and Japan have no single national live count of roadworks by road section.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Vegvesen trafikk",
+     "url": "https://www.vegvesen.no/trafikk/",
+     "handler": "Government",
+     "country": "Norway",
+     "note": "The Norwegian Public Roads Administration's traffic service and app give updated roadworks information, recommended routes based on construction sites and alerts for chosen locations and routes. Supply gap: commuters in Kenya and Japan cannot subscribe to official alerts for the exact roadworks on their daily route.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "SANRAL",
+     "url": "https://www.nra.co.za/",
+     "handler": "Government",
+     "country": "South Africa",
+     "note": "SANRAL, South Africa's national roads agency, plans, builds and maintains the national road network and issues traffic advisories on construction sections, speed limits and stop-go arrangements. Supply gap: drivers in Kenya and Japan get holiday roadworks advisories scattered across agencies rather than from one national roads operator.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "National Highways Authority of India (NHAI)",
+     "url": "https://nhai.gov.in/",
+     "handler": "Government",
+     "country": "India",
+     "note": "NHAI is India's national highways authority under the Ministry of Road Transport and Highways, publishing its highway development and maintenance work through its official website. Supply gap: road users in Kenya and Japan cannot always trace a disruptive work site back to the national authority responsible for it.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Trafikinfo.dk",
+     "url": "https://trafikinfo.dk/",
+     "handler": "Government",
+     "country": "Denmark",
+     "note": "Trafikinfo.dk is the Danish Road Directorate's traffic map showing warnings, roadworks and live traffic, with views for right now, the rest of today, a specific date or a period. Supply gap: drivers in Kenya and Japan seldom get one official map that shows current and planned roadworks by date before they set off.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Die Autobahn GmbH des Bundes",
+     "url": "https://www.autobahn.de/",
+     "handler": "Government",
+     "country": "Germany",
+     "note": "Die Autobahn GmbH des Bundes, Germany's federal motorway company, publishes a roadworks map showing where construction sites and closures on German motorways are, updated from its works management system so drivers can plan around them. Supply gap: drivers in Kenya and Japan often meet roadworks and closures with no single official advance map for their route.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    }
+   ],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "A roadworks alert per route: closure stretch, dates, signed diversion and expected delay.",
+    "payer": "Mixed",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Closure dates must come from the authority; stale alerts mislead drivers.",
+    "technical": "Low-code",
+    "basis": "StillProblem assessment, 2026-12-24 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can warn each driver before a half-closed road and name the signed diversion and likely delay.",
+    "data": "Official closure notices, diversion routes, driver route and departure time.",
+    "limits": "AI cannot finish drainage works or widen the road; contractors and budgets do that.",
+    "challenge": "Can AI route every driver around roadworks before they reach the closure?"
+   }
+  },
+  {
+   "id": "p148",
+   "title": "Our bus shelter was taken away months ago — when will we stop waiting in the freezing rain?",
+   "place": "Seaford, East Sussex, United Kingdom",
+   "country": "United Kingdom",
+   "category": "Transport",
+   "who": "Bus passengers in Seaford and Eastbourne, including older and disabled riders, whose stops lost their shelters during a replacement programme",
+   "frequency": "Every wait at affected stops since the summer of 2026, with replacements due by the end of February 2027",
+   "evidence": "BBC News reported on 2 December 2026 that Lewes and Eastbourne councils announced 164 new shelters in April but many stops were still without replacements after the old ones were removed, that the stop outside Seaford Library had no shelter since the summer, and that 88 new shelters had been installed with the remainder due by the end of February.",
+   "existing": "The councils have apologised for the gap during the change of contractors, the contractor Trueform is funding and installing the new shelters with improved seating and weather protection, and about half were already in place when reported.",
+   "gap": "Passengers at each affected stop cannot see a firm installation date for their own stop or a temporary shelter and seat in the meantime, so older and disabled riders stand exposed in cold and rain for months.",
+   "idea": "A stop-by-stop shelter tracker showing removal date, promised installation date and current status for every stop, with temporary seating and weather cover required whenever a shelter is removed before its replacement is ready.",
+   "status": "Partially solved",
+   "source": "https://www.bbc.co.uk/news/articles/cmkgk4q3lr0po",
+   "solutions": [
+    {
+     "text": "A stop-by-stop shelter tracker showing removal date, promised installation date and current status for every stop, with temporary seating and weather cover required whenever a shelter is removed before its replacement is ready.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Stops & routes",
+   "city": "Seaford",
+   "area": "Bus stop outside Seaford Library, towards Brighton",
+   "related_problems": [
+    "p21",
+    "p03",
+    "p58"
+   ],
+   "business_idea": {
+    "gap": "Passengers at each affected stop cannot see a firm installation date for their own stop or a temporary shelter and seat in the meantime, so older and disabled riders stand exposed in cold and rain for months.",
+    "customer": "Seaford bus users, the county council and shelter installers",
+    "monetisation": "Free for bus users; the council sponsors the tracker."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-12-02",
+    "outlet": "BBC News",
+    "tier": 1,
+    "title": "Seaford bus users face wait in cold over shelter delays",
+    "url": "https://www.bbc.co.uk/news/articles/cmkgk4q3lr0po"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Trainline",
+     "url": "https://www.thetrainline.com/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Train and coach journey planner and ticket seller.",
+     "status": "Proven",
+     "checked": "2026-12-13"
+    },
+    {
+     "name": "NaPTAN",
+     "url": "https://beta-naptan.dft.gov.uk/",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "NaPTAN is the UK Department for Transport's national dataset of public transport stops in England, Scotland and Wales, including bus stops with names, codes and locations, free to download. Supply gap: passengers in Peru and Kenya have no national stop register that apps and councils can all build on.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Bus Open Data Service",
+     "url": "https://www.bus-data.dft.gov.uk/",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "The Bus Open Data Service provides timetable, vehicle location and fares data for every local bus service in England, which operators must publish as open data. Supply gap: riders in Peru still depend on informal route knowledge because operators publish no shared timetable or live position feed.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Traveline",
+     "url": "https://www.traveline.info/",
+     "handler": "Community",
+     "country": "United Kingdom",
+     "note": "Traveline, a partnership of local authorities, transport companies and passenger groups, offers journey planning, live departures and timetables for buses, ferries and trams across Great Britain. Supply gap: passengers in Peru have no partnership service joining every operator's stops and times in one planner.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Stagecoach Bus",
+     "url": "https://www.stagecoachbus.com/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Stagecoach runs bus networks across the United Kingdom and publishes route maps, timetables, live tracking and nearby stops and services through its website and app. Supply gap: bus riders in Peru rarely get an operator route map showing every stop before they travel.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "First Bus",
+     "url": "https://www.firstbus.co.uk/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "First Bus operates services across the United Kingdom and publishes downloadable route maps and timetables with stop codes, plus live tracking in its app. Supply gap: passengers in Peru often cannot check the times at their exact stop in advance.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Arriva Bus",
+     "url": "https://www.arrivabus.co.uk/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Arriva operates bus services across many United Kingdom regions and publishes routes, boarding points and tickets through its website and app. Supply gap: riders in Peru have no single operator page confirming boarding bays and route variations for their town.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Transport for Wales",
+     "url": "https://tfw.wales/",
+     "handler": "Government",
+     "country": "United Kingdom",
+     "note": "Transport for Wales provides a multimodal journey planner and travel map showing bus stops, railway stations and park and ride options, plus its TrawsCymru bus network. Supply gap: passengers in Peru have no national travel map showing every stop and connecting route together.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Trueform",
+     "url": "https://trueform.com/",
+     "handler": "Private",
+     "country": "United Kingdom",
+     "note": "Trueform is a United Kingdom manufacturer of bus shelters and passenger waiting infrastructure, including eco shelters with seating, solar lighting and real-time information displays, installed and maintained for councils. Supply gap: stops in Peru and Kenya often have no shelter, seat or display because no contractor is accountable for providing them.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Papercast",
+     "url": "https://www.papercast.com/",
+     "handler": "Private",
+     "country": "Global",
+     "note": "Papercast makes solar and battery powered e-paper displays for bus stop poles and shelters, updated remotely with real-time passenger information and deployed in many countries. Supply gap: passengers in the United Kingdom and Peru wait at bare poles with no live information when shelters are missing or delayed.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    },
+    {
+     "name": "Optibus",
+     "url": "https://www.optibus.com/",
+     "handler": "Private",
+     "country": "Israel",
+     "note": "Optibus, founded in Tel Aviv, provides cloud software that transport agencies and operators use for route planning, scheduling, rostering and operations. Supply gap: cities in the United Kingdom and Peru still plan stop patterns and timetables with tools that cannot test changes across the whole network.",
+     "status": "Proven",
+     "checked": "2026-12-23"
+    }
+   ],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "A shelter tracker per stop: removed, ordered, installation date and nearest sheltered stop meanwhile.",
+    "payer": "Mixed",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Installation dates must come from the council programme and be updated when they slip.",
+    "technical": "No-code",
+    "basis": "StillProblem assessment, 2026-12-24 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can tell each stop's users when their shelter returns and where the nearest sheltered stop is today.",
+    "data": "Council shelter programme, stop locations, installation dates.",
+    "limits": "AI cannot build or install shelters; councils and installers do that.",
+    "challenge": "Can AI tell every bus user when their shelter will be back?"
    }
   }
  ],

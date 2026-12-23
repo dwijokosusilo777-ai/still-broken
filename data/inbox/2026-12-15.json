@@ -2683,7 +2683,7 @@
   "inbox_id": "inb-2026-12-15-fc53f8b3",
   "received": "2026-12-15",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -2700,7 +2700,12 @@
     "Australia"
    ],
    "note": "UK directory of tradespeople who pass up to 12 checks, with millions of customer reviews and quote requests. Official URL verified live 2026-12-16."
-  }
+  },
+  "published_date": "2026-12-24",
+  "published_to": [
+   "p142"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-15-adc585fd",
@@ -2729,7 +2734,7 @@
   "inbox_id": "inb-2026-12-15-63faae46",
   "received": "2026-12-15",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -2746,13 +2751,18 @@
     "Fiji"
    ],
    "note": "New Zealand marketplace matching homeowners with verified trade professionals who respond to posted jobs with quotes and reviews. Official URL verified live 2026-12-16."
-  }
+  },
+  "published_date": "2026-12-24",
+  "published_to": [
+   "p142"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-15-9dacf89b",
   "received": "2026-12-15",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -2769,7 +2779,12 @@
     "United Kingdom"
    ],
    "note": "US home-services platform connecting homeowners with local pros for plumbing, electrical, roofing and other repairs, plus free cost guides. Official URL verified live 2026-12-16."
-  }
+  },
+  "published_date": "2026-12-24",
+  "published_to": [
+   "p141"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-15-5c79bea4",
@@ -2798,7 +2813,7 @@
   "inbox_id": "inb-2026-12-15-aea1edbc",
   "received": "2026-12-15",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -2815,7 +2830,12 @@
     "Singapore"
    ],
    "note": "Australian marketplace where homeowners, renters and businesses request quotes from local tradies and service providers and compare responses. Official URL verified live 2026-12-16."
-  }
+  },
+  "published_date": "2026-12-24",
+  "published_to": [
+   "p142"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-15-df3e2b65",

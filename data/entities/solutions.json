@@ -1239,5 +1239,95 @@
   "handler": "private",
   "status": "proposed",
   "by": "Daily catalogue 2026-12-23, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p139-00",
+  "problem": "prb-ie-waste-which-bin-001",
+  "problem_alias": "p139",
+  "text": "An item-by-item checker for Irish households: type or photograph the packaging and get a plain answer for the recycling bin, general waste, or a separate drop-off, matched to the clean-dry-loose rule.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p140-00",
+  "problem": "prb-us-waste-recycling-drop-off-001",
+  "problem_alias": "p140",
+  "text": "A live drop-off map for the city showing which sites remain open, what each accepts after the change, and the nearest alternative for glass, updated whenever a site closes.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p141-00",
+  "problem": "prb-gb-housing-repairs-001",
+  "problem_alias": "p141",
+  "text": "A tenant-facing repair tracker showing each job's stage, promised date, contractor capacity and automatic escalation when a disrepair case passes its deadline.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p142-00",
+  "problem": "prb-au-housing-finding-tradespeople-001",
+  "problem_alias": "p142",
+  "text": "A tradie finder that combines licence-register checks, real availability windows and comparable quote ranges for common jobs, flagging unlicensed listings before a deposit is paid.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p143-00",
+  "problem": "prb-gb-health-mobility-aids-001",
+  "problem_alias": "p143",
+  "text": "A public wheelchair wait tracker per service showing current waits for assessment, delivery and repair, each user's place and promised date, and a clear escalation contact when the 18-week target is missed.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p144-00",
+  "problem": "prb-ie-health-hospital-queues-001",
+  "problem_alias": "p144",
+  "text": "A live hospital bed-queue board per hospital showing admitted patients waiting, longest current waits and beds blocked by delayed discharge, with a family-facing estimate updated through the day.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p145-00",
+  "problem": "prb-ie-school-homework-help-001",
+  "problem_alias": "p145",
+  "text": "School and library parent clinics plus a one-page AI homework checklist in plain language, showing how to ask a child to explain the steps, spot a copied answer, and when to ask the teacher instead.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p146-00",
+  "problem": "prb-my-documents-lost-documents-001",
+  "problem_alias": "p146",
+  "text": "A one-page lost-MyKad checklist that sequences search, police report, deactivation warning and replacement, with a same-day-printing office finder, the fee for first, second and repeat losses, and what happens to aid balances while waiting.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p147-00",
+  "problem": "prb-ke-transport-roadworks-001",
+  "problem_alias": "p147",
+  "text": "A roadworks notice page per closure with the map, diversion, start and promised end dates, daily delay updates from marshals and an alert channel for regular users of the corridor.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p148-00",
+  "problem": "prb-gb-transport-stops-and-routes-001",
+  "problem_alias": "p148",
+  "text": "A stop-by-stop shelter tracker showing removal date, promised installation date and current status for every stop, with temporary seating and weather cover required whenever a shelter is removed before its replacement is ready.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day"
  }
 ]

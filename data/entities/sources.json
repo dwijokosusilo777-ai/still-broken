@@ -1118,5 +1118,105 @@
   "date": "2026-12-17",
   "url": "https://peopledaily.digital/inside-politics/mp-mark-mwenje-decries-id-processing-disparities-as-many-embakasi-youths-wait",
   "tier": 1
+ },
+ {
+  "id": "src-shelflife-magazine-2026-12-21-p139",
+  "problem": "prb-ie-waste-which-bin-001",
+  "problem_alias": "p139",
+  "outlet": "Shelflife Magazine",
+  "title": "Irish households encouraged to recycle right",
+  "date": "2026-12-21",
+  "url": "https://www.shelflife.ie/irish-households-encouraged-to-recycle-right/",
+  "tier": 1
+ },
+ {
+  "id": "src-102-7-kord-2026-12-15-p140",
+  "problem": "prb-us-waste-recycling-drop-off-001",
+  "problem_alias": "p140",
+  "outlet": "102.7 KORD",
+  "title": "City of Richland Announces Recycling Service Changes for 2027",
+  "date": "2026-12-15",
+  "url": "https://1027kord.com/richland-recycling-changes-2027/",
+  "tier": 1
+ },
+ {
+  "id": "src-london-local-news-2026-12-02-p141",
+  "problem": "prb-gb-housing-repairs-001",
+  "problem_alias": "p141",
+  "outlet": "London Local News",
+  "title": "'Still awful': Only 64% of Lambeth tenants satisfied with repairs",
+  "date": "2026-12-02",
+  "url": "https://londonlocal.news/stories/11666",
+  "tier": 1
+ },
+ {
+  "id": "src-realestate-com-au-2026-12-13-p142",
+  "problem": "prb-au-housing-finding-tradespeople-001",
+  "problem_alias": "p142",
+  "outlet": "realestate.com.au",
+  "title": "Tradie shortage fuels shoddy work across Australia",
+  "date": "2026-12-13",
+  "url": "https://www.realestate.com.au/news/tradie-shortage-fuels-shoddy-work-across-australia/",
+  "tier": 1
+ },
+ {
+  "id": "src-public-service-ombudsman-2026-11-10-p143",
+  "problem": "prb-gb-health-mobility-aids-001",
+  "problem_alias": "p143",
+  "outlet": "Public Service Ombudsman",
+  "title": "National action needed to improve safety and independence of wheelchair users",
+  "date": "2026-11-10",
+  "url": "https://www.ombudsman.org.uk/news-and-blog/news/national-action-needed-improve-safety-and-independence-wheelchair-users",
+  "tier": 1
+ },
+ {
+  "id": "src-irish-examiner-2026-12-08-p144",
+  "problem": "prb-ie-health-hospital-queues-001",
+  "problem_alias": "p144",
+  "outlet": "Irish Examiner",
+  "title": "Almost 700 patients unable to get beds in Ireland's hospitals on Tuesday",
+  "date": "2026-12-08",
+  "url": "https://irishexaminer-www-live.non-prod.zephrcf.com/news/arid-41947906.html",
+  "tier": 1
+ },
+ {
+  "id": "src-irish-tech-news-2026-11-16-p145",
+  "problem": "prb-ie-school-homework-help-001",
+  "problem_alias": "p145",
+  "outlet": "Irish Tech News",
+  "title": "9 in 10 Irish Parents Worried About Children's AI Reliance for Homework",
+  "date": "2026-11-16",
+  "url": "https://irishtechnews.ie/9-in-10-irish-parents-worried-about-childrens-ai/",
+  "tier": 1
+ },
+ {
+  "id": "src-ringgitplus-2026-12-23-p146",
+  "problem": "prb-my-documents-lost-documents-001",
+  "problem_alias": "p146",
+  "outlet": "RinggitPlus",
+  "title": "Lost Your MyKad? A Police Report Now Deactivates It",
+  "date": "2026-12-23",
+  "url": "https://ringgitplus.com/en/blog/personal-finance-news/lost-your-mykad-a-police-report-now-deactivates-it.html",
+  "tier": 1
+ },
+ {
+  "id": "src-capital-fm-2026-12-19-p147",
+  "problem": "prb-ke-transport-roadworks-001",
+  "problem_alias": "p147",
+  "outlet": "Capital FM",
+  "title": "Ngong Road at Bulbul Crossing to face partial closure until February",
+  "date": "2026-12-19",
+  "url": "https://capitalfm.africa/ngong-road-at-bulbul-crossing-to-face-partial-closure-until-february/",
+  "tier": 1
+ },
+ {
+  "id": "src-bbc-news-2026-12-02-p148",
+  "problem": "prb-gb-transport-stops-and-routes-001",
+  "problem_alias": "p148",
+  "outlet": "BBC News",
+  "title": "Seaford bus users face wait in cold over shelter delays",
+  "date": "2026-12-02",
+  "url": "https://www.bbc.co.uk/news/articles/cmkgk4q3lr0po",
+  "tier": 1
  }
 ]
