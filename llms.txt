@@ -41,5 +41,5 @@
 - [Graph](https://stillproblem.my.id/graf.html): how problems and copied solutions connect across countries.
 - [Privacy](https://stillproblem.my.id/privacy.html): privacy policy.
 - [Contact](https://stillproblem.my.id/contact.html): contact and right of reply.
-- [Source code and data](https://github.com/dwijokosusilo777-ai/still-broken): MIT-licensed; copy the board for your own town.
+- Source code and data: MIT-licensed; copy the board for your own town. Ask via the contact page for the repository link.
 - [Sitemap](https://stillproblem.my.id/sitemap.xml): every indexable page.
