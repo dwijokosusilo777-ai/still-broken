@@ -139,6 +139,8 @@ class Site:
         self.data = data
         self.problems = data["problems"]
         self.updated = str(data.get("updated") or "2026-12-13")[:10]
+        import datetime
+        self.build_date = max(self.updated, datetime.date.today().isoformat())
         self.by_id = {p["id"]: p for p in self.problems}
         self.problem_slug = {}
         used = set()
@@ -314,7 +316,7 @@ Verified news only, with clear attribution. Open source, MIT licence.
             return ""
         return f"""
 <div class="ai-panel">
- <h3>How AI could solve this</h3>
+ <h2>How AI could solve this in {esc(p.get('country') or 'the digital world')}</h2>
  <p class="ai-challenge">{esc(ai.get('challenge') or 'Can AI solve this problem?')}</p>
  <p><span class="ai-readiness">{esc(ai.get('readiness'))}</span>
  <span class="seo-meta">AI readiness — our assessment</span></p>
@@ -447,9 +449,10 @@ Verified news only, with clear attribution. Open source, MIT licence.
         title = f"{p['title']} — {place_of(p)} | StillProblem"
         mapped = bool(p.get("existing_solutions"))
         description = clip(
-            f"Can AI solve it? {p['gap']} Who feels it: {p['who']}. "
+            f"How AI could solve this in {p['country']}: {p['gap']} "
+            f"Who feels it: {p['who']}. "
             + (f"Labelled {label_of(p).lower()}: services are mapped on this page."
-               if mapped else "No existing service is mapped yet — an open gap."))
+               if mapped else "No service exists yet — a market gap nobody has filled."))
         related = [self.by_id[r] for r in p.get("related_problems") or []
                    if r in self.by_id and r != p["id"]]
         same_category = [q for q in self.by_category[p["category"]]
@@ -602,7 +605,11 @@ data-share-copy="{esc(cite_text)}">Copy citation</button></div></section>"""
 <section class="seo-panel">{existing_section}</section>
 <section class="seo-panel">{solutions_section}</section>
 {business_section}
-{cite_section}
+ {cite_section}
+<section class="seo-panel"><h2>Market gap in {esc(p['country'])}</h2>
+<p>Companies entering {esc(p['country'])}: get the verified gap, who already
+operates there, who pays, and a go / no-go pilot in a fixed-price
+<a href="/reports/">market gap report (US$99–500)</a>.</p></section>
 <section class="seo-panel">{related_section}{category_section}
  <div class="seo-links">
   <a href="{self.country_url(p['country'])}">All problems in {esc(p['country'])}</a>
@@ -732,12 +739,12 @@ labels on the <a href="/digital/#board">digital board</a>.</p></section>
         mapped = [p for p in problems if p.get("existing_solutions")]
         gaps = [p for p in problems if not p.get("existing_solutions")]
         if kind == "country":
-            title = f"Everyday problems in {name} | StillProblem"
+            title = f"Unsolved Problems in {name} — Market Gaps & How AI Could Solve Them | StillProblem"
+            cats = ", ".join(sorted({p["category"].lower() for p in problems})[:4])
             description = clip(
-                f"Everyday problems pinned in {name}: partially solved where "
-                f"a service is mapped (not yet nationwide or proven), open "
-                f"gaps where none is yet. Each problem is challenged to AI: "
-                f"can AI solve it, and where does AI stop?")
+                f"Unsolved everyday problems in {name} with no nationwide "
+                f"service yet: {cats}. See each market gap, who already "
+                f"operates there, and how AI could solve it.")
             lede = (f"Everyday problems people in {name} keep complaining about, "
                     f"pinned with verified news where available. Some are "
                     f"partially solved — a government, private, or community "
@@ -751,12 +758,12 @@ labels on the <a href="/digital/#board">digital board</a>.</p></section>
             cross_links = [(c, self.category_url(c)) for c in cross]
             cross_label = f"Categories in {name}"
         else:
-            title = f"{name} problems worldwide | StillProblem"
+            title = f"{name} Gaps by Country — Where No Service Exists Yet | StillProblem"
             description = clip(
-                f"{name} problems around the world: partially solved where "
-                f"a service is mapped (not yet nationwide or proven), open "
-                f"gaps where none is yet. See what one country built that "
-                f"another can copy. Each problem is challenged to AI.")
+                f"{name.lower()} market gaps by country: where no service "
+                f"exists yet, which countries have none, and how AI could "
+                f"solve each unsolved problem. Partially solved where a "
+                f"service is mapped, not yet nationwide or proven.")
             lede = (f"{name} problems pinned around the world. Some are "
                     f"partially solved — a service is mapped somewhere, not "
                     f"yet nationwide or proven; others are open gaps where "
@@ -803,7 +810,7 @@ labels on the <a href="/digital/#board">digital board</a>.</p></section>
                        "label": "Open gap" if gaps and not mapped else
                                 "Partially solved" if mapped else ""})}
 </section>
-{block("Open gaps — nobody mapped yet", gaps)}
+{block("Market gaps — no service exists yet", gaps)}
 {block("Partially solved — a service is mapped", mapped)}
 <section class="seo-panel"><h2>{esc(cross_label)}</h2>
  <div class="seo-links">{''.join(f'<a href="{u}">{esc(n)}</a>' for n, u in cross_links)}</div>
@@ -821,7 +828,7 @@ labels on the <a href="/digital/#board">digital board</a>.</p></section>
             description = clip(
                 "All everyday problems pinned on StillProblem, from around "
                 "the world, each labelled solved, partially solved, or "
-                "open gap, each challenged to AI: can AI solve it?")
+                "market gap, each challenged to AI: how AI could solve it?")
             lede = "Every problem, one page each: the news, the services, the gap — and the AI challenge."
             items = "".join(self.problem_item(p) for p in self.problems)
             listing = f'<div class="seo-list">{items}</div>'
@@ -830,7 +837,7 @@ labels on the <a href="/digital/#board">digital board</a>.</p></section>
             path, title = "/country/", "Everyday problems by country | StillProblem"
             description = clip(
                 "Everyday problems by country, from around the world — what "
-                "is solved or partially solved, where the open gaps are, and "
+                "is solved or partially solved, where the market gaps are, and "
                 "how AI is challenged on each problem.")
             lede = "Pick a country: partially solved, or open gap?"
             listing = '<div class="seo-list">' + "".join(
@@ -845,7 +852,7 @@ Partially solved where a service is mapped · open gaps where none is yet</div>
             description = clip(
                 "Categories of everyday problems — "
                 f"{', '.join(c.lower() for c in self.categories[:5])} and more — "
-                "partially solved where a service is mapped, open gap where none is — "
+                "partially solved where a service is mapped, market gap where none is — "
                 "each challenged to AI.")
             lede = ("Problems grouped by the part of daily life they break. A "
                     "service mapped in one country is a template another can copy; "
@@ -880,10 +887,10 @@ Around the world · partially solved where a service is mapped · open gaps wher
 
     def opportunities_page(self):
         path = "/opportunities/"
-        title = "Unsolved everyday problems — open gaps & AI challenges | StillProblem"
+        title = "Unsolved Problems Nobody Has Solved Yet — by Country | StillProblem"
         description = clip(
-            "Everyday problems with no existing service mapped yet, from "
-            "around the world: the supply gap, who would pay, and "
+            "Unsolved everyday problems by country with no service yet: "
+            "service gaps and market gaps companies can enter, who would pay, and "
             "feasibility labels to filter by capital, technical "
             "difficulty, payer, regulatory risk, and AI readiness. "
             "Can AI solve them?")
@@ -952,7 +959,7 @@ Around the world · partially solved where a service is mapped · open gaps wher
 <main>
 <section class="seo-hero">
  <div class="kicker">Business opportunities · idea generator</div>
- <h1>Unsolved everyday problems</h1>
+ <h1>Unsolved problems nobody has solved yet</h1>
  <p class="seo-lede">Problems with no service mapped yet —
  a real need, nobody verified serving it. Be first, or copy a fix that works
  elsewhere from the <a href="/solutions/">partially-solved map</a>. Filter by
@@ -968,7 +975,7 @@ Around the world · partially solved where a service is mapped · open gaps wher
                        "problem": "Unsolved everyday problems",
                        "label": "Open gap"})}
 </section>
-<section class="seo-panel"><h2>Open gaps — filter by feasibility</h2>
+<section class="seo-panel"><h2>Problems with no service yet — filter by feasibility</h2>
  <div class="opp-filters" role="group" aria-label="Filter open gaps by feasibility">
   {selects}
   <button type="button" class="opp-reset" data-opp-reset>Reset filters</button>
@@ -1070,13 +1077,15 @@ Around the world · partially solved where a service is mapped · open gaps wher
 
     # ---------- sitemap, board links, homepage browse section ----------
     def sitemap(self):
-        existing = [("/", "1.0"), ("/digital/", "0.9"), ("/graf.html", "0.8"), ("/about.html", "0.5"),
-                    ("/privacy.html", "0.5"), ("/contact.html", "0.5")]
+        existing = [("/", "1.0"), ("/digital/", "0.9"), ("/graf.html", "0.8"),
+                    ("/reports/", "0.9"), ("/affiliates/", "0.7"),
+                    ("/about.html", "0.5"), ("/privacy.html", "0.5"),
+                    ("/contact.html", "0.5")]
         rows = []
         for path, priority in existing + self.urls:
             # Google ignores changefreq/priority; loc + lastmod only.
             rows.append(f"<url><loc>{BASE}{path}</loc>"
-                        f"<lastmod>{self.updated}</lastmod></url>")
+                        f"<lastmod>{self.build_date}</lastmod></url>")
         (ROOT / "sitemap.xml").write_text(
             '<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -1160,7 +1169,7 @@ Around the world · partially solved where a service is mapped · open gaps wher
             for c in self.categories)
         section = f"""<!-- seo-browse:start -->
 <section class="notice browse-seo" id="browse">
-<h2>Browse the atlas</h2>
+<h2>Unsolved everyday problems, country by country</h2>
 <p>Start from a <a href="/problem/">problem</a>, <a href="/country/">country</a>, <a href="/category/">category</a>, the <a href="/opportunities/">open gaps</a>, <a href="/solutions/">mapped services</a>, or the <a href="/digital/">digital universe</a> — digital problems by kind, same in every country.</p>
 <h3>Problems by country</h3><div class="seo-links">{countries}</div>
 <h3>Problems by category</h3><div class="seo-links">{categories}</div>

@@ -13,4 +13,4 @@ GITHUB_CLIENT_ID = "REPLACE_WITH_OAUTH_APP_CLIENT_ID"
 [[d1_databases]]
 binding = "DB"
 database_name = "stillproblem-votes"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "e2c905b0-855f-42ea-88d0-c67a978ae255"
