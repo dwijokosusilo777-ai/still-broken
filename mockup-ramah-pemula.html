@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StillProblem — contoh tampilan ramah pemula (belum live)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Libre+Franklin:wght@400;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f3ead3;--ink:#1c1710;--red:#b5341c;--mustard:#e3a81c;--teal:#14584f;--blue:#274c77;--card:#fffaf0}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);background-image:radial-gradient(#d8c99a 1px,transparent 1px);background-size:22px 22px;color:var(--ink);font-family:"Libre Franklin",system-ui,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 70px}
+.topbar{border-bottom:3px double var(--ink);padding:10px 0 8px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:"Space Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.mast{text-align:center;padding:24px 0 4px}.kicker{font-family:"Space Mono",monospace;letter-spacing:.35em;text-transform:uppercase;font-size:12px;color:var(--red);font-weight:700}
+h1{font-family:"Archivo Black",sans-serif;font-size:clamp(46px,9vw,104px);line-height:.9;margin:8px 0 6px;text-transform:uppercase}h1 .red{color:var(--red)}
+.oneline{max-width:640px;margin:8px auto;font-size:20px;line-height:1.45}
+.doors{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:26px 0 10px}
+@media(max-width:760px){.doors{grid-template-columns:1fr}}
+.door{position:relative;background:var(--card);border:2.5px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:26px 20px 20px;cursor:pointer;text-align:left;font:inherit;width:100%}
+.door:before{content:"";position:absolute;top:-13px;left:50%;transform:translateX(-50%) rotate(-2deg);width:110px;height:26px;background:rgba(227,168,28,.55);border-left:2px dashed rgba(28,23,16,.35);border-right:2px dashed rgba(28,23,16,.35)}
+.door:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+.door.on{outline:4px solid var(--red);outline-offset:2px}
+.door .big{font-family:"Archivo Black",sans-serif;font-size:24px;line-height:1.15;display:block;margin:6px 0 8px}
+.door .small{font-size:15px;line-height:1.45;display:block}
+.door .num{font-family:"Space Mono",monospace;font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.door.d1 .num{color:var(--blue)}.door.d2 .num{color:var(--teal)}.door.d3 .num{color:var(--red)}
+.trust{text-align:center;font-family:"Space Mono",monospace;font-size:13px;margin:16px auto 4px;max-width:760px;line-height:1.7}
+.rule{border-top:6px solid var(--ink);border-bottom:1.5px solid var(--ink);height:5px;margin:20px 0}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:6px 0 4px}
+.bar input{flex:1;min-width:200px;padding:12px;border:2px solid var(--ink);background:var(--card);font:inherit}
+.chip{border:2px solid var(--ink);background:var(--card);padding:8px 14px;font:inherit;font-weight:700;cursor:pointer;border-radius:999px}
+.chip.on{background:var(--ink);color:var(--paper)}
+.count{font-family:"Space Mono",monospace;font-size:13px;margin:14px 2px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:26px 22px;margin-top:8px}
+.card{position:relative;background:var(--card);border:2px solid var(--ink);box-shadow:6px 6px 0 rgba(28,23,16,.85);padding:26px 20px 18px;transform:rotate(var(--tilt,-.6deg));cursor:pointer}
+.card:nth-child(3n){--tilt:.7deg}.card:nth-child(4n){--tilt:-1deg}.card:hover{transform:rotate(0)}
+.card:before{content:"";position:absolute;top:-13px;left:50%;transform:translateX(-50%) rotate(-2deg);width:110px;height:26px;background:rgba(227,168,28,.55);border-left:2px dashed rgba(28,23,16,.35);border-right:2px dashed rgba(28,23,16,.35)}
+.where{display:inline-block;background:var(--mustard);border:2px solid var(--ink);padding:3px 9px;font-family:"Space Mono",monospace;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.card h2{font-family:"Archivo Black",sans-serif;font-size:23px;line-height:1.15;margin:14px 0 8px}
+.who{font-size:15px;line-height:1.45;margin:0 0 12px}
+.badge{display:block;border:2.5px solid;padding:9px 12px;font-weight:800;line-height:1.35;background:rgba(255,250,240,.7)}
+.badge.yes{border-color:var(--teal);color:var(--teal);transform:rotate(-.6deg)}
+.badge.no{border-color:var(--red);color:var(--red);transform:rotate(.6deg)}
+.copy{margin:12px 0 0;font-size:14.5px;line-height:1.5}.copy b{color:var(--blue)}
+.detail{display:none;border-top:2px dashed var(--ink);margin-top:14px;padding-top:12px;font-size:14.5px;line-height:1.55}
+.card.open .detail{display:block}
+.detail .lbl{font-family:"Space Mono",monospace;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.join{margin-top:44px;background:var(--card);border:2.5px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:26px 22px;text-align:center}
+.join h2{font-family:"Archivo Black",sans-serif;font-size:26px;margin:0 0 8px}
+.join p{max-width:620px;margin:0 auto 16px;line-height:1.55}
+.btn{display:inline-block;border:2.5px solid var(--ink);background:var(--mustard);color:var(--ink);font-weight:800;padding:13px 22px;margin:4px;box-shadow:4px 4px 0 var(--ink);text-decoration:none}
+.btn.alt{background:var(--card)}
+footer{margin-top:40px;border-top:3px double var(--ink);padding-top:14px;font-size:14px;line-height:1.6}
+.note{border:2px dashed var(--red);background:#fff8e6;padding:10px 14px;font-size:14px;margin:18px 0 0}
+</style></head><body><div class="wrap">
+<div class="topbar"><span>Papan pengumuman warga sedunia</span><span>Contoh tampilan — belum live</span><span>Open source · MIT</span></div>
+<header class="mast"><div class="kicker">Masalah sehari-hari, dari seluruh dunia</div>
+<h1>Still<span class="red">Problem</span></h1>
+<p class="oneline">Warga menempel masalah yang mereka keluhkan tiap hari. Di papan ini kelihatan mana yang <strong>sudah ada yang menyelesaikan</strong> — dan mana yang <strong>belum ada yang menggarap</strong>.</p></header>
+<nav class="doors" aria-label="Tiga pintu masuk">
+<button class="door d1" data-door="country"><span class="num">Pintu 1 · untuk warga</span><span class="big">Masalah di negaraku</span><span class="small">Pilih negaramu, lihat masalah yang lagi dirasakan orang-orang di sana.</span></button>
+<button class="door d2" data-door="solved"><span class="num">Pintu 2 · cari contoh</span><span class="big">Sudah ada yang menyelesaikan</span><span class="small">Layanan pemerintah, swasta, dan komunitas yang terbukti jalan. Bisa ditiru.</span></button>
+<button class="door d3" data-door="gap"><span class="num">Pintu 3 · untuk pebisnis</span><span class="big">Belum ada yang menggarap</span><span class="small">Masalah nyata yang belum ada layanannya. Ini peluangnya.</span></button>
+</nav>
+<p class="trust">Setiap masalah bersumber dari berita terverifikasi · Dikelola kecil-kecilan, moderasi sebulan sekali · <a href="#">Cara papan ini bekerja</a></p>
+<div class="rule"></div>
+<div class="bar" id="countries"></div>
+<div class="bar"><input id="q" type="search" placeholder="Cari: macet, antre, sampah, harga beras…"></div>
+<p class="count" id="count"></p>
+<main class="board" id="board"></main>
+<section class="join"><h2>Punya masalah di jalanmu?</h2>
+<p>Tempel di papan — cukup tulisan, tanpa akun. Syaratnya satu: sertakan tautan berita terverifikasi tentang masalah itu. Tahu layanan yang sudah menyelesaikan masalah di papan? Kasih tahu juga, nanti kami petakan.</p>
+<a class="btn" href="#">Tempel masalah</a><a class="btn alt" href="#">Kasih tahu layanannya</a></section>
+<p class="note"><strong>Catatan contoh:</strong> ini mockup untuk dinilai Joko, belum live dan tidak mengubah stillproblem.my.id. Kartu memakai masalah asli dari papan (9 dari 40). Klik tiga pintu, chip negara, dan kartunya untuk mencoba.</p>
+<footer><strong>StillProblem.</strong> Papan pengumuman masalah sehari-hari sedunia. Kode dan data open source (MIT) — boleh disalin kota, sekolah, atau RT mana pun.</footer>
+</div>
+<script>
+const DATA=[
+{t:"Macet tiap hari — ada jalan yang lebih cepat menyeberang kota?",c:"Indonesia",place:"Jakarta",who:"Komuter, pengemudi ojol, penumpang bus. Tiap hari kerja, pagi dan sore.",svc:null,copy:"Di London, masuk pusat kota jam sibuk dikenai biaya. Di Bogotá, bus punya jalurnya sendiri. Di Singapura, harga jalan naik saat jalanan paling ramai.",src:"Berita terverifikasi · atribusi di kartu asli",biz:"Peluang: langganan data rute untuk armada ojol dan kurir; kontrak komunikasi kebijakan untuk pemerintah kota."},
+{t:"Tong sampah yang mana buat barang ini?",c:"Australia",place:"88 council",who:"Rumah tangga memilah sampah tiap malam sebelum hari angkut.",svc:"BinCheck AU (Komunitas, Australia)",copy:null,src:"Berita terverifikasi · atribusi di kartu asli",biz:"Sudah jalan: halaman jawaban per barang per council, iklan dan kartu kulkas cetak."},
+{t:"Harga beras dan cabai yang wajar hari ini berapa?",c:"Indonesia",place:"Pasar Bekasi & Jakarta",who:"Ibu-ibu belanja dan pedagang pasar, tiap pagi.",svc:"PIHPS Bank Indonesia (Pemerintah, Indonesia)",copy:null,src:"Berita terverifikasi · atribusi di kartu asli",biz:"Celahnya: harga per pasar, hari yang sama, yang bisa dicek sebelum berangkat."},
+{t:"Antre semalaman buat satu dokumen",c:"Indonesia",place:"Kantor kecamatan",who:"Warga yang mengurus dokumen, sering bolak-balik karena berkas kurang.",svc:"M-Paspor (Pemerintah, Indonesia — khusus paspor)",copy:null,src:"Berita terverifikasi · atribusi di kartu asli",biz:"Peluang: daftar berkas persis per layanan per kantor, bahasa sederhana."},
+{t:"Sampah tidak diangkut, tidak tahu harus lapor ke siapa",c:"Kenya",place:"Kawasan padat",who:"Warga gang padat; sampah menumpuk berhari-hari.",svc:null,copy:"Di Inggris, FixMyStreet memetakan laporan warga dan meneruskannya ke pemerintah setempat.",src:"Belum terverifikasi berita — ditandai jujur di kartu asli",biz:"Peluang: peta jalan yang terlewat dan siapa yang bertanggung jawab."},
+{t:"Lampu jalan rusak — kantor mana yang memperbaikinya?",c:"Meksiko",place:"Kawasan kota",who:"Warga yang pulang malam lewat jalan gelap.",svc:null,copy:"Di Inggris, FixMyStreet tahu persis laporan ini milik pemerintah daerah yang mana.",src:"Belum terverifikasi berita — ditandai jujur di kartu asli",biz:"Peluang: peta kepemilikan lampu per tiang dan jalur lapor satu pintu."},
+{t:"Kursi roda bekas, ukuran pas, dekat rumah",c:"Indonesia",place:"Kota-kota",who:"Keluarga yang merawat lansia dan penyandang disabilitas.",svc:null,copy:null,src:"Belum terverifikasi berita — ditandai jujur di kartu asli",biz:"Peluang: papan lokal terpercaya dengan ukuran dan kondisi unit."},
+{t:"Mati lampu malam ini — terjadwal atau gangguan?",c:"Afrika Selatan",place:"Banyak provinsi",who:"Rumah tangga dan warung yang bergantung pada listrik.",svc:"EskomSePush (Swasta, Afrika Selatan)",copy:null,src:"Belum terverifikasi berita — ditandai jujur di kartu asli",biz:"Sudah jalan: aplikasi jadwal pemadaman per kawasan."},
+{t:"Obatnya ada di apotek terdekat atau tidak?",c:"Mesir",place:"Kota-kota kecil",who:"Keluarga yang mencari obat; pencariannya bisa makan sehari.",svc:"Vezeeta (Swasta, Mesir)",copy:null,src:"Belum terverifikasi berita — ditandai jujur di kartu asli",biz:"Celahnya: stok obat per apotek yang terlihat sebelum berangkat."}
+];
+let door="all",country="Semua negara";
+const countries=["Semua negara",...new Set(DATA.map(d=>d.c))];
+const cbar=document.getElementById('countries');
+countries.forEach(c=>{const b=document.createElement('button');b.className='chip'+(c===country?' on':'');b.textContent=c;b.onclick=()=>{country=c;[...cbar.children].forEach(x=>x.classList.toggle('on',x.textContent===c));render()};cbar.appendChild(b)});
+document.querySelectorAll('.door').forEach(b=>b.onclick=()=>{door=door===b.dataset.door?'all':b.dataset.door;document.querySelectorAll('.door').forEach(x=>x.classList.toggle('on',x.dataset.door===door));render();document.getElementById('board').scrollIntoView({behavior:'smooth',block:'start'})});
+document.getElementById('q').oninput=render;
+function render(){
+ const q=document.getElementById('q').value.toLowerCase();
+ const rows=DATA.filter(d=>(country==="Semua negara"||d.c===country)&&(door!=="solved"||d.svc)&&(door!=="gap"||!d.svc)&&(!q||(d.t+d.c+d.who).toLowerCase().includes(q)));
+ document.getElementById('count').textContent=rows.length+" masalah di papan"+(door==="gap"?" · belum ada yang menggarap":door==="solved"?" · sudah ada yang menyelesaikan":"")+(country!=="Semua negara"?" · "+country:"")+" — klik kartu untuk detailnya";
+ document.getElementById('board').innerHTML=rows.map(d=>`<article class="card" onclick="this.classList.toggle('open')">
+  <span class="where">${d.place} · ${d.c}</span>
+  <h2>${d.t}</h2><p class="who">${d.who}</p>
+  ${d.svc?`<span class="badge yes">✓ Sudah ada yang menyelesaikan: ${d.svc}</span>`:`<span class="badge no">Belum ada yang menggarap — ini peluangnya</span>`}
+  ${d.copy?`<p class="copy"><b>Bisa ditiru:</b> ${d.copy}</p>`:""}
+  <div class="detail"><p><span class="lbl">Sumber</span><br>${d.src}</p><p><span class="lbl">Peluang bisnisnya</span><br>${d.biz}</p>
+  <p><button class="chip" onclick="event.stopPropagation();this.textContent='✓ Kamu juga merasakan ini'">Saya juga merasakan ini</button></p></div></article>`).join("")
+  ||'<p>Tidak ada yang cocok. Coba kurangi saringannya — atau tempel masalah ini sendiri.</p>';
+}
+render();
+</script></body></html>
