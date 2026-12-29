@@ -1,7 +1,7 @@
 {
  "name": "Still Broken — Everyday Problems Atlas",
  "license": "MIT",
- "updated": "2026-12-24",
+ "updated": "2026-12-29",
  "problems": [
   {
    "id": "p01",
@@ -27358,6 +27358,876 @@
     "data": "Council shelter programme, stop locations, installation dates.",
     "limits": "AI cannot build or install shelters; councils and installers do that.",
     "challenge": "Can AI tell every bus user when their shelter will be back?"
+   }
+  },
+  {
+   "id": "p149",
+   "title": "Fewer rentals listed and rents rising again — what is a fair weekly rent where I live?",
+   "place": "New Zealand (nationwide rental market)",
+   "country": "New Zealand",
+   "category": "Housing",
+   "who": "Households looking for a rental home anywhere in New Zealand, especially in Wellington, Canterbury and Auckland where listing stock fell fastest",
+   "frequency": "Every week a household is searching, with average asking rents rising for five straight months to November 2026",
+   "evidence": "Law News reported on 8 December 2026 that New Zealand's average asking rent reached NZ$635 a week in November 2026, up 1.4% on a year earlier and the fifth monthly rise in a row, using realestate.co.nz data. National rental listings stood at 7,967, down 9.5% year on year, with stock down 17.3% in Wellington, 12.1% in Canterbury and 11.2% in Auckland; average asking rents were $687 in Auckland, $642 in Wellington and $598 in Canterbury.",
+   "existing": "Listing sites such as realestate.co.nz show current asking rents, and Tenancy Services publishes a free market rent tool built from lodged bonds showing lower quartile, median and upper quartile weekly rents by area, home type and bedrooms.",
+   "gap": "Renters can see asking prices on listing sites and past bond medians from Tenancy Services, but nothing puts the two together suburb by suburb, so a household cannot tell whether a $650 listing is fair, overpriced, or about to disappear in a market with 9.5% fewer listings than a year ago.",
+   "idea": "A fair-rent checker per suburb: live asking rents beside the Tenancy Services bond median and quartiles for the same home type and bedroom count, with the number of active listings, so renters can judge a listing before they apply.",
+   "status": "Partially solved",
+   "source": "https://lawnews.nz/property/rents-on-the-rise-as-wider-housing-market-struggles/",
+   "solutions": [
+    {
+     "text": "A fair-rent checker per suburb: live asking rents beside the Tenancy Services bond median and quartiles for the same home type and bedroom count, with the number of active listings, so renters can judge a listing before they apply.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Rent listings",
+   "city": "",
+   "area": "nationwide",
+   "related_problems": [
+    "p08",
+    "p86",
+    "p98"
+   ],
+   "business_idea": {
+    "gap": "Renters can see asking prices on listing sites and past bond medians from Tenancy Services, but nothing puts the two together suburb by suburb, so a household cannot tell whether a $650 listing is fair, overpriced, or about to disappear in a market with 9.5% fewer listings than a year ago.",
+    "customer": "Renters searching in tight markets, tenant advice services and councils tracking rental stress",
+    "monetisation": "Free for renters; tenant services and councils sponsor the suburb reports."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-12-08",
+    "outlet": "Law News",
+    "tier": 2,
+    "title": "Rents on the rise as wider housing market struggles",
+    "url": "https://lawnews.nz/property/rents-on-the-rise-as-wider-housing-market-struggles/"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Tenancy Services market rent tool",
+     "url": "https://www.tenancy.govt.nz/rent-bond-and-bills/market-rent/?location=New+Plymouth+-+New+Plymouth",
+     "handler": "Government",
+     "country": "New Zealand",
+     "note": "Free official tool showing lower quartile, median and upper quartile weekly rents from bonds lodged over the previous six months, by area, home type and bedrooms. Supply gap: bond data lags by at least a month and shows what tenancies started at, not what is being asked today.",
+     "status": "Proven",
+     "checked": "2026-12-29"
+    },
+    {
+     "name": "realestate.co.nz rentals",
+     "url": "https://www.realestate.co.nz/residential/rental?by=lowest-price&maxbe=2",
+     "handler": "Private",
+     "country": "New Zealand",
+     "note": "National rental listing site whose data underpins the reported November 2026 average asking rent of NZ$635 a week. Supply gap: listings show asking prices only, with no fair-rent benchmark beside each home.",
+     "status": "Proven",
+     "checked": "2026-12-29"
+    }
+   ],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "A suburb fair-rent page joining listing counts and asking rents to official bond quartiles.",
+    "payer": "Mixed",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Bond figures must be shown with their six-month window and Tenancy Services' own caution that they should not be used alone.",
+    "technical": "Needs official data",
+    "basis": "StillProblem assessment, 2026-12-29 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can compare a listing a renter is viewing with the bond median and quartiles for that suburb and home type, and say plainly whether it sits below, at or above the local range.",
+    "data": "Tenancy Services bond data, current listing counts and asking rents by suburb.",
+    "limits": "AI cannot create rental homes or set rents; landlords and the housing supply decide that.",
+    "challenge": "Can AI tell every renter whether the home in front of them is fairly priced?",
+    "robot": {
+     "relevant": false,
+     "note": "No robot is relevant to judging rent fairness. The non-robot option is the checker itself: official bond data and live listings on one page, usable on any phone."
+    }
+   }
+  },
+  {
+   "id": "p150",
+   "title": "The consulate came for 13 days after two years away — how do I get my passport without queuing all night?",
+   "place": "INCAMI, Av. Bustamante 180, Providencia, Santiago, Chile",
+   "country": "Chile",
+   "category": "Documents",
+   "who": "Venezuelan residents in Chile who need a passport pickup, biometric capture or SAIME document fix, among roughly 700,000 Venezuelans living in the country",
+   "frequency": "Daily during the 8–22 December 2026 mobile consulate, after more than two years with no consular service in Chile",
+   "evidence": "EFE reported on 8 December 2026, via Reuters Connect, that thousands of Venezuelans flocked to a mobile consulate in Santiago after more than two years without services. The operation ran 8–22 December 2026 at INCAMI in Providencia: passports requested since 2024 were handed out 8–12 December, and biometric capture for new passports ran 14–22 December by appointment, with people queuing from the night before.",
+   "existing": "The mobile consulate itself, SAIME's online appointment portal for biometric capture, and INCAMI's in-person migration advice in Santiago and regional offices across Chile.",
+   "gap": "After more than two years without consular services in Chile, the only route was a 13-day mobile consulate in one Santiago venue, so people queued overnight with no live information on queue length, which documents were ready, or whether a second visit would ever come.",
+   "idea": "A document-queue notice service for one-off consular operations: who should come on which day, live queue length, documents ready for pickup, and an alert list for the next operation so nobody sleeps outside a door to hold a place.",
+   "status": "Partially solved",
+   "source": "https://www.reutersconnect.com/item/thousands-of-venezuelans-flock-to-mobile-consulate-in-chile-after-more-than-two-years-without-services/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzcwMDE2Mzc3ODQwMDE",
+   "solutions": [
+    {
+     "text": "A document-queue notice service for one-off consular operations: who should come on which day, live queue length, documents ready for pickup, and an alert list for the next operation so nobody sleeps outside a door to hold a place.",
+     "handler": "Community",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Queues & appointments",
+   "city": "Santiago",
+   "area": "Providencia",
+   "related_problems": [
+    "p45",
+    "p83",
+    "p19"
+   ],
+   "business_idea": {
+    "gap": "After more than two years without consular services in Chile, the only route was a 13-day mobile consulate in one Santiago venue, so people queued overnight with no live information on queue length, which documents were ready, or whether a second visit would ever come.",
+    "customer": "Consular teams running mobile operations, migrant support organisations and the residents they serve",
+    "monetisation": "Free for residents; the operating consulate or a migrant-support funder pays per operation."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-12-08",
+    "outlet": "EFE",
+    "tier": 1,
+    "title": "Thousands of Venezuelans flock to mobile consulate in Chile after more than two years without services",
+    "url": "https://www.reutersconnect.com/item/thousands-of-venezuelans-flock-to-mobile-consulate-in-chile-after-more-than-two-years-without-services/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzcwMDE2Mzc3ODQwMDE"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "INCAMI (Instituto Católico Chileno de Migración)",
+     "url": "https://incami.cl/",
+     "handler": "Community",
+     "country": "Chile",
+     "note": "Non-profit migrant support institute whose Providencia premises hosted the December 2026 mobile consulate; it offers in-person legal and migration advice in Santiago and regional offices. Supply gap: advice is not document issuance — passports still depend on the visiting consular team.",
+     "status": "Proven",
+     "checked": "2026-12-29"
+    },
+    {
+     "name": "SAIME online appointments",
+     "url": "https://www.saime.gob.ve",
+     "handler": "Government",
+     "country": "Venezuela",
+     "note": "Venezuela's identification service portal where residents book and pay for passport biometric appointments, used for the 14–22 December 2026 capture days in Santiago. Supply gap: booking a slot does not tell people in Chile when a consular team will next be in the country.",
+     "status": "Proven",
+     "checked": "2026-12-29"
+    }
+   ],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "A queue and pickup notice page per operation, with day-by-day eligibility and an alert list.",
+    "payer": "NGOs",
+    "regulatory_risk": "Medium",
+    "regulatory_note": "Document readiness lists involve personal data; publish counts and call people by appointment, never full identity numbers.",
+    "technical": "No-code",
+    "basis": "StillProblem assessment, 2026-12-29 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can answer, in Spanish, which day a person should come, what to bring, and whether their document type is being served that day.",
+    "data": "The operation's published schedule, eligibility rules and daily queue counts from the venue.",
+    "limits": "AI cannot issue passports or extend a 13-day operation; only the consular authority can.",
+    "challenge": "Can AI stop every overnight queue outside a one-off document operation?",
+    "robot": {
+     "relevant": false,
+     "note": "No robot is relevant to a document queue. The non-robot option is timed arrival windows with SMS or WhatsApp alerts, run by venue staff."
+    }
+   }
+  },
+  {
+   "id": "p151",
+   "title": "The transfer tax was scrapped — so why might sending money cost me more?",
+   "place": "Senegal (nationwide mobile money networks)",
+   "country": "Senegal",
+   "category": "Money",
+   "who": "Mobile money users and rural agents in Senegal who send, receive and cash out money on Wave, Orange Money and other networks",
+   "frequency": "Every transfer, merchant payment and cash-out, as operators decide how to pass on the new charge",
+   "evidence": "BusinessDay reported on 22 December 2026 that Senegal scrapped its direct tax on transfers and merchant payments in November 2026 and replaced it with an 'economic solidarity contribution' of 8–10% of mobile money operators' turnover, which cannot be deducted from corporate tax. Operator and agent associations warned the cost could be passed into user fees and agent commissions, while BCEAO's PI-SPI rules make cross-network transfers free up to CFAF 8,000 a day with fees capped at 0.8% above that.",
+   "existing": "Wave publishes a 1% transfer fee with free deposits, withdrawals and bill payments; Orange Money publishes its own fee grid; and BCEAO's PI-SPI platform carries cross-network transfers under the free-up-to-CFAF-8,000 rule.",
+   "gap": "The direct transfer tax is gone, but the replacement charge on operators can reappear inside user fees and agent commissions, and no single public page shows a sender the full cost of the same transfer across Wave, Orange Money and cross-network PI-SPI before they confirm.",
+   "idea": "A transfer-cost checker for Senegal: enter an amount and destination network, see the sender fee, cash-out fee and any tax for each operator side by side, updated whenever an operator changes its grid.",
+   "status": "Partially solved",
+   "source": "https://businessday.ng/technology/article/how-shifting-mobile-taxes-threaten-africas-rural-agent-networkshow-shifting-mobile-taxes-threaten-africas-rural-agent-networks/?amp",
+   "solutions": [
+    {
+     "text": "A transfer-cost checker for Senegal: enter an amount and destination network, see the sender fee, cash-out fee and any tax for each operator side by side, updated whenever an operator changes its grid.",
+     "handler": "Private",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Mobile money",
+   "city": "",
+   "area": "nationwide",
+   "related_problems": [
+    "p19",
+    "p134",
+    "p136"
+   ],
+   "business_idea": {
+    "gap": "The direct transfer tax is gone, but the replacement charge on operators can reappear inside user fees and agent commissions, and no single public page shows a sender the full cost of the same transfer across Wave, Orange Money and cross-network PI-SPI before they confirm.",
+    "customer": "Senders comparing operators, agent associations and consumer groups watching fee changes",
+    "monetisation": "Free for users; agent associations or consumer funders sponsor the fee tracking."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-12-22",
+    "outlet": "BusinessDay",
+    "tier": 1,
+    "title": "How shifting mobile taxes threaten Africa's rural agent networks",
+    "url": "https://businessday.ng/technology/article/how-shifting-mobile-taxes-threaten-africas-rural-agent-networkshow-shifting-mobile-taxes-threaten-africas-rural-agent-networks/?amp"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Wave Senegal",
+     "url": "https://www.wave.com/fr/",
+     "handler": "Private",
+     "country": "Senegal",
+     "note": "Mobile money service publishing 1% on transfers with free deposits, withdrawals and bill payments. Supply gap: its grid alone does not show what the same transfer costs on a rival network or via PI-SPI.",
+     "status": "Proven",
+     "checked": "2026-12-29"
+    },
+    {
+     "name": "Orange Money Senegal",
+     "url": "https://www.orange.sn",
+     "handler": "Private",
+     "country": "Senegal",
+     "note": "Orange's mobile money service in Senegal with its own published send and cash-out fees. Supply gap: fee grids change without a shared public record, so users cannot see when a tax change reaches their pocket.",
+     "status": "Proven",
+     "checked": "2026-12-29"
+    }
+   ],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "A fee comparison page per amount and network, checked against operator grids whenever they change.",
+    "payer": "Mixed",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Fees must be dated and sourced per operator; the confirmation screen in each app remains the final price.",
+    "technical": "No-code",
+    "basis": "StillProblem assessment, 2026-12-29 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can work out the cheapest route for a given amount — same-network, cross-network PI-SPI under the daily free limit, or cash-out — and explain it in plain French or Wolof.",
+    "data": "Published operator fee grids, PI-SPI caps and the date each grid was last checked.",
+    "limits": "AI cannot stop operators passing the new contribution into fees; it can only make the pass-through visible.",
+    "challenge": "Can AI tell every sender the true full cost before they press confirm?",
+    "robot": {
+     "relevant": false,
+     "note": "No robot is relevant to comparing transfer fees. The non-robot option is a dated fee table and calculator that works on a basic phone browser."
+    }
+   }
+  },
+  {
+   "id": "p152",
+   "title": "Vegetables up 73.6% in a year — what is a fair price at my market today?",
+   "place": "Rwanda (urban and rural markets)",
+   "country": "Rwanda",
+   "category": "Food & Prices",
+   "who": "Households buying food in Rwandan towns and villages, where rural inflation is running far above the urban rate",
+   "frequency": "Every market trip, while food prices rise month on month",
+   "evidence": "The National Institute of Statistics of Rwanda reported on 10 December 2026 that urban inflation reached 21.5% year on year in November 2026, up from 19.5% in October, with food and non-alcoholic beverages up 35% year on year and 4.3% in the month, vegetables up 73.6% year on year and fresh products up 49.7%. Rural inflation was 38.7% and the national rate 31.7%; The New Times reported the same release on 10 December 2026.",
+   "existing": "NISR publishes the monthly consumer price index, and market price collection for farmers has existed through e-Soko, but shoppers get percentages after the fact rather than this week's price per market.",
+   "gap": "Official figures arrive monthly as national percentages, so a shopper in a specific market cannot tell whether today's vegetable price is the new normal, a one-market spike, or worth walking to the next market for.",
+   "idea": "A market price board per town: this week's staple and vegetable prices from named markets beside the official monthly food inflation figure, so households can plan the basket and spot a fair price.",
+   "status": "Partially solved",
+   "source": "https://statistics.gov.rw/print/pdf/node/1850",
+   "solutions": [
+    {
+     "text": "A market price board per town: this week's staple and vegetable prices from named markets beside the official monthly food inflation figure, so households can plan the basket and spot a fair price.",
+     "handler": "Community",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Market prices",
+   "city": "",
+   "area": "nationwide",
+   "related_problems": [
+    "p87",
+    "p128",
+    "p19"
+   ],
+   "business_idea": {
+    "gap": "Official figures arrive monthly as national percentages, so a shopper in a specific market cannot tell whether today's vegetable price is the new normal, a one-market spike, or worth walking to the next market for.",
+    "customer": "Market shoppers, trader associations and local radio stations reading weekly prices",
+    "monetisation": "Free for shoppers; trader associations and radio stations sponsor the weekly board."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-12-10",
+    "outlet": "National Institute of Statistics of Rwanda",
+    "tier": 1,
+    "title": "Consumer Price Index (CPI), November 2026",
+    "url": "https://statistics.gov.rw/print/pdf/node/1850"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "NISR Consumer Price Index",
+     "url": "https://statistics.gov.rw/print/pdf/node/1850",
+     "handler": "Government",
+     "country": "Rwanda",
+     "note": "Official monthly inflation release; the November 2026 edition, updated 10 December 2026, put urban food inflation at 35% year on year. Supply gap: national percentages do not tell a shopper today's price in her own market.",
+     "status": "Proven",
+     "checked": "2026-12-29"
+    }
+   ],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "Weekly price collection in a handful of named markets, published beside the official monthly index.",
+    "payer": "Mixed",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Prices must carry market, date and unit; never present a collected price as an official price.",
+    "technical": "Simple app",
+    "basis": "StillProblem assessment, 2026-12-29 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can turn weekly market prices and the official index into a plain answer: what a family basket costs this week, and which items jumped most.",
+    "data": "Collected market prices by town and item, plus NISR monthly CPI releases.",
+    "limits": "AI cannot grow more food or lower prices; it can only help households plan and compare.",
+    "challenge": "Can AI tell every shopper what a fair basket costs this week?",
+    "robot": {
+     "relevant": false,
+     "note": "No robot is relevant to market prices. The non-robot option is human price collectors with a phone form, read out on local radio."
+    }
+   }
+  },
+  {
+   "id": "p153",
+   "title": "A text says update my 2027 tax card — is it really from Skatteetaten?",
+   "place": "Norway (nationwide)",
+   "country": "Norway",
+   "category": "Safety",
+   "who": "Everyone in Norway who received a 2027 tax card from 15 December 2026 and may also receive a fake message copying the tax agency",
+   "frequency": "Each tax-card, tax-return and settlement mailing, when fake messages spike",
+   "evidence": "englishnews.no reported on 17 December 2026 that Skatteetaten, the Norwegian Tax Administration, had received reports of fraudulent texts and emails copying its logo and language since the 2027 tax cards were sent out on 15 December 2026, asking recipients to 'update' their tax card through a link. The agency's 16 December 2026 press release stressed it never sends unsolicited links by email or SMS and that people should log in themselves at skatteetaten.no.",
+   "existing": "Skatteetaten publishes a fraud warning page with examples of fake messages, and real tax cards sit behind login at skatteetaten.no and Altinn.",
+   "gap": "The warning tells people what the agency never does, but at the moment a convincing message arrives there is no quick check that answers 'is this one real?' for that exact text, sender and link.",
+   "idea": "A message checker for tax season: paste or forward the suspicious text and get a plain verdict against the agency's known rules and current fake examples, with the safe route — type skatteetaten.no yourself — on the same screen.",
+   "status": "Partially solved",
+   "source": "https://englishnews.no/articles/2026-12-17-national-skatteetaten-tax-card-scam-warning/",
+   "solutions": [
+    {
+     "text": "A message checker for tax season: paste or forward the suspicious text and get a plain verdict against the agency's known rules and current fake examples, with the safe route — type skatteetaten.no yourself — on the same screen.",
+     "handler": "Government",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Scams",
+   "city": "",
+   "area": "nationwide",
+   "related_problems": [
+    "p23",
+    "p64",
+    "p96"
+   ],
+   "business_idea": {
+    "gap": "The warning tells people what the agency never does, but at the moment a convincing message arrives there is no quick check that answers 'is this one real?' for that exact text, sender and link.",
+    "customer": "Taxpayers at mailing time, banks whose customers get phished, and the tax agency itself",
+    "monetisation": "Free for the public; the agency or banks sponsor the checker during mailing peaks."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-12-17",
+    "outlet": "englishnews.no",
+    "tier": 2,
+    "title": "Skatteetaten warns of scam messages as the 2027 tax cards are sent out",
+    "url": "https://englishnews.no/articles/2026-12-17-national-skatteetaten-tax-card-scam-warning/"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Skatteetaten fraud warning page",
+     "url": "https://www.skatteetaten.no/en/about-the-tax-administration/security-and-privacy/fraud",
+     "handler": "Government",
+     "country": "Norway",
+     "note": "Official page stating the agency never sends links by email or SMS and never asks for card details or codes, with examples of current fakes including 2027 tax-card phishing. Supply gap: a static warning cannot judge the specific message in a person's hand.",
+     "status": "Proven",
+     "checked": "2026-12-29"
+    },
+    {
+     "name": "Altinn",
+     "url": "https://www.altinn.no/en/forms-overview/tax-administration/order-electronic-tax-deduction-card-on-file-2",
+     "handler": "Government",
+     "country": "Norway",
+     "note": "Norway's official public-services portal where tax deduction cards and agency messages sit behind secure login. Supply gap: people must already distrust the fake message enough to go to Altinn themselves.",
+     "status": "Proven",
+     "checked": "2026-12-29"
+    }
+   ],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "A paste-the-message checker using the agency's published rules and fake examples.",
+    "payer": "Government",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Verdicts must be careful: 'matches known fakes' or 'cannot confirm — log in yourself', never a guarantee of safety.",
+    "technical": "Simple app",
+    "basis": "StillProblem assessment, 2026-12-29 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can compare a forwarded message against the agency's never-rules and current fake examples and explain the verdict in plain Norwegian or English.",
+    "data": "Skatteetaten's published fraud examples, sender patterns and mailing calendar.",
+    "limits": "AI cannot block the messages at the network or recover money already sent; banks and police do that.",
+    "challenge": "Can AI judge every suspicious tax message before a person clicks?",
+    "robot": {
+     "relevant": false,
+     "note": "No robot is relevant to spotting a fake text. The non-robot option is the checker plus a forward-to number staffed during mailing peaks."
+    }
+   }
+  },
+  {
+   "id": "p154",
+   "title": "Only half of us see a specialist within 30 days — which clinic queue is shortest?",
+   "place": "Lithuania (nationwide public clinics)",
+   "country": "Lithuania",
+   "category": "Health",
+   "who": "Patients referred to cardiology, endocrinology, ophthalmology, dermatovenereology or rehabilitation — the five specialties with the longest queues",
+   "frequency": "Every referral, with only 51.4% of first visits seen within 30 days from January to November 2026",
+   "evidence": "The Health Insights reported on 27 December 2026, citing LRT reporting of 15 and 21 December 2026, that only 51.4% of patients seeking a first visit in Lithuania's five longest-queue specialties were seen within 30 days from January to November 2026, against a ministry target of at least 70% by 2028. Remote skin consultations starting 1 January 2027 will reach only a few family doctors at first because e-health setup and equipment are incomplete.",
+   "existing": "The e. sveikata portal and app let patients register with family doctors and specialists and see referrals, and the National Health Insurance Fund (VLK) funds the public system.",
+   "gap": "Patients can register online, but nobody shows them the real wait by specialty and clinic before they choose, so a referral can land in a two-month queue while a nearer clinic or a remote consult could have seen them sooner.",
+   "idea": "A waiting-time board by specialty and clinic: share seen within 30 days, current typical wait, and which family doctors offer the new remote skin and eye consultations, so patients and family doctors pick the shortest safe queue.",
+   "status": "Partially solved",
+   "source": "https://thehealthinsights.eu/news/lithuania-specialist-waiting-list-plan-2027",
+   "solutions": [
+    {
+     "text": "A waiting-time board by specialty and clinic: share seen within 30 days, current typical wait, and which family doctors offer the new remote skin and eye consultations, so patients and family doctors pick the shortest safe queue.",
+     "handler": "Government",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Hospital queues",
+   "city": "",
+   "area": "nationwide",
+   "related_problems": [
+    "p62",
+    "p22",
+    "p25"
+   ],
+   "business_idea": {
+    "gap": "Patients can register online, but nobody shows them the real wait by specialty and clinic before they choose, so a referral can land in a two-month queue while a nearer clinic or a remote consult could have seen them sooner.",
+    "customer": "Patients choosing a clinic, family doctors making referrals, and the ministry tracking its 70% target",
+    "monetisation": "Free for patients; the health ministry or insurance fund sponsors the public board."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-12-27",
+    "outlet": "The Health Insights",
+    "tier": 2,
+    "title": "Lithuania waiting list plan adds telemedicine",
+    "url": "https://thehealthinsights.eu/news/lithuania-specialist-waiting-list-plan-2027"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "e. sveikata (e-health portal and app)",
+     "url": "https://www.esveikata.lt/duk/duk-mobilioji-programele",
+     "handler": "Government",
+     "country": "Lithuania",
+     "note": "Official portal and app where patients register with family doctors and specialists, see referrals and prescriptions. Supply gap: registration shows slots, not the typical wait or the 30-day performance of each clinic queue.",
+     "status": "Proven",
+     "checked": "2026-12-29"
+    },
+    {
+     "name": "National Health Insurance Fund (VLK)",
+     "url": "https://ligoniukasa.lrv.lt/en/",
+     "handler": "Government",
+     "country": "Lithuania",
+     "note": "State fund running compulsory health insurance and paying for public specialist care. Supply gap: funding and rules do not by themselves shorten a given patient's queue.",
+     "status": "Proven",
+     "checked": "2026-12-29"
+    }
+   ],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "A public board from registration data: waits by specialty and clinic, updated monthly.",
+    "payer": "Government",
+    "regulatory_risk": "Medium",
+    "regulatory_note": "Waiting data must be aggregated so no patient is identifiable, and urgent fast-track rules must be shown beside routine waits.",
+    "technical": "Needs official data",
+    "basis": "StillProblem assessment, 2026-12-29 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can read a referral and suggest the clinics with the shortest current wait for that specialty, including remote-consult options where they exist.",
+    "data": "Registration and waiting-time data by specialty and clinic, plus which family doctors offer remote consultations.",
+    "limits": "AI cannot create specialists or equipment; the shortage behind the queue is a staffing problem.",
+    "challenge": "Can AI put every referred patient in the shortest safe queue?",
+    "robot": {
+     "relevant": false,
+     "note": "No robot is relevant to a specialist queue. The non-robot option is the waiting-time board plus family-doctor remote consultations by phone or video."
+    }
+   }
+  },
+  {
+   "id": "p155",
+   "title": "Daycare share cut to 21.3% — why is my January bill still higher?",
+   "place": "Copenhagen, Denmark",
+   "country": "Denmark",
+   "category": "School",
+   "who": "Parents with a child in Copenhagen nursery, kindergarten, childminding or after-school care facing January 2027 rates",
+   "frequency": "Monthly, with the first higher bill due in advance for January 2027",
+   "evidence": "CPH Magazine reported on 8 December 2026, citing The Local Denmark, that Copenhagen childcare prices rise from January 2027 after a May 2026 cut: nursery with lunch from 4,289 to 4,604 kroner a month, childminding for under-3s from 3,489 to 3,837 kroner, and kindergarten with lunch from 2,816 to 3,045 kroner. Nationally, the Folketing adopted law L 35 on 3 December 2026 cutting the maximum parent share of daycare operating costs from 25% to 21.3% from 1 January 2027, but each municipality sets its own rates.",
+   "existing": "The City of Copenhagen publishes its full 2026 and 2027 price list, and borger.dk explains income-based and sibling subsidies with a digital application to the municipality.",
+   "gap": "The national cap fell, but the bill is set by each municipality's cost per place, so a Copenhagen parent cannot see from one page why January costs more, what their income-based subsidy will cover, or what a sibling place adds.",
+   "idea": "A childcare bill explainer per municipality: the new rate, the old rate, the parent-share cap, and an income-based subsidy estimate on one page, so the January bill holds no surprises.",
+   "status": "Partially solved",
+   "source": "https://cphmagazine.com/articles/copenhagen-childcare-prices-to-rise-from-january-2027",
+   "solutions": [
+    {
+     "text": "A childcare bill explainer per municipality: the new rate, the old rate, the parent-share cap, and an income-based subsidy estimate on one page, so the January bill holds no surprises.",
+     "handler": "Government",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Childcare",
+   "city": "Copenhagen",
+   "area": "citywide",
+   "related_problems": [
+    "p25",
+    "p46",
+    "p95"
+   ],
+   "business_idea": {
+    "gap": "The national cap fell, but the bill is set by each municipality's cost per place, so a Copenhagen parent cannot see from one page why January costs more, what their income-based subsidy will cover, or what a sibling place adds.",
+    "customer": "Parents budgeting for January, municipal family services and parent associations",
+    "monetisation": "Free for parents; municipalities sponsor the explainer for their own rates."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-12-08",
+    "outlet": "CPH Magazine",
+    "tier": 2,
+    "title": "Copenhagen childcare prices to rise from January 2027",
+    "url": "https://cphmagazine.com/articles/copenhagen-childcare-prices-to-rise-from-january-2027"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "City of Copenhagen childcare prices",
+     "url": "https://international.kk.dk/live/childcare-and-school/cost-of-childcare-0-18-years",
+     "handler": "Government",
+     "country": "Denmark",
+     "note": "Official municipal price list showing May 2026 and January 2027 rates, including nursery with lunch rising from DKK 4,289 to DKK 4,604. Supply gap: a price list does not explain the national cap change or estimate a family's subsidy.",
+     "status": "Proven",
+     "checked": "2026-12-29"
+    },
+    {
+     "name": "borger.dk income-based daycare subsidy",
+     "url": "https://lifeindenmark.borger.dk/family-and-children/childcare/income-based-daycare-subsidy--sibling-subsidy-and-other-subsidies",
+     "handler": "Government",
+     "country": "Denmark",
+     "note": "National citizen portal explaining income-based, sibling, treatment and socio-educational subsidies and linking the digital application. Supply gap: subsidy rules sit apart from the municipal bill a parent is trying to understand.",
+     "status": "Proven",
+     "checked": "2026-12-29"
+    }
+   ],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "A per-municipality explainer joining rates, cap and subsidy thresholds.",
+    "payer": "Government",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Subsidy estimates must be labelled estimates; the municipality's recalculation from the income register decides the final amount.",
+    "technical": "No-code",
+    "basis": "StillProblem assessment, 2026-12-29 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can take a child's age, care type and household income band and explain the January bill line by line, including sibling discount.",
+    "data": "Municipal rate tables, the 21.3% cap and borger.dk subsidy thresholds.",
+    "limits": "AI cannot lower the cost per place that drives the municipal rate.",
+    "challenge": "Can AI explain every family's January childcare bill before it arrives?",
+    "robot": {
+     "relevant": false,
+     "note": "No robot is relevant to a childcare bill. The non-robot option is the explainer page plus the municipality's own subsidy application."
+    }
+   }
+  },
+  {
+   "id": "p156",
+   "title": "Our advance and backpay never came — when will daily-paid workers actually be paid?",
+   "place": "NAMDEVCO Market, Debe, Trinidad and Tobago",
+   "country": "Trinidad and Tobago",
+   "category": "Work",
+   "who": "About 450 daily-paid NAMDEVCO workers and staff of the Siparia and Princes Town regional corporations awaiting salary, advance payment and backpay",
+   "frequency": "Each pay cycle, and acutely in the December 2026 payout round before Christmas",
+   "evidence": "TT Gazette reported on 24 December 2026, citing Guardian Media, that hundreds of daily-paid workers at the National Agricultural Marketing and Development Corporation (NAMDEVCO) received no advance payment, salary increase or outstanding backpay before Christmas. Union official Jason Gordon said about 450 NAMDEVCO workers were left out of the advance, while workers at the Siparia and Princes Town regional corporations were also still awaiting salaries.",
+   "existing": "NAMDEVCO runs the wholesale and farmers' markets where these workers are employed, and the Ministry of Labour oversees decent work and industrial peace, but neither publishes a worker-facing pay-date status for the payout.",
+   "gap": "Workers hear that a national payout is coming, but nobody publishes a per-employer payment date they can check, so 450 market workers and hundreds of corporation staff learned they were left out only when the money did not arrive.",
+   "idea": "A pay-date tracker for public payouts: each state employer, who is covered, promised date, paid or still waiting, updated by the employer and the union, so workers can plan instead of gathering at a market gate for news.",
+   "status": "Partially solved",
+   "source": "https://ttgazette.com/article/j97994w5cqx5hgmen8srq6fapx8msmkq",
+   "solutions": [
+    {
+     "text": "A pay-date tracker for public payouts: each state employer, who is covered, promised date, paid or still waiting, updated by the employer and the union, so workers can plan instead of gathering at a market gate for news.",
+     "handler": "Community",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Wages & hours",
+   "city": "Debe",
+   "area": "NAMDEVCO Southern Wholesale Market",
+   "related_problems": [
+    "p125",
+    "p137",
+    "p45"
+   ],
+   "business_idea": {
+    "gap": "Workers hear that a national payout is coming, but nobody publishes a per-employer payment date they can check, so 450 market workers and hundreds of corporation staff learned they were left out only when the money did not arrive.",
+    "customer": "Daily-paid public workers, their unions and the state employers who must answer for dates",
+    "monetisation": "Free for workers; unions or employers sponsor the tracker per payout round."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-12-24",
+    "outlet": "TT Gazette",
+    "tier": 2,
+    "title": "NAMDEVCO, corporation workers await salaries, backpay",
+    "url": "https://ttgazette.com/article/j97994w5cqx5hgmen8srq6fapx8msmkq"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "NAMDEVCO markets",
+     "url": "https://www.namdevco.com/our-markets",
+     "handler": "Government",
+     "country": "Trinidad and Tobago",
+     "note": "State corporation operating the Debe Southern Wholesale Market and other markets where the daily-paid workers are employed. Supply gap: market operations are published, worker pay dates are not.",
+     "status": "Proven",
+     "checked": "2026-12-29"
+    },
+    {
+     "name": "Ministry of Labour",
+     "url": "http://www.labour.gov.tt/",
+     "handler": "Government",
+     "country": "Trinidad and Tobago",
+     "note": "Ministry responsible for decent work, industrial peace and employment services. Supply gap: no public per-employer tracker shows which worker groups have been paid and which still wait.",
+     "status": "Proven",
+     "checked": "2026-12-29"
+    }
+   ],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "A payout status page per employer with promised and actual pay dates.",
+    "payer": "Mixed",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Publish employer-level status only, never individual workers' pay amounts.",
+    "technical": "No-code",
+    "basis": "StillProblem assessment, 2026-12-29 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready now",
+    "role": "AI can answer a worker's question — am I covered, what date was promised, has my employer paid yet — from the tracker in plain language.",
+    "data": "Employer payout schedules, coverage lists by worker group and union confirmations.",
+    "limits": "AI cannot release funds or sign off arrears; treasuries and employers do that.",
+    "challenge": "Can AI tell every daily-paid worker the exact date their money lands?",
+    "robot": {
+     "relevant": false,
+     "note": "No robot is relevant to a missing pay date. The non-robot option is the tracker plus a union-staffed phone and WhatsApp line during payout rounds."
+    }
+   }
+  },
+  {
+   "id": "p157",
+   "title": "Where do I return drink cartons if the deposit start moves to October?",
+   "place": "Croatia (nationwide deposit system)",
+   "country": "Croatia",
+   "category": "Waste",
+   "who": "Shoppers returning drink packaging and small shops that take containers back by hand",
+   "frequency": "Every shop and return trip, with the carton start date unsettled at the turn of 2027",
+   "evidence": "CDS News reported on 2 December 2026, citing N1 Hrvatska, on the proposed delay to expanding Croatia's packaging deposit. The environment ministry's draft of 2 December 2026 would move the deposit start for beverage cartons from 1 January 2027 to 1 October 2027 and for small non-PET plastic drinks packaging to 1 July 2027, while the deposit on bottles and cans stays at EUR 0.10; the draft had not been adopted by late December 2026.",
+   "existing": "The state Environmental Protection and Energy Efficiency Fund (FZOEU) runs the deposit system: shops over 200 square metres and recycling yards must take back deposit packaging and refund EUR 0.10 per bottle or can.",
+   "gap": "Bottles and cans have a clear 10-cent return, but cartons and small non-PET plastic sit between two dates — 1 January in the regulation in force and July or October 2027 in the draft — so shoppers and small shops cannot tell what to accept, charge or refund this month.",
+   "idea": "A deposit checker by packaging type: scan or pick the container and see whether it carries the 10-cent deposit today, where to return it, and the proposed start date if the draft is adopted.",
+   "status": "Partially solved",
+   "source": "https://cdsnews.com/article/zmajlovic-criticises-vuckovic-over-delayed-packaging-deposit-scheme-525178/",
+   "solutions": [
+    {
+     "text": "A deposit checker by packaging type: scan or pick the container and see whether it carries the 10-cent deposit today, where to return it, and the proposed start date if the draft is adopted.",
+     "handler": "Government",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Recycling drop-off",
+   "city": "",
+   "area": "nationwide",
+   "related_problems": [
+    "p49",
+    "p139",
+    "p08"
+   ],
+   "business_idea": {
+    "gap": "Bottles and cans have a clear 10-cent return, but cartons and small non-PET plastic sit between two dates — 1 January in the regulation in force and July or October 2027 in the draft — so shoppers and small shops cannot tell what to accept, charge or refund this month.",
+    "customer": "Shoppers, small shops taking returns by hand, and the fund running the system",
+    "monetisation": "Free for shoppers; the fund or retailer associations sponsor the checker."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-12-02",
+    "outlet": "CDS News",
+    "tier": 2,
+    "title": "Zmajlović criticises Vučković over delayed packaging deposit scheme",
+    "url": "https://cdsnews.com/article/zmajlovic-criticises-vuckovic-over-delayed-packaging-deposit-scheme-525178/"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "FZOEU deposit system (povratna naknada)",
+     "url": "https://www.fzoeu.hr/hr/u-primjeni-nove-odredbe-o-povratnoj-naknadi-i-naplati-vrlo-laganih-vrecica/10074",
+     "handler": "Government",
+     "country": "Croatia",
+     "note": "State fund running the deposit system, refunding EUR 0.10 per returned bottle or can through shops and recycling yards. Supply gap: fund pages state the rules for bottles and cans, not a per-container answer for cartons caught between two start dates.",
+     "status": "Proven",
+     "checked": "2026-12-29"
+    }
+   ],
+   "feasibility": {
+    "capital": "Near-zero",
+    "capital_note": "A packaging-type checker with today's rule and the proposed dates, updated when the draft is adopted.",
+    "payer": "Government",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Draft dates must be labelled proposed until published in Narodne novine; the regulation in force decides refunds.",
+    "technical": "No-code",
+    "basis": "StillProblem assessment, 2026-12-29 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can identify a container from a photo or description and say whether it carries a deposit today and where it can be returned.",
+    "data": "The deposit regulation in force, draft amendments and FZOEU take-back rules.",
+    "limits": "AI cannot accept packaging or pay refunds; shops, machines and the fund do that.",
+    "challenge": "Can AI tell every shopper which containers earn 10 cents today?",
+    "robot": {
+     "relevant": true,
+     "name": "Reverse vending machine with carton recognition",
+     "role": "A return machine that recognises cartons and small non-PET plastic as well as bottles and cans can accept the new packaging types the day their deposit starts, instead of turning shoppers away.",
+     "limits": "Machines cost money and need space and servicing; small shops taking returns by hand still need the checker and a clear refund deadline. The non-robot option is manual take-back with the packaging checker.",
+     "cost_total_usd": "US$15,000–40,000",
+     "cost_basis": "StillProblem estimate, 2026-12-29 — typical purchase range for a single reverse vending machine, not a quoted Croatian price."
+    }
+   }
+  },
+  {
+   "id": "p158",
+   "title": "Tap water once every seven to ten days — which day is our ward's turn?",
+   "place": "Bidur, Nuwakot District, Nepal",
+   "country": "Nepal",
+   "category": "Water & Power",
+   "who": "About 25,000–30,000 people in 5,000 households served by the Bidur water committee, including 1,200–1,500 households in Trishuli Colony cut off entirely",
+   "frequency": "Every day since the 26 August 2026 flood, with supply at intervals of seven to ten days",
+   "evidence": "The Kathmandu Post reported on 24 December 2026 that the Bhotekoshi river flood of 26 August 2026 damaged about 7.5 kilometres of Bidur's main drinking-water pipeline, leaving 25,000–30,000 people in 5,000 households with water only every seven to ten days and 1,200–1,500 households in Trishuli Colony cut off completely. Some households buy tanker water at Rs2,500–2,800 per tanker, and the water committee carries heavy debt while reconstruction needs private land and compensation.",
+   "existing": "The Bidur Water Supply and Sanitation Consumers' Committee draws water from the Tadi river and distributes it in rotation, and the federal Department of Water Supply and Sewerage Management is the lead agency for water systems.",
+   "gap": "Households get water every seven to ten days with no published rotation they can plan around, some areas are cut off entirely, and there is no public rebuild timetable showing when the pipeline, funding and land questions will be settled.",
+   "idea": "A water rotation and rebuild tracker for Bidur: which ward gets water on which day, tanker prices, and milestone dates for pipeline repair, so households can store, buy and plan instead of waiting and guessing.",
+   "status": "Partially solved",
+   "source": "https://kathmandupost.com/province-no-3/2026/12/24/flood-hit-pipeline-leaves-thousands-in-bidur-without-regular-water-supply",
+   "solutions": [
+    {
+     "text": "A water rotation and rebuild tracker for Bidur: which ward gets water on which day, tanker prices, and milestone dates for pipeline repair, so households can store, buy and plan instead of waiting and guessing.",
+     "handler": "Community",
+     "status": "Proposed",
+     "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day",
+     "based_on": ""
+    }
+   ],
+   "subcategory": "Water supply",
+   "city": "Bidur",
+   "area": "Wards 1, 2, 4, 5, 6 and 9; Trishuli Colony",
+   "related_problems": [
+    "p103",
+    "p104",
+    "p49"
+   ],
+   "business_idea": {
+    "gap": "Households get water every seven to ten days with no published rotation they can plan around, some areas are cut off entirely, and there is no public rebuild timetable showing when the pipeline, funding and land questions will be settled.",
+    "customer": "Bidur households, the water committee and the municipality coordinating tankers and repairs",
+    "monetisation": "Free for households; the municipality or a relief funder sponsors the tracker until supply is restored."
+   },
+   "votes": 0,
+   "votes_agree": 0,
+   "votes_disagree": 0,
+   "source_media": {
+    "date": "2026-12-24",
+    "outlet": "The Kathmandu Post",
+    "tier": 1,
+    "title": "Flood-hit pipeline leaves thousands in Bidur without regular water supply",
+    "url": "https://kathmandupost.com/province-no-3/2026/12/24/flood-hit-pipeline-leaves-thousands-in-bidur-without-regular-water-supply"
+   },
+   "news_verified": true,
+   "existing_solutions": [
+    {
+     "name": "Department of Water Supply and Sewerage Management (DWSSM)",
+     "url": "https://dwssm.gov.np/our-team-detail/29/",
+     "handler": "Government",
+     "country": "Nepal",
+     "note": "Federal department responsible for planning, implementing, operating and repairing water supply and sanitation systems across Nepal. Supply gap: national responsibility has not yet produced a published rebuild timetable for Bidur's pipeline.",
+     "status": "Proven",
+     "checked": "2026-12-29"
+    },
+    {
+     "name": "Bidur Municipality",
+     "url": "http://www.bidurmun.gov.np/",
+     "handler": "Government",
+     "country": "Nepal",
+     "note": "Municipality for Bidur, whose wards 1, 2, 4, 5, 6 and 9 are among the hardest hit by the supply failure. Supply gap: residents still have no ward-by-ward water rotation they can check each morning.",
+     "status": "Proven",
+     "checked": "2026-12-29"
+    }
+   ],
+   "feasibility": {
+    "capital": "Low",
+    "capital_note": "A ward rotation board and rebuild milestone page maintained with the water committee.",
+    "payer": "Mixed",
+    "regulatory_risk": "Low",
+    "regulatory_note": "Rotation dates must come from the committee and be corrected openly when pressure or power problems change them.",
+    "technical": "No-code",
+    "basis": "StillProblem assessment, 2026-12-29 — an estimate for a local first version, not a fact and not a market size."
+   },
+   "ai_solution": {
+    "readiness": "Ready with official data",
+    "role": "AI can tell each household its next expected water day, storage needed until then, and the current tanker price range.",
+    "data": "Committee rotation schedules, ward lists, tanker prices and rebuild milestones.",
+    "limits": "AI cannot rebuild 7.5 kilometres of pipeline or settle land compensation; engineers, funders and the committee do that.",
+    "challenge": "Can AI tell every Bidur household exactly which day water comes?",
+    "robot": {
+     "relevant": true,
+     "name": "Pipeline inspection crawler",
+     "role": "A camera crawler inside surviving pipe sections can find cracks and blockages before crews dig, so repair money goes to the worst stretches first.",
+     "limits": "It cannot inspect the 7.5 kilometres already washed away, and it does not replace excavation, new pipe or land agreements. The non-robot option is pressure testing and manual inspection by the committee's engineers.",
+     "cost_total_usd": "US$20,000–60,000",
+     "cost_basis": "StillProblem estimate, 2026-12-29 — typical purchase range for a municipal pipe-inspection crawler system, not a quoted Nepalese price."
+    }
    }
   }
  ],
