@@ -1,6 +1,6 @@
 {
  "world": "digital",
- "updated": "2026-12-15",
+ "updated": "2026-12-29",
  "source_rules": "Verified news/research, verified posts from accounts with over 1 million followers, or forum threads legitimated by other members; labels kept apart; no polarisation, conflict or SARA offence.",
  "problems": [
   {
@@ -897,6 +897,156 @@
     "limits": "AI cannot fix an app that ignores system text settings or hard-codes tiny low-contrast labels. App makers still have to respect accessibility settings, and eyesight itself needs proper care.",
     "readiness": "Ready now",
     "role": "AI can learn a reader's comfortable text size and contrast, then reflow apps and web pages to match without breaking buttons or cutting off labels. It can also read aloud or summarise the parts that still refuse to enlarge.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
+   }
+  },
+  {
+   "id": "p90031",
+   "slug": "why-do-links-i-saved-stop-working",
+   "title": "Why do links I saved stop working?",
+   "marker": "Access",
+   "label": "Partially solved",
+   "desc": "Pages get deleted, moved or taken offline, so saved links, citations and bookmarks quietly die. Pew Research found 38% of webpages that existed in 2013 were no longer accessible a decade later, and 23% of news webpages contain at least one broken link.",
+   "source_kind": "Verified news/research",
+   "source_label": "Verified research · Pew Research Center 2024",
+   "source_url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2024/05/pl_2024.05.17_link-rot_report.pdf",
+   "service": "Internet Archive Wayback Machine",
+   "service_url": "https://web.archive.org/",
+   "feasibility": {
+    "capital": "Small",
+    "technical": "Simple app",
+    "payer": "Small businesses",
+    "risk": "Archiving pages that were meant to be removed; copyright and privacy."
+   },
+   "ai_solution": {
+    "challenge": "Can AI keep a saved link useful after the page behind it disappears?",
+    "data": "It needs the saved links themselves and permission to check them and look for archived copies.",
+    "limits": "AI cannot bring back a page that was never archived, and an archived copy may be incomplete or out of date. Pages removed for privacy or legal reasons should not be resurrected, so a person still decides what is fair to keep.",
+    "readiness": "Ready now",
+    "role": "AI can check saved links and bookmarks for dead pages, find the closest archived copy, and warn before a cited page vanishes so it can be saved in time. It can also suggest the new address when a page has simply moved.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
+   }
+  },
+  {
+   "id": "p90032",
+   "slug": "why-do-i-have-to-prove-i-am-human-to-use-a-website",
+   "title": "Why do I have to prove I am human to use a website?",
+   "marker": "Access",
+   "label": "Partially solved",
+   "desc": "CAPTCHA puzzles guard sign-ups and forms against bots, but they have grown harder for people too. A USENIX Security study of 1,400 participants solving 14,000 CAPTCHAs found big differences in solving time and people giving up partway.",
+   "source_kind": "Verified news/research",
+   "source_label": "Verified research · USENIX Security 2023",
+   "source_url": "https://www.usenix.org/conference/usenixsecurity23/presentation/searles",
+   "service": "Cloudflare Turnstile",
+   "service_url": "https://developers.cloudflare.com/turnstile/get-started/",
+   "feasibility": {
+    "capital": "Medium",
+    "technical": "Needs official data",
+    "payer": "Small businesses",
+    "risk": "Blocking real people, especially with disabilities; letting bots through."
+   },
+   "ai_solution": {
+    "challenge": "Can AI tell bots from people without making every visitor solve a puzzle?",
+    "data": "It needs privacy-respecting signals from the visit itself, judged on the website's side rather than by interrogating the visitor.",
+    "limits": "AI cannot end the arms race: bot makers adapt, and any check can wrongly block a real person, including people using assistive technology. Websites still need an accessible alternative route in, not just a harder puzzle.",
+    "readiness": "Ready now",
+    "role": "AI can judge from background signals whether a visit looks automated, so most people pass without seeing a challenge at all. It can reserve extra checks for genuinely suspicious traffic and explain to the site owner why visitors are being turned away.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
+   }
+  },
+  {
+   "id": "p90033",
+   "slug": "why-does-my-phone-buzz-with-notifications-all-day",
+   "title": "Why does my phone buzz with notifications all day?",
+   "marker": "Home tech",
+   "label": "Partially solved",
+   "desc": "Every app asks for attention at once, so important alerts drown in promotions and group-chat noise. Common Sense Media tracked about 200 US 11- to 17-year-olds and found a median of 237 notifications on a typical day.",
+   "source_kind": "Verified news/research",
+   "source_label": "Verified research · Common Sense Media 2023",
+   "source_url": "https://www.commonsensemedia.org/kids-action/articles/what-teens-want-adults-to-know-about-their-relationships-with-smartphones",
+   "service": "Apple Scheduled Summary and Focus",
+   "service_url": "https://support.apple.com/en-gb/guide/iphone/iph7c3d96bab/26/ios",
+   "feasibility": {
+    "capital": "Small",
+    "technical": "Simple app",
+    "payer": "Residents",
+    "risk": "Silencing an urgent alert; reading private notification content."
+   },
+   "ai_solution": {
+    "challenge": "Can AI let only the notifications that matter interrupt, and batch the rest?",
+    "data": "It needs the person's own rules for who and what is urgent, plus on-device access to incoming notifications.",
+    "limits": "AI cannot know for sure which message is the emergency, and a wrongly silenced alert can cost more than a hundred buzzes. The person still sets the rules, and apps still decide how loudly they ask for attention.",
+    "readiness": "Ready now",
+    "role": "AI can learn which senders and apps a person actually opens, deliver the rest in a scheduled summary, and let family, work or delivery alerts through immediately. It can suggest switching off notifications from apps that are never opened.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
+   }
+  },
+  {
+   "id": "p90034",
+   "slug": "why-does-the-same-person-appear-five-times-in-my-contacts",
+   "title": "Why does the same person appear five times in my contacts?",
+   "marker": "Accounts",
+   "label": "Partially solved",
+   "desc": "Contacts synced from several accounts, SIM cards and apps create duplicate listings with different numbers, so it is unclear which entry is current. Google notes duplicates saved in different Google Accounts cannot be merged directly.",
+   "source_kind": "Official",
+   "source_label": "Official support · Google Contacts Help",
+   "source_url": "https://support.google.com/contacts/answer/7078226?hl=en-GB",
+   "service": "Google Contacts Merge & fix",
+   "service_url": "https://contacts.google.com/",
+   "feasibility": {
+    "capital": "Near-zero",
+    "technical": "Simple app",
+    "payer": "Residents",
+    "risk": "Merging two different people who share a name."
+   },
+   "ai_solution": {
+    "challenge": "Can AI merge duplicate contacts across accounts without mixing up two different people?",
+    "data": "It needs permission to read the address books being cleaned, across every account and device where copies live.",
+    "limits": "AI cannot merge contacts it has no access to, and similar names with different numbers may be relatives, not duplicates. A person should confirm uncertain matches, and the merge must stay reversible.",
+    "readiness": "Ready now",
+    "role": "AI can spot listings that are the same person across accounts, show which numbers and emails each copy holds, and merge them into one card keeping every detail. It can flag the entries it is unsure about instead of merging them silently.",
+    "robot": {
+     "relevant": false,
+     "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
+    }
+   }
+  },
+  {
+   "id": "p90035",
+   "slug": "why-can-using-my-phone-abroad-cost-so-much-more-than-at-home",
+   "title": "Why can using my phone abroad cost so much more than at home?",
+   "marker": "Money & safety",
+   "label": "Partially solved",
+   "desc": "Roaming charges, fair-use limits and accidental connections near borders or on ships can turn ordinary phone use into a surprise bill. Ofcom warns roaming can result in extra charges and advises checking the package before travelling.",
+   "source_kind": "Official",
+   "source_label": "Official guidance · Ofcom",
+   "source_url": "https://www.ofcom.org.uk/phones-and-broadband/saving-money/using-your-mobile-abroad",
+   "service": "Airalo travel eSIM",
+   "service_url": "https://www.airalo.com/blog/best-esim-for-bali",
+   "feasibility": {
+    "capital": "Small",
+    "technical": "Needs official data",
+    "payer": "Residents",
+    "risk": "Out-of-date tariff advice; eSIM-incompatible or locked phones."
+   },
+   "ai_solution": {
+    "challenge": "Can AI tell a traveller, before departure, what their phone will really cost abroad?",
+    "data": "It needs the traveller's home plan, destination and trip length, plus current official roaming tariffs and eSIM prices for that route.",
+    "limits": "AI cannot change carrier tariffs, stop a phone latching onto a border or ship network by itself, or make a locked or eSIM-incompatible phone accept a travel eSIM. The traveller still chooses and sets any spending cap with their provider.",
+    "readiness": "Ready with official data",
+    "role": "AI can compare the home plan's roaming charges with travel eSIM and local SIM options for the actual trip, in plain money terms. It can warn about border and ferry connections, background data use, and remind the traveller to set a bill limit before leaving.",
     "robot": {
      "relevant": false,
      "note": "No sensible robot for this problem — it lives inside phones and computers, so software and clearer design are the fix, not hardware."
