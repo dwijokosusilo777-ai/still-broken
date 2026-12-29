@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StillProblem — Clean Continent Globe (contoh)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#050505;color:#f4f1e8;font-family:"IBM Plex Mono",monospace;overflow:hidden}
+#globe{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}#globe:active{cursor:grabbing}
+.pill{position:fixed;z-index:5;display:flex;align-items:center;gap:8px;background:rgba(18,18,18,.78);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:9px 13px;backdrop-filter:blur(14px);box-shadow:0 12px 35px rgba(0,0,0,.35);font-size:12px}
+#brand{top:16px;left:16px;font-weight:700;letter-spacing:.02em}.dotlogo{width:10px;height:10px;border-radius:50%;background:#f5d76e;box-shadow:0 0 0 4px rgba(245,215,110,.15)}
+#badge{top:16px;right:16px;color:#f5d76e}
+#filters{top:64px;left:50%;transform:translateX(-50%);padding:5px}
+button{font:inherit;color:#ddd;background:transparent;border:0;border-radius:999px;padding:7px 11px;cursor:pointer;white-space:nowrap}button:hover{color:#fff}button.active{background:#f5d76e;color:#111;font-weight:700}
+#intro{position:fixed;z-index:4;left:22px;bottom:92px;max-width:330px;pointer-events:none}
+#intro h1{font-size:clamp(25px,4vw,44px);line-height:1.05;margin:0 0 10px;font-weight:600;letter-spacing:-.04em}
+#intro p{margin:0;color:#bdb8aa;font-size:13px;line-height:1.65}
+#legend{left:16px;bottom:20px}.sw{width:9px;height:9px;border-radius:50%;display:inline-block}.green{background:#58d68d}.amber{background:#f0ad4e}.yellow{background:#f5d76e}
+#dock{right:16px;bottom:20px;padding:5px}#dock a{color:#ddd;text-decoration:none;padding:7px 11px;border-radius:999px}#dock a:hover{color:#fff}
+#hint{left:50%;bottom:22px;transform:translateX(-50%);color:#aaa;font-size:11px;pointer-events:none}
+#preview{position:fixed;z-index:10;right:18px;top:112px;width:min(360px,calc(100vw - 32px));background:rgba(16,16,16,.92);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:18px;backdrop-filter:blur(18px);box-shadow:0 24px 60px rgba(0,0,0,.5);display:none}
+#preview.show{display:block}#preview h2{margin:4px 34px 6px 0;font-size:24px;line-height:1.15}#preview .meta{color:#f5d76e;font-size:11px;text-transform:uppercase;letter-spacing:.12em}
+#close{position:absolute;right:10px;top:10px;width:32px;height:32px;padding:0;border:1px solid rgba(255,255,255,.18)}
+.problem{border-top:1px solid rgba(255,255,255,.12);padding:11px 0}.problem b{display:block;font-size:13px;line-height:1.45}.problem span{font-size:11px;color:#aaa}.status{float:right;font-size:10px!important;padding:3px 7px;border-radius:999px}.solved{color:#07130c!important;background:#58d68d}.gap{color:#171006!important;background:#f0ad4e}
+#preview p{color:#bbb;font-size:12px;line-height:1.6}.cta{display:inline-block;margin-top:6px;background:#f5d76e;color:#111;text-decoration:none;font-weight:700;border-radius:999px;padding:10px 14px;font-size:12px}
+@media(max-width:700px){#badge{display:none}#intro{left:16px;right:16px;bottom:126px;max-width:none}#intro h1{font-size:27px}#intro p{font-size:12px;max-width:300px}#hint{display:none}#legend{bottom:76px;left:12px;font-size:10px}#dock{right:12px;bottom:16px}#preview{top:auto;bottom:76px;right:12px;left:12px;width:auto;max-height:48vh;overflow:auto}#filters{top:62px;max-width:calc(100vw - 20px);overflow:auto}}
+</style></head><body>
+<canvas id="globe" aria-label="Clean globe with continent silhouettes and country problem markers"></canvas>
+<div class="pill" id="brand"><span class="dotlogo"></span>StillProblem</div>
+<div class="pill" id="badge">CONTOH BARU · BELUM LIVE</div>
+<nav class="pill" id="filters" aria-label="Filter problems">
+<button class="active" data-filter="all">All problems</button><button data-filter="solved">Has a solution</button><button data-filter="gap">Open gap</button>
+</nav>
+<section id="intro"><h1>Everyday problems,<br>on one clean globe.</h1><p>40 problems · 23 countries. Tap a glowing country to see what people feel there — and whether someone is already solving it.</p></section>
+<div class="pill" id="legend"><span class="sw green"></span> solving <span class="sw amber"></span> open gap <span class="sw yellow"></span> mixed</div>
+<div class="pill" id="hint">Drag to rotate · Tap a country</div>
+<nav class="pill" id="dock"><a href="globe-atlas-contoh.html">Globe sekarang</a><button id="shuffle" style="background:#f5d76e;color:#111;font-weight:700">Shuffle</button></nav>
+<aside id="preview" aria-live="polite"><button id="close" aria-label="Close">×</button><div class="meta" id="pmeta"></div><h2 id="ptitle"></h2><div id="plist"></div><p>It's my problem, then submit yours.</p><a class="cta" href="https://stillproblem.my.id/#noticeboard">Open on the board →</a></aside>
+<script>
+const COUNTRIES=[{"name": "Australia", "lat": -25, "lon": 134, "problems": [{"title": "Which bin does this go in?", "category": "Waste", "solved": true}, {"title": "Heatwave: where is the nearest cool room?", "category": "Weather", "solved": true}, {"title": "Bin day changed for the holiday — which day now?", "category": "Waste", "solved": true}]}, {"name": "Bangladesh", "lat": 24, "lon": 90, "problems": [{"title": "Cooking gas refill — price and availability", "category": "Food & Prices", "solved": false}, {"title": "Drain blocked before the rains", "category": "Weather", "solved": true}]}, {"name": "Brazil", "lat": -10, "lon": -52, "problems": [{"title": "Rent listings with no real price", "category": "Housing", "solved": true}]}, {"name": "Canada", "lat": 57, "lon": -102, "problems": [{"title": "Homework help in our language, free", "category": "School", "solved": true}]}, {"name": "Colombia", "lat": 4, "lon": -74, "problems": [{"title": "Buses in their own lanes move a whole city", "category": "Transport", "solved": true}]}, {"name": "Egypt", "lat": 27, "lon": 30, "problems": [{"title": "Medicine in stock at the nearest pharmacy?", "category": "Health", "solved": true}]}, {"name": "Germany", "lat": 51, "lon": 10, "problems": [{"title": "Train delayed — by how much, really?", "category": "Transport", "solved": true}]}, {"name": "India", "lat": 21, "lon": 78, "problems": [{"title": "The clinic is open — is the doctor in?", "category": "Health", "solved": true}, {"title": "Water tanker coming today or not?", "category": "Water & Power", "solved": true}]}, {"name": "Indonesia", "lat": -2, "lon": 118, "problems": [{"title": "What is the fair price of rice and chillies today?", "category": "Food & Prices", "solved": true}, {"title": "The bus comes — but when, exactly?", "category": "Transport", "solved": true}, {"title": "Queueing all morning for one document", "category": "Documents", "solved": true}, {"title": "Flood on my street — passable or not?", "category": "Weather", "solved": true}, {"title": "Market stall fees — who charges what?", "category": "Work", "solved": true}, {"title": "Second-hand wheelchair, right size, nearby", "category": "Health", "solved": false}, {"title": "Traffic jam every day — is there a faster way across town?", "category": "Transport", "solved": true}]}, {"name": "Japan", "lat": 37, "lon": 138, "problems": [{"title": "Roadworks on my route this week?", "category": "Transport", "solved": true}, {"title": "Elderly parent alone — daily check-in", "category": "Health", "solved": true}]}, {"name": "Kenya", "lat": 0, "lon": 38, "problems": [{"title": "Rubbish not collected, nobody to tell", "category": "Waste", "solved": false}, {"title": "Mobile money agent has no cash float", "category": "Money", "solved": false}]}, {"name": "Mexico", "lat": 23, "lon": -102, "problems": [{"title": "Which office fixes this broken streetlight?", "category": "Safety", "solved": true}]}, {"name": "Morocco", "lat": 32, "lon": -6, "problems": [{"title": "Exam dates and school closures, confirmed", "category": "School", "solved": false}]}, {"name": "Nigeria", "lat": 9, "lon": 8, "problems": [{"title": "School fees due, amount unclear until the gate", "category": "School", "solved": false}]}, {"name": "Pakistan", "lat": 30, "lon": 70, "problems": [{"title": "Wages paid late, no proof of hours", "category": "Work", "solved": false}]}, {"name": "Peru", "lat": -9, "lon": -75, "problems": [{"title": "Bus stop with no sign, no route, no shade", "category": "Transport", "solved": true}]}, {"name": "Philippines", "lat": 13, "lon": 122, "problems": [{"title": "Is the water safe to drink today?", "category": "Water & Power", "solved": true}, {"title": "Lost documents: first step, in order", "category": "Documents", "solved": true}]}, {"name": "Singapore", "lat": 1, "lon": 104, "problems": [{"title": "Road price rises when the road is busiest", "category": "Transport", "solved": true}]}, {"name": "South Africa", "lat": -29, "lon": 25, "problems": [{"title": "Power cut tonight — planned or a fault?", "category": "Water & Power", "solved": true}, {"title": "Affordable funeral costs, itemised", "category": "Money", "solved": false}]}, {"name": "Thailand", "lat": 15, "lon": 101, "problems": [{"title": "How long is the hospital queue right now?", "category": "Health", "solved": true}, {"title": "Night market pitch — how to get one legally", "category": "Work", "solved": false}]}, {"name": "United Kingdom", "lat": 54, "lon": -2, "problems": [{"title": "Scam calls pretending to be the bank", "category": "Safety", "solved": true}, {"title": "Tap water brown after pipe work", "category": "Water & Power", "solved": true}, {"title": "Driving into the centre at peak hour costs money — on purpose", "category": "Transport", "solved": true}]}, {"name": "United States", "lat": 39, "lon": -98, "problems": [{"title": "Childcare place — any opening near home?", "category": "School", "solved": true}]}, {"name": "Vietnam", "lat": 16, "lon": 108, "problems": [{"title": "Finding a trustworthy plumber nearby", "category": "Housing", "solved": true}]}];
+// Simplified continent outlines (lon,lat), sampled as land dots. Deliberately coarse/clean, not a survey map.
+const LAND=[
+[[-168,66],[-140,70],[-125,71],[-110,68],[-95,69],[-85,66],[-80,73],[-70,62],[-65,50],[-70,44],[-74,40],[-76,35],[-80,32],[-81,26],[-84,30],[-89,30],[-94,29],[-97,26],[-97,22],[-94,18],[-90,21],[-87,21],[-88,16],[-83,9],[-79,9],[-83,15],[-90,14],[-95,16],[-102,20],[-105,23],[-110,24],[-114,30],[-117,33],[-122,37],[-124,46],[-130,54],[-145,60],[-160,58]],
+[[-58,64],[-52,60],[-44,60],[-40,63],[-32,68],[-22,70],[-20,76],[-30,82],[-45,80],[-55,76],[-58,70]],
+[[-79,9],[-72,12],[-64,10],[-52,5],[-44,-3],[-35,-8],[-39,-15],[-40,-22],[-48,-26],[-52,-33],[-58,-39],[-65,-41],[-65,-45],[-68,-50],[-68,-55],[-71,-54],[-74,-50],[-73,-44],[-73,-37],[-71,-30],[-70,-20],[-75,-15],[-79,-8],[-81,-4],[-80,1],[-77,4]],
+[[-17,15],[-10,31],[0,36],[10,37],[20,32],[30,31],[35,28],[38,22],[43,12],[51,12],[48,5],[42,-2],[40,-10],[36,-20],[33,-26],[28,-33],[20,-35],[17,-32],[15,-27],[12,-18],[13,-10],[9,-1],[9,4],[4,6],[-8,4],[-13,8]],
+[[-9,37],[-9,43],[-2,48],[0,50],[7,54],[10,57],[18,56],[21,59],[24,65],[30,70],[50,69],[70,72],[90,75],[110,74],[130,72],[150,70],[170,67],[178,65],[162,60],[156,51],[142,50],[140,40],[129,33],[122,31],[120,25],[108,15],[109,9],[104,2],[100,7],[98,16],[92,21],[88,22],[80,13],[77,8],[72,20],[66,25],[61,25],[57,27],[52,29],[48,30],[50,26],[56,26],[59,22],[55,17],[45,12],[43,12],[38,21],[35,28],[30,36],[27,37],[22,37],[19,42],[12,44],[8,44],[3,43],[0,39],[-2,37]],
+[[113,-22],[114,-28],[115,-34],[118,-35],[124,-33],[130,-32],[136,-35],[140,-38],[145,-38],[150,-37],[153,-30],[153,-25],[146,-19],[142,-11],[142,-17],[136,-15],[132,-11],[126,-14],[122,-17],[118,-20]],
+[[43,-12],[50,-16],[47,-24],[45,-25],[44,-20],[43,-17]], // Madagascar
+[[-5,50],[-3,53],[-5,58],[-2,58],[0,52],[1,51]], // Britain, coarse
+[[130,31],[133,34],[137,35],[140,36],[141,40],[142,44],[140,42],[139,38],[136,34],[132,33]], // Japan, coarse
+[[95,5],[100,0],[105,-6],[110,-7],[114,-8],[110,-3],[102,2],[97,5]], // Indonesia west
+[[119,0],[125,-1],[131,-3],[136,-2],[141,-3],[146,-6],[150,-9],[142,-8],[132,-4],[124,-2],[120,-3]], // Indonesia east / New Guinea
+[[117,5],[122,7],[126,9],[122,14],[120,18],[118,16],[120,10]], // Philippines
+[[167,-45],[172,-41],[176,-38],[178,-37],[174,-41],[169,-46]], // New Zealand
+];
+const ISLAND_DOTS=[[80,8],[121,24],[103,1],[115,0],[122,-9],[147,-42],[19,65],[-18,65],[-77,21],[-70,19]];
+function inside(lon,lat,poly){let c=false;for(let i=0,j=poly.length-1;i<poly.length;j=i++){const xi=poly[i][0],yi=poly[i][1],xj=poly[j][0],yj=poly[j][1];if(((yi>lat)!==(yj>lat))&&(lon<(xj-xi)*(lat-yi)/(yj-yi)+xi))c=!c}return c}
+const landDots=[];
+for(let lat=-58;lat<=82;lat+=1.25){const step=1.25/Math.max(.28,Math.cos(lat*Math.PI/180));for(let lon=-180;lon<180;lon+=step){if(LAND.some(p=>inside(lon,lat,p)))landDots.push([lat,lon])}}
+ISLAND_DOTS.forEach(d=>landDots.push(d));
+const canvas=document.getElementById('globe'),ctx=canvas.getContext('2d');
+let W,H,DPR,rotLon=112,rotLat=18,filter='all',selected=null,drag=null,auto=true,last=performance.now();
+function resize(){DPR=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;canvas.width=W*DPR;canvas.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0)}addEventListener('resize',resize);resize();
+const rad=d=>d*Math.PI/180;
+function project(lat,lon){
+ const phi=rad(lat),lam=rad(lon-rotLon),phi0=rad(rotLat);
+ const x=Math.cos(phi)*Math.sin(lam);
+ const y=Math.sin(phi)*Math.cos(phi0)-Math.cos(phi)*Math.cos(lam)*Math.sin(phi0);
+ const z=Math.sin(phi)*Math.sin(phi0)+Math.cos(phi)*Math.cos(lam)*Math.cos(phi0);
+ const R=Math.min(W,H)*(W<700?.39:.42),cx=W*(W<700?.5:.58),cy=H*(W<700?.43:.52);
+ return{x:cx+x*R,y:cy-y*R,z,R,cx,cy};
+}
+function countryState(c){const s=c.problems.some(p=>p.solved),g=c.problems.some(p=>!p.solved);return s&&g?'mixed':s?'solved':'gap'}
+function visible(c){return filter==='all'||c.problems.some(p=>filter==='solved'?p.solved:!p.solved)}
+function draw(now){
+ const dt=Math.min(50,now-last);last=now;if(auto&&!drag&&!selected)rotLon=(rotLon+dt*.004)%360;
+ ctx.clearRect(0,0,W,H);
+ const bg=ctx.createRadialGradient(W*.58,H*.45,0,W*.58,H*.45,Math.max(W,H)*.75);bg.addColorStop(0,'#11130f');bg.addColorStop(.55,'#070707');bg.addColorStop(1,'#030303');ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+ const c=project(0,rotLon),R=c.R;
+ // ocean disc + rim
+ ctx.beginPath();ctx.arc(c.cx,c.cy,R,0,7);ctx.fillStyle='#0b0e0d';ctx.fill();ctx.strokeStyle='rgba(245,215,110,.28)';ctx.lineWidth=1;ctx.stroke();
+ // faint graticule
+ ctx.strokeStyle='rgba(255,255,255,.045)';ctx.lineWidth=1;
+ for(let lon=-150;lon<180;lon+=30){ctx.beginPath();let started=false;for(let lat=-80;lat<=80;lat+=4){const p=project(lat,lon);if(p.z>0){started?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y);started=true}else started=false}ctx.stroke()}
+ for(let lat=-60;lat<=60;lat+=30){ctx.beginPath();let started=false;for(let lon=-180;lon<=180;lon+=4){const p=project(lat,lon);if(p.z>0){started?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y);started=true}else started=false}ctx.stroke()}
+ // land dots: continents readable, still minimal
+ for(const [lat,lon] of landDots){const p=project(lat,lon);if(p.z<=.015)continue;const a=.18+.62*p.z;ctx.beginPath();ctx.arc(p.x,p.y,Math.max(1.25,R*.0038)*(0.65+.45*p.z),0,7);ctx.fillStyle=`rgba(232,228,214,${a})`;ctx.fill()}
+ // country markers
+ window._markers=[];
+ for(const country of COUNTRIES){if(!visible(country))continue;const p=project(country.lat,country.lon);if(p.z<=.04)continue;const st=countryState(country);const col=st==='solved'?'#58d68d':st==='gap'?'#f0ad4e':'#f5d76e';const r=5+Math.min(7,country.problems.length*1.5);
+  ctx.beginPath();ctx.arc(p.x,p.y,r+7+Math.sin(now/500+country.lon)*1.5,0,7);ctx.fillStyle=col+'22';ctx.fill();
+  ctx.beginPath();ctx.arc(p.x,p.y,r,0,7);ctx.fillStyle=col;ctx.fill();ctx.strokeStyle='#050505';ctx.lineWidth=2;ctx.stroke();
+  ctx.fillStyle='#050505';ctx.font='700 10px "IBM Plex Mono"';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(country.problems.length,p.x,p.y+.5);
+  if(selected===country||country.problems.length>=3){ctx.fillStyle='rgba(244,241,232,.92)';ctx.font='600 11px "IBM Plex Mono"';ctx.fillText(country.name,p.x,p.y-r-13)}
+  window._markers.push({country,x:p.x,y:p.y,r:r+10});
+ }
+ requestAnimationFrame(draw);
+}
+requestAnimationFrame(draw);
+function show(country){selected=country;const solved=country.problems.filter(p=>p.solved).length,gap=country.problems.length-solved;
+ document.getElementById('pmeta').textContent=`${country.problems.length} problem${country.problems.length>1?'s':''} · ${solved} solving · ${gap} open gap`;
+ document.getElementById('ptitle').textContent=country.name;
+ document.getElementById('plist').innerHTML=country.problems.map(p=>`<div class="problem"><span class="status ${p.solved?'solved':'gap'}">${p.solved?'Already solving':'Open gap'}</span><b>${p.title}</b><span>${p.category}</span></div>`).join('');
+ document.getElementById('preview').classList.add('show');
+}
+function hide(){selected=null;document.getElementById('preview').classList.remove('show')}
+document.getElementById('close').onclick=hide;
+canvas.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,lon:rotLon,lat:rotLat,moved:false};canvas.setPointerCapture(e.pointerId)});
+canvas.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.abs(dx)+Math.abs(dy)>5)drag.moved=true;rotLon=drag.lon-dx*.28;rotLat=Math.max(-55,Math.min(65,drag.lat+dy*.18))});
+canvas.addEventListener('pointerup',e=>{const wasDrag=drag&&drag.moved;drag=null;if(wasDrag)return;const m=(window._markers||[]).slice().reverse().find(m=>Math.hypot(e.clientX-m.x,e.clientY-m.y)<=m.r);if(m)show(m.country);else hide()});
+document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));hide()});
+document.getElementById('shuffle').onclick=()=>{const list=COUNTRIES.filter(visible);const c=list[Math.floor(Math.random()*list.length)];rotLon=c.lon;rotLat=Math.max(-35,Math.min(55,c.lat));show(c)};
+// Preview opens when Joko taps a country.
+</script></body></html>
