@@ -1,0 +1,113 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StillProblem — Globe Atlas (sample)</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#050505;color:#fff;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+#stage{position:fixed;inset:0;cursor:grab;touch-action:none}#stage:active{cursor:grabbing}
+.card{position:absolute;left:0;top:0;width:118px;height:74px;border-radius:10px;padding:9px 10px;overflow:hidden;
+ background:linear-gradient(145deg,#20242a,#111318);border:1px solid #ffffff22;box-shadow:0 10px 28px #0009;will-change:transform,opacity}
+.card b{display:block;font-size:13px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card span{display:block;margin-top:4px;font-size:10px;color:#c9ced6;line-height:1.25}
+.card i{position:absolute;right:8px;bottom:7px;width:8px;height:8px;border-radius:50%;background:#f4c542}
+.card.has i{background:#35d99a}.card.dim{filter:grayscale(1) brightness(.45)}
+.pill{position:fixed;z-index:20;display:flex;align-items:center;gap:6px;background:#17191de8;border:1px solid #ffffff24;border-radius:999px;padding:6px;backdrop-filter:blur(14px);box-shadow:0 12px 34px #000a}
+button{font:inherit;color:#fff;background:transparent;border:0;border-radius:999px;padding:8px 13px;cursor:pointer;font-size:13px}
+button:hover{background:#ffffff1c}button.on{background:#fff;color:#111;font-weight:650}
+#logo{left:18px;top:16px;padding:9px 15px;font-weight:800;letter-spacing:-.02em}#logo em{color:#f4c542;font-style:normal}
+#toggle{left:50%;top:16px;transform:translateX(-50%)}
+#tools{right:18px;top:16px}
+#dock{left:50%;bottom:20px;transform:translateX(-50%);padding:7px}
+#shuffle{background:#f7e7a1;color:#171717;font-weight:750}
+#zoom{right:18px;bottom:20px;flex-direction:column;border-radius:22px}
+#corner{left:18px;bottom:20px}
+#hint{position:fixed;z-index:15;left:50%;bottom:82px;transform:translateX(-50%);font-size:12px;color:#ffffff99;white-space:nowrap}
+#preview{position:fixed;z-index:30;width:min(340px,calc(100vw - 32px));background:#17191df2;border:1px solid #ffffff2b;border-radius:18px;padding:18px;box-shadow:0 24px 60px #000c;pointer-events:none;opacity:0;transform:translateY(8px);transition:.18s}
+#preview.show{opacity:1;transform:none}
+#preview .num{font-size:12px;color:#f4c542;font-weight:800;letter-spacing:.12em}
+#preview h2{margin:6px 0 4px;font-size:24px;line-height:1.08;letter-spacing:-.03em}
+#preview p{margin:7px 0;color:#d5d9e0;font-size:14px;line-height:1.45}
+.badge{display:inline-block;margin-top:8px;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:700}
+.badge.has{background:#123d2c;color:#63e6ae}.badge.open{background:#46350d;color:#ffd968}
+#searchbox{position:fixed;z-index:40;left:50%;top:76px;transform:translateX(-50%);width:min(520px,calc(100vw - 32px));display:none}
+#searchbox input{width:100%;padding:16px 20px;border-radius:999px;border:1px solid #ffffff33;background:#17191df5;color:#fff;font-size:16px;outline:none}
+#board{position:fixed;inset:0;z-index:10;background:#070707;padding:92px 22px 110px;overflow:auto;display:none}
+#board .grid{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.tile{background:#15171c;border:1px solid #ffffff20;border-radius:16px;padding:16px;cursor:pointer}
+.tile b{font-size:18px}.tile p{color:#cbd1da;font-size:13px;line-height:1.45}
+@media(max-width:760px){.card{width:92px;height:62px}.card b{font-size:11px}#toggle{display:none}#hint{bottom:86px;font-size:11px}#tools button{padding:8px 9px}#dock button{padding:8px 9px;font-size:12px}}
+</style></head><body>
+<div id="stage" aria-label="Drag to rotate the StillProblem globe"></div>
+<div id="board"><div class="grid" id="grid"></div></div>
+<div class="pill" id="logo">Still<em>Problem</em></div>
+<div class="pill" id="toggle"><button class="on" data-f="all">All problems</button><button data-f="has">Has a solution</button><button data-f="open">Open gap</button></div>
+<div class="pill" id="tools"><button id="searchBtn">Search</button><button id="filterBtn">Filters</button></div>
+<div id="searchbox"><input id="q" placeholder="Search a country or problem…"></div>
+<div id="hint">Drag to rotate · Scroll or pinch to zoom · Tap a card</div>
+<div class="pill" id="corner"><button id="pause" title="Pause rotation">Ⅱ</button><button id="full" title="Fullscreen">⛶</button></div>
+<div class="pill" id="dock"><button class="on" id="globeBtn">Globe</button><button id="boardBtn">Board</button><button>Group by Country</button><button id="shuffle">Shuffle</button></div>
+<div class="pill" id="zoom"><button id="zin">+</button><button id="zout">−</button></div>
+<div id="preview"></div>
+<script>
+const DATA=[{"n": 1, "id": "p01", "title": "Which bin does this go in?", "country": "Australia", "count": 3, "category": "Waste", "who": "Households sorting kerbside bins", "has": true, "service": "BinCheck AU"}, {"n": 2, "id": "p02", "title": "What is the fair price of rice and chillies today?", "country": "Indonesia", "count": 7, "category": "Food & Prices", "who": "Home cooks, small food-stall (warung) owners, market shoppers", "has": true, "service": "PIHPS Nasional — Bank Indonesia"}, {"n": 3, "id": "p03", "title": "The bus comes — but when, exactly?", "country": "Indonesia", "count": 7, "category": "Transport", "who": "Shared-minibus (angkot) and city-bus riders", "has": true, "service": "TJ:Transjakarta app"}, {"n": 4, "id": "p04", "title": "Rubbish not collected, nobody to tell", "country": "Kenya", "count": 2, "category": "Waste", "who": "Residents on uncollected streets", "has": false, "service": ""}, {"n": 5, "id": "p05", "title": "Is the water safe to drink today?", "country": "Philippines", "count": 2, "category": "Water & Power", "who": "Households on local water systems", "has": true, "service": "Manila Water — Service Advisories"}, {"n": 6, "id": "p06", "title": "Power cut tonight — planned or a fault?", "country": "South Africa", "count": 2, "category": "Water & Power", "who": "Everyone planning cooking, work, study", "has": true, "service": "ESP – EskomSePush"}, {"n": 7, "id": "p07", "title": "Queueing all morning for one document", "country": "Indonesia", "count": 7, "category": "Documents", "who": "Residents renewing ID, family card, permits", "has": true, "service": "M-Paspor (Ditjen Imigrasi)"}, {"n": 8, "id": "p08", "title": "Rent listings with no real price", "country": "Brazil", "count": 1, "category": "Housing", "who": "Renters searching online", "has": true, "service": "QuintoAndar"}, {"n": 9, "id": "p09", "title": "The clinic is open — is the doctor in?", "country": "India", "count": 2, "category": "Health", "who": "Patients travelling to a primary clinic", "has": true, "service": "eSanjeevani — National Telemedicine Service"}, {"n": 10, "id": "p10", "title": "School fees due, amount unclear until the gate", "country": "Nigeria", "count": 1, "category": "School", "who": "Parents budgeting term fees", "has": false, "service": ""}, {"n": 11, "id": "p11", "title": "Flood on my street — passable or not?", "country": "Indonesia", "count": 7, "category": "Weather", "who": "Commuters, motorbike riders, parents", "has": true, "service": "PetaBencana.id"}, {"n": 12, "id": "p12", "title": "Medicine in stock at the nearest pharmacy?", "country": "Egypt", "count": 1, "category": "Health", "who": "Patients with a prescription in hand", "has": true, "service": "Vezeeta – Doctors & Pharmacy"}, {"n": 13, "id": "p13", "title": "Wages paid late, no proof of hours", "country": "Pakistan", "count": 1, "category": "Work", "who": "Day labourers, domestic workers, riders", "has": false, "service": ""}, {"n": 14, "id": "p14", "title": "Which office fixes this broken streetlight?", "country": "Mexico", "count": 1, "category": "Safety", "who": "Residents on dark streets", "has": true, "service": "FixMyStreet"}, {"n": 15, "id": "p15", "title": "Cooking gas refill — price and availability", "country": "Bangladesh", "count": 2, "category": "Food & Prices", "who": "Households using LPG cylinders", "has": false, "service": ""}, {"n": 16, "id": "p16", "title": "Train delayed — by how much, really?", "country": "Germany", "count": 1, "category": "Transport", "who": "Commuters outside big hubs", "has": true, "service": "Deutsche Bahn (bahn.de / DB Navigator)"}, {"n": 17, "id": "p17", "title": "Finding a trustworthy plumber nearby", "country": "Vietnam", "count": 1, "category": "Housing", "who": "Homeowners with a leak today", "has": true, "service": "Calibee Plumbing"}, {"n": 18, "id": "p18", "title": "Exam dates and school closures, confirmed", "country": "Morocco", "count": 1, "category": "School", "who": "Students and parents", "has": false, "service": ""}, {"n": 19, "id": "p19", "title": "Mobile money agent has no cash float", "country": "Kenya", "count": 2, "category": "Money", "who": "People cashing out wages and remittances", "has": false, "service": ""}, {"n": 20, "id": "p20", "title": "Drain blocked before the rains", "country": "Bangladesh", "count": 2, "category": "Weather", "who": "Households on flood-prone lanes", "has": true, "service": "FixMyStreet"}, {"n": 21, "id": "p21", "title": "Bus stop with no sign, no route, no shade", "country": "Peru", "count": 1, "category": "Transport", "who": "Riders waiting where buses may stop", "has": true, "service": "ATU — Autoridad de Transporte Urbano (Lima y Callao)"}, {"n": 22, "id": "p22", "title": "How long is the hospital queue right now?", "country": "Thailand", "count": 2, "category": "Health", "who": "Outpatients deciding when to leave home", "has": true, "service": "MohPrompt (หมอพร้อม)"}, {"n": 23, "id": "p23", "title": "Scam calls pretending to be the bank", "country": "United Kingdom", "count": 3, "category": "Safety", "who": "Older residents especially", "has": true, "service": "Report Fraud (police)"}, {"n": 24, "id": "p24", "title": "Heatwave: where is the nearest cool room?", "country": "Australia", "count": 3, "category": "Weather", "who": "Older residents, outdoor workers", "has": true, "service": "Blacktown City Council — Beat the heat / Cool spaces"}, {"n": 25, "id": "p25", "title": "Childcare place — any opening near home?", "country": "United States", "count": 1, "category": "School", "who": "Parents returning to work", "has": true, "service": "Child Care Aware of America — Start Your Child Care Search"}, {"n": 26, "id": "p26", "title": "Water tanker coming today or not?", "country": "India", "count": 2, "category": "Water & Power", "who": "Households storing water", "has": true, "service": "Delhi Jal Board — Schedule of water tankers"}, {"n": 27, "id": "p27", "title": "Market stall fees — who charges what?", "country": "Indonesia", "count": 7, "category": "Work", "who": "Traders renting a stall", "has": true, "service": "Perumda Pasar Jaya"}, {"n": 28, "id": "p28", "title": "Lost documents: first step, in order", "country": "Philippines", "count": 2, "category": "Documents", "who": "Anyone who lost ID or licence", "has": true, "service": "eGovPH"}, {"n": 29, "id": "p29", "title": "Roadworks on my route this week?", "country": "Japan", "count": 2, "category": "Transport", "who": "Drivers, cyclists, shop owners", "has": true, "service": "Road Information Provision System — MLIT"}, {"n": 30, "id": "p30", "title": "Affordable funeral costs, itemised", "country": "South Africa", "count": 2, "category": "Money", "who": "Families arranging a burial quickly", "has": false, "service": ""}, {"n": 31, "id": "p31", "title": "Elderly parent alone — daily check-in", "country": "Japan", "count": 2, "category": "Health", "who": "Adult children living far away", "has": true, "service": "Japan Post Mimamori Service"}, {"n": 32, "id": "p32", "title": "Second-hand wheelchair, right size, nearby", "country": "Indonesia", "count": 7, "category": "Health", "who": "Families needing mobility aids fast", "has": false, "service": ""}, {"n": 33, "id": "p33", "title": "Tap water brown after pipe work", "country": "United Kingdom", "count": 3, "category": "Water & Power", "who": "Households deciding to drink or wait", "has": true, "service": "Drinking Water Inspectorate — Discoloured water"}, {"n": 34, "id": "p34", "title": "Night market pitch — how to get one legally", "country": "Thailand", "count": 2, "category": "Work", "who": "Small food sellers starting out", "has": false, "service": ""}, {"n": 35, "id": "p35", "title": "Homework help in our language, free", "country": "Canada", "count": 1, "category": "School", "who": "Newcomer families", "has": true, "service": "TVO Learn Mathify"}, {"n": 36, "id": "p36", "title": "Bin day changed for the holiday — which day now?", "country": "Australia", "count": 3, "category": "Waste", "who": "Every household on the street", "has": true, "service": "City of Marion — Bin collection days"}, {"n": 37, "id": "p37", "title": "Traffic jam every day — is there a faster way across town?", "country": "Indonesia", "count": 7, "category": "Transport", "who": "Commuters, motorcycle-taxi (ojol) riders, delivery drivers, parents on school runs", "has": true, "service": "Transjakarta — Rute"}, {"n": 38, "id": "p38", "title": "Driving into the centre at peak hour costs money — on purpose", "country": "United Kingdom", "count": 3, "category": "Transport", "who": "Drivers entering central London on weekday daytimes", "has": true, "service": "Transport for London — Congestion Charge"}, {"n": 39, "id": "p39", "title": "Buses in their own lanes move a whole city", "country": "Colombia", "count": 1, "category": "Transport", "who": "Bus riders crossing a large, congested city", "has": true, "service": "TransMilenio"}, {"n": 40, "id": "p40", "title": "Road price rises when the road is busiest", "country": "Singapore", "count": 1, "category": "Transport", "who": "Drivers on priced roads at peak hours", "has": true, "service": "LTA OneMotoring — Electronic Road Pricing (ERP)"}];
+const stage=document.getElementById('stage'),preview=document.getElementById('preview');
+let rotY=.4,rotX=-.18,zoom=1,paused=false,filter='all',drag=null,vel=.0016;
+const cards=DATA.map((d,i)=>{
+ const el=document.createElement('div');el.className='card'+(d.has?' has':'');
+ el.innerHTML=`<b>${d.country}</b><span>${d.count} problem${d.count>1?'s':''} · ${d.category}</span><i></i>`;
+ el.onmouseenter=e=>show(d,e);el.onmouseleave=()=>preview.classList.remove('show');
+ el.onclick=e=>show(d,e,true);stage.appendChild(el);
+ const phi=Math.acos(1-2*(i+.5)/DATA.length),theta=Math.PI*(1+Math.sqrt(5))*i;
+ return{d,el,x:Math.sin(phi)*Math.cos(theta),y:Math.cos(phi),z:Math.sin(phi)*Math.sin(theta)};
+});
+function show(d,e,pin){
+ preview.innerHTML=`<div class="num">N° ${String(d.n).padStart(2,'0')} · ${d.country.toUpperCase()} · ${d.count} PROBLEM${d.count>1?'S':''}</div>
+ <h2>${d.title}</h2><p>${d.who}</p>
+ <span class="badge ${d.has?'has':'open'}">${d.has?'✓ Already solving this'+(d.service?': '+d.service:''):'● Open gap — nobody mapped yet'}</span>`;
+ preview.classList.add('show');
+ const x=Math.min(innerWidth-356,Math.max(16,(e.clientX||innerWidth/2)+18));
+ const y=Math.min(innerHeight-240,Math.max(76,(e.clientY||innerHeight/2)-30));
+ preview.style.left=x+'px';preview.style.top=y+'px';
+ if(pin)setTimeout(()=>preview.classList.remove('show'),4200);
+}
+function frame(){
+ if(!paused&&!drag)rotY+=vel;
+ const cx=innerWidth/2,cy=innerHeight/2+8,R=Math.min(innerWidth,innerHeight)*.36*zoom;
+ const sy=Math.sin(rotY),cyaw=Math.cos(rotY),sx=Math.sin(rotX),cxr=Math.cos(rotX);
+ for(const c of cards){
+  let x=c.x*cyaw+c.z*sy,z=-c.x*sy+c.z*cyaw,y=c.y;
+  let y2=y*cxr-z*sx,z2=y*sx+z*cxr;
+  const s=.72+z2*.38,px=cx+x*R,py=cy+y2*R*.92;
+  c.el.style.transform=`translate(${px-59}px,${py-37}px) scale(${s}) rotate(${x*-7}deg)`;
+  c.el.style.opacity=z2<-.55?0:(.28+(z2+1)*.36);
+  c.el.style.zIndex=Math.round((z2+1)*100);
+  c.el.style.pointerEvents=z2>-.15?'auto':'none';
+  c.el.classList.toggle('dim',filter!=='all'&&((filter==='has')!==c.d.has));
+ }
+ requestAnimationFrame(frame);
+}
+frame();
+stage.onpointerdown=e=>{drag={x:e.clientX,y:e.clientY};stage.setPointerCapture(e.pointerId)};
+stage.onpointermove=e=>{if(!drag)return;rotY+=(e.clientX-drag.x)*.006;rotX=Math.max(-1.1,Math.min(1.1,rotX+(e.clientY-drag.y)*.004));drag={x:e.clientX,y:e.clientY}};
+stage.onpointerup=()=>drag=null;
+addEventListener('wheel',e=>{zoom=Math.max(.55,Math.min(1.8,zoom-e.deltaY*.001))},{passive:true});
+let pinch=0;stage.ontouchmove=e=>{if(e.touches.length===2){const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);if(pinch)zoom=Math.max(.55,Math.min(1.8,zoom+(d-pinch)*.004));pinch=d}};
+stage.ontouchend=()=>pinch=0;
+document.querySelectorAll('#toggle button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#toggle button').forEach(x=>x.classList.remove('on'));b.classList.add('on');filter=b.dataset.f});
+document.getElementById('shuffle').onclick=()=>{const d=DATA[Math.floor(Math.random()*DATA.length)];rotY+=2.4;show(d,{clientX:innerWidth/2-170,clientY:innerHeight/2},true)};
+document.getElementById('pause').onclick=e=>{paused=!paused;e.target.textContent=paused?'▶':'Ⅱ'};
+document.getElementById('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+document.getElementById('zin').onclick=()=>zoom=Math.min(1.8,zoom+.15);
+document.getElementById('zout').onclick=()=>zoom=Math.max(.55,zoom-.15);
+const sb=document.getElementById('searchbox'),q=document.getElementById('q');
+document.getElementById('searchBtn').onclick=()=>{sb.style.display=sb.style.display==='block'?'none':'block';q.focus()};
+document.getElementById('filterBtn').onclick=()=>document.getElementById('toggle').scrollIntoView();
+q.oninput=()=>{const v=q.value.toLowerCase();const d=DATA.find(x=>(x.country+' '+x.title+' '+x.category).toLowerCase().includes(v));if(v&&d)show(d,{clientX:innerWidth/2-170,clientY:120},true)};
+const board=document.getElementById('board'),grid=document.getElementById('grid');
+const byCountry={};DATA.forEach(d=>{(byCountry[d.country]=byCountry[d.country]||[]).push(d)});
+Object.entries(byCountry).sort().forEach(([country,items])=>{
+ const t=document.createElement('div');t.className='tile';
+ t.innerHTML=`<b>${country}</b><p>${items.length} problem${items.length>1?'s':''}<br>${items[0].title}</p><span class="badge ${items.some(x=>x.has)?'has':'open'}">${items.some(x=>x.has)?'✓ Has a solution':'● Open gap'}</span>`;
+ t.onclick=e=>show(items[0],e,true);grid.appendChild(t);
+});
+document.getElementById('boardBtn').onclick=e=>{board.style.display='block';e.target.classList.add('on');document.getElementById('globeBtn').classList.remove('on')};
+document.getElementById('globeBtn').onclick=e=>{board.style.display='none';e.target.classList.add('on');document.getElementById('boardBtn').classList.remove('on')};
+</script></body></html>
