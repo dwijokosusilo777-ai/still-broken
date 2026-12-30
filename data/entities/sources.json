@@ -1218,5 +1218,205 @@
   "date": "2026-12-02",
   "url": "https://www.bbc.co.uk/news/articles/cmkgk4q3lr0po",
   "tier": 1
+ },
+ {
+  "id": "src-law-news-2026-12-08-p149",
+  "problem": "prb-nz-housing-rent-listings-001",
+  "problem_alias": "p149",
+  "outlet": "Law News",
+  "title": "Rents on the rise as wider housing market struggles",
+  "date": "2026-12-08",
+  "url": "https://lawnews.nz/property/rents-on-the-rise-as-wider-housing-market-struggles/",
+  "tier": 2
+ },
+ {
+  "id": "src-efe-2026-12-08-p150",
+  "problem": "prb-cl-documents-queues-and-appointments-001",
+  "problem_alias": "p150",
+  "outlet": "EFE",
+  "title": "Thousands of Venezuelans flock to mobile consulate in Chile after more than two years without services",
+  "date": "2026-12-08",
+  "url": "https://www.reutersconnect.com/item/thousands-of-venezuelans-flock-to-mobile-consulate-in-chile-after-more-than-two-years-without-services/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzcwMDE2Mzc3ODQwMDE",
+  "tier": 1
+ },
+ {
+  "id": "src-businessday-2026-12-22-p151",
+  "problem": "prb-sn-money-mobile-money-001",
+  "problem_alias": "p151",
+  "outlet": "BusinessDay",
+  "title": "How shifting mobile taxes threaten Africa's rural agent networks",
+  "date": "2026-12-22",
+  "url": "https://businessday.ng/technology/article/how-shifting-mobile-taxes-threaten-africas-rural-agent-networkshow-shifting-mobile-taxes-threaten-africas-rural-agent-networks/?amp",
+  "tier": 1
+ },
+ {
+  "id": "src-national-institute-of-statistics-of-rwanda-2026-12-10-p152",
+  "problem": "prb-rw-food-and-prices-market-prices-001",
+  "problem_alias": "p152",
+  "outlet": "National Institute of Statistics of Rwanda",
+  "title": "Consumer Price Index (CPI), November 2026",
+  "date": "2026-12-10",
+  "url": "https://statistics.gov.rw/print/pdf/node/1850",
+  "tier": 1
+ },
+ {
+  "id": "src-englishnews-no-2026-12-17-p153",
+  "problem": "prb-no-safety-scams-001",
+  "problem_alias": "p153",
+  "outlet": "englishnews.no",
+  "title": "Skatteetaten warns of scam messages as the 2027 tax cards are sent out",
+  "date": "2026-12-17",
+  "url": "https://englishnews.no/articles/2026-12-17-national-skatteetaten-tax-card-scam-warning/",
+  "tier": 2
+ },
+ {
+  "id": "src-the-health-insights-2026-12-27-p154",
+  "problem": "prb-lt-health-hospital-queues-001",
+  "problem_alias": "p154",
+  "outlet": "The Health Insights",
+  "title": "Lithuania waiting list plan adds telemedicine",
+  "date": "2026-12-27",
+  "url": "https://thehealthinsights.eu/news/lithuania-specialist-waiting-list-plan-2027",
+  "tier": 2
+ },
+ {
+  "id": "src-cph-magazine-2026-12-08-p155",
+  "problem": "prb-dk-school-childcare-001",
+  "problem_alias": "p155",
+  "outlet": "CPH Magazine",
+  "title": "Copenhagen childcare prices to rise from January 2027",
+  "date": "2026-12-08",
+  "url": "https://cphmagazine.com/articles/copenhagen-childcare-prices-to-rise-from-january-2027",
+  "tier": 2
+ },
+ {
+  "id": "src-tt-gazette-2026-12-24-p156",
+  "problem": "prb-tt-work-wages-and-hours-001",
+  "problem_alias": "p156",
+  "outlet": "TT Gazette",
+  "title": "NAMDEVCO, corporation workers await salaries, backpay",
+  "date": "2026-12-24",
+  "url": "https://ttgazette.com/article/j97994w5cqx5hgmen8srq6fapx8msmkq",
+  "tier": 2
+ },
+ {
+  "id": "src-cds-news-2026-12-02-p157",
+  "problem": "prb-hr-waste-recycling-drop-off-001",
+  "problem_alias": "p157",
+  "outlet": "CDS News",
+  "title": "Zmajlović criticises Vučković over delayed packaging deposit scheme",
+  "date": "2026-12-02",
+  "url": "https://cdsnews.com/article/zmajlovic-criticises-vuckovic-over-delayed-packaging-deposit-scheme-525178/",
+  "tier": 2
+ },
+ {
+  "id": "src-the-kathmandu-post-2026-12-24-p158",
+  "problem": "prb-np-water-and-power-water-supply-001",
+  "problem_alias": "p158",
+  "outlet": "The Kathmandu Post",
+  "title": "Flood-hit pipeline leaves thousands in Bidur without regular water supply",
+  "date": "2026-12-24",
+  "url": "https://kathmandupost.com/province-no-3/2026/12/24/flood-hit-pipeline-leaves-thousands-in-bidur-without-regular-water-supply",
+  "tier": 1
+ },
+ {
+  "id": "src-lisbon-brief-2026-12-28-p159",
+  "problem": "prb-pt-waste-collection-missed-001",
+  "problem_alias": "p159",
+  "outlet": "Lisbon Brief",
+  "title": "Lisbon waste strike runs Dec. 28 to 31 with minimum service",
+  "date": "2026-12-28",
+  "url": "https://lisbonbrief.com/lisbon/lisbon-waste-strike-runs-dec-28-to-31-with-minimum-service/",
+  "tier": 1
+ },
+ {
+  "id": "src-waitaki-district-council-2026-12-27-p160",
+  "problem": "prb-nz-water-and-power-drinking-water-001",
+  "problem_alias": "p160",
+  "outlet": "Waitaki District Council",
+  "title": "Boil Water Notice issued for Oamaru Supply",
+  "date": "2026-12-27",
+  "url": "https://www.waitaki.govt.nz/News/Boil-Water-Notice-issued-for-oamaru-Supply",
+  "tier": 1
+ },
+ {
+  "id": "src-railway-gazette-international-2026-12-14-p161",
+  "problem": "prb-ro-transport-public-transport-times-001",
+  "problem_alias": "p161",
+  "outlet": "Railway Gazette International",
+  "title": "Romanian private operators launch and suspend services",
+  "date": "2026-12-14",
+  "url": "https://www.railwaygazette.com/romania/2026/12/14/romanian-private-operators-launch-and-suspend-services/",
+  "tier": 1
+ },
+ {
+  "id": "src-akp-agence-kampuchea-presse-2026-12-29-p162",
+  "problem": "prb-kh-safety-scams-001",
+  "problem_alias": "p162",
+  "outlet": "AKP (Agence Kampuchea Presse)",
+  "title": "Fake Teacher Files and Hacked Accounts: Why Students Are Warned to Pause Before Clicking",
+  "date": "2026-12-29",
+  "url": "https://www.akp.gov.kh/post/detail/390877",
+  "tier": 1
+ },
+ {
+  "id": "src-everyday-finland-2026-12-21-p163",
+  "problem": "prb-fi-health-elderly-care-001",
+  "problem_alias": "p163",
+  "outlet": "Everyday Finland",
+  "title": "Finland’s Deputy Ombudsman finds serious shortcomings in access to round-the-clock elderly",
+  "date": "2026-12-21",
+  "url": "https://everydayfinland.fi/elderly-round-the-clock-residential-care-finland-ombudsman/",
+  "tier": 1
+ },
+ {
+  "id": "src-the-sun-report-2026-12-08-p164",
+  "problem": "prb-gr-school-dates-and-closures-001",
+  "problem_alias": "p164",
+  "outlet": "The Sun Report",
+  "title": "Greece cold snap: Frost, road restrictions and school closures",
+  "date": "2026-12-08",
+  "url": "https://thesunreport.com/article/cold-snap-persists-in-greece-as-frost-disrupts-travel-and-closes-schools-551081/",
+  "tier": 1
+ },
+ {
+  "id": "src-canal-capital-2026-12-21-p165",
+  "problem": "prb-co-work-wages-and-hours-001",
+  "problem_alias": "p165",
+  "outlet": "Canal Capital",
+  "title": "¿En cuánto quedó el salario mínimo en Colombia para 2027?",
+  "date": "2026-12-21",
+  "url": "https://www.canalcapital.gov.co/actualidad/salario-minimo-2027-en-colombia-asi-quedo-el-aumento/",
+  "tier": 1
+ },
+ {
+  "id": "src-the-zambian-2026-12-23-p166",
+  "problem": "prb-zm-food-and-prices-market-prices-001",
+  "problem_alias": "p166",
+  "outlet": "The Zambian",
+  "title": "Cost of Living in Zambia: November 2026",
+  "date": "2026-12-23",
+  "url": "https://thezambian.com/2026/12/23/cost-of-living-in-zambia-november-2026/",
+  "tier": 1
+ },
+ {
+  "id": "src-anc-television-2026-12-28-p167",
+  "problem": "prb-co-weather-flooding-001",
+  "problem_alias": "p167",
+  "outlet": "ANC Televisión",
+  "title": "Nariño declarará calamidad pública por inundaciones y erosión costera",
+  "date": "2026-12-28",
+  "url": "https://anctelevision.com/narino-declarara-calamidad-publica-por-inundaciones-y-erosion-costera/",
+  "tier": 1
+ },
+ {
+  "id": "src-breaking-news-zambia-2026-12-10-p168",
+  "problem": "prb-zm-weather-drains-before-rain-001",
+  "problem_alias": "p168",
+  "outlet": "Breaking News Zambia",
+  "title": "LCC warns against dumping garbage in drainages",
+  "date": "2026-12-10",
+  "url": "https://breakingnewszambia.com/posts/lcc-warns-against-dumping-garbage-in-drainages",
+  "tier": 1
  }
 ]

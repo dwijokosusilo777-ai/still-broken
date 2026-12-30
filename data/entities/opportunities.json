@@ -1182,5 +1182,165 @@
   "gap": "Passengers at each affected stop cannot see a firm installation date for their own stop or a temporary shelter and seat in the meantime, so older and disabled riders stand exposed in cold and rain for months.",
   "customer": "Seaford bus users, the county council and shelter installers",
   "monetisation": "Free for bus users; the council sponsors the tracker."
+ },
+ {
+  "id": "opp-p149",
+  "problem": "prb-nz-housing-rent-listings-001",
+  "problem_alias": "p149",
+  "gap": "Renters can see asking prices on listing sites and past bond medians from Tenancy Services, but nothing puts the two together suburb by suburb, so a household cannot tell whether a $650 listing is fair, overpriced, or about to disappear in a market with 9.5% fewer listings than a year ago.",
+  "customer": "Renters searching in tight markets, tenant advice services and councils tracking rental stress",
+  "monetisation": "Free for renters; tenant services and councils sponsor the suburb reports."
+ },
+ {
+  "id": "opp-p150",
+  "problem": "prb-cl-documents-queues-and-appointments-001",
+  "problem_alias": "p150",
+  "gap": "After more than two years without consular services in Chile, the only route was a 13-day mobile consulate in one Santiago venue, so people queued overnight with no live information on queue length, which documents were ready, or whether a second visit would ever come.",
+  "customer": "Consular teams running mobile operations, migrant support organisations and the residents they serve",
+  "monetisation": "Free for residents; the operating consulate or a migrant-support funder pays per operation."
+ },
+ {
+  "id": "opp-p151",
+  "problem": "prb-sn-money-mobile-money-001",
+  "problem_alias": "p151",
+  "gap": "The direct transfer tax is gone, but the replacement charge on operators can reappear inside user fees and agent commissions, and no single public page shows a sender the full cost of the same transfer across Wave, Orange Money and cross-network PI-SPI before they confirm.",
+  "customer": "Senders comparing operators, agent associations and consumer groups watching fee changes",
+  "monetisation": "Free for users; agent associations or consumer funders sponsor the fee tracking."
+ },
+ {
+  "id": "opp-p152",
+  "problem": "prb-rw-food-and-prices-market-prices-001",
+  "problem_alias": "p152",
+  "gap": "Official figures arrive monthly as national percentages, so a shopper in a specific market cannot tell whether today's vegetable price is the new normal, a one-market spike, or worth walking to the next market for.",
+  "customer": "Market shoppers, trader associations and local radio stations reading weekly prices",
+  "monetisation": "Free for shoppers; trader associations and radio stations sponsor the weekly board."
+ },
+ {
+  "id": "opp-p153",
+  "problem": "prb-no-safety-scams-001",
+  "problem_alias": "p153",
+  "gap": "The warning tells people what the agency never does, but at the moment a convincing message arrives there is no quick check that answers 'is this one real?' for that exact text, sender and link.",
+  "customer": "Taxpayers at mailing time, banks whose customers get phished, and the tax agency itself",
+  "monetisation": "Free for the public; the agency or banks sponsor the checker during mailing peaks."
+ },
+ {
+  "id": "opp-p154",
+  "problem": "prb-lt-health-hospital-queues-001",
+  "problem_alias": "p154",
+  "gap": "Patients can register online, but nobody shows them the real wait by specialty and clinic before they choose, so a referral can land in a two-month queue while a nearer clinic or a remote consult could have seen them sooner.",
+  "customer": "Patients choosing a clinic, family doctors making referrals, and the ministry tracking its 70% target",
+  "monetisation": "Free for patients; the health ministry or insurance fund sponsors the public board."
+ },
+ {
+  "id": "opp-p155",
+  "problem": "prb-dk-school-childcare-001",
+  "problem_alias": "p155",
+  "gap": "The national cap fell, but the bill is set by each municipality's cost per place, so a Copenhagen parent cannot see from one page why January costs more, what their income-based subsidy will cover, or what a sibling place adds.",
+  "customer": "Parents budgeting for January, municipal family services and parent associations",
+  "monetisation": "Free for parents; municipalities sponsor the explainer for their own rates."
+ },
+ {
+  "id": "opp-p156",
+  "problem": "prb-tt-work-wages-and-hours-001",
+  "problem_alias": "p156",
+  "gap": "Workers hear that a national payout is coming, but nobody publishes a per-employer payment date they can check, so 450 market workers and hundreds of corporation staff learned they were left out only when the money did not arrive.",
+  "customer": "Daily-paid public workers, their unions and the state employers who must answer for dates",
+  "monetisation": "Free for workers; unions or employers sponsor the tracker per payout round."
+ },
+ {
+  "id": "opp-p157",
+  "problem": "prb-hr-waste-recycling-drop-off-001",
+  "problem_alias": "p157",
+  "gap": "Bottles and cans have a clear 10-cent return, but cartons and small non-PET plastic sit between two dates — 1 January in the regulation in force and July or October 2027 in the draft — so shoppers and small shops cannot tell what to accept, charge or refund this month.",
+  "customer": "Shoppers, small shops taking returns by hand, and the fund running the system",
+  "monetisation": "Free for shoppers; the fund or retailer associations sponsor the checker."
+ },
+ {
+  "id": "opp-p158",
+  "problem": "prb-np-water-and-power-water-supply-001",
+  "problem_alias": "p158",
+  "gap": "Households get water every seven to ten days with no published rotation they can plan around, some areas are cut off entirely, and there is no public rebuild timetable showing when the pipeline, funding and land questions will be settled.",
+  "customer": "Bidur households, the water committee and the municipality coordinating tankers and repairs",
+  "monetisation": "Free for households; the municipality or a relief funder sponsors the tracker until supply is restored."
+ },
+ {
+  "id": "opp-p159",
+  "problem": "prb-pt-waste-collection-missed-001",
+  "problem_alias": "p159",
+  "gap": "Residents cannot tell whether their street will be collected on a strike day or which contingency container near them still has room.",
+  "customer": "Lisbon households and small businesses during collection disruptions; the city council and parish councils coordinating contingency containers",
+  "monetisation": "Free for residents; the municipality sponsors the checker as part of its contingency communications during strikes and holiday disruptions."
+ },
+ {
+  "id": "opp-p160",
+  "problem": "prb-nz-water-and-power-drinking-water-001",
+  "problem_alias": "p160",
+  "gap": "Households and food businesses must boil water for an uncertain number of days while test results are mixed and updates sit across several council channels.",
+  "customer": "Ōamaru households, cafés and accommodation providers on the supply; the district council communicating notice status",
+  "monetisation": "Free for residents; the council or water operator sponsors the status page as part of its public-health communications during notices."
+ },
+ {
+  "id": "opp-p161",
+  "problem": "prb-ro-transport-public-transport-times-001",
+  "problem_alias": "p161",
+  "gap": "Passengers need one trusted cross-operator answer on whether a specific train is running on a specific date, instead of checking each operator separately during suspensions and resumptions.",
+  "customer": "Regional commuters, students, employers and municipalities whose residents depend on the affected routes",
+  "monetisation": "A public-service contract or operator-funded passenger-information service, with optional paid alerts for employers, schools and regular commuters"
+ },
+ {
+  "id": "opp-p162",
+  "problem": "prb-kh-safety-scams-001",
+  "problem_alias": "p162",
+  "gap": "Students are taught to verify before clicking, but have no in-the-moment check for a specific teacher-impersonating file, link or profile, and schools have no shared verified-sender list or reporting channel.",
+  "customer": "Schools and provincial education departments that want a safeguarding channel for student messaging, and parents who want a check before a child clicks",
+  "monetisation": "A small per-school subscription for the verified-sender directory, screenshot-check inbox and termly scam-pattern reports for teachers and parents; free for students to use"
+ },
+ {
+  "id": "opp-p163",
+  "problem": "prb-fi-health-elderly-care-001",
+  "problem_alias": "p163",
+  "gap": "Families cannot easily see when their case clock started, what the three-month deadline is, where they stand in the queue, or whether a nearer place that keeps family visits possible is coming, even though how cases are recorded and explained was found deficient.",
+  "customer": "Wellbeing services counties, the City of Helsinki, and families waiting for a round-the-clock care place",
+  "monetisation": "Free for families; counties or a public sponsor pay for the tracker and its upkeep as part of meeting their reporting and information duties."
+ },
+ {
+  "id": "opp-p164",
+  "problem": "prb-gr-school-dates-and-closures-001",
+  "problem_alias": "p164",
+  "gap": "Decisions are scattered across municipalities with different start times, nursery exceptions and remote-learning switches, so a parent has no single place to check their own child's school before leaving home on a frosty morning.",
+  "customer": "Parents and pupils, municipalities and schools that need one trusted channel for closure decisions",
+  "monetisation": "Free for parents; municipalities or the education ministry sponsor the checker, with optional alerts for schools."
+ },
+ {
+  "id": "opp-p165",
+  "problem": "prb-co-work-wages-and-hours-001",
+  "problem_alias": "p165",
+  "gap": "The headline COP 2,222,000 is not take-home pay and not everyone receives it, so workers cannot tell from the announcement what their January payslip should show.",
+  "customer": "Minimum-wage and near-minimum workers checking their first 2027 payslip, and small employers answering their questions",
+  "monetisation": "Free for workers; payroll providers, unions or the labour ministry sponsor the checker."
+ },
+ {
+  "id": "opp-p166",
+  "problem": "prb-zm-food-and-prices-market-prices-001",
+  "problem_alias": "p166",
+  "gap": "National averages hide a more than twofold district gap for the same 25 kg bag, so a household cannot tell whether its local mealie meal price is fair.",
+  "customer": "Households buying mealie meal, consumer groups and district traders comparing prices",
+  "monetisation": "Free for households; consumer associations, millers or a statistics sponsor fund the monthly board."
+ },
+ {
+  "id": "opp-p167",
+  "problem": "prb-co-weather-flooding-001",
+  "problem_alias": "p167",
+  "gap": "Flooded households cannot see their own risk class, registration status, aid point or next milestone in one place while figures and rainfall keep changing.",
+  "customer": "Affected households first; the municipalities and department coordinating registration, aid and mitigation",
+  "monetisation": "Free for households; a municipality, department or disaster-response funder sponsors the tracker for the emergency and the following rainy season."
+ },
+ {
+  "id": "opp-p168",
+  "problem": "prb-zm-weather-drains-before-rain-001",
+  "problem_alias": "p168",
+  "gap": "Residents cannot see which blocked drain is queued, when it will be cleared, or whether a dumping hotspot was dealt with before the next rain.",
+  "customer": "Lusaka compound residents first; the city council crews and waste services who plan clearing rounds",
+  "monetisation": "Free for residents; the city council or a sponsor pays for the tracker as part of flood-prevention and waste work."
  }
 ]

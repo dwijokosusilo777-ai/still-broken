@@ -1,15 +1,15 @@
 {
  "generated_from": "data/problems.json (published board view, unchanged)",
- "updated": "2026-12-24",
+ "updated": "2026-12-30",
  "counts": {
-  "countries": 61,
+  "countries": 72,
   "categories": 12,
-  "problems": 148,
-  "services": 949,
-  "solutions": 147,
-  "sources": 122,
-  "opportunities": 148,
-  "links": 2368
+  "problems": 168,
+  "services": 1078,
+  "solutions": 167,
+  "sources": 142,
+  "opportunities": 168,
+  "links": 2649
  },
  "alias_to_id": {
   "p01": "prb-au-waste-which-bin-001",
@@ -159,7 +159,27 @@
   "p145": "prb-ie-school-homework-help-001",
   "p146": "prb-my-documents-lost-documents-001",
   "p147": "prb-ke-transport-roadworks-001",
-  "p148": "prb-gb-transport-stops-and-routes-001"
+  "p148": "prb-gb-transport-stops-and-routes-001",
+  "p149": "prb-nz-housing-rent-listings-001",
+  "p150": "prb-cl-documents-queues-and-appointments-001",
+  "p151": "prb-sn-money-mobile-money-001",
+  "p152": "prb-rw-food-and-prices-market-prices-001",
+  "p153": "prb-no-safety-scams-001",
+  "p154": "prb-lt-health-hospital-queues-001",
+  "p155": "prb-dk-school-childcare-001",
+  "p156": "prb-tt-work-wages-and-hours-001",
+  "p157": "prb-hr-waste-recycling-drop-off-001",
+  "p158": "prb-np-water-and-power-water-supply-001",
+  "p159": "prb-pt-waste-collection-missed-001",
+  "p160": "prb-nz-water-and-power-drinking-water-001",
+  "p161": "prb-ro-transport-public-transport-times-001",
+  "p162": "prb-kh-safety-scams-001",
+  "p163": "prb-fi-health-elderly-care-001",
+  "p164": "prb-gr-school-dates-and-closures-001",
+  "p165": "prb-co-work-wages-and-hours-001",
+  "p166": "prb-zm-food-and-prices-market-prices-001",
+  "p167": "prb-co-weather-flooding-001",
+  "p168": "prb-zm-weather-drains-before-rain-001"
  },
  "note": "Old aliases p01..p40 never change; entity ids are stable. Regenerate with: python3 tools/inbox.py migrate"
 }

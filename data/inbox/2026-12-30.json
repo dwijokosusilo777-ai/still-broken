@@ -1,0 +1,3076 @@
+[
+ {
+  "inbox_id": "inb-2026-12-30-63d78ac0",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Waste",
+   "country": "Kenya",
+   "gap_countries": [
+    "Uganda",
+    "Lebanon"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "SakaTaka",
+   "note": "A Kenyan platform that lets waste operators schedule household pickups, log each collection through field agents, bill residents by M-Pesa, and lets households see their collection day and raise a ticket when a pickup is missed. Supply gap: in Uganda, many households outside the capital still have no operator they can report a missed collection to and track the response.",
+   "problem_title": "The rubbish truck did not come and there is nobody to tell",
+   "subcategory": "Collection missed",
+   "url": "https://www.sakataka.co.ke/en"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p04",
+   "p55",
+   "p101"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-860171fa",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Waste",
+   "country": "Uganda",
+   "gap_countries": [
+    "Kenya",
+    "India"
+   ],
+   "handler": "Community",
+   "kind": "service",
+   "name": "Eco Brixs",
+   "note": "A Ugandan social enterprise based in Masaka that runs a community plastic collection network, pays local collectors for material brought in, and recycles it into products such as pavers instead of leaving it to be burnt or dumped. Supply gap: in Kenya, many neighbourhoods still lack a nearby paid buy-back point that makes collecting plastic worth a resident's time.",
+   "problem_title": "Plastic piles up because no truck ever comes for it",
+   "subcategory": "Collection missed",
+   "url": "https://www.ecobrixs.org/about-us"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p04",
+   "p55",
+   "p81"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-2bd4d349",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Waste",
+   "country": "India",
+   "gap_countries": [
+    "Lebanon",
+    "South Africa"
+   ],
+   "handler": "Community",
+   "kind": "service",
+   "name": "Hasiru Dala",
+   "note": "An Indian not-for-profit that supports waste pickers running dry waste collection centres and ward-level door-to-door dry waste collection in Bengaluru and other South Indian cities, routing recyclables to authorised destinations. Supply gap: in Lebanon, informal collectors are rarely organised into ward-level services with a fixed door-to-door round residents can rely on.",
+   "problem_title": "Dry waste sits uncollected while the city truck takes only mixed rubbish",
+   "subcategory": "Collection missed",
+   "url": "https://hasirudala.in/initiatives/livelihoods"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p81",
+   "p101",
+   "p129"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-b45fc00e",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Waste",
+   "country": "Belgium",
+   "gap_countries": [
+    "Kenya",
+    "Uganda"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "IVAGO (Ghent)",
+   "note": "Ghent's intermunicipal waste service publishes what to do when a collection is missed: check the calendar and presentation rules, report a non-collection, and put the waste out again the next day, with a retry aimed for within two days when the cause is structural. Supply gap: in Kenya, residents whose pickup is skipped often get no published catch-up rule or reporting route at all.",
+   "problem_title": "My rubbish bag was not collected today — when is the catch-up round?",
+   "subcategory": "Collection missed",
+   "url": "https://www.ivago.be/nl/particulier/veelgestelde-vragen#faq--374"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p04",
+   "p55",
+   "p90"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-75c52ec5",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Waste",
+   "country": "Lebanon",
+   "gap_countries": [
+    "Uganda",
+    "Kenya"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "Live Love Recycle",
+   "note": "A Beirut app service, running since 2017, where households and businesses bag recyclables, book a courier pickup at a shown price, track the courier on a map, and earn points per kilo handed over for recycling. Supply gap: in Uganda, households in most towns cannot book an on-demand recyclables pickup from their door and must wait for irregular informal collection.",
+   "problem_title": "Recyclables pile up at home because collection never shows",
+   "subcategory": "Collection missed",
+   "url": "https://www.liveloverecycle.com/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p04",
+   "p55",
+   "p101"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-e3bb95aa",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Waste",
+   "country": "South Africa",
+   "gap_countries": [
+    "Lebanon",
+    "Uganda"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "eThekwini Municipality refuse collection (Durban)",
+   "note": "Durban's municipality publishes refuse collection notices telling residents which bags to put out on their normal collection day and which recycling collections pause on public holidays, so households know whether a missed bag is a holiday change or a failure. Supply gap: in Lebanon, residents are often left without a clear public notice of which collection days still run when services are disrupted.",
+   "problem_title": "Only some rubbish trucks are running — when will our bin be emptied?",
+   "subcategory": "Collection missed",
+   "url": "https://durban.gov.za/press-statement/refuse-collection-services-to-continue-as-normal-during-easter-period"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p55",
+   "p101",
+   "p129"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-11447b23",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Waste",
+   "country": "Australia",
+   "gap_countries": [
+    "Kenya",
+    "Lebanon"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "ACT City Services — Household bins",
+   "note": "The Australian Capital Territory government page lets Canberra households check the bin collection calendar for their general waste, recycling and green waste days, download the coming year's calendar, and find the missed-collection form and phone number. Supply gap: in Kenya, most households have no official address-level calendar showing which day each waste stream is collected.",
+   "problem_title": "Bin day changed for the holiday — which day now?",
+   "subcategory": "Bin day & schedule",
+   "url": "https://www.cityservices.act.gov.au/recycling-and-waste/bins"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p36"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-dd224426",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Waste",
+   "country": "Ireland",
+   "gap_countries": [
+    "Australia",
+    "United Kingdom"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "BinDay.ie — What Bin Does It Go In?",
+   "note": "An Irish item-by-item guide that answers which household bin common items belong in — recycling, food waste or general waste — with exceptions for things like greasy pizza boxes, soft plastic and batteries, each linked to the Irish source checked. Supply gap: in Australia, sorting rules vary by council and many households have no single item checker that explains the exceptions in plain language.",
+   "problem_title": "Christmas packaging everywhere — which bin does each piece go in?",
+   "subcategory": "Which bin",
+   "url": "https://www.binday.ie/guide"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p01",
+   "p139"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-41cf832d",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Waste",
+   "country": "United States",
+   "gap_countries": [
+    "Croatia",
+    "United Kingdom"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "BottleDrop (Oregon)",
+   "note": "Oregon's deposit return network runs staffed redemption centres, express sites and retailer drop doors where residents return bottles and cans by machine, hand count or labelled bags and collect their deposit as cash or store credit. Supply gap: in Croatia, drink cartons still have no deposit return point residents can use while the carton deposit start is pushed back.",
+   "problem_title": "Our nearest recycling drop boxes are closing — where do bottles and cans go now?",
+   "subcategory": "Recycling drop-off",
+   "url": "https://bottledrop.com/locations/what-services/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p49",
+   "p140",
+   "p157"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-ff7ed471",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Waste",
+   "country": "Lithuania",
+   "gap_countries": [
+    "Croatia",
+    "South Africa"
+   ],
+   "handler": "Community",
+   "kind": "service",
+   "name": "USAD — Grąžinti Verta deposit return (Lithuania)",
+   "note": "Lithuania's non-profit deposit system operator runs return-to-retail collection for glass, plastic and metal drink containers, with a where-to-return page for reverse vending machines and manual collection points and a deposit refunded on return. Supply gap: in Croatia, residents still cannot return drink cartons for a deposit while that part of the scheme is delayed, and in South Africa most drink containers carry no refundable deposit at all.",
+   "problem_title": "Where do I return drink containers to get my deposit back?",
+   "subcategory": "Recycling drop-off",
+   "url": "https://grazintiverta.lt/en/where-to-return/72"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p157"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-c26b720c",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Water & Power",
+   "country": "Nepal",
+   "gap_countries": [
+    "Jamaica"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Kathmandu Upatyaka Khanepani Limited (KUKL)",
+   "note": "Kathmandu Valley's water utility: it runs tap connections through branch offices, sells tanker water on request, and offers drinking-water quality testing, so households have one named operator to ask about supply and tankers. Supply gap: in Jamaica, households under water restrictions still need clear notice of which hours their taps will run.",
+   "problem_title": "Tap water once every seven to ten days — which day is our ward's turn?",
+   "source_media": {
+    "date": "2026-12-23",
+    "outlet": "Jamaica Inquirer",
+    "title": "NWC to temporarily ease water restrictions over Christmas and New Year holidays",
+    "url": "https://jamaicainquirer.com/nwc-to-temporarily-ease-water-restrictions-over-christmas-and-new-year-holidays/"
+   },
+   "subcategory": "Water supply",
+   "url": "https://kukl.org.np/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p113",
+   "p158"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-ca1c712c",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Water & Power",
+   "country": "Jamaica",
+   "gap_countries": [
+    "Nepal"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "National Water Commission (NWC) Jamaica",
+   "note": "Jamaica's main potable-water provider, producing most of the island's drinking water and publishing service advisories and a customer contact line for disruptions and leaks. Supply gap: in Nepal, valley households can wait days between tap deliveries and need the same kind of public advisory when supply is halted.",
+   "problem_title": "Water restrictions stay on — which hours will our taps run this week?",
+   "source_media": {
+    "date": "2026-07-03",
+    "outlet": "Fiscal Nepal",
+    "title": "Flood at Melamchi intake halts water supply to Kathmandu valley",
+    "url": "https://www.fiscalnepal.com/2026/07/03/26846/flood-at-melamchi-intake-halts-water-supply-to-kathmandu-valley/"
+   },
+   "subcategory": "Water supply",
+   "url": "https://nwcjamaica.com/project1.php"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p113",
+   "p158"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-78358d4a",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Water & Power",
+   "country": "Honduras",
+   "gap_countries": [
+    "Cameroon"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Servicio Autónomo Nacional de Acueductos y Alcantarillados (SANAA)",
+   "note": "Honduras' state water and sewerage institution: it builds and rehabilitates community drinking-water systems, gives technical help to local water boards, and reports projects town by town. Supply gap: in Cameroon, uphill neighbourhoods still cannot be sure water will reach their tap in a given week.",
+   "problem_title": "Tap water reaches my home once every nine days — how do I plan around the next delivery?",
+   "subcategory": "Water supply",
+   "url": "https://sanaa.hn/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p104",
+   "p110"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-f0bd140f",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Water & Power",
+   "country": "Ecuador",
+   "gap_countries": [
+    "Nigeria"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Corporación Nacional de Electricidad (CNEL EP)",
+   "note": "Ecuador's state electricity distributor publishes planned interruption schedules by canton, sector and hour, so households can check whether their street is listed before a maintenance cut. Supply gap: in Nigeria, customers facing planned outages still need the affected areas and hours named in advance, feeder by feeder.",
+   "problem_title": "Is my street in tonight's planned power cut, and what should I unplug before 3 a.m.?",
+   "source_media": {
+    "date": "2026-12-29",
+    "outlet": "The Trumpet",
+    "title": "Keffi, Akwanga Power Outage: TCN Sets Two-Day Shutdown",
+    "url": "https://thetrumpet.ng/tcn-announces-two-day-power-outage-in-nasarawa-abuja-electricity-consumers-to-be-affected/"
+   },
+   "subcategory": "Power cuts",
+   "url": "https://www.cnelep.gob.ec/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p79",
+   "p105"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-bf01a7ee",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Water & Power",
+   "country": "Nigeria",
+   "gap_countries": [
+    "Ecuador"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "Abuja Electricity Distribution Plc (AEDC)",
+   "note": "The distribution company for Abuja and parts of Kogi, Niger and Nasarawa states, with digital customer channels for accounts, complaints and outage reporting. Supply gap: in Ecuador, planned overnight cuts still leave households asking whether their street is included and what to unplug.",
+   "problem_title": "The grid collapsed twice in a day — when will our power come back?",
+   "source_media": {
+    "date": "2026-12-12",
+    "outlet": "Prensa Minera Energética",
+    "title": "CNEL EP programa cortes de luz en cuatro provincias de Ecuador para este diciembre",
+    "url": "https://prensaminera.org/amp/cnel-ep-programa-cortes-de-luz-en-cuatro-provincias-de-ecuador-para-este-diciembre/"
+   },
+   "subcategory": "Power cuts",
+   "url": "https://www.abujaelectricity.com/about/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p79",
+   "p105"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-fd97766b",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Water & Power",
+   "country": "United Kingdom",
+   "gap_countries": [
+    "United Kingdom"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "Northumbrian Water — discoloured water",
+   "note": "The North East water company's advice page explains black, orange or brown water after pipe disturbance, tells customers to check for nearby works, and says to run the cold kitchen tap until it clears, with a bill credit if metered customers are asked to flush. Supply gap: in the United Kingdom outside this company's area, households with brown water after pipe work need the same plain first-step advice from their own supplier.",
+   "problem_title": "Tap water brown after pipe work",
+   "subcategory": "Brown water",
+   "url": "https://www.nwl.co.uk/discolouration"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p33"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-faad9b42",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Ministry of Water and Irrigation (Jordan)",
+   "url": "https://www.mwi.gov.jo/",
+   "handler": "Government",
+   "country": "Jordan",
+   "category": "Water & Power",
+   "subcategory": "Water supply",
+   "problem_title": "Water is scarce where I live — how do I know what supply my household can count on?",
+   "note": "Jordan's water ministry oversees scarce water resources, supply planning and large conveyance projects such as the Aqaba-Amman desalination carrier, and publishes contact and project information for households. Supply gap: in Honduras, a household receiving tap water only once every nine days still needs a dependable delivery rhythm it can plan storage around.",
+   "gap_countries": [
+    "Honduras"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p102",
+   "p104"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-5fc02ede",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Taumata Arowai — boil water notice advice",
+   "url": "https://www.taumataarowai.govt.nz/for-the-public/drinking-water-in-an-emergency/stay-safe-during-a-boil-water-notice",
+   "handler": "Government",
+   "country": "New Zealand",
+   "category": "Water & Power",
+   "subcategory": "Drinking water",
+   "problem_title": "Is the water safe to drink today?",
+   "note": "New Zealand's drinking-water regulator explains in plain steps how to make water safe during a boil notice, what tap water can still be used for, and what to flush when the notice is lifted. Supply gap: in the Philippines, households asking whether today's water is safe need the same clear daily yes-or-no guidance tied to their own supply.",
+   "gap_countries": [
+    "Philippines"
+   ]
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-30-2aac8e27",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Ceylon Electricity Board (CEB)",
+   "url": "https://www.ceb.lk/",
+   "handler": "Government",
+   "country": "Sri Lanka",
+   "category": "Water & Power",
+   "subcategory": "Power cuts",
+   "problem_title": "Power is rationed to 12 hours a day — which hours will my home actually get?",
+   "note": "Sri Lanka's state electricity board lets consumers register by SMS to receive planned power interruption notices, bill reminders and balance replies, so a cut is announced before it happens. Supply gap: in Myanmar, where power is rationed to part of the day, households still need a published schedule naming which hours their home will actually get.",
+   "gap_countries": [
+    "Myanmar"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p107"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-55849d70",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Water & Power",
+   "country": "Cameroon",
+   "gap_countries": [
+    "South Africa"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "ENEO Cameroon",
+   "note": "Cameroon's electricity concessionaire for production, distribution and billing; its site carries supply-disruption and rationing updates, an incidents and work-schedule calendar by city and quarter, and online complaints. Supply gap: in South Africa, households facing a cut tonight still need to know quickly whether it is planned or a fault.",
+   "problem_title": "Power cut tonight — planned or a fault?",
+   "subcategory": "Power cuts",
+   "url": "https://eneocameroon.cm/index.php/en//component/content/article?id=3627&Itemid=746"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p06"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-8c4e6d18",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Transport",
+   "country": "Portugal",
+   "gap_countries": [
+    "Spain",
+    "Indonesia"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "STCP (Sociedade de Transportes Coletivos do Porto)",
+   "note": "Porto's public bus operator publishes its routes, timetables and service information on one official site so riders can plan a trip before leaving home. Supply gap: a published timetable does not by itself tell a waiting passenger about a same-day cancellation or a bus running far behind schedule.",
+   "problem_title": "Bus passengers cannot tell when the next bus will actually come",
+   "source_media": {
+    "date": "2026-12-25",
+    "outlet": "Madrid Journals",
+    "title": "Santander Madrid Train Faces Christmas Eve Delays Near Reinosa",
+    "url": "https://madridjournals.com/business/santander-madrid-alvia-train-delayed-two-hours-by-ice-near-reinosa"
+   },
+   "subcategory": "Public transport times",
+   "url": "https://www.stcp.pt/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p03",
+   "p84"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-7bdaec9c",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Transport",
+   "country": "Greece",
+   "gap_countries": [
+    "Spain",
+    "Sri Lanka"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "OASA (Athens Urban Transport Organisation)",
+   "note": "Athens' urban transport organisation is the official home for the capital's bus and trolleybus network information, routes and passenger notices. Supply gap: network information helps planning, but a rider at a stop still needs live running information when services are disrupted.",
+   "problem_title": "Bus passengers cannot tell when the next bus will actually come",
+   "source_media": {
+    "date": "2026-12-25",
+    "outlet": "Madrid Journals",
+    "title": "Santander Madrid Train Faces Christmas Eve Delays Near Reinosa",
+    "url": "https://madridjournals.com/business/santander-madrid-alvia-train-delayed-two-hours-by-ice-near-reinosa"
+   },
+   "subcategory": "Public transport times",
+   "url": "https://www.oasa.gr/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p58",
+   "p84"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-8813fa8f",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Transport",
+   "country": "Hungary",
+   "gap_countries": [
+    "Spain",
+    "Germany"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "BKK (Budapest Transport Centre)",
+   "note": "Budapest's transport centre publishes timetables, route information and service-change notices for the city's buses, trams, trolleybuses and metro in one place. Supply gap: planned times and notices still leave a gap when a disruption happens between updates and passengers must decide whether to wait or reroute.",
+   "problem_title": "Commuters cannot tell whether their bus, tram or metro is running on time today",
+   "source_media": {
+    "date": "2026-12-25",
+    "outlet": "Madrid Journals",
+    "title": "Santander Madrid Train Faces Christmas Eve Delays Near Reinosa",
+    "url": "https://madridjournals.com/business/santander-madrid-alvia-train-delayed-two-hours-by-ice-near-reinosa"
+   },
+   "subcategory": "Public transport times",
+   "url": "https://bkk.hu/en"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p16",
+   "p84"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-5c28d3aa",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Transport",
+   "country": "Czechia",
+   "gap_countries": [
+    "United Kingdom",
+    "Peru"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "DPP (Prague Public Transit Company)",
+   "note": "Prague's city-owned transit company runs the metro, trams and buses and publishes passenger information about its network, stops and services. Supply gap: an operator's network pages do not guarantee that every individual stop has a shelter, a seat and up-to-date information posted at the kerb.",
+   "problem_title": "Passengers wait at stops with no clear route information or shelter",
+   "source_media": {
+    "date": "2026-12-02",
+    "outlet": "Apex News SEA",
+    "title": "'At 91, I don't want to freeze waiting for the bus'",
+    "url": "https://www.apexnews-sea.com/en-SL/news/at-91-i-don-t-want-to-freeze-waiting-for-the-bus-21687f17261202en_sl"
+   },
+   "subcategory": "Stops & routes",
+   "url": "https://www.dpp.cz/en"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p21",
+   "p148"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-9fa59f6a",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Transport",
+   "country": "Lithuania",
+   "gap_countries": [
+    "United Kingdom",
+    "Peru"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Judu (Vilnius public transport)",
+   "note": "Vilnius' municipal transport company organises the capital's bus and trolleybus services and publishes route and passenger information. Supply gap: route information online does not fix a physical stop that lacks shelter or clear signage where people actually wait.",
+   "problem_title": "Passengers wait at stops with no clear route information or shelter",
+   "source_media": {
+    "date": "2026-12-02",
+    "outlet": "Apex News SEA",
+    "title": "'At 91, I don't want to freeze waiting for the bus'",
+    "url": "https://www.apexnews-sea.com/en-SL/news/at-91-i-don-t-want-to-freeze-waiting-for-the-bus-21687f17261202en_sl"
+   },
+   "subcategory": "Stops & routes",
+   "url": "https://judu.lt/en/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p21",
+   "p148"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-f98b0a02",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Transport",
+   "country": "Bulgaria",
+   "gap_countries": [
+    "United Kingdom",
+    "Peru"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Sofia Traffic (Sofia Urban Mobility Centre)",
+   "note": "Sofia's urban mobility centre publishes the capital's public transport routes, stops and passenger information through its Sofia Traffic site. Supply gap: a central route portal still depends on each stop on the street carrying clear, current information for the person standing there.",
+   "problem_title": "Passengers wait at stops with no clear route information or shelter",
+   "source_media": {
+    "date": "2026-12-02",
+    "outlet": "Apex News SEA",
+    "title": "'At 91, I don't want to freeze waiting for the bus'",
+    "url": "https://www.apexnews-sea.com/en-SL/news/at-91-i-don-t-want-to-freeze-waiting-for-the-bus-21687f17261202en_sl"
+   },
+   "subcategory": "Stops & routes",
+   "url": "https://www.sofiatraffic.bg/en"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p21",
+   "p148"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-c1384c8d",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Transport",
+   "country": "Portugal",
+   "gap_countries": [
+    "India",
+    "Vietnam"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "EMEL (Lisbon mobility and parking company)",
+   "note": "Lisbon's municipal mobility and parking company manages the city's on-street parking and publishes its zones, rules and payment information. Supply gap: published zones and tariffs help only if drivers can see the current price for the exact street before they leave the car.",
+   "problem_title": "Drivers do not know what parking will cost or where they may legally park",
+   "source_media": {
+    "date": "2026-12-10",
+    "outlet": "The Daily Jagran",
+    "title": "Delhi Imposes Complete Construction Ban Till Jan 20 As Winter Pollution Curbs Tighten; Check What's Banned And Exempt",
+    "url": "https://www.thedailyjagran.com/india/news/delhi-imposes-complete-construction-ban-till-january-20-as-winter-pollution-curbs-tighten-check-whats-banned-and-exempt-10339416"
+   },
+   "subcategory": "Parking",
+   "url": "https://www.emel.pt/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p75",
+   "p130"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-11708f0b",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Transport",
+   "country": "Croatia",
+   "gap_countries": [
+    "India",
+    "United States"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "ZagrebParking",
+   "note": "Zagreb's city parking company runs public parking in the capital and publishes its parking areas, zones and user information. Supply gap: a list of car parks and zones does not show a driver in real time which nearby street still has a legal space.",
+   "problem_title": "Drivers do not know what parking will cost or where they may legally park",
+   "source_media": {
+    "date": "2026-12-10",
+    "outlet": "The Daily Jagran",
+    "title": "Delhi Imposes Complete Construction Ban Till Jan 20 As Winter Pollution Curbs Tighten; Check What's Banned And Exempt",
+    "url": "https://www.thedailyjagran.com/india/news/delhi-imposes-complete-construction-ban-till-january-20-as-winter-pollution-curbs-tighten-check-whats-banned-and-exempt-10339416"
+   },
+   "subcategory": "Parking",
+   "url": "https://www.zagrebparking.hr/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p53",
+   "p75"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-a137882d",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Transport",
+   "country": "Slovakia",
+   "gap_countries": [
+    "India",
+    "Vietnam"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "PAAS (Bratislava parking assistant)",
+   "note": "Bratislava's regulated parking system explains its zones, resident and visitor cards, payment rules and client centres, with current notices such as holiday opening hours. Supply gap: clear zone rules still leave visitors to work out the price and time limit for an unfamiliar street at the kerb.",
+   "problem_title": "Residents and visitors cannot tell the parking rules or price for a street",
+   "source_media": {
+    "date": "2026-12-10",
+    "outlet": "The Daily Jagran",
+    "title": "Delhi Imposes Complete Construction Ban Till Jan 20 As Winter Pollution Curbs Tighten; Check What's Banned And Exempt",
+    "url": "https://www.thedailyjagran.com/india/news/delhi-imposes-complete-construction-ban-till-january-20-as-winter-pollution-curbs-tighten-check-whats-banned-and-exempt-10339416"
+   },
+   "subcategory": "Parking",
+   "url": "https://paas.sk/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p75",
+   "p130"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-cffa5d1d",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Transport",
+   "country": "Romania",
+   "gap_countries": [
+    "Kenya",
+    "Japan"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "CNAIR (National Company for Road Infrastructure Administration)",
+   "note": "Romania's national road infrastructure company publishes motorway and national-road project maps, traffic information and official notices for drivers. Supply gap: project and traffic pages help only if a closure notice names the exact dates, lanes and diversion a driver must use that day.",
+   "problem_title": "Drivers meet roadworks and closures without a clear diversion in advance",
+   "source_media": {
+    "date": "2026-12-26",
+    "outlet": "Fica News",
+    "title": "Nairobi's Uhuru Highway to partly close at Bunyala from 31 December",
+    "url": "https://ficanews.com/a/nairobi-s-uhuru-highway-to-partly-close-at-bunyala-from-31-december"
+   },
+   "subcategory": "Roadworks",
+   "url": "https://www.cnadnr.ro/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p29",
+   "p147"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-3bc6c063",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Transport",
+   "country": "Hungary",
+   "gap_countries": [
+    "Kenya",
+    "Japan"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Magyar Közút (Hungarian Public Roads)",
+   "note": "Hungary's state public-roads company operates and maintains the national road network and publishes road information for users. Supply gap: network-level information still needs street-level diversion detail before a driver reaches a half-closed road.",
+   "problem_title": "Drivers meet roadworks and closures without a clear diversion in advance",
+   "source_media": {
+    "date": "2026-12-26",
+    "outlet": "Fica News",
+    "title": "Nairobi's Uhuru Highway to partly close at Bunyala from 31 December",
+    "url": "https://ficanews.com/a/nairobi-s-uhuru-highway-to-partly-close-at-bunyala-from-31-december"
+   },
+   "subcategory": "Roadworks",
+   "url": "https://www.kozut.hu/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p29",
+   "p147"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-dc554445",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Transport",
+   "country": "Poland",
+   "gap_countries": [
+    "Kenya",
+    "Japan"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "GDDKiA (General Directorate for National Roads and Motorways)",
+   "note": "Poland's national roads and motorways directorate publishes official information about the road network it manages, including investment and traffic matters. Supply gap: official project information does not by itself give every affected local driver a day-by-day diversion they can follow.",
+   "problem_title": "Drivers meet roadworks and closures without a clear diversion in advance",
+   "source_media": {
+    "date": "2026-12-26",
+    "outlet": "Fica News",
+    "title": "Nairobi's Uhuru Highway to partly close at Bunyala from 31 December",
+    "url": "https://ficanews.com/a/nairobi-s-uhuru-highway-to-partly-close-at-bunyala-from-31-december"
+   },
+   "subcategory": "Roadworks",
+   "url": "https://www.gov.pl/web/gddkia"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p29",
+   "p147"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-7fe0efcb",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Safety",
+   "country": "Greece",
+   "gap_countries": [
+    "Kenya",
+    "Thailand"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Improve My City Thessaloniki (Municipality of Thessaloniki)",
+   "note": "Thessaloniki's municipal reporting platform lets residents report everyday local problems such as street-lighting faults to the municipality electronically. Supply gap: a reporting channel only works if the responsible office then publishes who owns the repair and the date the lights will return.",
+   "problem_title": "A street stays dark for weeks and residents do not know who fixes the lights",
+   "source_media": {
+    "date": "2026-12-08",
+    "outlet": "Kenya Today",
+    "title": "Eastleigh traders and pedestrians demand repairs to darkened General Wariungi Street",
+    "url": "https://kenya-today.com/report-eastleigh-traders-and-pedestrians-demand-repairs-to-darkened-general-wariungi-street-39548/"
+   },
+   "subcategory": "Street lighting",
+   "url": "https://imc.thessaloniki.gr/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p67",
+   "p78"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-a54ccf94",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Safety",
+   "country": "Estonia",
+   "gap_countries": [
+    "Singapore",
+    "Norway"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "CERT-EE (Estonian Information System Authority)",
+   "note": "Estonia's national cyber-incident handling team, part of the Information System Authority, publishes guidance and handles reports of cyber incidents affecting residents and organisations. Supply gap: incident guidance helps after a suspicious contact, but people still need a fast check in the moment before they transfer money or share codes.",
+   "problem_title": "A caller or message pretends to be an official and pressures people to transfer money",
+   "source_media": {
+    "date": "2026-12-11",
+    "outlet": "CPF Board and Singapore Police Force",
+    "title": "Joint advisory by CPF Board and the Singapore Police Force on emerging scam variants involving CPF withdrawals",
+    "url": "https://www.cpf.gov.sg/member/infohub/news/news-releases/joint-advisory-by-cpf-board-and-the-singapore-police-force-on-emerging-scam-variants-involving-cpf-withdrawals"
+   },
+   "subcategory": "Scams",
+   "url": "https://www.cert.ee/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p136",
+   "p153"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-d24af114",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Safety",
+   "country": "Sri Lanka",
+   "gap_countries": [
+    "Singapore",
+    "Malaysia"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Sri Lanka CERT",
+   "note": "Sri Lanka's national computer emergency readiness team publishes cyber-safety guidance and receives incident reports from the public and organisations. Supply gap: general safety guidance does not freeze a transfer already sent, so victims still need an immediate bank-and-police route in the first minutes.",
+   "problem_title": "A caller or message pretends to be an official and pressures people to transfer money",
+   "source_media": {
+    "date": "2026-12-11",
+    "outlet": "CPF Board and Singapore Police Force",
+    "title": "Joint advisory by CPF Board and the Singapore Police Force on emerging scam variants involving CPF withdrawals",
+    "url": "https://www.cpf.gov.sg/member/infohub/news/news-releases/joint-advisory-by-cpf-board-and-the-singapore-police-force-on-emerging-scam-variants-involving-cpf-withdrawals"
+   },
+   "subcategory": "Scams",
+   "url": "https://www.cert.gov.lk/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p74",
+   "p136"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-7b50ed3e",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Safety",
+   "country": "South Korea",
+   "gap_countries": [
+    "Singapore",
+    "Japan"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "KISA (Korea Internet & Security Agency)",
+   "note": "South Korea's internet and security agency works on internet security and personal-information protection and publishes related public guidance. Supply gap: national guidance still has to reach a frightened person mid-call, in plain language, before they follow a scammer's instructions.",
+   "problem_title": "A caller or message pretends to be an official and pressures people to transfer money",
+   "source_media": {
+    "date": "2026-12-11",
+    "outlet": "CPF Board and Singapore Police Force",
+    "title": "Joint advisory by CPF Board and the Singapore Police Force on emerging scam variants involving CPF withdrawals",
+    "url": "https://www.cpf.gov.sg/member/infohub/news/news-releases/joint-advisory-by-cpf-board-and-the-singapore-police-force-on-emerging-scam-variants-involving-cpf-withdrawals"
+   },
+   "subcategory": "Scams",
+   "url": "https://www.kisa.or.kr/EN"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p96",
+   "p136"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-6e57a75e",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Safety",
+   "country": "Portugal",
+   "gap_countries": [
+    "India",
+    "Kenya"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "ANSR (National Road Safety Authority)",
+   "note": "Portugal's national road safety authority is the official body for road-safety policy, campaigns and information for road users. Supply gap: national campaigns do not by themselves show a family which local stretch is dangerous or when a known black spot will be fixed.",
+   "problem_title": "Families face dangerous roads and do not know which stretches kill most often",
+   "source_media": {
+    "date": "2026-12-16",
+    "outlet": "IWN News",
+    "title": "India recorded 1,84,769 road deaths in 2025 as calls grow for strict targets",
+    "url": "https://iwnnews.com/news/india-recorded-1-84-769-road-deaths-in-2025-as-calls-grow-for-strict-targets"
+   },
+   "subcategory": "Road safety",
+   "url": "https://www.ansr.pt/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p50",
+   "p122"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-952b0005",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Safety",
+   "country": "Czechia",
+   "gap_countries": [
+    "India",
+    "Kenya"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "BESIP (Czech road safety)",
+   "note": "BESIP is Czechia's official road-safety programme site, publishing prevention material and information for drivers, cyclists and pedestrians. Supply gap: prevention material reaches people unevenly, and it does not replace engineering fixes and speed enforcement on the deadliest stretches.",
+   "problem_title": "Families face dangerous roads and do not know which stretches kill most often",
+   "source_media": {
+    "date": "2026-12-16",
+    "outlet": "IWN News",
+    "title": "India recorded 1,84,769 road deaths in 2025 as calls grow for strict targets",
+    "url": "https://iwnnews.com/news/india-recorded-1-84-769-road-deaths-in-2025-as-calls-grow-for-strict-targets"
+   },
+   "subcategory": "Road safety",
+   "url": "https://besip.gov.cz/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p50",
+   "p122"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-7928b467",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Safety",
+   "country": "Finland",
+   "gap_countries": [
+    "India",
+    "Kenya"
+   ],
+   "handler": "Community",
+   "kind": "service",
+   "name": "Liikenneturva (Finnish Road Safety Council)",
+   "note": "Finland's road safety council publishes practical safety guidance and campaigns for drivers, cyclists, pedestrians and families. Supply gap: guidance and campaigns cannot by themselves slow traffic or rebuild a dangerous junction where people keep being hurt.",
+   "problem_title": "Families face dangerous roads and do not know which stretches kill most often",
+   "source_media": {
+    "date": "2026-12-16",
+    "outlet": "IWN News",
+    "title": "India recorded 1,84,769 road deaths in 2025 as calls grow for strict targets",
+    "url": "https://iwnnews.com/news/india-recorded-1-84-769-road-deaths-in-2025-as-calls-grow-for-strict-targets"
+   },
+   "subcategory": "Road safety",
+   "url": "https://www.liikenneturva.fi/en"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p50",
+   "p122"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-b18b2a44",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Safety",
+   "country": "Uruguay",
+   "gap_countries": [
+    "India",
+    "Kenya"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "UNASEV (National Road Safety Unit)",
+   "note": "Uruguay's national road safety unit publishes official road-safety information and policy through the government portal. Supply gap: a national unit's information still needs local crash data and dated fixes that residents can check for their own road.",
+   "problem_title": "Families face dangerous roads and do not know which stretches kill most often",
+   "source_media": {
+    "date": "2026-12-16",
+    "outlet": "IWN News",
+    "title": "India recorded 1,84,769 road deaths in 2025 as calls grow for strict targets",
+    "url": "https://iwnnews.com/news/india-recorded-1-84-769-road-deaths-in-2025-as-calls-grow-for-strict-targets"
+   },
+   "subcategory": "Road safety",
+   "url": "https://www.gub.uy/unidad-nacional-seguridad-vial"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p50",
+   "p122"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-85e25e9c",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Health",
+   "country": "Finland",
+   "gap_countries": [
+    "United Kingdom",
+    "Kenya"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Fimea medicine shortages search",
+   "note": "Finland's medicines agency Fimea publishes shortage notifications submitted by pharmaceutical companies in a public shortage search, with the shortage and its expected duration shown two weeks before it starts, so patients and pharmacies can plan ahead instead of discovering an empty shelf. Supply gap: in the United Kingdom patients travel long distances hunting for medicines during shortages, and in Kenya public facilities run out of stock with no public advance warning list like this.",
+   "problem_title": "My pharmacy says my medicine is out of stock and nobody can tell me when it will be back",
+   "source_media": {
+    "date": "2026-12-22",
+    "outlet": "Integrated Care Journal",
+    "title": "Warning of medicine supply 'crisis': 107 medicine shortages in 2026",
+    "url": "https://integratedcarejournal.com/warning-of-medicine-supply-crisis-as-england-reports-107-medicine-shortage-notices-in-2026/"
+   },
+   "subcategory": "Medicine stock",
+   "url": "https://fimea.fi/en/databases_and_registers/shortages"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p73",
+   "p82"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-58a52e87",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Health",
+   "country": "Romania",
+   "gap_countries": [
+    "South Africa",
+    "Kenya"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "HartaFarmacii medicine shortages",
+   "note": "A searchable public table of interrupted medicine deliveries in Romania listing the medicine, active substance, form and strength, the date the interruption was notified, the expected resumption date, the reason, and how many alternatives exist. Supply gap: in South Africa patients queue at public clinics and are sent to buy privately or travel elsewhere with no guarantee of stock, and in Kenya patients are redirected to private chemists when public stock runs out, without a public resumption-date list.",
+   "problem_title": "The clinic turned me away without my medicine and I don't know which pharmacy might have it or when supply resumes",
+   "source_media": {
+    "date": "2026-12-17",
+    "outlet": "Health-e News",
+    "title": "“I Don’t Know What I Am Going To Do” – Patients Face Months Of Medicine Shortages",
+    "url": "https://health-e.org.za/2026/12/17/i-dont-know-what-i-am-going-to-do-patients-face-months-of-medicine-shortages/"
+   },
+   "subcategory": "Medicine stock",
+   "url": "https://hartafarmacii.ro/en/medicine-shortages"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p82",
+   "p131"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-5a8a890b",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Health",
+   "country": "Greece",
+   "gap_countries": [
+    "Malawi"
+   ],
+   "handler": "Community",
+   "kind": "service",
+   "name": "FSA Efimeries (Attica duty pharmacies)",
+   "note": "The Pharmaceutical Association of Attica's official duty-pharmacy roster for the Athens/Attica area: search by address, date or location to see which pharmacies are open now or on duty, with addresses, hours and phone numbers. It covers Attica only, not all of Greece. Supply gap: in Malawi patients are sent away from clinics with prescriptions the clinic cannot fill and must hunt for a private pharmacy that has stock, with no official open-now duty roster to check first.",
+   "problem_title": "I need medicine tonight but every pharmacy near me is closed and I don't know which one is on duty",
+   "source_media": {
+    "date": "2026-12-11",
+    "outlet": "CNBC Africa",
+    "title": "Dollar crunch pushes Malawi’s health system to the brink",
+    "url": "https://www.cnbc.africa/2026/dollar-crunch-pushes-malawis-health-system-to-the-brink"
+   },
+   "subcategory": "Medicine stock",
+   "url": "https://fsa-efimeries.gr"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p99"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-1529f164",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Health",
+   "country": "Estonia",
+   "gap_countries": [
+    "United Kingdom",
+    "Indonesia"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Technical aids – Social Insurance Board (Sotsiaalkindlustusamet)",
+   "note": "Estonia's Social Insurance Board lets people with a doctor's or specialist's certificate buy or rent technical aids such as wheelchairs, crutches and prostheses at a state discount (90% for children, 95% for subsistence-benefit recipients; a rented wheelchair example is capped at €34.50/month with the state paying 90%), find a contracted provider via a search engine and map, and rented aids include maintenance, repair and a replacement during maintenance. Supply gap: in the United Kingdom wheelchair users wait months or years for equipment and repairs, and in Indonesia affordable rental and repair cover for mobility aids is scarce outside big cities.",
+   "problem_title": "I need a wheelchair but I can't afford to buy one outright and repairs leave me stuck at home",
+   "source_media": {
+    "date": "2026-11-10",
+    "outlet": "Public Service Ombudsman",
+    "title": "National action needed to improve safety and independence of wheelchair users",
+    "url": "https://www.ombudsman.org.uk/news-and-blog/news/national-action-needed-improve-safety-and-independence-wheelchair-users"
+   },
+   "subcategory": "Mobility aids",
+   "url": "https://www.sotsiaalkindlustusamet.ee/en/disability-and-welfare-services/technical-aids"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p32",
+   "p143"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-8326178e",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Health",
+   "country": "Finland",
+   "gap_countries": [
+    "Poland"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "InfoFinland – Elderly",
+   "note": "A government guide (not a booking registry) explaining, in plain language, the elderly services available through Finland's wellbeing services counties: service and supported housing, home care including home services, home nursing and meal, cleaning, shopping, security and transport support, borrowing aids such as crutches and walkers, the informal-care allowance for family carers, and daytime activities. Supply gap: in Poland families face average waits of over 100 days for long-term care providers and must piece together home-care options themselves without one clear public guide to what exists and who provides it.",
+   "problem_title": "My parent can no longer cope alone at home and I don't know what help exists or who to ask",
+   "source_media": {
+    "date": "2026-12-18",
+    "outlet": "Poland Insight",
+    "title": "Poland’s Long-Term Care Providers Report 114-Day Waits",
+    "url": "https://polandinsight.com/poland-long-term-care-oecd-14337/"
+   },
+   "subcategory": "Elderly care",
+   "url": "https://infofinland.fi/family/elderly"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p91",
+   "p163"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-29e87afb",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Health",
+   "country": "Poland",
+   "gap_countries": [
+    "Bulgaria",
+    "United Kingdom"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "Planeta Seniora care-home directory",
+   "note": "A Polish directory of about 737 care homes that marks which ones currently have a vacancy (236 marked in December 2026), shows typical monthly prices by region, puts homes with vacancies first on city and region lists, and will search for a fitting home free of charge from a family's description of condition, area and budget. Supply gap: in Bulgaria lengthy waiting lists, staff shortages and limited specialised dementia care leave families without a public vacancy-and-price directory, and in the United Kingdom families similarly ring round homes blind during hospital discharge.",
+   "problem_title": "The hospital is discharging my parent this week and every care home I call says there is a waiting list",
+   "source_media": {
+    "date": "2026-07-06",
+    "outlet": "Council of Europe Commissioner for Human Rights",
+    "title": "Bulgaria can go further to enhance long-term care for older people and secure housing for Roma communities",
+    "url": "https://www.coe.int/en/web/commissioner/-/bulgaria-can-go-further-to-enhance-long-term-care-for-older-people-and-secure-housing-for-roma-communities"
+   },
+   "subcategory": "Elderly care",
+   "url": "https://planetaseniora.pl/en/wiedza/dom-opieki-od-zaraz-wolne-miejsca"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p68",
+   "p91",
+   "p123"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-821c5a6e",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Health",
+   "country": "Estonia",
+   "gap_countries": [
+    "Poland"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Terviseportaal (Health Portal)",
+   "note": "Estonia's national Health Portal (run by the Health Insurance Fund, Tervisekassa, with TEHIK) with nationwide digital registration: log in with ID-card, Mobile-ID or Smart-ID to view your appointments and book appointments and examinations, searching available time slots across providers, starting with the family doctor who refers to specialists. Supply gap: in Poland shrinking county-hospital staffing and growing medical deserts mean patients in smaller towns face longer waits and travel dozens of kilometres, without one national slot-search and booking portal.",
+   "problem_title": "I keep phoning clinics to find a doctor's appointment and every reception desk tells me something different",
+   "source_media": {
+    "date": "2026-12-11",
+    "outlet": "PolishNews.us",
+    "title": "Nawrocki Signs Doctor Pay Cap; County Hospitals Warn",
+    "url": "https://polishnews.us/nawrocki-signs-doctor-pay-cap-law-hospitals-warn/"
+   },
+   "subcategory": "Clinics & doctors",
+   "url": "https://www.terviseportaal.ee/en/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p57"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-ddb80cff",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Health",
+   "country": "Uruguay",
+   "gap_countries": [
+    "Haiti",
+    "India"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "A Tu Servicio (ATuServicio.uy)",
+   "note": "Uruguay's Ministry of Public Health platform for comparing health providers (mutualistas) by location, including authorised maximum ticket/co-pay prices, medicine ticket exemptions and caps, staffing and prevention targets, so residents can compare the real cost of care before enrolling. It compares prices and provider data; it does not publish waiting times. Supply gap: in Haiti residents who cannot afford private doctors have no public provider price-comparison tool, and in India patients choose clinics without transparent, comparable official price caps.",
+   "problem_title": "I have to choose a health provider but I can't compare what each one will actually charge me",
+   "subcategory": "Clinics & doctors",
+   "url": "http://atuservicio.uy"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p09",
+   "p114"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-03e295c4",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Health",
+   "country": "Czechia",
+   "gap_countries": [
+    "India",
+    "Haiti"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "ZnamyLekar.cz",
+   "note": "A Czech doctor finder covering about 49,000 doctors: search and filter by specialty, city, insurance and language, read patient reviews, and book an appointment online where the practice offers it. Supply gap: in India and Haiti patients largely find doctors by word of mouth and phone calls, without a searchable directory filtered by insurance, language and online booking.",
+   "problem_title": "I need a doctor who takes my insurance and speaks my language, and I want to book without phoning around",
+   "subcategory": "Clinics & doctors",
+   "url": "https://www.znamylekar.cz"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p09",
+   "p114"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-80f1faac",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Health",
+   "country": "Morocco",
+   "gap_countries": [
+    "Ireland",
+    "Lithuania"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Mawiidi public hospital appointments",
+   "note": "Morocco's Ministry of Health portal for booking public-hospital appointments online or by phone: choose the service, pick a date and time, complete the verification form and confirm the booking, avoiding repeated trips to the hospital just to get a slot. Supply gap: in Ireland more than one million people sit on public hospital waiting lists, over two-thirds waiting for a first consultant appointment, and in Lithuania patients face long hospital queues without a single national self-service booking portal of this kind.",
+   "problem_title": "I travel to the public hospital just to queue for an appointment date, then travel home again",
+   "source_media": {
+    "date": "2026-12-16",
+    "outlet": "Rapporteur",
+    "title": "Irish hospital waiting lists top one million, as embattled health minister fights on",
+    "url": "https://www.rapporteur.com/news/irish-hospital-waiting-lists-top-one-million-as-embattled-health-minister-fights-on/"
+   },
+   "subcategory": "Hospital queues",
+   "url": "https://mawiidi.ma"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p144",
+   "p154"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-4c9bf5a1",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "School",
+   "country": "Finland",
+   "gap_countries": [
+    "Canada",
+    "Denmark"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Helsinki early childhood education (Edlevo)",
+   "note": "City of Helsinki page linking to applying for and accepting an early childhood education place, searching roughly 350 municipal daycare centres by language, type and address, and a fee calculator; applications and home-daycare contact move to the Edlevo e-service. Supply gap: Canada and Denmark parents face waitlists and scarce places without one clear municipal application, place search and fee estimate.",
+   "problem_title": "I need a daycare place for my child so I can go back to work, but I don't know where to apply or what it will cost",
+   "source_media": {
+    "date": "2025-12-05",
+    "outlet": "Capital Current",
+    "title": "Families on standby as child care costs plummet, while waitlists hit record levels",
+    "url": "https://capitalcurrent.ca/child-care-costs-drop-33-but-waitlists-hit-record-levels/"
+   },
+   "subcategory": "Childcare",
+   "url": "https://www.hel.fi/en/childhood-and-education/early-childhood-education"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p46",
+   "p155"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-1be7a250",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "School",
+   "country": "Sweden",
+   "gap_countries": [
+    "Australia",
+    "United Kingdom"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Stockholm preschools — apply for a place",
+   "note": "City of Stockholm explains the right to preschool for ages one to five, a guaranteed municipal place within three calendar months of applying, how to find and compare its 800-plus preschools, and applying through the Edlevo e-service which gives a queue date. Supply gap: Australia and the United Kingdom have families waitlisted with no guaranteed-place timeline or single queue.",
+   "problem_title": "My child is one and I still have no preschool place or queue date",
+   "source_media": {
+    "date": "2025-05-07",
+    "outlet": "Gippsland.com",
+    "title": "South Gippsland childcare crisis deepens as families face long waits and limited access to places",
+    "url": "http://gippsland.com/News/Default.asp?guidNewsID=0D512E96CC904D9C892A2D9A1F5ADFD3"
+   },
+   "subcategory": "Childcare",
+   "url": "https://forskola.stockholm/other-languages/preschools/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p95",
+   "p132"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-02299095",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "School",
+   "country": "Estonia",
+   "gap_countries": [
+    "Ireland",
+    "Canada"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "eKool",
+   "note": "Estonian school information system where pupils manage homework tasks, submit work for grading and track progress, with grades, absences, notifications of deadlines and events, and messaging between teachers, parents and pupils in one place. Supply gap: Ireland and Canada families pay for private tutoring partly because homework, deadlines and progress are not visible early in one school-run system.",
+   "problem_title": "I only find out about homework, tests and grades when it's already too late",
+   "source_media": {
+    "date": "2026-05-11",
+    "outlet": "TheCork.ie",
+    "title": "The Rise of AI Tutoring in Ireland: Are Traditional Grinds Still Worth the Money?",
+    "url": "https://www.thecork.ie/2026/05/11/the-rise-of-ai-tutoring-in-ireland-are-traditional-grinds-still-worth-the-money/"
+   },
+   "subcategory": "Homework help",
+   "url": "https://www.ekool.eu"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p35",
+   "p145"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-09b67bee",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "School",
+   "country": "Portugal",
+   "gap_countries": [
+    "Turkey",
+    "Morocco"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Portal das Matrículas",
+   "note": "Portugal's official enrolment portal for requesting enrolment and renewal in preschool, primary and secondary education, with published date windows by school year and authentication by Citizen Card, Digital Mobile Key or tax portal credentials. Supply gap: Turkey and Morocco parents need one official place for school dates and closure/enrolment windows instead of scattered announcements.",
+   "problem_title": "I don't know the exact dates to enrol my child or renew enrolment, and missing the window loses our place",
+   "source_media": {
+    "date": "2026-12-07",
+    "outlet": "Turkey Daily News",
+    "title": "Snow school closures: 12 provinces, Çatalca and Silivri",
+    "url": "https://turkeydailynews.com/snow-schools-closed-12-provinces-catalca-silivri-budo-ido-ferries-cancelled-december-7/"
+   },
+   "subcategory": "Dates & closures",
+   "url": "http://www.portaldasmatriculas.edu.gov.pt"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p18",
+   "p92"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-96eeb11e",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "School",
+   "country": "Greece",
+   "gap_countries": [
+    "South Africa",
+    "United Kingdom"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Εγγραφή στο Νηπιαγωγείο (First Registration)",
+   "note": "Greek government service for first-time enrolment of children in a public nursery school, done online by a parent or guardian with TAXISnet credentials, with the application window and late-application route stated on the page. Supply gap: South Africa and the United Kingdom lack a single free official first-registration route that assigns young children to a public early-years place by home area.",
+   "problem_title": "My four-year-old must start public nursery school and I don't know how or when to register",
+   "subcategory": "Childcare",
+   "url": "https://proti-eggrafi.services.gov.gr/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p95",
+   "p118"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-b255458c",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "School",
+   "country": "Costa Rica",
+   "gap_countries": [
+    "Egypt",
+    "Ireland"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Avancemos (IMAS)",
+   "note": "Costa Rica's conditional cash transfer, run by IMAS with the education and labour ministries, supporting inclusion, attendance and re-entry of primary and secondary students in extreme or basic poverty, with eligibility checked through the national beneficiary registry and proof of enrolment. Supply gap: Egypt and Ireland families facing rising school costs have no equivalent targeted monthly transfer tied to staying enrolled.",
+   "problem_title": "We can't afford to keep our child in primary or secondary school",
+   "source_media": {
+    "date": "2026-12-27",
+    "outlet": "EnterpriseAM Egypt",
+    "title": "Private and int’l school fee hikes stop at 10%, and must post fees each March",
+    "url": "https://enterpriseam.com/egypt/blackboards/private-and-intl-school-fee-hikes-stop-at-10-and-must-post-fees-each-march/"
+   },
+   "subcategory": "School fees",
+   "url": "https://www.imas.go.cr/beneficios/avancemos-0"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p72",
+   "p124"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-cdd5a764",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "School",
+   "country": "Panama",
+   "gap_countries": [
+    "Nigeria",
+    "Kenya"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "PASE-U (IFARHU)",
+   "note": "Panama's Universal Educational Social Assistance Programme gives annual economic support in three payments to primary, pre-secondary, secondary and special-education students, aiming to prevent absence, repetition and dropout and raise enrolment and attendance. Supply gap: Nigeria and Kenya parents absorb steep fee hikes with no universal per-student school-cost payment.",
+   "problem_title": "School costs keep rising and my child may drop out because we can't pay",
+   "source_media": {
+    "date": "2026-09-03",
+    "outlet": "BusinessDay NG",
+    "title": "School resumption piles fresh pressure on households' income",
+    "url": "https://businessday.ng/news/article/school-resumption-piles-fresh-pressure-on-households-income/?amp"
+   },
+   "subcategory": "School fees",
+   "url": "https://www.ifarhu.gob.pa/faq_cat/pase-u/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p10",
+   "p48"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-1100e12e",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "School",
+   "country": "Zambia",
+   "gap_countries": [
+    "Kenya",
+    "Nigeria"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Mungwi Town Council CDF Secondary Bursary",
+   "note": "Official council page for Zambia's Constituency Development Fund with downloadable application forms, including a Secondary Bursary Application for eligible learners seeking secondary school education support through CDF. Supply gap: Kenya and Nigeria families facing extra levies and fee rises need a local, form-based bursary route for secondary costs.",
+   "problem_title": "My child got a secondary school place but we cannot pay the boarding and school costs",
+   "source_media": {
+    "date": "2025-03-09",
+    "outlet": "Education News",
+    "title": "This is why you’ll pay more for your child’s education",
+    "url": "https://educationnews.co.ke/this-is-why-youll-pay-more-for-your-childs-education"
+   },
+   "subcategory": "School fees",
+   "url": "https://www.mungwicouncil.gov.zm/?page_id=2521"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p10",
+   "p48"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-d8853558",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "School",
+   "country": "Jordan",
+   "gap_countries": [
+    "Canada",
+    "Ireland"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Darsak",
+   "note": "Jordan's official education platform for grades 1-12: students log in with national/identification number and date of birth to watch educational videos for their grade subjects and follow homework and exams, with lessons uploaded daily. Supply gap: Canada and Ireland students need free curriculum-aligned lesson videos and homework tracking instead of paid tutoring.",
+   "problem_title": "My child is stuck on lessons and homework and we cannot pay for a tutor",
+   "subcategory": "Homework help",
+   "url": "https://darsak.gov.jo"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p35",
+   "p145"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-664bb518",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "School",
+   "country": "Slovakia",
+   "gap_countries": [
+    "Ireland",
+    "Canada"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "EduPage",
+   "note": "School app from Slovak company aSc where teachers enter grades, set homework and record attendance, and parents and students see homework, test and exam alerts, timetables, substitutions and messages minutes after entry. Supply gap: Ireland and Canada parents lack one school-adopted feed for homework and test alerts before paying for extra help.",
+   "problem_title": "Homework, tests and timetable changes reach us too late to prepare",
+   "subcategory": "Homework help",
+   "url": "https://mobile.edupage.org"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p35",
+   "p145"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-32bf4462",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "DANE SIPSA food price bulletins",
+   "url": "https://www.dane.gov.co/index.php/servicios-al-ciudadano/servicios-informacion/sipsa",
+   "handler": "Government",
+   "country": "Colombia",
+   "category": "Food & Prices",
+   "subcategory": "Market prices",
+   "problem_title": "Basic food for my family costs more than one minimum wage — what is a fair weekly shop?",
+   "note": "Colombia's statistics office publishes wholesale food prices through SIPSA, covering the main agricultural products in the food basket, food supply volumes in major cities and retail prices of farm inputs, with historical series. Supply gap: Guatemala and Kenya have no equivalent listed official wholesale food-price system shoppers and traders can check to judge whether a food price is fair before buying.",
+   "gap_countries": [
+    "Guatemala",
+    "Kenya"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p108",
+   "p128"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-ac24c0c0",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "ACODECO basic food basket price monitoring",
+   "url": "https://www.acodeco.gob.pa/wp-content/uploads/2026/09/CBA_PreciosSupermercadosXRutas_2daAgosto2026.pdf",
+   "handler": "Government",
+   "country": "Panama",
+   "category": "Food & Prices",
+   "subcategory": "Market prices",
+   "problem_title": "Basic food for my family costs more than one minimum wage — what is a fair weekly shop?",
+   "note": "Panama's consumer-protection authority publishes consumer prices for basic food basket products supermarket by supermarket, item by item (meats, chicken, fish, rice, bread and more), so households can compare the same basket across chains and districts. Supply gap: Guatemala and Indonesia have no equivalent listed official store-by-store basket price table, leaving families to discover price differences only by visiting shops themselves.",
+   "gap_countries": [
+    "Guatemala",
+    "Indonesia"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p02",
+   "p108"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-2b430bfd",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "INESPRE producer markets / low-cost food sales",
+   "url": "https://inespre.gob.do/el-director-inespre-destaca-el-trabajo-de-la-institucion-para-garantizar-el-acceso-de-la-poblacion-a-alimentos/",
+   "handler": "Government",
+   "country": "Dominican Republic",
+   "category": "Food & Prices",
+   "subcategory": "Food access",
+   "problem_title": "How do we afford enough food for the family this month?",
+   "note": "The state price-stabilisation institute runs producer markets in 38 municipalities, mobile warehouses and a food route taking basic-basket products into communities, giving producers transport, stalls and same-day payment so food reaches families at affordable prices with less intermediation. Supply gap: Pakistan and Ethiopia have no equivalent listed state-run producer-market and mobile-warehouse network selling staple foods directly to low-income neighbourhoods.",
+   "gap_countries": [
+    "Pakistan",
+    "Ethiopia"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p61",
+   "p109"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-3b47a1b4",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Tarjeta Uruguay Social (MIDES)",
+   "url": "https://www.gub.uy/ministerio-desarrollo-social/node/9812",
+   "handler": "Government",
+   "country": "Uruguay",
+   "category": "Food & Prices",
+   "subcategory": "Food access",
+   "problem_title": "How do we afford enough food for the family this month?",
+   "note": "A monthly cash transfer loaded onto a magnetic card for households in extreme socio-economic vulnerability, spendable in a nationwide network of solidarity shops on basic food, cleaning and hygiene items, clothing and cooking gas, with purchases exempt from VAT. Supply gap: Pakistan and Ethiopia have no equivalent listed VAT-exempt food-purchasing card targeted at the poorest households through a national solidarity-shop network.",
+   "gap_countries": [
+    "Pakistan",
+    "Ethiopia"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p61",
+   "p109"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-54cf1694",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "PATH (Programme of Advancement Through Health and Education)",
+   "url": "https://www.mlss.gov.jm/departments/path/",
+   "handler": "Government",
+   "country": "Jamaica",
+   "category": "Food & Prices",
+   "subcategory": "Food access",
+   "problem_title": "How do we afford enough food for the family this month?",
+   "note": "Jamaica's flagship conditional cash transfer, run by the Ministry of Labour and Social Security since 2002, pays cash grants to about 350,000 beneficiaries in vulnerable households selected by a proxy means test, aiming to raise incomes and stop families falling further into poverty after a shock. Supply gap: Pakistan has no equivalent listed long-running conditional cash grant reaching hundreds of thousands of poor households through parish-level offices.",
+   "gap_countries": [
+    "Pakistan"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p61"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-65dcf38f",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "SINPE Móvil",
+   "url": "https://www.bccr.fi.cr/cr/en/payments-system/sinpe-services/services-for-individuals/sinpe-movil.html",
+   "handler": "Government",
+   "country": "Costa Rica",
+   "category": "Money",
+   "subcategory": "Mobile money",
+   "problem_title": "Mobile money agent has no cash float",
+   "note": "The central bank's interoperable mobile payment system lets users transfer cash electronically to accounts linked to mobile phone numbers from any electronic banking channel, designed as a mass-market mechanism to reduce demand for cash; enrolment is through the customer's own financial institution. Supply gap: Kenya and Senegal rely on agent-based mobile money where cash float runs out, with no equivalent listed central-bank phone-number rail settling directly into bank accounts.",
+   "gap_countries": [
+    "Kenya",
+    "Senegal"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p19",
+   "p151"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-2aa3b3df",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Nequi",
+   "url": "https://www.nequi.com.co/personas/usa-tu-plata",
+   "handler": "Private",
+   "country": "Colombia",
+   "category": "Money",
+   "subcategory": "Mobile money",
+   "problem_title": "Mobile money agent has no cash float",
+   "note": "An app-based money service for sending money online instantly to other Nequi users and to bank accounts, requesting payments, paying merchants online, topping up from a Bancolombia account and organising money into savings pockets and goals. Supply gap: Kenya's mobile money depends heavily on physical agents holding cash float, with no equivalent listed bank-backed app wallet of this kind for instant account-to-account sending.",
+   "gap_countries": [
+    "Kenya"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p19"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-2f04948d",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Yappy",
+   "url": "https://www.bgeneral.com/yappy/",
+   "handler": "Private",
+   "country": "Panama",
+   "category": "Money",
+   "subcategory": "Mobile money",
+   "problem_title": "The transfer tax was scrapped — so why might sending money cost me more?",
+   "note": "A phone-number-based instant payment service used in the Banco General app or the Yappy app to send money and pay at more than 34,000 Panamanian merchants; personal person-to-person use is free, while business-like receiving behaviour can trigger a 1% plus tax commission. Supply gap: Senegal has no equivalent listed free personal phone-number payment rail tied to bank accounts and a large merchant network.",
+   "gap_countries": [
+    "Senegal"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p151"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-9b2d242b",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Deuna (Banco Pichincha)",
+   "url": "https://www.deuna.ec/",
+   "handler": "Private",
+   "country": "Ecuador",
+   "category": "Money",
+   "subcategory": "Mobile money",
+   "problem_title": "Mobile money agent has no cash float",
+   "note": "A payments app backed by Banco Pichincha that opens a free digital savings account instantly from a phone using an Ecuadorian ID number, with free payments and money sends including to accounts at other banks and free top-ups from Pichincha accounts. Supply gap: Kenya's users depend on agents whose cash float can run out, with no equivalent listed free bank-backed app account offering instant sends to other banks.",
+   "gap_countries": [
+    "Kenya"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p19"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-4f33dd31",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Wafacash",
+   "url": "https://www.wafacash.com/en/i-want-transfer-money",
+   "handler": "Private",
+   "country": "Morocco",
+   "category": "Money",
+   "subcategory": "Fees & charges",
+   "problem_title": "Sending K1,000 home can cost K3 or over K40 — what will my transfer really cost?",
+   "note": "A money-transfer agency network for sending and receiving money anywhere in Morocco instantly with just valid ID and a confidential transfer code, no bank account needed, plus international receiving from over 200 countries through partner firms, with fees paid by the sender. Supply gap: Zambia and Egypt have no equivalent listed nationwide no-account agency network where the full transfer cost is settled upfront by the sender.",
+   "gap_countries": [
+    "Zambia",
+    "Egypt"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p89",
+   "p134"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-d0a12090",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "D17 wallet (La Poste Tunisienne)",
+   "url": "https://www.poste.tn/actualites_details.php?code=387",
+   "handler": "Government",
+   "country": "Tunisia",
+   "category": "Money",
+   "subcategory": "Mobile money",
+   "problem_title": "The transfer tax was scrapped — so why might sending money cost me more?",
+   "note": "La Poste Tunisienne's free e-Dinar wallet, valid ten years and opened at any post office with national ID and phone number, lets holders transfer money via the D17 mobile app, send and pay postal money orders, pay electricity, water, internet and phone bills, pay affiliated merchants and withdraw cash cardlessly at postal ATMs, even without a bank account. Supply gap: Senegal's mobile money is led by private telco and fintech wallets, with no equivalent free state postal e-wallet anchored in a nationwide post-office network, so transfer pricing there is set by private providers rather than a public alternative.",
+   "gap_countries": [
+    "Senegal"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p151"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-205cca84",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "MTN MoMo Cameroon",
+   "url": "https://www.momo.africa/en/cm",
+   "handler": "Private",
+   "country": "Cameroon",
+   "category": "Money",
+   "subcategory": "Mobile money",
+   "problem_title": "Mobile money agent has no cash float",
+   "note": "MTN Cameroon's mobile money service lets customers send, receive and manage money by phone, pay by scanning QR codes, use a virtual card for online payments, access loans and advances, and send or receive remittances locally and internationally, with USSD access on *126# and cash-in/cash-out through MoMo agents. Supply gap: Kenya's market is dominated by a single network, so when an agent lacks float there is often no rival agent network nearby to fall back on, whereas Cameroon's competing operators give customers alternative cash points.",
+   "gap_countries": [
+    "Kenya"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p19"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-984bade3",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "M-Pesa Tanzania (Vodacom)",
+   "url": "https://www.vodacom.co.tz/mpesa",
+   "handler": "Private",
+   "country": "Tanzania",
+   "category": "Money",
+   "subcategory": "Mobile money",
+   "problem_title": "Mobile money agent has no cash float",
+   "note": "Vodacom Tanzania's M-Pesa lets customers send money, pay bills, access loans, collect group contributions through Changisha, receive international transfers from over 200 countries into their M-Pesa wallet, and manage everything through the M-Pesa app, with cash-in and cash-out at M-Pesa agents and shops. Supply gap: Kenya relies overwhelmingly on one mobile-money network, so a float-less agent can leave a whole area stuck, while Tanzania's several competing wallets and agent networks provide alternatives when one agent has no cash.",
+   "gap_countries": [
+    "Kenya"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p19"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-1a55bbbb",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "e-Mola (Movitel)",
+   "url": "https://play.google.com/store/apps/details/e_Mola?id=com.movitel.mz.emola&hl=en_US",
+   "handler": "Private",
+   "country": "Mozambique",
+   "category": "Money",
+   "subcategory": "Mobile money",
+   "problem_title": "The transfer tax was scrapped — so why might sending money cost me more?",
+   "note": "Movitel's e-Mola is a mobile money service accessed by dialling *898# or via its app, allowing deposits, withdrawals, transfers to any mobile number in Mozambique, transfers to and from bank accounts, money received from South Africa, electricity (CREDELEC), water and TV payments, airtime purchases and salary receipt, with free registration, no account maintenance fee and no minimum balance. Supply gap: Senegal has no equivalent operator wallet combining free account opening and no minimum balance with bank and cross-border transfers, so users there depend on private wallet fee structures when sending money.",
+   "gap_countries": [
+    "Senegal"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p151"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-c1443877",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Nyaradzo funeral services/cover",
+   "url": "https://nyaradzo.co.zw/life_assurance/",
+   "handler": "Private",
+   "country": "Zimbabwe",
+   "category": "Money",
+   "subcategory": "Funeral costs",
+   "problem_title": "Affordable funeral costs, itemised",
+   "note": "Nyaradzo Life Assurance Company offers flexible funeral cover plans providing burial and funeral services to policyholders and services to non-policyholders, with products including family, group, civil-servant and diaspora plans, and published rules on how long a policy stays in force during premium non-payment before benefits lapse. Supply gap: in South Africa funeral cover is widely sold but plans and payout-in-services terms are often bundled and hard to compare item by item, leaving families without a clear, culturally rooted one-stop cover-plus-funeral-service model like Nyaradzo's.",
+   "gap_countries": [
+    "South Africa"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p30"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-570f2b8b",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "PACRA business registration",
+   "url": "https://www.pacra.org.zm/",
+   "handler": "Government",
+   "country": "Zambia",
+   "category": "Work",
+   "subcategory": "Permits & pitches",
+   "problem_title": "Night market pitch — how to get one legally",
+   "note": "The Patents and Companies Registration Agency is Zambia's statutory registry where traders register business names and incorporate companies online through its portal, search registered businesses, and register intellectual property and movable-property security interests; registration gives a trader a legal business identity, though a market pitch itself still requires the local authority. Supply gap: in Thailand and India, small night-market traders often operate informally without a simple, cheap online business-name registration step that gives them a legal identity to present when applying for a pitch.",
+   "gap_countries": [
+    "Thailand",
+    "India"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p34",
+   "p126"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-ae9ef10a",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "BRELA business registration/licensing",
+   "url": "https://www.brela.go.tz/administration/profile/2",
+   "handler": "Government",
+   "country": "Tanzania",
+   "category": "Work",
+   "subcategory": "Permits & pitches",
+   "problem_title": "Our stalls were removed after decades — where can we legally trade now?",
+   "note": "Tanzania's Business Registrations and Licensing Agency registers companies and business names, registers intellectual property such as trade marks, and issues business and industrial licences, with services moved online through its Online Registration System, giving traders a formal registration and licence route to trade legally. Supply gap: in India and Thailand, long-standing informal stallholders displaced from their sites often lack a single national agency combining business-name registration and business licensing online, making it harder to re-establish themselves as legal traders elsewhere.",
+   "gap_countries": [
+    "India",
+    "Thailand"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p34",
+   "p126"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-40f0f232",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "myErgani / Ergani employment system",
+   "url": "https://play.google.com/store/apps/details?id=gr.gov.myergani&hl=en",
+   "handler": "Government",
+   "country": "Greece",
+   "category": "Work",
+   "subcategory": "Wages & hours",
+   "problem_title": "Prices keep rising but my wage stays frozen — what is a fair pay rise?",
+   "note": "The Greek Ministry of Labour's myErgani app gives employees direct, personalised access to what employers declare about their employment in the Ergani system: each employment relationship and employer, the digital Job Card QR code, an Employment Diary of declared hours and work-card statements, and all submitted declarations on start or end of employment, changes, overtime and holidays, with instant notifications, using personal Taxisnet credentials. Supply gap: Cambodia and Ghana have no equivalent employee-facing state system where workers can see their declared contract terms, hours and overtime in real time, so they lack an official record to ground a pay-rise claim when prices rise.",
+   "gap_countries": [
+    "Cambodia",
+    "Ghana"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p76",
+   "p85",
+   "p125"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-867b8df9",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "Platy.cz salary survey",
+   "url": "https://www.platy.cz/en/methodology",
+   "handler": "Private",
+   "country": "Czechia",
+   "category": "Work",
+   "subcategory": "Wages & hours",
+   "problem_title": "What should my pay packet actually add up to each month?",
+   "note": "Platy.cz is a salary survey run by Alma Career Czechia where employees anonymously fill in a questionnaire and receive a free report comparing their salary with current market wages for more than 700 job positions, broken down by region and age, with common non-financial benefits and salary-negotiation advice; data is cleaned of duplicates and extremes and modelled by position, region, company size, education, experience and age. Supply gap: Cambodia and Malawi have no equivalent large, continuously updated employee-reported salary survey covering hundreds of positions, so workers there cannot easily check what their monthly pay should add up to against the market.",
+   "gap_countries": [
+    "Cambodia",
+    "Malawi"
+   ]
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p76",
+   "p137"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-24a40664",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "kind": "service",
+   "name": "BioMassters pellet cooking fuel",
+   "url": "https://biomassters.co/about/",
+   "handler": "Private",
+   "country": "Rwanda",
+   "category": "Food & Prices",
+   "subcategory": "Cooking fuel",
+   "problem_title": "Where is cooking gas cheapest to refill near me today?",
+   "note": "BioMassters is a Rwandan clean-cooking company that manufactures pellets from biomass waste in Rwanda and produces a locally made Tier-4 gasifier stove, the Iryacu, aiming to replace charcoal with a stove-and-fuel system it describes as cleaner and lower-cost than charcoal and LPG, sold through local pellet supply points with training and after-sales support. Supply gap: Nigeria and Sri Lanka lack an equivalent locally manufactured pellet-fuel and stove network with neighbourhood refill points, so households there remain dependent on LPG refill prices and availability or on charcoal and firewood.",
+   "gap_countries": [
+    "Nigeria",
+    "Sri Lanka"
+   ],
+   "source_media": {
+    "outlet": "KT Press",
+    "title": "BioMassters Brings Cleaner, Lower-cost, No-smoke Cooking to over 1,200 Kigali households",
+    "date": "2026-09-23",
+    "url": "https://www.ktpress.rw/2026/09/biomassters-begins-free-clean-stove-rollout-to-over-1000-kigali-households/"
+   }
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p66",
+   "p77"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-fbf02ab5",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Housing",
+   "country": "Uruguay",
+   "gap_countries": [
+    "Brazil"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "InfoCasas",
+   "note": "Uruguayan property platform listing homes for sale and rent, so a renter can compare asking prices in one place instead of chasing scattered adverts. Supply gap: renters in Brazil still need listings whose stated price is the real price, with fees shown before they enquire.",
+   "problem_title": "Rent listings with no real price",
+   "subcategory": "Rent listings",
+   "url": "https://www.infocasas.com.uy/faq#boxpart"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p08"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-d3dfc168",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Housing",
+   "country": "Colombia",
+   "gap_countries": [
+    "Spain"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "Properati",
+   "note": "Colombian property portal with homes for sale and rent searchable by place and price. Supply gap: in Spain, where each rental draws dozens of enquiries, renters need a signal for which listings are still realistically obtainable.",
+   "problem_title": "Every rental listing gets 43 enquiries — which homes can I actually get?",
+   "subcategory": "Rent listings",
+   "url": "https://properati.com.co"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p133"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-5ac11d67",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Housing",
+   "country": "Panama",
+   "gap_countries": [
+    "Ireland"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "Encuentra24",
+   "note": "Panamanian classifieds site whose listings include homes to rent, giving movers a visible asking-price range. Supply gap: new tenants in Ireland need comparable evidence of what a fair new rent is before signing.",
+   "problem_title": "Moving home costs far more than staying put — what rent should a new tenant actually pay?",
+   "subcategory": "Rent listings",
+   "url": "https://www.encuentra24.com/panama-en/classifieds"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p127"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-b71ae7dc",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Housing",
+   "country": "Morocco",
+   "gap_countries": [
+    "Netherlands"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "Mubawab",
+   "note": "Moroccan property portal listing homes for sale and rent ('Location') across Moroccan cities. Supply gap: affordable rentals in the Netherlands attract dozens of replies, so renters need to know which listings they can actually get.",
+   "problem_title": "Every affordable rental gets dozens of replies — which listings can I actually get?",
+   "subcategory": "Rent listings",
+   "url": "https://www.mubawab.ma/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p98"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-f5637910",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Housing",
+   "country": "Nepal",
+   "gap_countries": [
+    "Australia"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "Basobaas",
+   "note": "Nepalese real-estate platform for buying, selling and renting, with rental listings a household can browse by budget. Supply gap: renters in Australia priced out of living alone need clear whole-home versus shared-house options at their budget.",
+   "problem_title": "Rent alone is too much — must I share a house to afford living here?",
+   "subcategory": "Rent listings",
+   "url": "https://basobaas.com/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p86"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-d6541e60",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Housing",
+   "country": "Turkey",
+   "gap_countries": [
+    "Vietnam"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "Mr Usta",
+   "note": "Turkish home-services booking site listing electricians, plumbers, painters, air-conditioning and handyman work with fixed prices and online booking. Supply gap: households in Vietnam still need a nearby plumber they can trust, with price and identity visible before the visit.",
+   "problem_title": "Finding a trustworthy plumber nearby",
+   "subcategory": "Finding tradespeople",
+   "url": "https://mrusta.com.tr/en/mr-services/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p17"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-bfa895bc",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Housing",
+   "country": "Portugal",
+   "gap_countries": [
+    "Australia"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "Fixando",
+   "note": "Portuguese marketplace where clients post jobs — plumbing, electricians, appliance repair and more — and local professionals respond, as its live request pages show. Supply gap: homeowners in Australia whose good tradies are booked out need trustworthy alternatives with visible availability.",
+   "problem_title": "The good tradies are booked out for months — who can I trust to fix my home?",
+   "subcategory": "Finding tradespeople",
+   "url": "https://www.fixando.pt/en/sitemap/assistencia-tecnica/2026/11-24"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p142"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-fb13eb89",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Housing",
+   "country": "United Arab Emirates",
+   "gap_countries": [
+    "Vietnam"
+   ],
+   "handler": "Private",
+   "kind": "service",
+   "name": "Justlife",
+   "note": "Home-services app operating in the United Arab Emirates offering handyman, plumbing and electrical work booked in the app with rated professionals and same-day slots. Supply gap: a household in Vietnam needing a plumber today still lacks that booked, rated, same-day option nearby.",
+   "problem_title": "Finding a trustworthy plumber nearby",
+   "subcategory": "Finding tradespeople",
+   "url": "https://www.justlife.com"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p17"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-b11c6469",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Housing",
+   "country": "United Kingdom",
+   "gap_countries": [
+    "United Kingdom"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Hackney Council — repairs in council housing",
+   "note": "London council page sorting tenant repairs into immediate (2 hours), emergency (24 hours), urgent (5 working days) and normal (21 working days), with a repairs line for emergencies at any hour. Supply gap: council tenants in the United Kingdom still need to see their own job's date, not only the target timescale, when a repair slips.",
+   "problem_title": "Our council home repair keeps slipping — when will it actually be fixed?",
+   "source_media": {
+    "date": "2023-02-09",
+    "outlet": "Hackney Council News",
+    "title": "New way of reporting non-emergency housing repairs online launched",
+    "url": "https://news.hackney.gov.uk/news/new-way-of-reporting-non-emergency-housing-repairs-online-launched"
+   },
+   "subcategory": "Repairs",
+   "url": "https://www.hackney.gov.uk/housing/repairs/repairs-council-housing"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p141"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-b3aee9de",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Documents",
+   "country": "Slovakia",
+   "gap_countries": [
+    "Kenya"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Slovensko.sk",
+   "note": "Slovakia's central public-administration portal, where citizens file electronically, use an official mailbox and reach document and appointment services online instead of queueing at an office. Supply gap: an applicant in Kenya waiting months for a national ID needs that same visible application status and next step.",
+   "problem_title": "I applied for my national ID in March — why is it still not ready in December?",
+   "subcategory": "Queues & appointments",
+   "url": "https://www.slovensko.sk"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p138"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-791f88d7",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Documents",
+   "country": "Croatia",
+   "gap_countries": [
+    "Nigeria"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "e-Građani (gov.hr)",
+   "note": "Croatian government portal for citizen and business e-services, with a personal profile and information for life situations, so document requests start online rather than in a queue. Supply gap: passport applicants in Nigeria need to see where their application stands without touts or repeated office visits.",
+   "problem_title": "Passport queue, touts and delays — where is my application?",
+   "subcategory": "Queues & appointments",
+   "url": "https://gov.hr"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p45"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-b6f15bf9",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Documents",
+   "country": "Mongolia",
+   "gap_countries": [
+    "Pakistan"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "e-Mongolia",
+   "note": "Mongolia's unified digital public-services portal, putting state services and information in one online place for citizens. Supply gap: applicants in Pakistan far from a passport office need to apply and track closer to home instead of travelling hours first.",
+   "problem_title": "The passport office is two hours away — can I apply closer to home?",
+   "subcategory": "Queues & appointments",
+   "url": "https://e-mongolia.mn/start"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p83"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-2178fb69",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Documents",
+   "country": "Latvia",
+   "gap_countries": [
+    "Chile"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Latvija.gov.lv",
+   "note": "Latvia's public-administration services portal: state and municipal services, an official e-address mailbox, and e-services that can be applied for and paid for online. Supply gap: citizens in Chile who only briefly get consular access need document services they can start and track without depending on a short visit window.",
+   "problem_title": "The consulate came for 13 days after two years away — how do I get my passport without queuing all night?",
+   "subcategory": "Queues & appointments",
+   "url": "https://latvija.gov.lv"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p150"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-40ddd3ac",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Documents",
+   "country": "Portugal",
+   "gap_countries": [
+    "Philippines"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "gov.pt",
+   "note": "Portugal's single public-services portal; its homepage tells people who lost a wallet or had it stolen that most cancellations and replacement requests can be handled online through the portal or app. Supply gap: someone in the Philippines who loses documents still needs that ordered first-step checklist — cancel, report, replace — in one place.",
+   "problem_title": "Lost documents: first step, in order",
+   "source_media": {
+    "date": "2025-11-13",
+    "outlet": "Lusa",
+    "title": "Portugal: New citizen's shop on line has 150 public services, video call support",
+    "url": "https://aman-alliance.org/Home/ContentDetail/97218"
+   },
+   "subcategory": "Lost documents",
+   "url": "https://eportugal.gov.pt"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p28"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-c5084271",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Documents",
+   "country": "Romania",
+   "gap_countries": [
+    "Indonesia"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Ghiseul.ro",
+   "note": "Romania's national electronic payment system for taxes, fees and fines owed to enrolled public institutions, including fine payment without an account. Supply gap: residents in Indonesia still queue at counters for document fees that could be paid and receipted online in minutes.",
+   "problem_title": "Paying document fees without queueing at the counter",
+   "subcategory": "Fees & forms",
+   "url": "https://www.ghiseul.ro"
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-30-f8ad664f",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Weather",
+   "country": "Colombia",
+   "gap_countries": [
+    "Paraguay"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "IDEAM (Instituto de Hidrología, Meteorología y Estudios Ambientales)",
+   "note": "Colombia's hydrology and meteorology institute publishing forecasts, alerts, a daily interactive forecast and alert report, and hydrological monitoring. Supply gap: riverside households in Paraguay still need tonight's leave-or-stay answer and which shelter has room, not only a general alert.",
+   "problem_title": "The river keeps rising — must we leave home tonight, and which shelter has room?",
+   "source_media": {
+    "date": "2026-12-28",
+    "outlet": "ANC Televisión",
+    "title": "Nariño declarará calamidad pública por inundaciones y erosión costera",
+    "url": "https://anctelevision.com/narino-declarara-calamidad-publica-por-inundaciones-y-erosion-costera/"
+   },
+   "subcategory": "Flooding",
+   "url": "https://www.ideam.gov.co/"
+  }
+ },
+ {
+  "inbox_id": "inb-2026-12-30-7e6a6de2",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Weather",
+   "country": "Dominican Republic",
+   "gap_countries": [
+    "Philippines"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "INDOMET (Instituto Dominicano de Meteorología)",
+   "note": "Dominican Republic's meteorology institute; its homepage warned of moderate-to-heavy showers, thunderstorms, urban flooding, river rises and landslides over the following 24–72 hours, alongside forecasts and radar. Supply gap: towns in the Philippines still need that warning turned into where to go and which roads are cut.",
+   "problem_title": "Floodwater in our town — where do we go, and which roads are cut?",
+   "subcategory": "Flooding",
+   "url": "https://indomet.gob.do/"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p93"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-8873daba",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Weather",
+   "country": "Sweden",
+   "gap_countries": [
+    "Malaysia"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "SMHI warnings and advisories",
+   "note": "Swedish meteorological institute's warnings and advisories page, the official place for flood and severe-weather warnings by location. Supply gap: residents of low-lying streets in Malaysia need a street-level will-it-flood answer and a place to go when continuous rain is forecast.",
+   "problem_title": "Continuous rain is coming — will our low-lying street flood, and where do we go?",
+   "subcategory": "Flooding",
+   "url": "https://www.smhi.se/en/weather/warnings-and-forecasts/warnings-and-advisories?place%3D2661893"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p119"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-e9003e41",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "published",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Weather",
+   "country": "Kazakhstan",
+   "gap_countries": [
+    "Spain"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Kazhydromet",
+   "note": "Kazakhstan's national weather service publishing forecasts and storm warnings, including long-term warnings for abnormally hot, cold and dry weather. Supply gap: people in Spain through repeated heatwaves need today's nearest cool place near home, not only the temperature warning.",
+   "problem_title": "Heatwave after heatwave — where can I cool down near home today?",
+   "subcategory": "Heat",
+   "url": "https://www.kazhydromet.kz/en"
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p70"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
+ },
+ {
+  "inbox_id": "inb-2026-12-30-c63340bb",
+  "received": "2026-12-30",
+  "source": "daily-catalogue",
+  "status": "screened",
+  "screen_reasons": [],
+  "screen_flags": [],
+  "entry": {
+   "category": "Weather",
+   "country": "Zambia",
+   "gap_countries": [
+    "Bangladesh"
+   ],
+   "handler": "Government",
+   "kind": "service",
+   "name": "Lusaka City Council",
+   "note": "Official site of Lusaka's city council, the body responsible for clearing the city's drainages and for neighbourhood services residents can reach online. Supply gap: neighbourhoods in Bangladesh still need to know which blocked drain will be cleared before the rains, and when.",
+   "problem_title": "Drain blocked before the rains",
+   "source_media": {
+    "date": "2026-12-10",
+    "outlet": "Breaking News Zambia",
+    "title": "LCC warns against dumping garbage in drainages",
+    "url": "https://breakingnewszambia.com/posts/lcc-warns-against-dumping-garbage-in-drainages"
+   },
+   "subcategory": "Drains before rain",
+   "url": "https://lusakacitycouncil.gov.zm/"
+  }
+ }
+]

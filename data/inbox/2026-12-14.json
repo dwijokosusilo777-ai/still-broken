@@ -1831,7 +1831,7 @@
   "inbox_id": "inb-2026-12-14-34dd824b",
   "received": "2026-12-14",
   "source": "daily-catalogue",
-  "status": "screened",
+  "status": "published",
   "screen_reasons": [],
   "screen_flags": [],
   "entry": {
@@ -1848,7 +1848,12 @@
     "Ghana"
    ],
    "note": "Mobile money with free deposits and withdrawals and a flat 1% sending fee, usable through local agents even without a smartphone. Supply gap: tiered telco fee tables elsewhere make small transfers and cash-outs disproportionately expensive. Official URL verified live 2026-12-15."
-  }
+  },
+  "published_date": "2026-12-30",
+  "published_to": [
+   "p151"
+  ],
+  "publish_rule": "AI publishing (approved 2026-12-14): screened service attached precisely to existing board problem(s), same category+subcategory and country/gap country."
  },
  {
   "inbox_id": "inb-2026-12-14-5229e1e2",

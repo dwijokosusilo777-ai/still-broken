@@ -40,8 +40,20 @@
   "name": "Canada"
  },
  {
+  "id": "CL",
+  "name": "Chile"
+ },
+ {
   "id": "CO",
   "name": "Colombia"
+ },
+ {
+  "id": "HR",
+  "name": "Croatia"
+ },
+ {
+  "id": "DK",
+  "name": "Denmark"
  },
  {
   "id": "EC",
@@ -58,6 +70,10 @@
  {
   "id": "FJ",
   "name": "Fiji"
+ },
+ {
+  "id": "FI",
+  "name": "Finland"
  },
  {
   "id": "DE",
@@ -120,6 +136,10 @@
   "name": "Lebanon"
  },
  {
+  "id": "LT",
+  "name": "Lithuania"
+ },
+ {
   "id": "MW",
   "name": "Malawi"
  },
@@ -148,8 +168,16 @@
   "name": "Netherlands"
  },
  {
+  "id": "NZ",
+  "name": "New Zealand"
+ },
+ {
   "id": "NG",
   "name": "Nigeria"
+ },
+ {
+  "id": "NO",
+  "name": "Norway"
  },
  {
   "id": "PK",
@@ -174,6 +202,18 @@
  {
   "id": "PT",
   "name": "Portugal"
+ },
+ {
+  "id": "RO",
+  "name": "Romania"
+ },
+ {
+  "id": "RW",
+  "name": "Rwanda"
+ },
+ {
+  "id": "SN",
+  "name": "Senegal"
  },
  {
   "id": "SG",
@@ -206,6 +246,10 @@
  {
   "id": "TH",
   "name": "Thailand"
+ },
+ {
+  "id": "TT",
+  "name": "Trinidad and Tobago"
  },
  {
   "id": "TR",

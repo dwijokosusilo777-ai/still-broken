@@ -1329,5 +1329,185 @@
   "handler": "private",
   "status": "proposed",
   "by": "Daily catalogue 2026-12-24, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p149-00",
+  "problem": "prb-nz-housing-rent-listings-001",
+  "problem_alias": "p149",
+  "text": "A fair-rent checker per suburb: live asking rents beside the Tenancy Services bond median and quartiles for the same home type and bedroom count, with the number of active listings, so renters can judge a listing before they apply.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p150-00",
+  "problem": "prb-cl-documents-queues-and-appointments-001",
+  "problem_alias": "p150",
+  "text": "A document-queue notice service for one-off consular operations: who should come on which day, live queue length, documents ready for pickup, and an alert list for the next operation so nobody sleeps outside a door to hold a place.",
+  "handler": "community",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p151-00",
+  "problem": "prb-sn-money-mobile-money-001",
+  "problem_alias": "p151",
+  "text": "A transfer-cost checker for Senegal: enter an amount and destination network, see the sender fee, cash-out fee and any tax for each operator side by side, updated whenever an operator changes its grid.",
+  "handler": "private",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p152-00",
+  "problem": "prb-rw-food-and-prices-market-prices-001",
+  "problem_alias": "p152",
+  "text": "A market price board per town: this week's staple and vegetable prices from named markets beside the official monthly food inflation figure, so households can plan the basket and spot a fair price.",
+  "handler": "community",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p153-00",
+  "problem": "prb-no-safety-scams-001",
+  "problem_alias": "p153",
+  "text": "A message checker for tax season: paste or forward the suspicious text and get a plain verdict against the agency's known rules and current fake examples, with the safe route — type skatteetaten.no yourself — on the same screen.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p154-00",
+  "problem": "prb-lt-health-hospital-queues-001",
+  "problem_alias": "p154",
+  "text": "A waiting-time board by specialty and clinic: share seen within 30 days, current typical wait, and which family doctors offer the new remote skin and eye consultations, so patients and family doctors pick the shortest safe queue.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p155-00",
+  "problem": "prb-dk-school-childcare-001",
+  "problem_alias": "p155",
+  "text": "A childcare bill explainer per municipality: the new rate, the old rate, the parent-share cap, and an income-based subsidy estimate on one page, so the January bill holds no surprises.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p156-00",
+  "problem": "prb-tt-work-wages-and-hours-001",
+  "problem_alias": "p156",
+  "text": "A pay-date tracker for public payouts: each state employer, who is covered, promised date, paid or still waiting, updated by the employer and the union, so workers can plan instead of gathering at a market gate for news.",
+  "handler": "community",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p157-00",
+  "problem": "prb-hr-waste-recycling-drop-off-001",
+  "problem_alias": "p157",
+  "text": "A deposit checker by packaging type: scan or pick the container and see whether it carries the 10-cent deposit today, where to return it, and the proposed start date if the draft is adopted.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p158-00",
+  "problem": "prb-np-water-and-power-water-supply-001",
+  "problem_alias": "p158",
+  "text": "A water rotation and rebuild tracker for Bidur: which ward gets water on which day, tanker prices, and milestone dates for pipeline repair, so households can store, buy and plan instead of waiting and guessing.",
+  "handler": "community",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-29, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p159-00",
+  "problem": "prb-pt-waste-collection-missed-001",
+  "problem_alias": "p159",
+  "text": "A strike-week collection checker for Lisbon: enter a street or parish to see whether collection is running that day, the nearest contingency container with room, and when normal rounds are expected back, updated from council notices.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-30, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p160-00",
+  "problem": "prb-nz-water-and-power-drinking-water-001",
+  "problem_alias": "p160",
+  "text": "A boil-water status page for Ōamaru: today's notice status by supply area, the latest test round result, what must still be boiled, and a clear alert plus flushing steps the moment the notice is lifted.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-30, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p161-00",
+  "problem": "prb-ro-transport-public-transport-times-001",
+  "problem_alias": "p161",
+  "text": "A single cross-operator cancellation checker where a passenger enters the train number or route and travel date and gets a plain running, suspended or resumed answer, the nearest alternative train, and an SMS or messaging alert if the status changes.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-30, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p162-00",
+  "problem": "prb-kh-safety-scams-001",
+  "problem_alias": "p162",
+  "text": "A school-run \"pause and check\" channel: each school publishes its teachers' verified account names in class and on a noticeboard, and students forward a screenshot of any suspicious file, link or sender profile to a teacher-monitored check account before opening it. A simple checker flags look-alike names, unknown links and requests for money or codes, and a teacher confirms or rejects the sender, so no student has to judge a copied profile alone.",
+  "handler": "community",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-30, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p163-00",
+  "problem": "prb-fi-health-elderly-care-001",
+  "problem_alias": "p163",
+  "text": "A care-place clock and queue tracker for each wellbeing services county: the date a case began, the statutory deadline, queue position, distance of any offered place from family, and a plain-language explanation of rights, updated by the county so families do not have to chase phone calls.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-30, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p164-00",
+  "problem": "prb-gr-school-dates-and-closures-001",
+  "problem_alias": "p164",
+  "text": "A school-day checker for Greece: enter the municipality and school to see closed, late start with the exact time, remote learning, or open as usual, fed by municipal decisions and timestamped so parents can trust it before the school run.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-30, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p165-00",
+  "problem": "prb-co-work-wages-and-hours-001",
+  "problem_alias": "p165",
+  "text": "A January payslip checker: enter your current basic wage, whether you receive the transport allowance and your pay frequency, and see the 2027 basic wage, allowance, health and pension deductions and expected take-home pay, with a plain note on who the rise does and does not cover.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-30, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p166-00",
+  "problem": "prb-zm-food-and-prices-market-prices-001",
+  "problem_alias": "p166",
+  "text": "A district mealie meal price board: the latest breakfast and roller meal price by district next to the national average, updated with each monthly release, with a plain note when fuel or transport changes are likely to move local prices.",
+  "handler": "community",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-30, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p167-00",
+  "problem": "prb-co-weather-flooding-001",
+  "problem_alias": "p167",
+  "text": "A household flood tracker for Nariño's Pacific municipalities: each family sees its risk status, damage-registration status, nearest aid point and the next mitigation or relocation milestone, fed by official alerts, river levels and municipal registration updates.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-30, modelled on services catalogued the same day"
+ },
+ {
+  "id": "sol-p168-00",
+  "problem": "prb-zm-weather-drains-before-rain-001",
+  "problem_alias": "p168",
+  "text": "A blocked-drain reporting and clearing tracker for Lusaka compounds: photo-and-location reports, the council clearing queue with dates, before-and-after status, hotspot alerts before forecast rain, and the nearest proper waste-collection point.",
+  "handler": "government",
+  "status": "proposed",
+  "by": "Daily catalogue 2026-12-30, modelled on services catalogued the same day"
  }
 ]
