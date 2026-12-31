@@ -219,7 +219,7 @@ Solved is only claimed with nationwide coverage and proven results.
 Verified news only, with clear attribution. Open source, MIT licence.
 <a href="/about.html">About</a> · <a href="/privacy.html">Privacy policy</a> ·
 <a href="/contact.html">Contact</a></footer>
-</div><script src="/assets/share.js"></script>{extra_script}</body></html>
+</div><script src="/assets/share.js" defer></script>{extra_script}</body></html>
 """
 
     def write_page(self, path, title, description, body, priority, jsonld=None,
@@ -229,7 +229,7 @@ Verified news only, with clear attribution. Open source, MIT licence.
             jsonld = {
                 "@context": "https://schema.org", "@type": "WebPage",
                 "name": title, "description": description,
-                "url": BASE + path,
+                "url": BASE + path, "inLanguage": "en",
                 "isPartOf": {"@type": "WebSite", "name": "StillProblem",
                              "url": BASE + "/"},
                 "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
@@ -557,13 +557,20 @@ data-share-copy="{esc(cite_text)}">Copy citation</button></div></section>"""
                                 + "".join(self.problem_item(q) for q in same_category)
                                 + "</div>")
 
+        # citation must point at the evidence source, never at this page
+        # itself; omit it when no source URL is recorded.
+        cite_url = ""
+        if p.get("news_verified") and (p.get("source_media") or {}).get("url"):
+            cite_url = p["source_media"]["url"]
+        elif str(p.get("source") or "").startswith("http"):
+            cite_url = p["source"]
         jsonld = {
             "@context": "https://schema.org", "@type": "WebPage",
             "name": title, "description": description, "url": BASE + path,
+            "inLanguage": "en", "dateModified": self.updated,
             "isPartOf": {"@type": "WebSite", "name": "StillProblem",
                          "url": BASE + "/"},
             "about": {"@type": "Thing", "name": p["title"]},
-            "citation": BASE + path,
             "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "StillProblem",
                  "item": BASE + "/"},
@@ -572,6 +579,8 @@ data-share-copy="{esc(cite_text)}">Copy citation</button></div></section>"""
                 {"@type": "ListItem", "position": 3, "name": p["title"],
                  "item": BASE + path}]},
         }
+        if cite_url:
+            jsonld["citation"] = cite_url
         body = f"""
 <p class="seo-crumb"><a href="/">StillProblem</a> ›
 <a href="{self.country_url(p['country'])}">{esc(p['country'])}</a> ›
@@ -621,8 +630,8 @@ operates there, who pays, and a go / no-go pilot in a fixed-price
 </section>
 </main>"""
         self.write_page(path, title, description, body, "0.8", jsonld,
-                        '<script src="/assets/vote-popup.js"></script>'
-                        '<script src="/assets/problem-vote.js"></script>')
+                        '<script src="/assets/vote-popup.js" defer></script>'
+                        '<script src="/assets/problem-vote.js" defer></script>')
 
 
     # ---------- digital universe problem pages ----------
@@ -669,6 +678,9 @@ operates there, who pays, and a go / no-go pilot in a fixed-price
         jsonld = {
             "@context": "https://schema.org", "@type": "WebPage",
             "name": title, "description": description, "url": BASE + path,
+            "inLanguage": "en",
+            **({"citation": p["source_url"]}
+               if str(p.get("source_url") or "").startswith("http") else {}),
             "isPartOf": {"@type": "WebSite", "name": "StillProblem",
                          "url": BASE + "/"},
             "about": {"@type": "Thing", "name": p["title"]},
@@ -731,8 +743,8 @@ labels on the <a href="/digital/#board">digital board</a>.</p></section>
 </div></section>
 </main>"""
         self.write_page(path, title, description, body, "0.8", jsonld,
-                        '<script src="/assets/vote-popup.js"></script>'
-                        '<script src="/assets/problem-vote.js"></script>')
+                        '<script src="/assets/vote-popup.js" defer></script>'
+                        '<script src="/assets/problem-vote.js" defer></script>')
 
     # ---------- country / category listing pages ----------
     def listing_page(self, kind, name, problems, path):
@@ -1158,6 +1170,9 @@ Around the world · partially solved where a service is mapped · open gaps wher
     def homepage_browse(self):
         index = ROOT / "index.html"
         text = index.read_text(encoding="utf-8")
+        for js in ("seo-links", "vote-popup", "app", "share", "globe"):
+            text = text.replace(f'<script src="assets/{js}.js"></script>',
+                                f'<script src="assets/{js}.js" defer></script>')
         if "assets/seo-links.js" not in text:
             text = text.replace('<script src="assets/app.js"></script>',
                                 '<script src="assets/seo-links.js"></script>'
