@@ -1092,6 +1092,7 @@ Around the world · partially solved where a service is mapped · open gaps wher
         existing = [("/", "1.0"), ("/digital/", "0.9"), ("/graf.html", "0.8"),
                     ("/reports/", "0.9"), ("/affiliates/", "0.7"),
                     ("/affiliates/kit/", "0.6"),
+                    ("/founding-partners/", "0.7"),
                     ("/about.html", "0.5"), ("/privacy.html", "0.5"),
                     ("/contact.html", "0.5")]
         rows = []
