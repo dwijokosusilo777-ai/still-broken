@@ -219,7 +219,7 @@ Solved is only claimed with nationwide coverage and proven results.
 Verified news only, with clear attribution. Open source, MIT licence.
 <a href="/about.html">About</a> · <a href="/privacy.html">Privacy policy</a> ·
 <a href="/contact.html">Contact</a></footer>
-</div><script src="/assets/share.js" defer></script>{extra_script}</body></html>
+</div><script src="/assets/share.js" defer></script><script src="/assets/clarity-consent.js" defer></script>{extra_script}</body></html>
 """
 
     def write_page(self, path, title, description, body, priority, jsonld=None,
@@ -1159,6 +1159,9 @@ Around the world · partially solved where a service is mapped · open gaps wher
                           section, text, flags=re.S)
         else:
             text = text.replace("</body>", section + "\n</body>", 1)
+        if "assets/clarity-consent.js" not in text:
+            text = text.replace("</body>",
+                '<script src="/assets/clarity-consent.js" defer></script></body>', 1)
         index.write_text(text, encoding="utf-8")
 
     def seo_links_js(self):
@@ -1173,6 +1176,9 @@ Around the world · partially solved where a service is mapped · open gaps wher
         for js in ("seo-links", "vote-popup", "app", "share", "globe"):
             text = text.replace(f'<script src="assets/{js}.js"></script>',
                                 f'<script src="assets/{js}.js" defer></script>')
+        if "assets/clarity-consent.js" not in text:
+            text = text.replace("</body>",
+                '<script src="/assets/clarity-consent.js" defer></script></body>', 1)
         if "assets/seo-links.js" not in text:
             text = text.replace('<script src="assets/app.js"></script>',
                                 '<script src="assets/seo-links.js"></script>'
