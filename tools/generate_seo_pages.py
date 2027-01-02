@@ -707,7 +707,7 @@ operates there, who pays, and a go / no-go pilot in a fixed-price
  {self.vote_box(vote_p)}
  <div class="seo-cta">
   <a href="/digital/#submit">Submit your problem</a>
-  <a class="ghost" href="/digital/#open-gaps">Digital open gaps</a>
+  <a class="ghost" href="/digital/#open-gaps">App wishlist</a>
   <a class="ghost" href="/">Everyday globe</a>
  </div>
  <p class="seo-meta">It's my problem, then submit yours.</p>
@@ -737,7 +737,7 @@ labels on the <a href="/digital/#board">digital board</a>.</p></section>
 <div class="seo-list">{same_html}</div>
 <div class="seo-links">
  <a href="/digital/">Digital universe</a>
- <a href="/digital/#open-gaps">Digital open gaps</a>
+ <a href="/digital/#open-gaps">App wishlist</a>
  <a href="/opportunities/">Everyday open gaps</a>
  <a href="/">Everyday globe</a>
 </div></section>

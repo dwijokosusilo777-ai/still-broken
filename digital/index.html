@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
 <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
-<meta name="description" content="Digital problems, the same in every country, each challenged to AI: how AI could solve it and where AI stops. Honestly labelled, sources checked. It's my problem, then submit yours." />
+<meta name="description" content="Digital problems, the same in every country, each challenged to AI. Open gaps form an app wishlist: vote for the app you wish existed. Honestly labelled, sources checked." />
 <link rel="canonical" href="https://stillproblem.my.id/digital/" />
 <meta property="og:type" content="website" /><meta property="og:site_name" content="StillProblem" />
 <meta property="og:title" content="StillProblem Digital — Can AI Solve It?" />
@@ -199,6 +199,19 @@
   }
   .gap-row h3{margin:0 0 4px; font-size:16px; font-weight:600}
   .gap-row p{margin:0; color:var(--muted); font-size:13.5px; max-width:62ch}
+  /* ---------- app wishlist (open-gap digital problems) ---------- */
+  .wish-list{display:grid; gap:14px; margin-top:16px; grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr))}
+  .wish-card{background:var(--panel); border:1px solid rgba(247,231,161,.45); border-radius:var(--radius); padding:18px; display:flex; flex-direction:column; gap:10px; min-width:0}
+  .wish-rank{color:var(--yellow); font-size:13px; font-weight:700; letter-spacing:.04em}
+  .wish-card h3{margin:0; font-size:17px; line-height:1.4; font-weight:600}
+  .wish-card h3 a{color:inherit; text-decoration:none}
+  .wish-card p{margin:0; color:var(--muted); font-size:14px; overflow-wrap:break-word}
+  .wish-count{color:var(--ink); font-size:13.5px; font-weight:600}
+  .wish-actions{display:flex; flex-wrap:wrap; gap:9px; margin-top:auto; padding-top:4px}
+  .wish-actions .btn{flex:1 1 150px; justify-content:center; text-align:center}
+  .wish-btn[aria-pressed="true"]{background:var(--yellow); color:#141414; border-color:var(--yellow); font-weight:700}
+  .wish-cta{margin-top:16px; display:flex; flex-wrap:wrap; gap:10px; align-items:center}
+  .wish-cta p{margin:0; color:var(--muted); font-size:13.5px; flex:1 1 240px}
 
   .rules{display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
   .rule{background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:17px 18px}
@@ -276,7 +289,7 @@
     <div class="intro-actions">
       <a class="btn" href="#board">Vote ↓</a>
       <a class="btn" href="#submit">Submit yours ↓</a>
-      <a class="btn" href="#open-gaps">Open gaps →</a>
+      <a class="btn" href="#open-gaps">App wishlist →</a>
       <a class="btn" href="../">Everyday globe →</a>
     </div>
   </div>
@@ -340,9 +353,14 @@
   </section>
 
   <section id="open-gaps">
-    <h2>Open gaps</h2>
-    <p class="sub">Problems where the closest existing help still leaves the real job undone. These are the openings — for a builder, a service, or a small business looking for its first customers.</p>
-    <div id="gapList"></div>
+    <h2>App wishlist</h2>
+    <p class="sub">These are the digital <em>open gaps</em> — problems where the closest existing help still leaves the real job undone, so the app people want does not exist yet. This is the wishlist: vote for the app you wish existed, and the list reorders itself by real votes, most-wanted first.</p>
+    <p class="sub">Builders and developers: this is live demand, not a guess. The app at the top is the strongest signal of what people are asking for. A vote is a wish, not a promise — nobody here guarantees an app will be built, and a problem only leaves the wishlist when a real service actually solves it.</p>
+    <div class="wish-list" id="wishList"></div>
+    <div class="wish-cta">
+      <p>Want an app that is not on the wishlist yet? Submit it with a source we can check — if it passes screening and nothing solves it yet, it joins the wishlist.</p>
+      <a class="btn solid" href="#submit">Wish for a new app ↓</a>
+    </div>
   </section>
 
   <section id="how">
@@ -634,7 +652,17 @@ fillSelect(els.ai, ["Ready now","Ready with official data","Not yet"], "Any AI r
 fetch("../data/digital-problems.json").then(function(r){return r.json();}).then(function(d){
   var byId={}; (d.problems||[]).forEach(function(x){byId[x.id]=x.ai_solution;});
   PROBLEMS.forEach(function(p){ if(byId[p.id]) p.ai=byId[p.id]; });
+  /* wishlist also picks up open gaps that exist in the data file but are
+     not in the inline board list above */
+  var inline = {}; PROBLEMS.forEach(function(p){ inline[p.id] = 1; });
+  WISH_EXTRA = (d.problems||[]).filter(function(x){
+    return x.label === "Open gap" && !inline[x.id];
+  }).map(function(x){
+    return {id:x.id, slug:x.slug, title:x.title, marker:x.marker, label:x.label,
+      desc:x.desc, sourceKind:x.source_kind};
+  });
   render();
+  if(typeof renderWishlist === "function") renderWishlist();
 }).catch(function(){});
 
 var sMarker = document.getElementById("sMarker");
@@ -788,23 +816,65 @@ els.cards.addEventListener("click", function(e){
   var mine = window.SPVote ? SPVote.mineFor(id) : undefined;
   var desired = mine === val ? null : val;
   if(window.SPVote && SPVote.configured){
-    SPVote.cast(id, desired).then(paintVotes).catch(function(){});
+    SPVote.cast(id, desired).then(function(){ paintVotes(); renderWishlist(); }).catch(function(){});
   }
 });
 if(window.SPVote){ SPVote.onReady(paintVotes); }
 
-/* open gaps list */
-document.getElementById("gapList").innerHTML = PROBLEMS
-  .filter(function(p){ return p.label === "Open gap"; })
-  .map(function(p){
-    return '<div class="gap-row"><div>' +
-      '<div class="chips" style="margin-bottom:8px"><span class="chip label-gap">open gap</span>' +
+/* app wishlist: open-gap digital problems, ranked by real agree votes.
+   A wishlist vote is the same vote as "I feel this too" on the board —
+   one GitHub account, one vote per problem, counted by the vote worker. */
+var WISH_EXTRA = []; /* open gaps present in data JSON but not inline above */
+function wishProblems(){
+  var seen = {}, out = [];
+  PROBLEMS.concat(WISH_EXTRA).forEach(function(p){
+    if(p.label === "Open gap" && !seen[p.id]){ seen[p.id] = 1; out.push(p); }
+  });
+  return out;
+}
+function wishVotes(p){
+  var t = window.SPVote ? SPVote.totalsFor(p.id) : null;
+  return t ? (t.agree || 0) : null; /* null = totals still loading */
+}
+function renderWishlist(){
+  var list = wishProblems().slice().sort(function(a, b){
+    var d = (wishVotes(b) || 0) - (wishVotes(a) || 0);
+    return d !== 0 ? d : a.title.localeCompare(b.title);
+  });
+  document.getElementById("wishList").innerHTML = list.map(function(p, i){
+    var n = wishVotes(p);
+    var mine = window.SPVote ? SPVote.mineFor(p.id) : undefined;
+    var count = n === null ? (window.__wishTimedOut ? "Vote count unavailable right now" : "Counting votes…")
+      : n === 0 ? "0 wishlist votes yet — be the first"
+      : n + (n === 1 ? " wishlist vote" : " wishlist votes");
+    return '<article class="wish-card">' +
+      '<div class="chips"><span class="chip label-gap">open gap</span>' +
       '<span class="chip marker-chip">' + esc(p.marker) + '</span>' +
       '<span class="chip">' + esc(p.sourceKind) + '</span></div>' +
-      '<h3>' + esc(p.title) + '</h3><p>' + esc(p.desc) + '</p></div>' +
-      '<button type="button" class="btn" data-gap="' + p.id + '">See on board ↓</button></div>';
+      '<p class="wish-rank">#' + (i + 1) + ' on the wishlist</p>' +
+      '<h3><a href="problem/' + p.slug + '/">' + esc(p.title) + '</a></h3>' +
+      '<p>' + esc(p.desc) + '</p>' +
+      '<p class="wish-count">' + count + '</p>' +
+      '<div class="wish-actions">' +
+        '<button type="button" class="btn wish-btn" data-wish="' + p.id + '" aria-pressed="' + (mine === "agree") + '">' +
+          (mine === "agree" ? "✓ On your wishlist" : "I want this app") + '</button>' +
+        '<button type="button" class="btn" data-gap="' + p.id + '">See on board ↓</button>' +
+      '</div>' +
+      '<p class="vote-note">Tap to wish — GitHub sign-in pops up, one account one vote. Tap again to undo.</p>' +
+    '</article>';
   }).join("");
-document.getElementById("gapList").addEventListener("click", function(e){
+}
+document.getElementById("wishList").addEventListener("click", function(e){
+  var wish = e.target.closest("[data-wish]");
+  if(wish){
+    var id = wish.getAttribute("data-wish");
+    var mine = window.SPVote ? SPVote.mineFor(id) : undefined;
+    if(window.SPVote && SPVote.configured){
+      SPVote.cast(id, mine === "agree" ? null : "agree")
+        .then(function(){ paintVotes(); renderWishlist(); }).catch(function(){});
+    }
+    return;
+  }
   var btn = e.target.closest("[data-gap]");
   if(!btn) return;
   clearFilters();
@@ -816,6 +886,9 @@ document.getElementById("gapList").addEventListener("click", function(e){
     setTimeout(function(){ card.classList.remove("flash"); }, 2200);
   }
 });
+renderWishlist();
+if(window.SPVote){ SPVote.onReady(renderWishlist); }
+setTimeout(function(){ window.__wishTimedOut = true; renderWishlist(); }, 6000);
 
 /* top pills + shuffle */
 document.getElementById("topSearch").addEventListener("click", function(){
